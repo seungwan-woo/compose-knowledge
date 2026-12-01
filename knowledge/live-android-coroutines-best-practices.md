@@ -9,13 +9,11 @@ sources:
   - id: live-android-coroutines-best-practices-coroutine-cancellable-source
     kind: guide
     resource: https://developer.android.com/kotlin/coroutines/coroutines-best-practices#coroutine-cancellable
-    revision: web:android-coroutines-best-practices:content@sha256:48e6344d9e8450c3342af934a887158d3e663dda9170f17d80ad49867c4b0b34
-    sha256: 6a316c44e428e5361308a256159e5ca62d8c2c2d3a654c81e57cc6d02671bec4
+    revision: web:android-coroutines-best-practices:content@sha256:a0e5f588c9d1e83dc2d2ea6f200c1e085c6812738e681a6afff428bc01b2feb1
+    sha256: 2874ba34c2aa140b1b1e383a3c35d8091a07b5440a1e589d7777ddcae3474da0
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      Cancellation in coroutines is cooperative, which means that when a coroutine's Job is cancelled, the coroutine isn't cancelled until it suspends or checks for cancellation. If you do blocking operations in a coroutine, make sure that the coroutine is cancellable.
-
-      For example, if you're reading multiple files from disk, before you start reading each file, check whether the coroutine was cancelled. One way to check for cancellation is by calling the ensureActive function.
+      Cancellation in coroutines is cooperative: a coroutine isn't canceled until it suspends or checks for cancellation. See Cancellation in the Kotlin documentation. On Android, this matters when a coroutine does blocking work, such as reading files from disk: check for cancellation before each file with ensureActive.
 
       someScope.launch {
           for (file in files) {
@@ -25,8 +23,6 @@ sources:
       }CoroutinesBestPractices.kt
 
       All suspend functions from kotlinx.coroutines such as withContext and delay are cancellable. If your coroutine calls them, you shouldn't need to do any additional work.
-
-      For more information about cancellation in coroutines, check out the Cancellation in coroutines blog post.
   - id: live-android-coroutines-best-practices-coroutines-data-layer-source
     kind: guide
     resource: https://developer.android.com/kotlin/coroutines/coroutines-best-practices#coroutines-data-layer
@@ -271,19 +267,11 @@ sources:
   - id: live-android-coroutines-best-practices-test-coroutine-dispatcher-source
     kind: guide
     resource: https://developer.android.com/kotlin/coroutines/coroutines-best-practices#test-coroutine-dispatcher
-    revision: web:android-coroutines-best-practices:content@sha256:48e6344d9e8450c3342af934a887158d3e663dda9170f17d80ad49867c4b0b34
-    sha256: a67afb34e04b592e725a53919bdad89f6ad1f33027524e23f412946f5227a6be
+    revision: web:android-coroutines-best-practices:content@sha256:a0e5f588c9d1e83dc2d2ea6f200c1e085c6812738e681a6afff428bc01b2feb1
+    sha256: 685c2d828ff47d67ec020550325bd10dc5c69bf58b5303103ba86d3c4380f474
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      An instance of TestDispatcher should be injected into your classes in tests. There are two available implementations in the kotlinx-coroutines-test library:
-
-      StandardTestDispatcher: Queues up coroutines started on it with a scheduler, and executes them when the test thread is not busy. You can suspend the test thread to let other queued coroutines run using methods such as advanceUntilIdle.
-
-      UnconfinedTestDispatcher: Runs new coroutines eagerly, in a blocking way. This generally makes writing tests easier, but gives you less control over how coroutines are executed during the test.
-
-      See the documentation of each dispatcher implementation for additional details.
-
-      To test coroutines, use the runTest coroutine builder. runTest uses a TestCoroutineScheduler to skip delays in tests and to allow you to control virtual time. You can also use this scheduler to create additional test dispatchers as needed.
+      Inject a TestDispatcher into your classes in tests, and share one TestCoroutineScheduler across all test dispatchers for deterministic execution. See the kotlinx-coroutines-test documentation for runTest, StandardTestDispatcher, and UnconfinedTestDispatcher, and Testing Kotlin coroutines on Android for replacing Dispatchers.Main.
 
       class ArticlesRepositoryTest {
 
@@ -303,8 +291,6 @@ sources:
               assertThat(articlesDataSource.isBookmarked(article)).isTrue()
           }
       }CoroutinesBestPracticesTest.kt
-
-      All TestDispatchers should share the same scheduler. This allows you to run all your coroutine code on the single test thread to make your tests deterministic. runTest will wait for all coroutines that are on the same scheduler or are children of the test coroutine to complete before returning.
   - id: live-android-coroutines-best-practices-viewmodel-coroutines-source
     kind: guide
     resource: https://developer.android.com/kotlin/coroutines/coroutines-best-practices#viewmodel-coroutines
@@ -468,9 +454,7 @@ Public source: https://developer.android.com/kotlin/coroutines/coroutines-best-p
 
 ## Make your coroutine cancellable
 
-Cancellation in coroutines is cooperative, which means that when a coroutine's Job is cancelled, the coroutine isn't cancelled until it suspends or checks for cancellation. If you do blocking operations in a coroutine, make sure that the coroutine is cancellable.
-
-For example, if you're reading multiple files from disk, before you start reading each file, check whether the coroutine was cancelled. One way to check for cancellation is by calling the ensureActive function.
+Cancellation in coroutines is cooperative: a coroutine isn't canceled until it suspends or checks for cancellation. See Cancellation in the Kotlin documentation. On Android, this matters when a coroutine does blocking work, such as reading files from disk: check for cancellation before each file with ensureActive.
 
 someScope.launch {
     for (file in files) {
@@ -480,8 +464,6 @@ someScope.launch {
 }CoroutinesBestPractices.kt
 
 All suspend functions from kotlinx.coroutines such as withContext and delay are cancellable. If your coroutine calls them, you shouldn't need to do any additional work.
-
-For more information about cancellation in coroutines, check out the Cancellation in coroutines blog post.
 
 Sources: [live-android-coroutines-best-practices-coroutine-cancellable-source](https://developer.android.com/kotlin/coroutines/coroutines-best-practices#coroutine-cancellable)
 
@@ -712,15 +694,7 @@ Sources: [live-android-coroutines-best-practices-mutable-types-source](https://d
 
 ## Inject TestDispatchers in tests
 
-An instance of TestDispatcher should be injected into your classes in tests. There are two available implementations in the kotlinx-coroutines-test library:
-
-StandardTestDispatcher: Queues up coroutines started on it with a scheduler, and executes them when the test thread is not busy. You can suspend the test thread to let other queued coroutines run using methods such as advanceUntilIdle.
-
-UnconfinedTestDispatcher: Runs new coroutines eagerly, in a blocking way. This generally makes writing tests easier, but gives you less control over how coroutines are executed during the test.
-
-See the documentation of each dispatcher implementation for additional details.
-
-To test coroutines, use the runTest coroutine builder. runTest uses a TestCoroutineScheduler to skip delays in tests and to allow you to control virtual time. You can also use this scheduler to create additional test dispatchers as needed.
+Inject a TestDispatcher into your classes in tests, and share one TestCoroutineScheduler across all test dispatchers for deterministic execution. See the kotlinx-coroutines-test documentation for runTest, StandardTestDispatcher, and UnconfinedTestDispatcher, and Testing Kotlin coroutines on Android for replacing Dispatchers.Main.
 
 class ArticlesRepositoryTest {
 
@@ -740,8 +714,6 @@ class ArticlesRepositoryTest {
         assertThat(articlesDataSource.isBookmarked(article)).isTrue()
     }
 }CoroutinesBestPracticesTest.kt
-
-All TestDispatchers should share the same scheduler. This allows you to run all your coroutine code on the single test thread to make your tests deterministic. runTest will wait for all coroutines that are on the same scheduler or are children of the test coroutine to complete before returning.
 
 Sources: [live-android-coroutines-best-practices-test-coroutine-dispatcher-source](https://developer.android.com/kotlin/coroutines/coroutines-best-practices#test-coroutine-dispatcher)
 

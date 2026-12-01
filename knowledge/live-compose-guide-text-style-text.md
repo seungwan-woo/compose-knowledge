@@ -21,8 +21,8 @@ sources:
   - id: live-compose-guide-text-style-text-apply-brush-to-span-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#apply-brush-to-span
-    revision: web:compose-guide-text-style-text:content@sha256:345b8f8e25f016107195fac0ee0a3919280064ee83c8fdafdc2b2661fa05f531
-    sha256: 6c2d2264664c63fbe890d42740b775a25637454d80ba6cbf6b05c1a209313be4
+    revision: web:compose-guide-text-style-text:content@sha256:02a1a8b76430546cefe42993287fd8675bb892d6c24d78921a0d4518b00f9924
+    sha256: 9ec4151bd7b53bb152feaf0c04039aee750082d831de11fbd387db7ad5bc265b
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       If you only want to apply a brush to parts of your text, use buildAnnotatedString and the SpanStyle API, along with your brush and gradient of choice.
@@ -41,7 +41,7 @@ sources:
               }
               append("\nTell them to put some sunglasses on.")
           }
-      )TextSnippets.kt
+      )StyleText.kt
 
       Figure 4.
 
@@ -57,8 +57,8 @@ sources:
   - id: live-compose-guide-text-style-text-apply-marquee-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#apply-marquee
-    revision: web:compose-guide-text-style-text:content@sha256:345b8f8e25f016107195fac0ee0a3919280064ee83c8fdafdc2b2661fa05f531
-    sha256: 2310537d45aa15c9514ac0604e236f0683000821456f4086d963dfeaa1b013b3
+    revision: web:compose-guide-text-style-text:content@sha256:02a1a8b76430546cefe42993287fd8675bb892d6c24d78921a0d4518b00f9924
+    sha256: 7a8f767f78520a7402376f4782e7c3288092c7a6dc71b41d2ecec62f9638a29b
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       You can apply the basicMarquee modifier to any composable to produce an animated scrolling effect. The marquee effect occurs if the content is too wide to fit in the available constraints. By default, basicMarquee has certain configurations (such as velocity and initial delay) set, but you can modify these parameters to customize the effect.
@@ -75,9 +75,15 @@ sources:
                   fontSize = 50.sp
               )
           }
-      }TextSnippets.kt
+      }StyleText.kt
 
-      Figure 6. The basicMarquee modifier applied to text.
+      Figure 6.
+
+      The
+
+      basicMarquee
+
+      modifier applied to text.
   - id: live-compose-guide-text-style-text-bold-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#bold
@@ -278,8 +284,8 @@ sources:
   - id: live-compose-guide-text-style-text-shadow-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#shadow
-    revision: web:compose-guide-text-style-text:content@sha256:345b8f8e25f016107195fac0ee0a3919280064ee83c8fdafdc2b2661fa05f531
-    sha256: 3b1942d2d6645498c3b3322f48b8246b347ee8ad63e242093db1fae3b036559c
+    revision: web:compose-guide-text-style-text:content@sha256:02a1a8b76430546cefe42993287fd8675bb892d6c24d78921a0d4518b00f9924
+    sha256: cda9a8b788404930fab3c8d8c2ee19b9a9b9e2d3d8daaa8a93c15c05d2414a07
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       The style parameter lets you set an object of type TextStyle and configure multiple parameters, for example shadow. Shadow receives a color for the shadow, the offset, or where it is located in respect of the Text and the blur radius which is how blurry it looks.
@@ -296,12 +302,12 @@ sources:
                   )
               )
           )
-      }TextSnippets.kt
+      }StyleText.kt
   - id: live-compose-guide-text-style-text-text-opacity-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#text-opacity
-    revision: web:compose-guide-text-style-text:content@sha256:345b8f8e25f016107195fac0ee0a3919280064ee83c8fdafdc2b2661fa05f531
-    sha256: 6caeeec1dea05be482f05149bd1c3d12d6587fcb2a58f4e9c3c757aa0e068577
+    revision: web:compose-guide-text-style-text:content@sha256:02a1a8b76430546cefe42993287fd8675bb892d6c24d78921a0d4518b00f9924
+    sha256: ce3e69f85b52fefea8321128251b7e2bbb2f0a4e46f4f069c63301fa22badc18
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To adjust the opacity of a particular span of text, use SpanStyle's optional alpha parameter. Use the same brush for both parts of a text, and change the alpha parameter in the corresponding span. In the code sample, the first span of text displays at half opacity (alpha =.5f) while the second displays at full opacity (alpha = 1f).
@@ -323,7 +329,7 @@ sources:
           ) {
               append("Compose ❤️")
           }
-      }TextSnippets.kt
+      }StyleText.kt
 
       Figure 5.
 
@@ -343,8 +349,8 @@ sources:
   - id: live-compose-guide-text-style-text-use-brush-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/style-text#use-brush
-    revision: web:compose-guide-text-style-text:content@sha256:345b8f8e25f016107195fac0ee0a3919280064ee83c8fdafdc2b2661fa05f531
-    sha256: 0ad4fc38926d7d3f89276764c83d54d37ee5cf484304ea42ba18d226252203b3
+    revision: web:compose-guide-text-style-text:content@sha256:02a1a8b76430546cefe42993287fd8675bb892d6c24d78921a0d4518b00f9924
+    sha256: 7d441aba3c205534fbe8eb1b351c32ce302b168f48329f70541dedb09b853be3
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Configure your text using a built-in brush within TextStyle. For example, you can configure a linearGradient brush to your text as follows:
@@ -358,7 +364,7 @@ sources:
                   colors = gradientColors
               )
           )
-      )TextSnippets.kt
+      )StyleText.kt
 
       Figure 3.
 
@@ -609,7 +615,7 @@ Text(
         }
         append("\nTell them to put some sunglasses on.")
     }
-)TextSnippets.kt
+)StyleText.kt
 
 Figure 4.
 
@@ -641,9 +647,15 @@ fun BasicMarqueeSample() {
             fontSize = 50.sp
         )
     }
-}TextSnippets.kt
+}StyleText.kt
 
-Figure 6. The basicMarquee modifier applied to text.
+Figure 6.
+
+The
+
+basicMarquee
+
+modifier applied to text.
 
 Sources: [live-compose-guide-text-style-text-apply-marquee-source](https://developer.android.com/develop/ui/compose/text/style-text#apply-marquee)
 
@@ -835,7 +847,7 @@ fun TextShadow() {
             )
         )
     )
-}TextSnippets.kt
+}StyleText.kt
 
 Sources: [live-compose-guide-text-style-text-shadow-source](https://developer.android.com/develop/ui/compose/text/style-text#shadow)
 
@@ -860,7 +872,7 @@ buildAnnotatedString {
     ) {
         append("Compose ❤️")
     }
-}TextSnippets.kt
+}StyleText.kt
 
 Figure 5.
 
@@ -893,7 +905,7 @@ Text(
             colors = gradientColors
         )
     )
-)TextSnippets.kt
+)StyleText.kt
 
 Figure 3.
 

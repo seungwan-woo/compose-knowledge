@@ -240,15 +240,18 @@ sources:
   - id: live-compose-guide-animation-value-based-updatetransition-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/value-based#updateTransition
-    revision: web:compose-guide-animation-value-based:content@sha256:710a628250ab278df97358f99cedf98db2fefad109909956223f98c3591c4591
-    sha256: 9a719ed50bf77be3edb2232ff3541a0a978efae5ef5189c3be7342d7ebd19781
+    revision: web:compose-guide-animation-value-based:content@sha256:f2c44222f19292b20e91c9230a20d8299555173d95c3a17a66713a8a88a2dabd
+    sha256: 47ec3c5e5f9dcc4cad69ffe5dc55a7e75a952e83c3252c00e2ec59e70e687df7
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       state. You can use rememberTransition with MutableTransitionState to achieve this. For example, it lets you start animation as soon as the code enters composition.
 
       // Start in collapsed state and immediately animate to expanded
-      var currentState = remember { MutableTransitionState(BoxState.Collapsed) }
-      currentState.targetState = BoxState.Expanded
+      val currentState = remember {
+          MutableTransitionState(BoxState.Collapsed).apply {
+              targetState = BoxState.Expanded
+          }
+      }
       val transition = rememberTransition(currentState, label = "box state")
       // ……AnimationSnippets.kt
 
@@ -816,8 +819,11 @@ Sources: [live-compose-guide-animation-value-based-updatetransition-source](http
 state. You can use rememberTransition with MutableTransitionState to achieve this. For example, it lets you start animation as soon as the code enters composition.
 
 // Start in collapsed state and immediately animate to expanded
-var currentState = remember { MutableTransitionState(BoxState.Collapsed) }
-currentState.targetState = BoxState.Expanded
+val currentState = remember {
+    MutableTransitionState(BoxState.Collapsed).apply {
+        targetState = BoxState.Expanded
+    }
+}
 val transition = rememberTransition(currentState, label = "box state")
 // ……AnimationSnippets.kt
 

@@ -23,50 +23,50 @@ sources:
   - id: live-compose-guide-state-groovy-1-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_1
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: 86b75b0cdf526e722c94a627c79399bbb2b5c30deeaa17ae94708b628337c334
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: 2a976e1d2193b9031e3ccc700e63b9979f410606ab36640dcfb69b72c532eb73
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-livedata:1.12.1"
+            implementation "androidx.compose.runtime:runtime-livedata:1.13.0"
       }
 
       RxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
   - id: live-compose-guide-state-groovy-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_2
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: fa9554b3aa536eefec71ebca4cb0af830fc66fb66ba42448da83a9a93195c651
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: c8e13705db96120fcdca352cab88f5b3bfce3cdc0674be06522ad6760d3c90f9
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-rxjava2:1.12.1"
+            implementation "androidx.compose.runtime:runtime-rxjava2:1.13.0"
       }
 
       RxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
   - id: live-compose-guide-state-groovy-3-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_3
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: dbf770133aa9d99b432f749899c28bbd11640afdffec166e35b09c55a5331c33
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: da096b667becaa7010706240a812a4fb484a58f48703af6dbff1874d7283f9f1
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-rxjava3:1.12.1"
+            implementation "androidx.compose.runtime:runtime-rxjava3:1.13.0"
       }
   - id: live-compose-guide-state-groovy-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: 00720ec5a8c6b6ca493ff2179274347f4ff38c1e988c70776050a67e1f0f0a79
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: dd9fb33d60e2b8375e301c1416779add5dacd4d672762efc2596e9e3ca9013b4
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.lifecycle:lifecycle-runtime-compose:2.11.0"
+            implementation "androidx.lifecycle:lifecycle-runtime-compose:2.11.1"
       }
 
       Flow: collectAsState() collectAsState is similar to collectAsStateWithLifecycle, because it also collects values from a Flow and transforms it into Compose State. Use collectAsState for platform-agnostic code instead of collectAsStateWithLifecycle, which is Android-only. Additional dependencies are not required for collectAsState, because it is available in compose-runtime.
@@ -75,46 +75,46 @@ sources:
   - id: live-compose-guide-state-kotlin-1-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_1
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: d9051172bfa868e363ab59c715253ea209cb48eab8020d5eedf515180d6b80a1
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: 5ad51e79add85cc2277aafa8705770beb3e08357395a3fb96c2f2b4ebbae8d1c
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-livedata:1.12.1")
+            implementation("androidx.compose.runtime:runtime-livedata:1.13.0")
       }
   - id: live-compose-guide-state-kotlin-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_2
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: 4f489f2507ff94f234186e5f663c02e6fb407e66341a72905c31f476a52e5e98
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: b8f2a5adb20dbb2f90dbac34ffd1f668c707903e001401491b8f55bd5b00522e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-rxjava2:1.12.1")
+            implementation("androidx.compose.runtime:runtime-rxjava2:1.13.0")
       }
   - id: live-compose-guide-state-kotlin-3-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_3
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: 590119f15431a0821359d00685c51d65b3dc67c35360fd056162887f0b6dadc6
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: a5455c9090f2a6e31ddb20f8d84fe7028dab3664fa8cc1e9c4f05d0a0ee08054
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-rxjava3:1.12.1")
+            implementation("androidx.compose.runtime:runtime-rxjava3:1.13.0")
       }
   - id: live-compose-guide-state-kotlin-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin
-    revision: web:compose-guide-state:content@sha256:d49be9efee5933110b077ceeca1807b30275c670d103c11ffa3fcabc2dfec4a1
-    sha256: 59242fb32e18c15a1efe0756a2f1a6e846a50a62811bea36e27536f208cf0734
+    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
+    sha256: 8c20cf4fb533d0ed1b2791160cacf1c10f45e315d9831aa364ef9254f2473a2e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
+            implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
       }
   - id: live-compose-guide-state-learn-more-source
     kind: guide
@@ -872,7 +872,7 @@ Sources: [live-compose-guide-state-codelabs-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation "androidx.lifecycle:lifecycle-runtime-compose:2.11.0"
+      implementation "androidx.lifecycle:lifecycle-runtime-compose:2.11.1"
 }
 
 Flow: collectAsState() collectAsState is similar to collectAsStateWithLifecycle, because it also collects values from a Flow and transforms it into Compose State. Use collectAsState for platform-agnostic code instead of collectAsStateWithLifecycle, which is Android-only. Additional dependencies are not required for collectAsState, because it is available in compose-runtime.
@@ -885,7 +885,7 @@ Sources: [live-compose-guide-state-groovy-source](https://developer.android.com/
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-livedata:1.12.1"
+      implementation "androidx.compose.runtime:runtime-livedata:1.13.0"
 }
 
 RxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
@@ -896,7 +896,7 @@ Sources: [live-compose-guide-state-groovy-1-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-rxjava2:1.12.1"
+      implementation "androidx.compose.runtime:runtime-rxjava2:1.13.0"
 }
 
 RxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
@@ -907,7 +907,7 @@ Sources: [live-compose-guide-state-groovy-2-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-rxjava3:1.12.1"
+      implementation "androidx.compose.runtime:runtime-rxjava3:1.13.0"
 }
 
 Sources: [live-compose-guide-state-groovy-3-source](https://developer.android.com/develop/ui/compose/state#groovy_3)
@@ -916,7 +916,7 @@ Sources: [live-compose-guide-state-groovy-3-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.0")
+      implementation("androidx.lifecycle:lifecycle-runtime-compose:2.11.1")
 }
 
 Sources: [live-compose-guide-state-kotlin-source](https://developer.android.com/develop/ui/compose/state#kotlin)
@@ -925,7 +925,7 @@ Sources: [live-compose-guide-state-kotlin-source](https://developer.android.com/
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-livedata:1.12.1")
+      implementation("androidx.compose.runtime:runtime-livedata:1.13.0")
 }
 
 Sources: [live-compose-guide-state-kotlin-1-source](https://developer.android.com/develop/ui/compose/state#kotlin_1)
@@ -934,7 +934,7 @@ Sources: [live-compose-guide-state-kotlin-1-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-rxjava2:1.12.1")
+      implementation("androidx.compose.runtime:runtime-rxjava2:1.13.0")
 }
 
 Sources: [live-compose-guide-state-kotlin-2-source](https://developer.android.com/develop/ui/compose/state#kotlin_2)
@@ -943,7 +943,7 @@ Sources: [live-compose-guide-state-kotlin-2-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-rxjava3:1.12.1")
+      implementation("androidx.compose.runtime:runtime-rxjava3:1.13.0")
 }
 
 Sources: [live-compose-guide-state-kotlin-3-source](https://developer.android.com/develop/ui/compose/state#kotlin_3)

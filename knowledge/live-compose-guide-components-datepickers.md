@@ -9,12 +9,21 @@ sources:
   - id: live-compose-guide-components-datepickers-docked-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#docked
-    revision: web:compose-guide-components-datepickers:content@sha256:cb0385df47f44a933aab76b04ae7b7cb44a4dc068a0c1f7789f09dee258492bd
-    sha256: c8e3f42d6c8839f07e320a45edbd9b5f6074e2a35d290f50e63261d72d4b49fc
+    revision: web:compose-guide-components-datepickers:content@sha256:d67db81d22630029c18a5a7e71b2b7e64e249f1f4cabfdce756d11a9848767d3
+    sha256: 6f48ac0db980a412ef4c2cfd3e4a036666ced6e1538322972fa9a75f6b98d3be
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      trailingIcon = {
-                  Icon(Icons.Default.DateRange, contentDescription = "Select date")
+      Modifier) {
+          var selectedDate by remember { mutableStateOf<Long?>(null) }
+          var showModal by remember { mutableStateOf(false) }
+
+          OutlinedTextField(
+              value = selectedDate?.let { convertMillisToDate(it) } ?: "",
+              onValueChange = { },
+              label = { Text("DOB") },
+              placeholder = { Text("MM/DD/YYYY") },
+              trailingIcon = {
+                  Icon(painter = rememberVectorPainter(AppIcons.DateRange), contentDescription = "Select date")
               },
               modifier = modifier
                   .fillMaxWidth()
@@ -41,8 +50,15 @@ sources:
       }
 
       fun convertMillisToDate(millis: Long): String {
-          val formatter = SimpleDateFormat("MM/dd/yyyy", Locale.getDefault())
-          return formatter.format(Date(millis))
+          val formatter = LocalDate.Format {
+              monthNumber()
+              char('/')
+              day()
+              char('/')
+              year()
+          }
+          val date = Instant.fromEpochMilliseconds(millis).toLocalDateTime(TimeZone.UTC).date
+          return formatter.format(date)
       }DatePickers.kt
   - id: live-compose-guide-components-datepickers-docked-results-source
     kind: guide
@@ -59,8 +75,8 @@ sources:
   - id: live-compose-guide-components-datepickers-docked-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#docked
-    revision: web:compose-guide-components-datepickers:content@sha256:cb0385df47f44a933aab76b04ae7b7cb44a4dc068a0c1f7789f09dee258492bd
-    sha256: 01b1c9ac3bda771df1427d7cb4760b96e5172a0fb0d73adc3e2b7626eb375da7
+    revision: web:compose-guide-components-datepickers:content@sha256:d67db81d22630029c18a5a7e71b2b7e64e249f1f4cabfdce756d11a9848767d3
+    sha256: d6f6cbc8f28f09400b62b1c517a52c8f69810980ec68c1f89fd12f92455f2351
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       In the following example, there is a text field that prompts the user to input their date of birth. When they click the calendar icon in the field, it opens a docked date picker below the input field.
@@ -73,9 +89,7 @@ sources:
               convertMillisToDate(it)
           } ?: ""
 
-          Box(
-              modifier = Modifier.fillMaxWidth()
-          ) {
+          Box {
               OutlinedTextField(
                   value = selectedDate,
                   onValueChange = { },
@@ -84,32 +98,37 @@ sources:
                   trailingIcon = {
                       IconButton(onClick = { showDatePicker = !showDatePicker }) {
                           Icon(
-                              imageVector = Icons.Default.DateRange,
+                              painter = rememberVectorPainter(AppIcons.DateRange),
                               contentDescription = "Select date"
                           )
                       }
                   },
                   modifier = Modifier
-                      .fillMaxWidth()
+                      .width(360.dp)
                       .height(64.dp)
               )
 
               if (showDatePicker) {
                   Popup(
                       onDismissRequest = { showDatePicker = false },
-                      alignment = Alignment.TopStart
+                      alignment = Alignment.TopStart,
+                      // Place the picker 8dp below the 64dp-tall text field.
+                      offset = IntOffset(x = 0, y = with(LocalDensity.current) { 72.dp.roundToPx() })
                   ) {
-                      Box(
-                          modifier = Modifier
-                              .fillMaxWidth()
-                              .offset(y = 64.dp)
-                              .shadow(elevation = 4.dp)
-                              .background(MaterialTheme.colorScheme.surface)
-                              .padding(16.dp)
+                      Surface(
+                          modifier = Modifier.width(360.dp),
+                          shape = MaterialTheme.shapes.large,
+                          color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                          shadowElevation = 6.dp
                       ) {
                           DatePicker(
                               state = datePickerState,
-                              showModeToggle = false
+                              title = null,
+                              headline = null,
+                              showModeToggle = false,
+                              colors = DatePickerDefaults.colors(
+                                  containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
+                              )
                           )
                       }
                   }
@@ -118,15 +137,7 @@ sources:
       }
 
       @Composable
-      fun DatePickerFieldToModal(modifier: Modifier = Modifier) {
-          var selectedDate by remember { mutableStateOf<Long?>(null) }
-          var showModal by remember { mutableStateOf(false) }
-
-          OutlinedTextField(
-              value = selectedDate?.let { convertMillisToDate(it) } ?: "",
-              onValueChange = { },
-              label = { Text("DOB") },
-              placeholder = { Text("MM/DD/YYYY") },
+      fun DatePickerFieldToModal(modifier: Modifier =
   - id: live-compose-guide-components-datepickers-input-modal-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#input-modal
@@ -216,8 +227,8 @@ sources:
   - id: live-compose-guide-components-datepickers-modal-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#modal
-    revision: web:compose-guide-components-datepickers:content@sha256:cb0385df47f44a933aab76b04ae7b7cb44a4dc068a0c1f7789f09dee258492bd
-    sha256: e294ddd6dc3f159249208d5b503d4f0ca75ce8782260a3f6bfbe62631db055e4
+    revision: web:compose-guide-components-datepickers:content@sha256:d67db81d22630029c18a5a7e71b2b7e64e249f1f4cabfdce756d11a9848767d3
+    sha256: eaeaaf00daf68f75d133f36911dbc5417f31779483540e08328b4daeb748a870
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       A modal date picker displays a dialog that floats over the screen. To implement it, create a DatePickerDialog and pass it a DatePicker.
@@ -225,9 +236,9 @@ sources:
       @Composable
       fun DatePickerModal(
           onDateSelected: (Long?) -> Unit,
-          onDismiss: () -> Unit
+          onDismiss: () -> Unit,
+          datePickerState: DatePickerState = rememberDatePickerState(),
       ) {
-          val datePickerState = rememberDatePickerState()
 
           DatePickerDialog(
               onDismissRequest = onDismiss,
@@ -291,8 +302,8 @@ sources:
   - id: live-compose-guide-components-datepickers-range-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#range
-    revision: web:compose-guide-components-datepickers:content@sha256:cb0385df47f44a933aab76b04ae7b7cb44a4dc068a0c1f7789f09dee258492bd
-    sha256: 30ff86ba5b3158f1a6e2cac9daf74e98924a1f687163ff168909d9dc00289cee
+    revision: web:compose-guide-components-datepickers:content@sha256:d67db81d22630029c18a5a7e71b2b7e64e249f1f4cabfdce756d11a9848767d3
+    sha256: 7bea7dec67a3b0371e296bf60084357dbddc901b889fae68e351c137bb68388e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       You can create a date picker that lets the user select a range between a start and end date. To do so, use DateRangePicker.
@@ -304,9 +315,9 @@ sources:
       @Composable
       fun DateRangePickerModal(
           onDateRangeSelected: (Pair<Long?, Long?>) -> Unit,
-          onDismiss: () -> Unit
+          onDismiss: () -> Unit,
+          dateRangePickerState: DateRangePickerState = rememberDateRangePickerState(),
       ) {
-          val dateRangePickerState = rememberDateRangePickerState()
 
           DatePickerDialog(
               onDismissRequest = onDismiss,
@@ -335,14 +346,14 @@ sources:
                   state = dateRangePickerState,
                   title = {
                       Text(
-                          text = "Select date range"
+                          text = "Select date range",
+                          modifier = Modifier.padding(start = 24.dp, end = 12.dp, top = 16.dp)
                       )
                   },
                   showModeToggle = false,
                   modifier = Modifier
                       .fillMaxWidth()
                       .height(500.dp)
-                      .padding(16.dp)
               )
           }
       }DatePickers.kt
@@ -359,18 +370,19 @@ sources:
   - id: live-compose-guide-components-datepickers-selected-date-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/datepickers#selected-date
-    revision: web:compose-guide-components-datepickers:content@sha256:cb0385df47f44a933aab76b04ae7b7cb44a4dc068a0c1f7789f09dee258492bd
-    sha256: feccb5fe86471f6f18388217aff9807aee9b353cb076a3b2ed91bd448859df15
+    revision: web:compose-guide-components-datepickers:content@sha256:d67db81d22630029c18a5a7e71b2b7e64e249f1f4cabfdce756d11a9848767d3
+    sha256: 269d13cc9458008783744a08cebdc7a53085ce9f9da39700050df02e2ebe068d
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To capture the selected date, track it in the parent composable as a Long and pass the value to the DatePicker in onDateSelected. The following snippet demonstrates this, though you can see the full implementation in the official snippets app.
 
       // ...
           var selectedDate by remember { mutableStateOf<Long?>(null) }
+          val dateFormatter = remember { DatePickerDefaults.dateFormatter() }
+          val locale = LocalLocale.current.platformLocale
       // ...
               if (selectedDate != null) {
-                  val date = Date(selectedDate!!)
-                  val formattedDate = SimpleDateFormat("MMM dd, yyyy", LocalLocale.current.platformLocale).format(date)
+                  val formattedDate = dateFormatter.formatDate(selectedDate, locale)
                   Text("Selected date: $formattedDate")
               } else {
                   Text("No date selected")
@@ -487,6 +499,7 @@ compose:
       aliases:
         - androidx.compose.material3.DatePicker
         - androidx.compose.material3.DatePickerDialog
+        - androidx.compose.material3.DatePickerState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -614,9 +627,7 @@ fun DatePickerDocked() {
         convertMillisToDate(it)
     } ?: ""
 
-    Box(
-        modifier = Modifier.fillMaxWidth()
-    ) {
+    Box {
         OutlinedTextField(
             value = selectedDate,
             onValueChange = { },
@@ -625,32 +636,37 @@ fun DatePickerDocked() {
             trailingIcon = {
                 IconButton(onClick = { showDatePicker = !showDatePicker }) {
                     Icon(
-                        imageVector = Icons.Default.DateRange,
+                        painter = rememberVectorPainter(AppIcons.DateRange),
                         contentDescription = "Select date"
                     )
                 }
             },
             modifier = Modifier
-                .fillMaxWidth()
+                .width(360.dp)
                 .height(64.dp)
         )
 
         if (showDatePicker) {
             Popup(
                 onDismissRequest = { showDatePicker = false },
-                alignment = Alignment.TopStart
+                alignment = Alignment.TopStart,
+                // Place the picker 8dp below the 64dp-tall text field.
+                offset = IntOffset(x = 0, y = with(LocalDensity.current) { 72.dp.roundToPx() })
             ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .offset(y = 64.dp)
-                        .shadow(elevation = 4.dp)
-                        .background(MaterialTheme.colorScheme.surface)
-                        .padding(16.dp)
+                Surface(
+                    modifier = Modifier.width(360.dp),
+                    shape = MaterialTheme.shapes.large,
+                    color = MaterialTheme.colorScheme.surfaceContainerHigh,
+                    shadowElevation = 6.dp
                 ) {
                     DatePicker(
                         state = datePickerState,
-                        showModeToggle = false
+                        title = null,
+                        headline = null,
+                        showModeToggle = false,
+                        colors = DatePickerDefaults.colors(
+                            containerColor = MaterialTheme.colorScheme.surfaceContainerHigh
+                        )
                     )
                 }
             }
@@ -659,7 +675,13 @@ fun DatePickerDocked() {
 }
 
 @Composable
-fun DatePickerFieldToModal(modifier: Modifier = Modifier) {
+fun DatePickerFieldToModal(modifier: Modifier =
+
+Sources: [live-compose-guide-components-datepickers-docked-source](https://developer.android.com/develop/ui/compose/components/datepickers#docked)
+
+## Docked date picker
+
+Modifier) {
     var selectedDate by remember { mutableStateOf<Long?>(null) }
     var showModal by remember { mutableStateOf(false) }
 
@@ -668,13 +690,8 @@ fun DatePickerFieldToModal(modifier: Modifier = Modifier) {
         onValueChange = { },
         label = { Text("DOB") },
         placeholder = { Text("MM/DD/YYYY") },
-
-Sources: [live-compose-guide-components-datepickers-docked-source](https://developer.android.com/develop/ui/compose/components/datepickers#docked)
-
-## Docked date picker
-
-trailingIcon = {
-            Icon(Icons.Default.DateRange, contentDescription = "Select date")
+        trailingIcon = {
+            Icon(painter = rememberVectorPainter(AppIcons.DateRange), contentDescription = "Select date")
         },
         modifier = modifier
             .fillMaxWidth()
@@ -701,8 +718,15 @@ trailingIcon = {
 }
 
 fun convertMillisToDate(millis: Long): String {
-    val formatter = SimpleDateFormat("MM/dd/yyyy", Locale.getDefault())
-    return formatter.format(Date(millis))
+    val formatter = LocalDate.Format {
+        monthNumber()
+        char('/')
+        day()
+        char('/')
+        year()
+    }
+    val date = Instant.fromEpochMilliseconds(millis).toLocalDateTime(TimeZone.UTC).date
+    return formatter.format(date)
 }DatePickers.kt
 
 Sources: [live-compose-guide-components-datepickers-docked-2-source](https://developer.android.com/develop/ui/compose/components/datepickers#docked)
@@ -779,9 +803,9 @@ A modal date picker displays a dialog that floats over the screen. To implement 
 @Composable
 fun DatePickerModal(
     onDateSelected: (Long?) -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    datePickerState: DatePickerState = rememberDatePickerState(),
 ) {
-    val datePickerState = rememberDatePickerState()
 
     DatePickerDialog(
         onDismissRequest = onDismiss,
@@ -848,9 +872,9 @@ The following snippet demonstrates how to create a modal date picker with a rang
 @Composable
 fun DateRangePickerModal(
     onDateRangeSelected: (Pair<Long?, Long?>) -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    dateRangePickerState: DateRangePickerState = rememberDateRangePickerState(),
 ) {
-    val dateRangePickerState = rememberDateRangePickerState()
 
     DatePickerDialog(
         onDismissRequest = onDismiss,
@@ -879,14 +903,14 @@ fun DateRangePickerModal(
             state = dateRangePickerState,
             title = {
                 Text(
-                    text = "Select date range"
+                    text = "Select date range",
+                    modifier = Modifier.padding(start = 24.dp, end = 12.dp, top = 16.dp)
                 )
             },
             showModeToggle = false,
             modifier = Modifier
                 .fillMaxWidth()
                 .height(500.dp)
-                .padding(16.dp)
         )
     }
 }DatePickers.kt
@@ -931,10 +955,11 @@ To capture the selected date, track it in the parent composable as a Long and pa
 
 // ...
     var selectedDate by remember { mutableStateOf<Long?>(null) }
+    val dateFormatter = remember { DatePickerDefaults.dateFormatter() }
+    val locale = LocalLocale.current.platformLocale
 // ...
         if (selectedDate != null) {
-            val date = Date(selectedDate!!)
-            val formattedDate = SimpleDateFormat("MMM dd, yyyy", LocalLocale.current.platformLocale).format(date)
+            val formattedDate = dateFormatter.formatDate(selectedDate, locale)
             Text("Selected date: $formattedDate")
         } else {
             Text("No date selected")

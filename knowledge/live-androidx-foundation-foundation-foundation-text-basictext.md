@@ -8,12 +8,12 @@ tags:
 sources:
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 1
     endLine: 35
-    sha256: 1b1d5f9a18ee66e091aebc4dbdd01ab8fcf142804bb16cf69132a74c5462e94e
+    sha256: 29625d65e22b21304b0e4cb1c90a7b009d1feb6d60fc58546a8eb5f2b5ad677c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       /*
@@ -34,6 +34,8 @@ sources:
 
       package androidx.compose.foundation.text
 
+      import androidx.compose.foundation.ComposeFoundationFlags
+      import androidx.compose.foundation.ExperimentalFoundationApi
       import androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement
       import androidx.compose.foundation.text.modifiers.SelectionController
       import androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement
@@ -49,1183 +51,14 @@ sources:
       import androidx.compose.runtime.NonRestartableComposable
       import androidx.compose.runtime.getValue
       import androidx.compose.runtime.mutableStateOf
-      import androidx.compose.runtime.remember
-      import androidx.compose.runtime.saveable.Saver
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 106
-    endLine: 140
-    sha256: d3f15dc071638ce72a5169b486bb9c6a1391a02331d1a950f87776fda93b386d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              if (selectionRegistrar != null) {
-                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
-                  val selectableId =
-                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
-                          selectionRegistrar.nextSelectableId()
-                      }
-                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
-                      SelectionController(
-                          selectableId = selectableId,
-                          selectionRegistrar = selectionRegistrar,
-                          backgroundSelectionColor = backgroundSelectionColor,
-                      )
-                  }
-              } else {
-                  null
-              }
-
-          val fontFamilyResolver = LocalFontFamilyResolver.current
-          val localeList = LocalLocaleList.current
-
-          BackgroundTextMeasurement(
-              text = text,
-              style = style,
-              fontFamilyResolver = fontFamilyResolver,
-              defaultLocaleList = localeList,
-              softWrap = softWrap,
-          )
-
-          val finalModifier =
-              if (selectionController != null || onTextLayout != null || autoSize != null) {
-                  modifier.textModifier(
-                      AnnotatedString(text = text),
-                      style = style,
-                      onTextLayout = onTextLayout,
-                      overflow = overflow,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-141-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 141
-    endLine: 175
-    sha256: b174821dec0717272e890520e6f800bd5ce223d03c5572658aa2e9380bdf8889
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      softWrap = softWrap,
-                      maxLines = maxLines,
-                      minLines = minLines,
-                      fontFamilyResolver = fontFamilyResolver,
-                      defaultLocaleList = localeList,
-                      placeholders = null,
-                      onPlaceholderLayout = null,
-                      selectionController = selectionController,
-                      color = color,
-                      onShowTranslation = null,
-                      autoSize = autoSize,
-                  )
-              } else {
-                  modifier then
-                      TextStringSimpleElement(
-                          text = text,
-                          style = style,
-                          fontFamilyResolver = fontFamilyResolver,
-                          defaultLocaleList = localeList,
-                          overflow = overflow,
-                          softWrap = softWrap,
-                          maxLines = maxLines,
-                          minLines = minLines,
-                          color = color,
-                      )
-              }
-          Layout(finalModifier, EmptyMeasurePolicy)
-      }
-
-      /**
-       * Displays text with semantics and accessibility information.
-       *
-       * For theme integration, use Material [androidx.compose.material3.Text].
-       *
-       * @param text text to display
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-176-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 176
-    endLine: 210
-    sha256: c566872a8aabf2d2fe906ac9debb41898269ac6b5be2f0d2ceac42dc86db2812
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * @param modifier for this layout
-       * @param style configuration
-       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
-       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
-       *   to add decoration or functionality, such as drawing selection
-       * @param overflow handling visual overflow
-       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow]
-       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
-       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
-       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
-       * @param inlineContent map storing [InlineTextContent] composables that replace specified ranges of
-       *   text, embedding them in the layout
-       * @param color to override style color
-       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
-       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
-       *   defined in [style]
-       * @sample androidx.compose.foundation.samples.TextAutoSizeBasicTextSample
-       */
-      @Composable
-      public fun BasicText(
-          text: AnnotatedString,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-          color: ColorProducer? = null,
-          autoSize: TextAutoSize? = null,
-      ) {
-          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-211-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 211
-    endLine: 245
-    sha256: 965dc1bb8b618bef1ed9ee67f4a51bd4f251d76929eaa7b18823828605e98367
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          val selectionRegistrar = LocalSelectionRegistrar.current
-          val selectionController =
-              if (selectionRegistrar != null) {
-                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
-                  val selectableId =
-                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
-                          selectionRegistrar.nextSelectableId()
-                      }
-                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
-                      SelectionController(
-                          selectableId = selectableId,
-                          selectionRegistrar = selectionRegistrar,
-                          backgroundSelectionColor = backgroundSelectionColor,
-                      )
-                  }
-              } else {
-                  null
-              }
-          val hasInlineContent = text.hasInlineContent(inlineContent)
-          val hasLinks = text.hasLinks()
-
-          val fontFamilyResolver = LocalFontFamilyResolver.current
-          val localeList = LocalLocaleList.current
-
-          if (!hasInlineContent && !hasLinks) {
-              BackgroundTextMeasurement(
-                  text = text,
-                  style = style,
-                  fontFamilyResolver = fontFamilyResolver,
-                  defaultLocaleList = localeList,
-                  placeholders = null,
-                  softWrap = softWrap,
-              )
-
-              // this is the same as text: String, use all the early exits
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-246-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 246
-    endLine: 280
-    sha256: ded71e8a18876213c1d3d31f645ded8066c7a0767a26cb2258ca25ed4f842bd6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              Layout(
-                  modifier =
-                      modifier.textModifier(
-                          text = text,
-                          style = style,
-                          onTextLayout = onTextLayout,
-                          overflow = overflow,
-                          softWrap = softWrap,
-                          maxLines = maxLines,
-                          minLines = minLines,
-                          fontFamilyResolver = fontFamilyResolver,
-                          defaultLocaleList = localeList,
-                          placeholders = null,
-                          onPlaceholderLayout = null,
-                          selectionController = selectionController,
-                          color = color,
-                          onShowTranslation = null,
-                          autoSize = autoSize,
-                      ),
-                  EmptyMeasurePolicy,
-              )
-          } else {
-              // takes into account text substitution (for translation) that is happening inside the
-              // TextAnnotatedStringNode
-              var displayedText by remember(text) { mutableStateOf(text) }
-
-              LayoutWithLinksAndInlineContent(
-                  modifier = modifier,
-                  text = displayedText,
-                  onTextLayout = onTextLayout,
-                  hasInlineContent = hasInlineContent,
-                  inlineContent = inlineContent,
-                  style = style,
-                  overflow = overflow,
-                  softWrap = softWrap,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-281-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 281
-    endLine: 315
-    sha256: ed1021f0ebeca571ee32194586da5ad97a1993f5c8d2f3f2e8bd311f5bf49e61
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  maxLines = maxLines,
-                  minLines = minLines,
-                  fontFamilyResolver = fontFamilyResolver,
-                  defaultLocaleList = localeList,
-                  selectionController = selectionController,
-                  color = color,
-                  onShowTranslation = { substitutionValue ->
-                      displayedText =
-                          if (substitutionValue.isShowingSubstitution) {
-                              substitutionValue.substitution
-                          } else {
-                              substitutionValue.original
-                          }
-                  },
-                  autoSize = autoSize,
-              )
-          }
-      }
-
-      /**
-       * Displays text with style resolved dynamically from a lambda.
-       *
-       * For theme integration, use Material [androidx.compose.material3.Text].
-       *
-       * Use this overload when style depends on state and changes frequently. Using a lambda prevents
-       * full recomposition when the style changes, deferring evaluation to the layout phase:
-       * - State reads within [styleProvider] are observed during measurement and trigger a measure pass
-       *   when invalidated, skipping recomposition.
-       * - Changes to layout-affecting attributes recalculate text layout and invalidate drawing, whereas
-       *   changes to draw-only attributes reuse the cached text layout and invalidate drawing.
-       *
-       * @param text text to display
-       * @param styleProvider lambda with [TextStyleScope] receiver configuring text attributes
-       * @param modifier for this layout
-       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 316
-    endLine: 350
-    sha256: dbc53fba601faa868fe79155d0c4bc22fc2bfc9b803f543d9389fb674003611e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
-       *   to add decoration or functionality, such as drawing selection. Note that when using this
-       *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
-       *   draw attributes configured in [styleProvider]
-       * @param overflow handling visual overflow
-       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow]
-       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
-       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
-       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
-       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
-       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
-       *   defined in [styleProvider]
-       */
-      @Composable
-      public fun BasicText(
-          text: String,
-          styleProvider: TextStyleScope.() -> Unit,
-          modifier: Modifier = Modifier,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          autoSize: TextAutoSize? = null,
-      ) {
-          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-          val selectionRegistrar = LocalSelectionRegistrar.current
-          val selectionController =
-              if (selectionRegistrar != null) {
-                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
-                  val selectableId =
-                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
-                          selectionRegistrar.nextSelectableId()
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-351-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 351
-    endLine: 385
-    sha256: 158bb1ce9c88789d9f0d3b3e351461a9a5cc7997fb2e4738024c0b94d3108377
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      }
-                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
-                      SelectionController(
-                          selectableId = selectableId,
-                          selectionRegistrar = selectionRegistrar,
-                          backgroundSelectionColor = backgroundSelectionColor,
-                      )
-                  }
-              } else {
-                  null
-              }
-
-          val fontFamilyResolver = LocalFontFamilyResolver.current
-          val localeList = LocalLocaleList.current
-
-          val finalModifier =
-              if (selectionController != null || onTextLayout != null || autoSize != null) {
-                  modifier.textModifier(
-                      AnnotatedString(text = text),
-                      styleProvider = styleProvider,
-                      onTextLayout = onTextLayout,
-                      overflow = overflow,
-                      softWrap = softWrap,
-                      maxLines = maxLines,
-                      minLines = minLines,
-                      fontFamilyResolver = fontFamilyResolver,
-                      defaultLocaleList = localeList,
-                      placeholders = null,
-                      onPlaceholderLayout = null,
-                      selectionController = selectionController,
-                      onShowTranslation = null,
-                      autoSize = autoSize,
-                  )
-              } else {
-                  modifier then
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-36-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 36
-    endLine: 70
-    sha256: 563acd3fbd7ec4378ea633e38fffd468e48719ff937fe53a735b0504dd11ef23
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      import androidx.compose.runtime.saveable.rememberSaveable
-      import androidx.compose.runtime.setValue
-      import androidx.compose.ui.Modifier
-      import androidx.compose.ui.geometry.Rect
-      import androidx.compose.ui.graphics.ColorProducer
-      import androidx.compose.ui.layout.Layout
-      import androidx.compose.ui.layout.Measurable
-      import androidx.compose.ui.layout.MeasurePolicy
-      import androidx.compose.ui.layout.MeasureResult
-      import androidx.compose.ui.layout.MeasureScope
-      import androidx.compose.ui.layout.Placeable
-      import androidx.compose.ui.platform.LocalFontFamilyResolver
-      import androidx.compose.ui.platform.LocalLocaleList
-      import androidx.compose.ui.text.AnnotatedString
-      import androidx.compose.ui.text.Placeholder
-      import androidx.compose.ui.text.TextLayoutResult
-      import androidx.compose.ui.text.TextStyle
-      import androidx.compose.ui.text.TextStyleScope
-      import androidx.compose.ui.text.font.FontFamily
-      import androidx.compose.ui.text.intl.LocaleList
-      import androidx.compose.ui.text.style.TextOverflow
-      import androidx.compose.ui.unit.Constraints
-      import androidx.compose.ui.unit.Constraints.Companion.fitPrioritizingWidth
-      import androidx.compose.ui.unit.IntOffset
-      import androidx.compose.ui.util.fastFilter
-      import androidx.compose.ui.util.fastForEach
-      import androidx.compose.ui.util.fastMapIndexedNotNull
-      import androidx.compose.ui.util.fastRoundToInt
-      import kotlin.math.floor
-
-      /**
-       * Displays text with semantics and accessibility information.
-       *
-       * For theme integration, use Material [androidx.compose.material3.Text].
-       *
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-386-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 386
-    endLine: 420
-    sha256: 2966b198dbe97fa6cd73ee04c77e8f41c0f148183ba7a0232d64c05ef2bfadae
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      TextStringSimpleElement(
-                          text = text,
-                          styleProvider = styleProvider,
-                          fontFamilyResolver = fontFamilyResolver,
-                          defaultLocaleList = localeList,
-                          overflow = overflow,
-                          softWrap = softWrap,
-                          maxLines = maxLines,
-                          minLines = minLines,
-                      )
-              }
-          Layout(finalModifier, EmptyMeasurePolicy)
-      }
-
-      /**
-       * Displays text with style resolved dynamically from a lambda.
-       *
-       * For theme integration, use Material [androidx.compose.material3.Text].
-       *
-       * Use this overload when style depends on state and changes frequently. Using a lambda prevents
-       * full recomposition when the style changes, deferring evaluation to the layout phase:
-       * - State reads within [styleProvider] are observed during measurement and trigger a measure pass
-       *   when invalidated, skipping recomposition.
-       * - Changes to layout-affecting attributes recalculate text layout and invalidate drawing, whereas
-       *   changes to draw-only attributes reuse the cached text layout and invalidate drawing.
-       *
-       * @param text text to display
-       * @param styleProvider lambda with [TextStyleScope] receiver configuring text attributes
-       * @param modifier for this layout
-       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
-       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
-       *   to add decoration or functionality, such as drawing selection. Note that when using this
-       *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
-       *   draw attributes configured in [styleProvider]
-       * @param overflow handling visual overflow
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 421
-    endLine: 455
-    sha256: aeb67b6ee5767f392aeef5c46e378e9ab3e9f6dc5503d6221c5afea25e344f37
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow]
-       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
-       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
-       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
-       * @param inlineContent map storing [InlineTextContent] composables that replace specified ranges of
-       *   text, embedding them in the layout
-       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
-       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
-       *   defined in [styleProvider]
-       */
-      @Composable
-      public fun BasicText(
-          text: AnnotatedString,
-          styleProvider: TextStyleScope.() -> Unit,
-          modifier: Modifier = Modifier,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-          autoSize: TextAutoSize? = null,
-      ) {
-          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-          val selectionRegistrar = LocalSelectionRegistrar.current
-          val selectionController =
-              if (selectionRegistrar != null) {
-                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
-                  val selectableId =
-                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
-                          selectionRegistrar.nextSelectableId()
-                      }
-                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-456-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 456
-    endLine: 490
-    sha256: abfe2087ef0c2f8ce4bfd4936f6c45105e4555aee65a62ae46647337c8076f35
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      SelectionController(
-                          selectableId = selectableId,
-                          selectionRegistrar = selectionRegistrar,
-                          backgroundSelectionColor = backgroundSelectionColor,
-                      )
-                  }
-              } else {
-                  null
-              }
-          val hasInlineContent = text.hasInlineContent(inlineContent)
-          val hasLinks = text.hasLinks()
-
-          val fontFamilyResolver = LocalFontFamilyResolver.current
-          val localeList = LocalLocaleList.current
-
-          if (!hasInlineContent && !hasLinks) {
-              // this is the same as text: String, use all the early exits
-              Layout(
-                  modifier =
-                      modifier.textModifier(
-                          text = text,
-                          styleProvider = styleProvider,
-                          onTextLayout = onTextLayout,
-                          overflow = overflow,
-                          softWrap = softWrap,
-                          maxLines = maxLines,
-                          minLines = minLines,
-                          fontFamilyResolver = fontFamilyResolver,
-                          defaultLocaleList = localeList,
-                          placeholders = null,
-                          onPlaceholderLayout = null,
-                          selectionController = selectionController,
-                          onShowTranslation = null,
-                          autoSize = autoSize,
-                      ),
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-491-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 491
-    endLine: 525
-    sha256: 6f24f1b7c540be1cd805bd81a46a734ae39b187b013e5bf2e000a974613da869
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  EmptyMeasurePolicy,
-              )
-          } else {
-              // takes into account text substitution (for translation) that is happening inside the
-              // TextAnnotatedStringNode
-              var displayedText by remember(text) { mutableStateOf(text) }
-
-              LayoutWithLinksAndInlineContent(
-                  modifier = modifier,
-                  text = displayedText,
-                  onTextLayout = onTextLayout,
-                  hasInlineContent = hasInlineContent,
-                  inlineContent = inlineContent,
-                  styleProvider = styleProvider,
-                  overflow = overflow,
-                  softWrap = softWrap,
-                  maxLines = maxLines,
-                  minLines = minLines,
-                  fontFamilyResolver = fontFamilyResolver,
-                  defaultLocaleList = localeList,
-                  selectionController = selectionController,
-                  onShowTranslation = { substitutionValue ->
-                      displayedText =
-                          if (substitutionValue.isShowingSubstitution) {
-                              substitutionValue.substitution
-                          } else {
-                              substitutionValue.original
-                          }
-                  },
-                  autoSize = autoSize,
-              )
-          }
-      }
-
-      /**
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-526-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 526
-    endLine: 560
-    sha256: b93f9f752d7e27a2fe1614eebdab91151fb4c47f6d833486f1079e31f63e5493
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * Basic element that displays text and provides semantics / accessibility information. Typically
-       * you will instead want to use [androidx.compose.material.Text], which is a higher level Text
-       * element that contains semantics and consumes style information from a theme.
-       *
-       * @param text The text to be displayed.
-       * @param modifier [Modifier] to apply to this layout node.
-       * @param style Style configuration for the text such as color, font, line height etc.
-       * @param onTextLayout Callback that is executed when a new text layout is calculated. A
-       *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
-       *   text, baselines and other details. The callback can be used to add additional decoration or
-       *   functionality to the text. For example, to draw selection around the text.
-       * @param overflow How visual overflow should be handled.
-       * @param softWrap Whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow].
-       * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
-       *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
-       *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
-       * @param minLines The minimum height in terms of minimum number of visible lines. It is required
-       *   that 1 <= [minLines] <= [maxLines].
-       * @param color Overrides the text color provided in [style]
-       */
-      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: String,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          color: ColorProducer? = null,
-      ) {
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-561-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 561
-    endLine: 594
-    sha256: 4027c2506c6e1927e333c9ed619dd4362d8a812b3a2adb111c3cb5f7c635e3dd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          BasicText(text, modifier, style, onTextLayout, overflow, softWrap, maxLines, minLines, color)
-      }
-
-      /**
-       * Basic element that displays text and provides semantics / accessibility information. Typically
-       * you will instead want to use [androidx.compose.material.Text], which is a higher level Text
-       * element that contains semantics and consumes style information from a theme.
-       *
-       * @param text The text to be displayed.
-       * @param modifier [Modifier] to apply to this layout node.
-       * @param style Style configuration for the text such as color, font, line height etc.
-       * @param onTextLayout Callback that is executed when a new text layout is calculated. A
-       *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
-       *   text, baselines and other details. The callback can be used to add additional decoration or
-       *   functionality to the text. For example, to draw selection around the text.
-       * @param overflow How visual overflow should be handled.
-       * @param softWrap Whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow].
-       * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
-       *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
-       *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
-       * @param minLines The minimum height in terms of minimum number of visible lines. It is required
-       *   that 1 <= [minLines] <= [maxLines].
-       * @param inlineContent A map store composables that replaces certain ranges of the text. It's used
-       *   to insert composables into text layout. Check [InlineTextContent] for more information.
-       * @param color Overrides the text color provided in [style]
-       */
-      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: AnnotatedString,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-595-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 595
-    endLine: 629
-    sha256: 66717308a36095344df16ae4627868a9a47b32ab785ea93e273235821bb73c25
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-          color: ColorProducer? = null,
-      ) {
-          BasicText(
-              text,
-              modifier,
-              style,
-              onTextLayout,
-              overflow,
-              softWrap,
-              maxLines,
-              minLines,
-              inlineContent,
-              color,
-          )
-      }
-
-      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: String,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-      ) {
-          BasicText(
-              text = text,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-630-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 630
-    endLine: 664
-    sha256: a04119cc8505bc0bc78cfae6f564e971df7e3c9d8d445d7ee30fca6b301103a9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-              modifier = modifier,
-              style = style,
-              onTextLayout = onTextLayout,
-              overflow = overflow,
-              softWrap = softWrap,
-              minLines = 1,
-              maxLines = maxLines,
-          )
-      }
-
-      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: AnnotatedString,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-      ) {
-          BasicText(
-              text = text,
-              modifier = modifier,
-              style = style,
-              onTextLayout = onTextLayout,
-              overflow = overflow,
-              softWrap = softWrap,
-              maxLines = maxLines,
-              minLines = 1,
-              inlineContent = inlineContent,
-          )
-      }
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-665-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 665
-    endLine: 699
-    sha256: 65b911e90e5a7c166c4a69db1501db2bd3416c17364433bd338c9a9c5a5e4bae
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      @Deprecated("Maintained for binary compat", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: String,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-      ): Unit = BasicText(text, modifier, style, onTextLayout, overflow, softWrap, maxLines, minLines)
-
-      @Deprecated("Maintained for binary compat", level = DeprecationLevel.HIDDEN)
-      @Composable
-      public fun BasicText(
-          text: AnnotatedString,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-      ): Unit =
-          BasicText(
-              text = text,
-              modifier = modifier,
-              style = style,
-              onTextLayout = onTextLayout,
-              overflow = overflow,
-              softWrap = softWrap,
-              maxLines = maxLines,
-              minLines = minLines,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-700-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 700
-    endLine: 734
-    sha256: 09ea66e396c6e3c6132864e85658e1340aa4fde1835b8467dcf306d1113dd6db
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              inlineContent = inlineContent,
-          )
-
-      /** A custom saver that won't save if no selection is active. */
-      private fun selectionIdSaver(selectionRegistrar: SelectionRegistrar?) =
-          Saver<Long, Long>(
-              save = { if (selectionRegistrar.hasSelection(it)) it else null },
-              restore = { it },
-          )
-
-      private object EmptyMeasurePolicy : MeasurePolicy {
-          private val placementBlock: Placeable.PlacementScope.() -> Unit = {}
-
-          override fun MeasureScope.measure(
-              measurables: List<Measurable>,
-              constraints: Constraints,
-          ): MeasureResult {
-              return layout(constraints.maxWidth, constraints.maxHeight, placementBlock = placementBlock)
-          }
-      }
-
-      /** Measure policy for inline content and links */
-      private class TextMeasurePolicy(
-          private val shouldMeasureLinks: () -> Boolean,
-          private val placements: () -> List<Rect?>?,
-      ) : MeasurePolicy {
-          override fun MeasureScope.measure(
-              measurables: List<Measurable>,
-              constraints: Constraints,
-          ): MeasureResult {
-              // inline content
-              val inlineContentMeasurables = measurables.fastFilter {
-                  it.parentData !is TextRangeLayoutParentData
-              }
-              val inlineContentToPlace =
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-71-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 71
-    endLine: 105
-    sha256: 6c62fa096540c61600e665724958d5fc1140622a713c5d963fd4ffa502040f77
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * @param text text to display
-       * @param modifier for this layout
-       * @param style configuration
-       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
-       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
-       *   to add decoration or functionality, such as drawing selection
-       * @param overflow handling visual overflow
-       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
-       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
-       *   space, which may cause it to clip or overflow according to [overflow]
-       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
-       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
-       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
-       * @param color to override style color
-       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
-       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
-       *   defined in [style]
-       * @sample androidx.compose.foundation.samples.TextAutoSizeBasicTextSample
-       */
-      @Composable
-      public fun BasicText(
-          text: String,
-          modifier: Modifier = Modifier,
-          style: TextStyle = TextStyle.Default,
-          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
-          overflow: TextOverflow = TextOverflow.Clip,
-          softWrap: Boolean = true,
-          maxLines: Int = Int.MAX_VALUE,
-          minLines: Int = 1,
-          color: ColorProducer? = null,
-          autoSize: TextAutoSize? = null,
-      ) {
-          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-          val selectionRegistrar = LocalSelectionRegistrar.current
-          val selectionController =
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-735-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 735
-    endLine: 769
-    sha256: 5900649d969593426ab0bfa727be2513d359e7e8954926e467440f0553727e75
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-                  placements()?.fastMapIndexedNotNull { index, rect ->
-                      // PlaceholderRect will be null if it's ellipsized. In that case, the corresponding
-                      // inline children won't be measured or placed.
-                      rect?.let {
-                          Pair(
-                              inlineContentMeasurables[index].measure(
-                                  Constraints(
-                                      maxWidth = floor(it.width).toInt(),
-                                      maxHeight = floor(it.height).toInt(),
-                                  )
-                              ),
-                              IntOffset(it.left.fastRoundToInt(), it.top.fastRoundToInt()),
-                          )
-                      }
-                  }
-
-              // links
-              val linksMeasurables = measurables.fastFilter { it.parentData is TextRangeLayoutParentData }
-              val linksToPlace =
-                  measureWithTextRangeMeasureConstraints(
-                      measurables = linksMeasurables,
-                      shouldMeasureLinks = shouldMeasureLinks,
-                  )
-
-              return layout(constraints.maxWidth, constraints.maxHeight) {
-                  // inline content
-                  inlineContentToPlace?.fastForEach { (placeable, position) -> placeable.place(position) }
-                  // links
-                  linksToPlace?.fastForEach { (placeable, measureResult) ->
-                      placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
-                  }
-              }
-          }
-      }
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-770-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 770
-    endLine: 804
-    sha256: f30b2656d33cd189d95713c11aa25f8f08cc82462b36d58e5dbe4abd9785350c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      /** Measure policy for links only */
-      private class LinksTextMeasurePolicy(private val shouldMeasureLinks: () -> Boolean) :
-          MeasurePolicy {
-          override fun MeasureScope.measure(
-              measurables: List<Measurable>,
-              constraints: Constraints,
-          ): MeasureResult {
-              return layout(constraints.maxWidth, constraints.maxHeight) {
-                  val linksToPlace =
-                      measureWithTextRangeMeasureConstraints(
-                          measurables = measurables,
-                          shouldMeasureLinks = shouldMeasureLinks,
-                      )
-                  linksToPlace?.fastForEach { (placeable, measureResult) ->
-                      placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
-                  }
-              }
-          }
-      }
-
-      private fun measureWithTextRangeMeasureConstraints(
-          measurables: List<Measurable>,
-          shouldMeasureLinks: () -> Boolean,
-      ): List<Pair<Placeable, (() -> IntOffset)?>>? {
-          return if (shouldMeasureLinks()) {
-              val textRangeLayoutMeasureScope = TextRangeLayoutMeasureScope()
-              measurables.fastMapIndexedNotNull { _, measurable ->
-                  val rangeMeasurePolicy =
-                      (measurable.parentData as TextRangeLayoutParentData).measurePolicy
-                  val rangeMeasureResult =
-                      with(rangeMeasurePolicy) { textRangeLayoutMeasureScope.measure() }
-                  val placeable =
-                      measurable.measure(
-                          fitPrioritizingWidth(
-                              minWidth = rangeMeasureResult.width,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-805-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 805
-    endLine: 839
-    sha256: 71655f679b6dc5291a84031331d433a5ff77dcc4c1710bc3d450df719eb5d9ae
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                              maxWidth = rangeMeasureResult.width,
-                              minHeight = rangeMeasureResult.height,
-                              maxHeight = rangeMeasureResult.height,
-                          )
-                      )
-                  Pair(placeable, rangeMeasureResult.place)
-              }
-          } else {
-              null
-          }
-      }
-
-      private fun Modifier.textModifier(
-          text: AnnotatedString,
-          style: TextStyle? = null,
-          styleProvider: (TextStyleScope.() -> Unit)? = null,
-          onTextLayout: ((TextLayoutResult) -> Unit)?,
-          overflow: TextOverflow,
-          softWrap: Boolean,
-          maxLines: Int,
-          minLines: Int,
-          fontFamilyResolver: FontFamily.Resolver,
-          defaultLocaleList: LocaleList,
-          placeholders: List<AnnotatedString.Range<Placeholder>>?,
-          onPlaceholderLayout: ((List<Rect?>) -> Unit)?,
-          selectionController: SelectionController?,
-          color: ColorProducer? = null,
-          onShowTranslation: ((TextAnnotatedStringNode.TextSubstitutionValue) -> Unit)?,
-          autoSize: TextAutoSize?,
-      ): Modifier {
-          if (selectionController == null) {
-              val staticTextModifier =
-                  TextAnnotatedStringElement(
-                      text = text,
-                      style = style,
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-840-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 840
-    endLine: 874
-    sha256: aee62539f21e92409730e6a21b966ded2d8433f54e4d844aaff294f0ed3b74eb
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      styleProvider = styleProvider,
-                      fontFamilyResolver = fontFamilyResolver,
-                      defaultLocaleList = defaultLocaleList,
-                      onTextLayout = onTextLayout,
-                      overflow = overflow,
-                      softWrap = softWrap,
-                      maxLines = maxLines,
-                      minLines = minLines,
-                      placeholders = placeholders,
-                      onPlaceholderLayout = onPlaceholderLayout,
-                      selectionController = null,
-                      color = color,
-                      autoSize = autoSize,
-                      onShowTranslation = onShowTranslation,
-                  )
-              return this then Modifier /* selection position */ then staticTextModifier
-          } else {
-              val selectableTextModifier =
-                  SelectableTextAnnotatedStringElement(
-                      text = text,
-                      style = style,
-                      styleProvider = styleProvider,
-                      fontFamilyResolver = fontFamilyResolver,
-                      defaultLocaleList = defaultLocaleList,
-                      onTextLayout = onTextLayout,
-                      overflow = overflow,
-                      softWrap = softWrap,
-                      maxLines = maxLines,
-                      minLines = minLines,
-                      placeholders = placeholders,
-                      onPlaceholderLayout = onPlaceholderLayout,
-                      selectionController = selectionController,
-                      color = color,
-                      autoSize = autoSize,
-                  )
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-875-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 875
-    endLine: 909
-    sha256: 422041dd27cd7534597e9352ea34a789718e629d071b4789c1085b910245bd82
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              return this then selectionController.modifier then selectableTextModifier
-          }
-      }
-
-      @Composable
-      private fun LayoutWithLinksAndInlineContent(
-          modifier: Modifier,
-          text: AnnotatedString,
-          onTextLayout: ((TextLayoutResult) -> Unit)?,
-          hasInlineContent: Boolean,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-          style: TextStyle? = null,
-          styleProvider: (TextStyleScope.() -> Unit)? = null,
-          overflow: TextOverflow,
-          softWrap: Boolean,
-          maxLines: Int,
-          minLines: Int,
-          fontFamilyResolver: FontFamily.Resolver,
-          defaultLocaleList: LocaleList,
-          selectionController: SelectionController?,
-          color: ColorProducer? = null,
-          onShowTranslation: ((TextAnnotatedStringNode.TextSubstitutionValue) -> Unit)?,
-          autoSize: TextAutoSize?,
-      ) {
-          val textScope =
-              if (text.hasLinks()) {
-                  remember(text) { TextLinkScope(text) }
-              } else null
-
-          // only adds additional span styles to the existing link annotations, doesn't semantically
-          // change the text
-          val styledText: () -> AnnotatedString =
-              if (text.hasLinks()) {
-                  remember(text, textScope) { { textScope?.applyAnnotators() ?: text } }
-              } else {
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-910-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 910
-    endLine: 944
-    sha256: e3cabf0369feb3fc67a30bc93596987a34a0271d0dcea5325c7f93b0b235688f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  { text }
-              }
-
-          // do the inline content allocs
-          val (placeholders, inlineComposables) =
-              if (hasInlineContent) {
-                  text.resolveInlineContent(inlineContent = inlineContent)
-              } else Pair(null, null)
-
-          val measuredPlaceholderPositions =
-              if (hasInlineContent) {
-                  remember<MutableState<List<Rect?>?>> { mutableStateOf(null) }
-              } else null
-
-          val onPlaceholderLayout: ((List<Rect?>) -> Unit)? =
-              if (hasInlineContent) {
-                  { measuredPlaceholderPositions?.value = it }
-              } else null
-
-          if (style != null) {
-              BackgroundTextMeasurement(
-                  text = text,
-                  style = style,
-                  fontFamilyResolver = fontFamilyResolver,
-                  defaultLocaleList = defaultLocaleList,
-                  placeholders = placeholders,
-                  softWrap = softWrap,
-              )
-          }
-
-          Layout(
-              content = {
-                  textScope?.LinksComposables()
-                  inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
-              },
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-945-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 945
-    endLine: 979
-    sha256: 7909dcef8b07a200e75634d8ed848180a9eceeaf00b0398ad95b91798e82a26d
+    startLine: 1016
+    endLine: 1050
+    sha256: 5f70fbc5049e926b6519f0f230e41655291a2a2de5fb2f7a638e732769acd405
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               modifier =
@@ -1258,22 +91,28 @@ sources:
                   } else {
                       TextMeasurePolicy(
                           shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false },
-                          placements = { measuredPlaceholderPositions?.value },
+                          placements =
+                              if (useLookaheadPath) {
+                                  { measuredPlaceholderPositionsRef?.value }
+                              } else {
+                                  { measuredPlaceholderPositions?.value }
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 1051
+    endLine: 1085
+    sha256: 61e751ec91d6db9ce1e8d353c28cb943d7d4ac1f4c7a783b916d2c444595d8eb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                              },
+                          hasLinks = textScope != null,
                       )
                   },
           )
       }
-  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-980-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    startLine: 980
-    endLine: 1009
-    sha256: b2fcf7a81657f97e4e7f6af621660969bd1666f3fb006e685af3f9df2461a138
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
-      
+
       /**
        * This function pre-measures the text on Android platform to warm the platform text layout cache in
        * a background thread before the actual text layout begins.
@@ -1302,6 +141,1264 @@ sources:
           placeholders: List<AnnotatedString.Range<Placeholder>>?,
           softWrap: Boolean,
       )
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 106
+    endLine: 140
+    sha256: f85c83e51cb74cf6cdbd87a2d948ac1e8ef599787905046984b2a26c06c42e18
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      ) {
+          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
+          val selectionRegistrar = LocalSelectionRegistrar.current
+          val selectionController =
+              if (selectionRegistrar != null) {
+                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
+                  val selectableId =
+                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
+                          selectionRegistrar.nextSelectableId()
+                      }
+                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
+                      SelectionController(
+                          selectableId = selectableId,
+                          selectionRegistrar = selectionRegistrar,
+                          backgroundSelectionColor = backgroundSelectionColor,
+                      )
+                  }
+              } else {
+                  null
+              }
+
+          val fontFamilyResolver = LocalFontFamilyResolver.current
+          val localeList = LocalLocaleList.current
+
+          BackgroundTextMeasurement(
+              text = text,
+              style = style,
+              fontFamilyResolver = fontFamilyResolver,
+              defaultLocaleList = localeList,
+              softWrap = softWrap,
+          )
+
+          val finalModifier =
+              if (selectionController != null || onTextLayout != null || autoSize != null) {
+                  modifier.textModifier(
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-141-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 141
+    endLine: 175
+    sha256: 076a3c1f7db9559f48be54dae9b18f770f521db1dd70fff52b18a431a59ca428
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      AnnotatedString(text = text),
+                      style = style,
+                      onTextLayout = onTextLayout,
+                      overflow = overflow,
+                      softWrap = softWrap,
+                      maxLines = maxLines,
+                      minLines = minLines,
+                      fontFamilyResolver = fontFamilyResolver,
+                      defaultLocaleList = localeList,
+                      placeholders = null,
+                      onPlaceholderLayout = null,
+                      selectionController = selectionController,
+                      color = color,
+                      onShowTranslation = null,
+                      autoSize = autoSize,
+                  )
+              } else {
+                  modifier then
+                      TextStringSimpleElement(
+                          text = text,
+                          style = style,
+                          fontFamilyResolver = fontFamilyResolver,
+                          defaultLocaleList = localeList,
+                          overflow = overflow,
+                          softWrap = softWrap,
+                          maxLines = maxLines,
+                          minLines = minLines,
+                          color = color,
+                      )
+              }
+          Layout(finalModifier, EmptyMeasurePolicy)
+      }
+
+      /**
+       * Displays text with semantics and accessibility information.
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-176-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 176
+    endLine: 210
+    sha256: 44732b7b1e24914b3f56bcfe579a3a899e2fe150ec43684ad525ab1d869984b7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       *
+       * For theme integration, use Material [androidx.compose.material3.Text].
+       *
+       * @param text text to display
+       * @param modifier for this layout
+       * @param style configuration
+       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
+       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
+       *   to add decoration or functionality, such as drawing selection
+       * @param overflow handling visual overflow
+       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow]
+       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
+       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
+       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
+       * @param inlineContent map storing [InlineTextContent] composables that replace specified ranges of
+       *   text, embedding them in the layout
+       * @param color to override style color
+       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
+       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
+       *   defined in [style]
+       * @sample androidx.compose.foundation.samples.TextAutoSizeBasicTextSample
+       */
+      @Composable
+      public fun BasicText(
+          text: AnnotatedString,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-211-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 211
+    endLine: 245
+    sha256: a15c269850804844dc8c5247f1826762e0637deb10d0752905d71894e63548de
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          color: ColorProducer? = null,
+          autoSize: TextAutoSize? = null,
+      ) {
+          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
+          val selectionRegistrar = LocalSelectionRegistrar.current
+          val selectionController =
+              if (selectionRegistrar != null) {
+                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
+                  val selectableId =
+                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
+                          selectionRegistrar.nextSelectableId()
+                      }
+                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
+                      SelectionController(
+                          selectableId = selectableId,
+                          selectionRegistrar = selectionRegistrar,
+                          backgroundSelectionColor = backgroundSelectionColor,
+                      )
+                  }
+              } else {
+                  null
+              }
+          val hasInlineContent = text.hasInlineContent(inlineContent)
+          val hasLinks = text.hasLinks()
+
+          val fontFamilyResolver = LocalFontFamilyResolver.current
+          val localeList = LocalLocaleList.current
+
+          if (!hasInlineContent && !hasLinks) {
+              BackgroundTextMeasurement(
+                  text = text,
+                  style = style,
+                  fontFamilyResolver = fontFamilyResolver,
+                  defaultLocaleList = localeList,
+                  placeholders = null,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-246-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 246
+    endLine: 280
+    sha256: 0d3629684930a1a17a4ebdb89b36439dc716f32603fd948990570fb4498fc1d7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  softWrap = softWrap,
+              )
+
+              // this is the same as text: String, use all the early exits
+              Layout(
+                  modifier =
+                      modifier.textModifier(
+                          text = text,
+                          style = style,
+                          onTextLayout = onTextLayout,
+                          overflow = overflow,
+                          softWrap = softWrap,
+                          maxLines = maxLines,
+                          minLines = minLines,
+                          fontFamilyResolver = fontFamilyResolver,
+                          defaultLocaleList = localeList,
+                          placeholders = null,
+                          onPlaceholderLayout = null,
+                          selectionController = selectionController,
+                          color = color,
+                          onShowTranslation = null,
+                          autoSize = autoSize,
+                      ),
+                  EmptyMeasurePolicy,
+              )
+          } else {
+              // takes into account text substitution (for translation) that is happening inside the
+              // TextAnnotatedStringNode
+              var displayedText by remember(text) { mutableStateOf(text) }
+
+              LayoutWithLinksAndInlineContent(
+                  modifier = modifier,
+                  text = displayedText,
+                  onTextLayout = onTextLayout,
+                  hasInlineContent = hasInlineContent,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-281-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 281
+    endLine: 315
+    sha256: 17a3ee4c352609f713adf5cf5a30326630878567b8131d6dbca79dc5cfbf469d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  inlineContent = inlineContent,
+                  style = style,
+                  overflow = overflow,
+                  softWrap = softWrap,
+                  maxLines = maxLines,
+                  minLines = minLines,
+                  fontFamilyResolver = fontFamilyResolver,
+                  defaultLocaleList = localeList,
+                  selectionController = selectionController,
+                  color = color,
+                  onShowTranslation = { substitutionValue ->
+                      displayedText =
+                          if (substitutionValue.isShowingSubstitution) {
+                              substitutionValue.substitution
+                          } else {
+                              substitutionValue.original
+                          }
+                  },
+                  autoSize = autoSize,
+              )
+          }
+      }
+
+      /**
+       * Displays text with style resolved dynamically from a lambda.
+       *
+       * For theme integration, use Material [androidx.compose.material3.Text].
+       *
+       * Use this overload when style depends on state and changes frequently. Using a lambda prevents
+       * full recomposition when the style changes, deferring evaluation to the layout phase:
+       * - State reads within [styleProvider] are observed during measurement and trigger a measure pass
+       *   when invalidated, skipping recomposition.
+       * - Changes to layout-affecting attributes recalculate text layout and invalidate drawing, whereas
+       *   changes to draw-only attributes reuse the cached text layout and invalidate drawing.
+       *
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 316
+    endLine: 350
+    sha256: 0dab05b6163883b97da792c011680d8d086125d1bba060de9ab29493b8a2e0fc
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * @param text text to display
+       * @param styleProvider lambda with [TextStyleScope] receiver configuring text attributes
+       * @param modifier for this layout
+       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
+       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
+       *   to add decoration or functionality, such as drawing selection. Note that when using this
+       *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
+       *   draw attributes configured in [styleProvider]
+       * @param overflow handling visual overflow
+       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow]
+       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
+       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
+       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
+       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
+       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
+       *   defined in [styleProvider]
+       */
+      @Composable
+      public fun BasicText(
+          text: String,
+          styleProvider: TextStyleScope.() -> Unit,
+          modifier: Modifier = Modifier,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          autoSize: TextAutoSize? = null,
+      ) {
+          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
+          val selectionRegistrar = LocalSelectionRegistrar.current
+          val selectionController =
+              if (selectionRegistrar != null) {
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-351-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 351
+    endLine: 385
+    sha256: f83aec241ffbd6ce2fe2ffa49e68cabe32b1568bab6b3f7904055ba3c912d58b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
+                  val selectableId =
+                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
+                          selectionRegistrar.nextSelectableId()
+                      }
+                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
+                      SelectionController(
+                          selectableId = selectableId,
+                          selectionRegistrar = selectionRegistrar,
+                          backgroundSelectionColor = backgroundSelectionColor,
+                      )
+                  }
+              } else {
+                  null
+              }
+
+          val fontFamilyResolver = LocalFontFamilyResolver.current
+          val localeList = LocalLocaleList.current
+
+          val finalModifier =
+              if (selectionController != null || onTextLayout != null || autoSize != null) {
+                  modifier.textModifier(
+                      AnnotatedString(text = text),
+                      styleProvider = styleProvider,
+                      onTextLayout = onTextLayout,
+                      overflow = overflow,
+                      softWrap = softWrap,
+                      maxLines = maxLines,
+                      minLines = minLines,
+                      fontFamilyResolver = fontFamilyResolver,
+                      defaultLocaleList = localeList,
+                      placeholders = null,
+                      onPlaceholderLayout = null,
+                      selectionController = selectionController,
+                      onShowTranslation = null,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-36-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 36
+    endLine: 70
+    sha256: 9e7f9534ac43202555a931098a0bf6c9f491f84c7d61019c606a30cbe75eb32c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      import androidx.compose.runtime.remember
+      import androidx.compose.runtime.saveable.Saver
+      import androidx.compose.runtime.saveable.rememberSaveable
+      import androidx.compose.runtime.setValue
+      import androidx.compose.ui.Modifier
+      import androidx.compose.ui.geometry.Rect
+      import androidx.compose.ui.graphics.ColorProducer
+      import androidx.compose.ui.layout.Layout
+      import androidx.compose.ui.layout.Measurable
+      import androidx.compose.ui.layout.MeasurePolicy
+      import androidx.compose.ui.layout.MeasureResult
+      import androidx.compose.ui.layout.MeasureScope
+      import androidx.compose.ui.layout.Placeable
+      import androidx.compose.ui.node.Ref
+      import androidx.compose.ui.platform.LocalFontFamilyResolver
+      import androidx.compose.ui.platform.LocalLocaleList
+      import androidx.compose.ui.text.AnnotatedString
+      import androidx.compose.ui.text.Placeholder
+      import androidx.compose.ui.text.TextLayoutResult
+      import androidx.compose.ui.text.TextStyle
+      import androidx.compose.ui.text.TextStyleScope
+      import androidx.compose.ui.text.font.FontFamily
+      import androidx.compose.ui.text.intl.LocaleList
+      import androidx.compose.ui.text.style.TextOverflow
+      import androidx.compose.ui.unit.Constraints
+      import androidx.compose.ui.unit.Constraints.Companion.fitPrioritizingWidth
+      import androidx.compose.ui.unit.IntOffset
+      import androidx.compose.ui.util.fastFilter
+      import androidx.compose.ui.util.fastForEach
+      import androidx.compose.ui.util.fastMapIndexed
+      import androidx.compose.ui.util.fastMapIndexedNotNull
+      import androidx.compose.ui.util.fastRoundToInt
+      import kotlin.math.floor
+
+      /**
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-386-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 386
+    endLine: 420
+    sha256: 0a2c65c7ca2c68817c04e84a2610f9818e637fc8efb9f243d6b9c37d54e8f34d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      autoSize = autoSize,
+                  )
+              } else {
+                  modifier then
+                      TextStringSimpleElement(
+                          text = text,
+                          styleProvider = styleProvider,
+                          fontFamilyResolver = fontFamilyResolver,
+                          defaultLocaleList = localeList,
+                          overflow = overflow,
+                          softWrap = softWrap,
+                          maxLines = maxLines,
+                          minLines = minLines,
+                      )
+              }
+          Layout(finalModifier, EmptyMeasurePolicy)
+      }
+
+      /**
+       * Displays text with style resolved dynamically from a lambda.
+       *
+       * For theme integration, use Material [androidx.compose.material3.Text].
+       *
+       * Use this overload when style depends on state and changes frequently. Using a lambda prevents
+       * full recomposition when the style changes, deferring evaluation to the layout phase:
+       * - State reads within [styleProvider] are observed during measurement and trigger a measure pass
+       *   when invalidated, skipping recomposition.
+       * - Changes to layout-affecting attributes recalculate text layout and invalidate drawing, whereas
+       *   changes to draw-only attributes reuse the cached text layout and invalidate drawing.
+       *
+       * @param text text to display
+       * @param styleProvider lambda with [TextStyleScope] receiver configuring text attributes
+       * @param modifier for this layout
+       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
+       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 421
+    endLine: 455
+    sha256: e65ec4397e1dec307782c40e5bd694e2b98e81cff977e20ead9a74ab3d432a75
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       *   to add decoration or functionality, such as drawing selection. Note that when using this
+       *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
+       *   draw attributes configured in [styleProvider]
+       * @param overflow handling visual overflow
+       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow]
+       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
+       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
+       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
+       * @param inlineContent map storing [InlineTextContent] composables that replace specified ranges of
+       *   text, embedding them in the layout
+       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
+       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
+       *   defined in [styleProvider]
+       */
+      @Composable
+      public fun BasicText(
+          text: AnnotatedString,
+          styleProvider: TextStyleScope.() -> Unit,
+          modifier: Modifier = Modifier,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+          autoSize: TextAutoSize? = null,
+      ) {
+          validateMinMaxLines(minLines = minLines, maxLines = maxLines)
+          val selectionRegistrar = LocalSelectionRegistrar.current
+          val selectionController =
+              if (selectionRegistrar != null) {
+                  val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
+                  val selectableId =
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-456-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 456
+    endLine: 490
+    sha256: a9529552f43917adaa6685fdb6d2e35860b95f20096eb96e2d55168cf2474721
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
+                          selectionRegistrar.nextSelectableId()
+                      }
+                  remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
+                      SelectionController(
+                          selectableId = selectableId,
+                          selectionRegistrar = selectionRegistrar,
+                          backgroundSelectionColor = backgroundSelectionColor,
+                      )
+                  }
+              } else {
+                  null
+              }
+          val hasInlineContent = text.hasInlineContent(inlineContent)
+          val hasLinks = text.hasLinks()
+
+          val fontFamilyResolver = LocalFontFamilyResolver.current
+          val localeList = LocalLocaleList.current
+
+          if (!hasInlineContent && !hasLinks) {
+              // this is the same as text: String, use all the early exits
+              Layout(
+                  modifier =
+                      modifier.textModifier(
+                          text = text,
+                          styleProvider = styleProvider,
+                          onTextLayout = onTextLayout,
+                          overflow = overflow,
+                          softWrap = softWrap,
+                          maxLines = maxLines,
+                          minLines = minLines,
+                          fontFamilyResolver = fontFamilyResolver,
+                          defaultLocaleList = localeList,
+                          placeholders = null,
+                          onPlaceholderLayout = null,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-491-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 491
+    endLine: 525
+    sha256: 2fb15add533cc80cd7c1cf76bbb1ff40e17bc311628637ef1c2de8795a944fa0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                          selectionController = selectionController,
+                          onShowTranslation = null,
+                          autoSize = autoSize,
+                      ),
+                  EmptyMeasurePolicy,
+              )
+          } else {
+              // takes into account text substitution (for translation) that is happening inside the
+              // TextAnnotatedStringNode
+              var displayedText by remember(text) { mutableStateOf(text) }
+
+              LayoutWithLinksAndInlineContent(
+                  modifier = modifier,
+                  text = displayedText,
+                  onTextLayout = onTextLayout,
+                  hasInlineContent = hasInlineContent,
+                  inlineContent = inlineContent,
+                  styleProvider = styleProvider,
+                  overflow = overflow,
+                  softWrap = softWrap,
+                  maxLines = maxLines,
+                  minLines = minLines,
+                  fontFamilyResolver = fontFamilyResolver,
+                  defaultLocaleList = localeList,
+                  selectionController = selectionController,
+                  onShowTranslation = { substitutionValue ->
+                      displayedText =
+                          if (substitutionValue.isShowingSubstitution) {
+                              substitutionValue.substitution
+                          } else {
+                              substitutionValue.original
+                          }
+                  },
+                  autoSize = autoSize,
+              )
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-526-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 526
+    endLine: 560
+    sha256: ae8f61584636e935e8251e3819b75790a38a91d1e04b17ed1ca09728f409f2fa
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          }
+      }
+
+      /**
+       * Basic element that displays text and provides semantics / accessibility information. Typically
+       * you will instead want to use [androidx.compose.material.Text], which is a higher level Text
+       * element that contains semantics and consumes style information from a theme.
+       *
+       * @param text The text to be displayed.
+       * @param modifier [Modifier] to apply to this layout node.
+       * @param style Style configuration for the text such as color, font, line height etc.
+       * @param onTextLayout Callback that is executed when a new text layout is calculated. A
+       *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
+       *   text, baselines and other details. The callback can be used to add additional decoration or
+       *   functionality to the text. For example, to draw selection around the text.
+       * @param overflow How visual overflow should be handled.
+       * @param softWrap Whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow].
+       * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
+       *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
+       *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
+       * @param minLines The minimum height in terms of minimum number of visible lines. It is required
+       *   that 1 <= [minLines] <= [maxLines].
+       * @param color Overrides the text color provided in [style]
+       */
+      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+          text: String,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-561-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 561
+    endLine: 595
+    sha256: 703a3d8c6e82569e61c82332544d5a789e6199250fba22da61d6c00875da9651
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          color: ColorProducer? = null,
+      ) {
+          BasicText(text, modifier, style, onTextLayout, overflow, softWrap, maxLines, minLines, color)
+      }
+
+      /**
+       * Basic element that displays text and provides semantics / accessibility information. Typically
+       * you will instead want to use [androidx.compose.material.Text], which is a higher level Text
+       * element that contains semantics and consumes style information from a theme.
+       *
+       * @param text The text to be displayed.
+       * @param modifier [Modifier] to apply to this layout node.
+       * @param style Style configuration for the text such as color, font, line height etc.
+       * @param onTextLayout Callback that is executed when a new text layout is calculated. A
+       *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
+       *   text, baselines and other details. The callback can be used to add additional decoration or
+       *   functionality to the text. For example, to draw selection around the text.
+       * @param overflow How visual overflow should be handled.
+       * @param softWrap Whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow].
+       * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
+       *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
+       *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
+       * @param minLines The minimum height in terms of minimum number of visible lines. It is required
+       *   that 1 <= [minLines] <= [maxLines].
+       * @param inlineContent A map store composables that replaces certain ranges of the text. It's used
+       *   to insert composables into text layout. Check [InlineTextContent] for more information.
+       * @param color Overrides the text color provided in [style]
+       */
+      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-596-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 596
+    endLine: 630
+    sha256: 65a14c6b35c7ea88a2a9d197348a4f4670761d74d80cd9ba11861db45cb568c6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          text: AnnotatedString,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+          color: ColorProducer? = null,
+      ) {
+          BasicText(
+              text,
+              modifier,
+              style,
+              onTextLayout,
+              overflow,
+              softWrap,
+              maxLines,
+              minLines,
+              inlineContent,
+              color,
+          )
+      }
+
+      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+          text: String,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-631-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 631
+    endLine: 665
+    sha256: 0e7caceab0b9cfb8687b469e2aeb1afd682e2eb7d4fd88622df168370601af0b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      ) {
+          BasicText(
+              text = text,
+              modifier = modifier,
+              style = style,
+              onTextLayout = onTextLayout,
+              overflow = overflow,
+              softWrap = softWrap,
+              minLines = 1,
+              maxLines = maxLines,
+          )
+      }
+
+      @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+          text: AnnotatedString,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+      ) {
+          BasicText(
+              text = text,
+              modifier = modifier,
+              style = style,
+              onTextLayout = onTextLayout,
+              overflow = overflow,
+              softWrap = softWrap,
+              maxLines = maxLines,
+              minLines = 1,
+              inlineContent = inlineContent,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-666-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 666
+    endLine: 700
+    sha256: ca8efd75765139c3deb209ba53c8aa9198b9db0e4be4af89d247525f6fb009e3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          )
+      }
+
+      @Deprecated("Maintained for binary compat", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+          text: String,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+      ): Unit = BasicText(text, modifier, style, onTextLayout, overflow, softWrap, maxLines, minLines)
+
+      @Deprecated("Maintained for binary compat", level = DeprecationLevel.HIDDEN)
+      @Composable
+      public fun BasicText(
+          text: AnnotatedString,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+      ): Unit =
+          BasicText(
+              text = text,
+              modifier = modifier,
+              style = style,
+              onTextLayout = onTextLayout,
+              overflow = overflow,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-701-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 701
+    endLine: 735
+    sha256: 569eb132a63d44210b5a072ca728db1b5f6d91bf854c47f7ba28afb1c089605f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+              softWrap = softWrap,
+              maxLines = maxLines,
+              minLines = minLines,
+              inlineContent = inlineContent,
+          )
+
+      /** A custom saver that won't save if no selection is active. */
+      private fun selectionIdSaver(selectionRegistrar: SelectionRegistrar?) =
+          Saver<Long, Long>(
+              save = { if (selectionRegistrar.hasSelection(it)) it else null },
+              restore = { it },
+          )
+
+      private object EmptyMeasurePolicy : MeasurePolicy {
+          private val placementBlock: Placeable.PlacementScope.() -> Unit = {}
+
+          override fun MeasureScope.measure(
+              measurables: List<Measurable>,
+              constraints: Constraints,
+          ): MeasureResult {
+              return layout(constraints.maxWidth, constraints.maxHeight, placementBlock = placementBlock)
+          }
+      }
+
+      /** Measure policy for inline content and links */
+      @OptIn(ExperimentalFoundationApi::class)
+      internal class TextMeasurePolicy(
+          private val shouldMeasureLinks: () -> Boolean,
+          private val placements: () -> List<Rect?>?,
+          private val hasLinks: Boolean,
+      ) : MeasurePolicy {
+          override fun MeasureScope.measure(
+              measurables: List<Measurable>,
+              constraints: Constraints,
+          ): MeasureResult {
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-71-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 71
+    endLine: 105
+    sha256: 06aa9913ea8c2652c4f70f32584e5a571615990b2265cf0c18b4e039ede76b4e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * Displays text with semantics and accessibility information.
+       *
+       * For theme integration, use Material [androidx.compose.material3.Text].
+       *
+       * @param text text to display
+       * @param modifier for this layout
+       * @param style configuration
+       * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
+       *   parameter contains paragraph information, size, baselines, and other details. Use this callback
+       *   to add decoration or functionality, such as drawing selection
+       * @param overflow handling visual overflow
+       * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
+       *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
+       *   space, which may cause it to clip or overflow according to [overflow]
+       * @param maxLines maximum number of visible lines. If the text exceeds this value, it is truncated
+       *   according to [overflow] and [softWrap]. Requires 1 <= [minLines] <= [maxLines]
+       * @param minLines minimum number of visible lines. Requires 1 <= [minLines] <= [maxLines]
+       * @param color to override style color
+       * @param autoSize configuration for automatic font size adjustment to fit available space. Warning:
+       *   Auto-sizing runs multiple layout passes and may affect performance. Takes precedence over sizes
+       *   defined in [style]
+       * @sample androidx.compose.foundation.samples.TextAutoSizeBasicTextSample
+       */
+      @Composable
+      public fun BasicText(
+          text: String,
+          modifier: Modifier = Modifier,
+          style: TextStyle = TextStyle.Default,
+          onTextLayout: ((TextLayoutResult) -> Unit)? = null,
+          overflow: TextOverflow = TextOverflow.Clip,
+          softWrap: Boolean = true,
+          maxLines: Int = Int.MAX_VALUE,
+          minLines: Int = 1,
+          color: ColorProducer? = null,
+          autoSize: TextAutoSize? = null,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 736
+    endLine: 770
+    sha256: 129366118281cd5fc9450844d2695ace8a5c67788cef9bbcbe85a3d92ee1125c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+              val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+              // inline content
+              val inlineContentMeasurables =
+                  if (!useLookaheadPath || hasLinks) {
+                      measurables.fastFilter { it.parentData !is TextRangeLayoutParentData }
+                  } else {
+                      measurables
+                  }
+              val currentPlacements = placements()
+              val inlineContentToPlace =
+                  if (useLookaheadPath) {
+                      currentPlacements?.fastMapIndexed { index, rect ->
+                          // PlaceholderRect will be null if it's ellipsized. In that case, the
+                          // corresponding inline children won't be placed, but in lookahead we still
+                          // measure with empty constraints so LookaheadDelegate has a measureResult if
+                          // approach places it.
+                          if (rect != null) {
+                              inlineContentMeasurables[index].measure(
+                                  Constraints(
+                                      maxWidth = floor(rect.width).toInt(),
+                                      maxHeight = floor(rect.height).toInt(),
+                                  )
+                              )
+                          } else {
+                              if (isLookingAhead) {
+                                  inlineContentMeasurables[index].measure(Constraints(0, 0, 0, 0))
+                              }
+                              null
+                          }
+                      }
+                  } else {
+                      null
+                  }
+              val legacyInlineContentToPlace =
+                  if (!useLookaheadPath) {
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 771
+    endLine: 805
+    sha256: 8a592aff83db506b582154482e598367781f16c70a21f480888af121884bde61
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      currentPlacements?.fastMapIndexedNotNull { index, rect ->
+                          // PlaceholderRect will be null if it's ellipsized. In that case, the
+                          // corresponding inline children won't be measured or placed.
+                          rect?.let {
+                              Pair(
+                                  inlineContentMeasurables[index].measure(
+                                      Constraints(
+                                          maxWidth = floor(it.width).toInt(),
+                                          maxHeight = floor(it.height).toInt(),
+                                      )
+                                  ),
+                                  IntOffset(it.left.fastRoundToInt(), it.top.fastRoundToInt()),
+                              )
+                          }
+                      }
+                  } else {
+                      null
+                  }
+
+              // links
+              val linksToPlace =
+                  if (!useLookaheadPath || hasLinks) {
+                      val linksMeasurables = measurables.fastFilter {
+                          it.parentData is TextRangeLayoutParentData
+                      }
+                      measureWithTextRangeMeasureConstraints(
+                          measurables = linksMeasurables,
+                          shouldMeasureLinks = shouldMeasureLinks,
+                      )
+                  } else {
+                      null
+                  }
+
+              return layout(constraints.maxWidth, constraints.maxHeight) {
+                  // inline content
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 806
+    endLine: 840
+    sha256: 349851cef53001932d4e7975671e6ed4e4596a0c3ed35b7d8de4909a85b837e2
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  if (inlineContentToPlace != null) {
+                      val latestPlacements = placements() ?: currentPlacements
+                      for (index in inlineContentToPlace.indices) {
+                          val placeable = inlineContentToPlace[index] ?: continue
+                          val targetRect = latestPlacements?.getOrNull(index) ?: continue
+                          placeable.place(
+                              targetRect.left.fastRoundToInt(),
+                              targetRect.top.fastRoundToInt(),
+                          )
+                      }
+                  } else {
+                      legacyInlineContentToPlace?.fastForEach { (placeable, position) ->
+                          placeable.place(position)
+                      }
+                  }
+                  // links
+                  linksToPlace?.fastForEach { (placeable, measureResult) ->
+                      placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
+                  }
+              }
+          }
+      }
+
+      /** Measure policy for links only */
+      private class LinksTextMeasurePolicy(private val shouldMeasureLinks: () -> Boolean) :
+          MeasurePolicy {
+          override fun MeasureScope.measure(
+              measurables: List<Measurable>,
+              constraints: Constraints,
+          ): MeasureResult {
+              return layout(constraints.maxWidth, constraints.maxHeight) {
+                  val linksToPlace =
+                      measureWithTextRangeMeasureConstraints(
+                          measurables = measurables,
+                          shouldMeasureLinks = shouldMeasureLinks,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 841
+    endLine: 875
+    sha256: 4562057b853a87212b6ea70e1572830f70d51cd142a0e91b80d37c3a7c788ac7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+                      )
+                  linksToPlace?.fastForEach { (placeable, measureResult) ->
+                      placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
+                  }
+              }
+          }
+      }
+
+      private fun measureWithTextRangeMeasureConstraints(
+          measurables: List<Measurable>,
+          shouldMeasureLinks: () -> Boolean,
+      ): List<Pair<Placeable, (() -> IntOffset)?>>? {
+          return if (shouldMeasureLinks()) {
+              val textRangeLayoutMeasureScope = TextRangeLayoutMeasureScope()
+              measurables.fastMapIndexedNotNull { _, measurable ->
+                  val rangeMeasurePolicy =
+                      (measurable.parentData as TextRangeLayoutParentData).measurePolicy
+                  val rangeMeasureResult =
+                      with(rangeMeasurePolicy) { textRangeLayoutMeasureScope.measure() }
+                  val placeable =
+                      measurable.measure(
+                          fitPrioritizingWidth(
+                              minWidth = rangeMeasureResult.width,
+                              maxWidth = rangeMeasureResult.width,
+                              minHeight = rangeMeasureResult.height,
+                              maxHeight = rangeMeasureResult.height,
+                          )
+                      )
+                  Pair(placeable, rangeMeasureResult.place)
+              }
+          } else {
+              null
+          }
+      }
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 876
+    endLine: 910
+    sha256: 37bd4428b9592d49314565c7d4093289d8e0f9746df68ffbea24f25272041d83
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      private fun Modifier.textModifier(
+          text: AnnotatedString,
+          style: TextStyle? = null,
+          styleProvider: (TextStyleScope.() -> Unit)? = null,
+          onTextLayout: ((TextLayoutResult) -> Unit)?,
+          overflow: TextOverflow,
+          softWrap: Boolean,
+          maxLines: Int,
+          minLines: Int,
+          fontFamilyResolver: FontFamily.Resolver,
+          defaultLocaleList: LocaleList,
+          placeholders: List<AnnotatedString.Range<Placeholder>>?,
+          onPlaceholderLayout: ((List<Rect?>) -> Unit)?,
+          selectionController: SelectionController?,
+          color: ColorProducer? = null,
+          onShowTranslation: ((TextAnnotatedStringNode.TextSubstitutionValue) -> Unit)?,
+          autoSize: TextAutoSize?,
+      ): Modifier {
+          if (selectionController == null) {
+              val staticTextModifier =
+                  TextAnnotatedStringElement(
+                      text = text,
+                      style = style,
+                      styleProvider = styleProvider,
+                      fontFamilyResolver = fontFamilyResolver,
+                      defaultLocaleList = defaultLocaleList,
+                      onTextLayout = onTextLayout,
+                      overflow = overflow,
+                      softWrap = softWrap,
+                      maxLines = maxLines,
+                      minLines = minLines,
+                      placeholders = placeholders,
+                      onPlaceholderLayout = onPlaceholderLayout,
+                      selectionController = null,
+                      color = color,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 911
+    endLine: 945
+    sha256: 14e7da1f108a4b63915d8c5343186b3dccf1fb7856e2fa63f9bd9b60ebbd35b0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      autoSize = autoSize,
+                      onShowTranslation = onShowTranslation,
+                  )
+              return this then Modifier /* selection position */ then staticTextModifier
+          } else {
+              val selectableTextModifier =
+                  SelectableTextAnnotatedStringElement(
+                      text = text,
+                      style = style,
+                      styleProvider = styleProvider,
+                      fontFamilyResolver = fontFamilyResolver,
+                      defaultLocaleList = defaultLocaleList,
+                      onTextLayout = onTextLayout,
+                      overflow = overflow,
+                      softWrap = softWrap,
+                      maxLines = maxLines,
+                      minLines = minLines,
+                      placeholders = placeholders,
+                      onPlaceholderLayout = onPlaceholderLayout,
+                      selectionController = selectionController,
+                      color = color,
+                      autoSize = autoSize,
+                  )
+              return this then selectionController.modifier then selectableTextModifier
+          }
+      }
+
+      @Composable
+      private fun LayoutWithLinksAndInlineContent(
+          modifier: Modifier,
+          text: AnnotatedString,
+          onTextLayout: ((TextLayoutResult) -> Unit)?,
+          hasInlineContent: Boolean,
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+          style: TextStyle? = null,
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 946
+    endLine: 980
+    sha256: 5a25798d38b43c78a6100ae3fdf97288278dab8a3412303c7534f971a7289cf1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+          styleProvider: (TextStyleScope.() -> Unit)? = null,
+          overflow: TextOverflow,
+          softWrap: Boolean,
+          maxLines: Int,
+          minLines: Int,
+          fontFamilyResolver: FontFamily.Resolver,
+          defaultLocaleList: LocaleList,
+          selectionController: SelectionController?,
+          color: ColorProducer? = null,
+          onShowTranslation: ((TextAnnotatedStringNode.TextSubstitutionValue) -> Unit)?,
+          autoSize: TextAutoSize?,
+      ) {
+          val textScope =
+              if (text.hasLinks()) {
+                  remember(text) { TextLinkScope(text) }
+              } else null
+
+          // only adds additional span styles to the existing link annotations, doesn't semantically
+          // change the text
+          val styledText: () -> AnnotatedString =
+              if (text.hasLinks()) {
+                  remember(text, textScope) { { textScope?.applyAnnotators() ?: text } }
+              } else {
+                  { text }
+              }
+
+          // do the inline content allocs
+          val (placeholders, inlineComposables) =
+              if (hasInlineContent) {
+                  text.resolveInlineContent(inlineContent = inlineContent)
+              } else Pair(null, null)
+
+          @OptIn(ExperimentalFoundationApi::class)
+          val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 981
+    endLine: 1015
+    sha256: f9feb3dd0afd9a01e0634101249074f05889f9e2561ace3163cf2ffe5daf97eb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          val measuredPlaceholderPositions =
+              if (hasInlineContent && !useLookaheadPath) {
+                  remember<MutableState<List<Rect?>?>> { mutableStateOf(null) }
+              } else null
+
+          val measuredPlaceholderPositionsRef =
+              if (hasInlineContent && useLookaheadPath) {
+                  remember { Ref<List<Rect?>>() }
+              } else null
+
+          val onPlaceholderLayout: ((List<Rect?>) -> Unit)? =
+              if (hasInlineContent) {
+                  if (useLookaheadPath) {
+                      { measuredPlaceholderPositionsRef?.value = it }
+                  } else {
+                      { measuredPlaceholderPositions?.value = it }
+                  }
+              } else null
+
+          if (style != null) {
+              BackgroundTextMeasurement(
+                  text = text,
+                  style = style,
+                  fontFamilyResolver = fontFamilyResolver,
+                  defaultLocaleList = defaultLocaleList,
+                  placeholders = placeholders,
+                  softWrap = softWrap,
+              )
+          }
+
+          Layout(
+              content = {
+                  textScope?.LinksComposables()
+                  inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
+              },
 compose:
   id: live-androidx-foundation-foundation-foundation-text-basictext
   artifact: androidx.compose.foundation:foundation
@@ -1315,6 +1412,24 @@ compose:
           version: null
       sourceIds:
         - live-androidx-foundation-foundation-foundation-text-basictext-lines-1-source
+      relatedIds: []
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1016
+      title: androidx.compose.foundation.text BasicText.kt source (lines 1016–1050)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.foundation:foundation
+          version: null
+      sourceIds:
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source
+      relatedIds: []
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1051
+      title: androidx.compose.foundation.text BasicText.kt source (lines 1051–1085)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.foundation:foundation
+          version: null
+      sourceIds:
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source
       relatedIds: []
     - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-106
       title: androidx.compose.foundation.text BasicText.kt source (lines 106–140)
@@ -1447,7 +1562,7 @@ compose:
         - live-androidx-foundation-foundation-foundation-text-basictext-lines-526-source
       relatedIds: []
     - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-561
-      title: androidx.compose.foundation.text BasicText.kt source (lines 561–594)
+      title: androidx.compose.foundation.text BasicText.kt source (lines 561–595)
       aliases:
         - androidx.compose.foundation.text.BasicText
       requires:
@@ -1456,44 +1571,44 @@ compose:
       sourceIds:
         - live-androidx-foundation-foundation-foundation-text-basictext-lines-561-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-595
-      title: androidx.compose.foundation.text BasicText.kt source (lines 595–629)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-596
+      title: androidx.compose.foundation.text BasicText.kt source (lines 596–630)
       aliases:
         - androidx.compose.foundation.text.BasicText
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-595-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-596-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-630
-      title: androidx.compose.foundation.text BasicText.kt source (lines 630–664)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-631
+      title: androidx.compose.foundation.text BasicText.kt source (lines 631–665)
       aliases:
         - androidx.compose.foundation.text.BasicText
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-630-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-631-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-665
-      title: androidx.compose.foundation.text BasicText.kt source (lines 665–699)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-666
+      title: androidx.compose.foundation.text BasicText.kt source (lines 666–700)
       aliases:
         - androidx.compose.foundation.text.BasicText
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-665-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-666-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-700
-      title: androidx.compose.foundation.text BasicText.kt source (lines 700–734)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-701
+      title: androidx.compose.foundation.text BasicText.kt source (lines 701–735)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-700-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-701-source
       relatedIds: []
     - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-71
       title: androidx.compose.foundation.text BasicText.kt source (lines 71–105)
@@ -1505,77 +1620,77 @@ compose:
       sourceIds:
         - live-androidx-foundation-foundation-foundation-text-basictext-lines-71-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-735
-      title: androidx.compose.foundation.text BasicText.kt source (lines 735–769)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-736
+      title: androidx.compose.foundation.text BasicText.kt source (lines 736–770)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-735-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-770
-      title: androidx.compose.foundation.text BasicText.kt source (lines 770–804)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-771
+      title: androidx.compose.foundation.text BasicText.kt source (lines 771–805)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-770-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-805
-      title: androidx.compose.foundation.text BasicText.kt source (lines 805–839)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-806
+      title: androidx.compose.foundation.text BasicText.kt source (lines 806–840)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-805-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-840
-      title: androidx.compose.foundation.text BasicText.kt source (lines 840–874)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-841
+      title: androidx.compose.foundation.text BasicText.kt source (lines 841–875)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-840-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-875
-      title: androidx.compose.foundation.text BasicText.kt source (lines 875–909)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-876
+      title: androidx.compose.foundation.text BasicText.kt source (lines 876–910)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-875-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-910
-      title: androidx.compose.foundation.text BasicText.kt source (lines 910–944)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-911
+      title: androidx.compose.foundation.text BasicText.kt source (lines 911–945)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-910-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-945
-      title: androidx.compose.foundation.text BasicText.kt source (lines 945–979)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-946
+      title: androidx.compose.foundation.text BasicText.kt source (lines 946–980)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-945-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source
       relatedIds: []
-    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-980
-      title: androidx.compose.foundation.text BasicText.kt source (lines 980–1009)
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-981
+      title: androidx.compose.foundation.text BasicText.kt source (lines 981–1015)
       aliases: []
       requires:
         - artifact: androidx.compose.foundation:foundation
           version: null
       sourceIds:
-        - live-androidx-foundation-foundation-foundation-text-basictext-lines-980-source
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source
       relatedIds: []
 ---
 
@@ -1603,6 +1718,8 @@ Public source: https://android.googlesource.com/platform/frameworks/support/+/an
 
 package androidx.compose.foundation.text
 
+import androidx.compose.foundation.ComposeFoundationFlags
+import androidx.compose.foundation.ExperimentalFoundationApi
 import androidx.compose.foundation.text.modifiers.SelectableTextAnnotatedStringElement
 import androidx.compose.foundation.text.modifiers.SelectionController
 import androidx.compose.foundation.text.modifiers.TextAnnotatedStringElement
@@ -1618,13 +1735,95 @@ import androidx.compose.runtime.MutableState
 import androidx.compose.runtime.NonRestartableComposable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.Saver
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 1016–1050)
+
+        modifier =
+            modifier.textModifier(
+                text = styledText(),
+                style = style,
+                styleProvider = styleProvider,
+                onTextLayout = {
+                    textScope?.textLayoutResult = it
+                    onTextLayout?.invoke(it)
+                },
+                overflow = overflow,
+                softWrap = softWrap,
+                maxLines = maxLines,
+                minLines = minLines,
+                fontFamilyResolver = fontFamilyResolver,
+                defaultLocaleList = defaultLocaleList,
+                placeholders = placeholders,
+                onPlaceholderLayout = onPlaceholderLayout,
+                selectionController = selectionController,
+                color = color,
+                onShowTranslation = onShowTranslation,
+                autoSize = autoSize,
+            ),
+        measurePolicy =
+            if (!hasInlineContent) {
+                LinksTextMeasurePolicy(
+                    shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false }
+                )
+            } else {
+                TextMeasurePolicy(
+                    shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false },
+                    placements =
+                        if (useLookaheadPath) {
+                            { measuredPlaceholderPositionsRef?.value }
+                        } else {
+                            { measuredPlaceholderPositions?.value }
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 1051–1085)
+
+                        },
+                    hasLinks = textScope != null,
+                )
+            },
+    )
+}
+
+/**
+ * This function pre-measures the text on Android platform to warm the platform text layout cache in
+ * a background thread before the actual text layout begins.
+ */
+@Composable
+@NonRestartableComposable
+internal expect fun BackgroundTextMeasurement(
+    text: String,
+    style: TextStyle,
+    fontFamilyResolver: FontFamily.Resolver,
+    defaultLocaleList: LocaleList,
+    softWrap: Boolean,
+)
+
+/**
+ * This function pre-measures the text on Android platform to warm the platform text layout cache in
+ * a background thread before the actual text layout begins.
+ */
+@Composable
+@NonRestartableComposable
+internal expect fun BackgroundTextMeasurement(
+    text: AnnotatedString,
+    style: TextStyle,
+    fontFamilyResolver: FontFamily.Resolver,
+    defaultLocaleList: LocaleList,
+    placeholders: List<AnnotatedString.Range<Placeholder>>?,
+    softWrap: Boolean,
+)
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 106–140)
 
+) {
+    validateMinMaxLines(minLines = minLines, maxLines = maxLines)
+    val selectionRegistrar = LocalSelectionRegistrar.current
+    val selectionController =
         if (selectionRegistrar != null) {
             val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
             val selectableId =
@@ -1656,15 +1855,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1-
     val finalModifier =
         if (selectionController != null || onTextLayout != null || autoSize != null) {
             modifier.textModifier(
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 141–175)
+
                 AnnotatedString(text = text),
                 style = style,
                 onTextLayout = onTextLayout,
                 overflow = overflow,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 141–175)
-
                 softWrap = softWrap,
                 maxLines = maxLines,
                 minLines = minLines,
@@ -1696,15 +1895,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-10
 
 /**
  * Displays text with semantics and accessibility information.
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 176–210)
+
  *
  * For theme integration, use Material [androidx.compose.material3.Text].
  *
  * @param text text to display
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 176–210)
-
  * @param modifier for this layout
  * @param style configuration
  * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
@@ -1736,15 +1935,15 @@ public fun BasicText(
     maxLines: Int = Int.MAX_VALUE,
     minLines: Int = 1,
     inlineContent: Map<String, InlineTextContent> = mapOf(),
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 211–245)
+
     color: ColorProducer? = null,
     autoSize: TextAutoSize? = null,
 ) {
     validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 211–245)
-
     val selectionRegistrar = LocalSelectionRegistrar.current
     val selectionController =
         if (selectionRegistrar != null) {
@@ -1776,15 +1975,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-17
             fontFamilyResolver = fontFamilyResolver,
             defaultLocaleList = localeList,
             placeholders = null,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 246–280)
+
             softWrap = softWrap,
         )
 
         // this is the same as text: String, use all the early exits
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 246–280)
-
         Layout(
             modifier =
                 modifier.textModifier(
@@ -1816,15 +2015,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-21
             text = displayedText,
             onTextLayout = onTextLayout,
             hasInlineContent = hasInlineContent,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 281–315)
+
             inlineContent = inlineContent,
             style = style,
             overflow = overflow,
             softWrap = softWrap,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 281–315)
-
             maxLines = maxLines,
             minLines = minLines,
             fontFamilyResolver = fontFamilyResolver,
@@ -1856,15 +2055,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-24
  * - Changes to layout-affecting attributes recalculate text layout and invalidate drawing, whereas
  *   changes to draw-only attributes reuse the cached text layout and invalidate drawing.
  *
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 316–350)
+
  * @param text text to display
  * @param styleProvider lambda with [TextStyleScope] receiver configuring text attributes
  * @param modifier for this layout
  * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 316–350)
-
  *   parameter contains paragraph information, size, baselines, and other details. Use this callback
  *   to add decoration or functionality, such as drawing selection. Note that when using this
  *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
@@ -1896,15 +2095,15 @@ public fun BasicText(
     val selectionRegistrar = LocalSelectionRegistrar.current
     val selectionController =
         if (selectionRegistrar != null) {
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 351–385)
+
             val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
             val selectableId =
                 rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
                     selectionRegistrar.nextSelectableId()
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 351–385)
-
                 }
             remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
                 SelectionController(
@@ -1936,15 +2135,13 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-31
                 onPlaceholderLayout = null,
                 selectionController = selectionController,
                 onShowTranslation = null,
-                autoSize = autoSize,
-            )
-        } else {
-            modifier then
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 36–70)
 
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.Saver
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
@@ -1956,6 +2153,7 @@ import androidx.compose.ui.layout.MeasurePolicy
 import androidx.compose.ui.layout.MeasureResult
 import androidx.compose.ui.layout.MeasureScope
 import androidx.compose.ui.layout.Placeable
+import androidx.compose.ui.node.Ref
 import androidx.compose.ui.platform.LocalFontFamilyResolver
 import androidx.compose.ui.platform.LocalLocaleList
 import androidx.compose.ui.text.AnnotatedString
@@ -1971,20 +2169,21 @@ import androidx.compose.ui.unit.Constraints.Companion.fitPrioritizingWidth
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.util.fastFilter
 import androidx.compose.ui.util.fastForEach
+import androidx.compose.ui.util.fastMapIndexed
 import androidx.compose.ui.util.fastMapIndexedNotNull
 import androidx.compose.ui.util.fastRoundToInt
 import kotlin.math.floor
 
 /**
- * Displays text with semantics and accessibility information.
- *
- * For theme integration, use Material [androidx.compose.material3.Text].
- *
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 386–420)
 
+                autoSize = autoSize,
+            )
+        } else {
+            modifier then
                 TextStringSimpleElement(
                     text = text,
                     styleProvider = styleProvider,
@@ -2016,15 +2215,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-36
  * @param modifier for this layout
  * @param onTextLayout callback run when a new text layout is calculated. The [TextLayoutResult]
  *   parameter contains paragraph information, size, baselines, and other details. Use this callback
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 421–455)
+
  *   to add decoration or functionality, such as drawing selection. Note that when using this
  *   overload, [TextLayoutResult.layoutInput]'s [TextStyle] is not guaranteed to contain the real
  *   draw attributes configured in [styleProvider]
  * @param overflow handling visual overflow
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 421–455)
-
  * @param softWrap whether to wrap text at soft line breaks. When true, wraps text to the next line
  *   when it exceeds layout bounds. When false, positions text as if there was unlimited horizontal
  *   space, which may cause it to clip or overflow according to [overflow]
@@ -2056,15 +2255,15 @@ public fun BasicText(
         if (selectionRegistrar != null) {
             val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
             val selectableId =
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 456–490)
+
                 rememberSaveable(selectionRegistrar, saver = selectionIdSaver(selectionRegistrar)) {
                     selectionRegistrar.nextSelectableId()
                 }
             remember(selectableId, selectionRegistrar, backgroundSelectionColor) {
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 456–490)
-
                 SelectionController(
                     selectableId = selectableId,
                     selectionRegistrar = selectionRegistrar,
@@ -2096,15 +2295,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-42
                     defaultLocaleList = localeList,
                     placeholders = null,
                     onPlaceholderLayout = null,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 491–525)
+
                     selectionController = selectionController,
                     onShowTranslation = null,
                     autoSize = autoSize,
                 ),
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 491–525)
-
             EmptyMeasurePolicy,
         )
     } else {
@@ -2136,15 +2335,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-45
             },
             autoSize = autoSize,
         )
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 526–560)
+
     }
 }
 
 /**
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 526–560)
-
  * Basic element that displays text and provides semantics / accessibility information. Typically
  * you will instead want to use [androidx.compose.material.Text], which is a higher level Text
  * element that contains semantics and consumes style information from a theme.
@@ -2176,15 +2375,15 @@ public fun BasicText(
     onTextLayout: ((TextLayoutResult) -> Unit)? = null,
     overflow: TextOverflow = TextOverflow.Clip,
     softWrap: Boolean = true,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 561–595)
+
     maxLines: Int = Int.MAX_VALUE,
     minLines: Int = 1,
     color: ColorProducer? = null,
 ) {
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 561–594)
-
     BasicText(text, modifier, style, onTextLayout, overflow, softWrap, maxLines, minLines, color)
 }
 
@@ -2216,14 +2415,14 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-52
 @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
 @Composable
 public fun BasicText(
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 596–630)
+
     text: AnnotatedString,
     modifier: Modifier = Modifier,
     style: TextStyle = TextStyle.Default,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 595–629)
-
     onTextLayout: ((TextLayoutResult) -> Unit)? = null,
     overflow: TextOverflow = TextOverflow.Clip,
     softWrap: Boolean = true,
@@ -2256,14 +2455,14 @@ public fun BasicText(
     overflow: TextOverflow = TextOverflow.Clip,
     softWrap: Boolean = true,
     maxLines: Int = Int.MAX_VALUE,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 631–665)
+
 ) {
     BasicText(
         text = text,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-595-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 630–664)
-
         modifier = modifier,
         style = style,
         onTextLayout = onTextLayout,
@@ -2296,13 +2495,13 @@ public fun BasicText(
         maxLines = maxLines,
         minLines = 1,
         inlineContent = inlineContent,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 666–700)
+
     )
 }
-
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-630-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 665–699)
 
 @Deprecated("Maintained for binary compat", level = DeprecationLevel.HIDDEN)
 @Composable
@@ -2336,14 +2535,14 @@ public fun BasicText(
         style = style,
         onTextLayout = onTextLayout,
         overflow = overflow,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 701–735)
+
         softWrap = softWrap,
         maxLines = maxLines,
         minLines = minLines,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 700–734)
-
         inlineContent = inlineContent,
     )
 
@@ -2366,24 +2565,25 @@ private object EmptyMeasurePolicy : MeasurePolicy {
 }
 
 /** Measure policy for inline content and links */
-private class TextMeasurePolicy(
+@OptIn(ExperimentalFoundationApi::class)
+internal class TextMeasurePolicy(
     private val shouldMeasureLinks: () -> Boolean,
     private val placements: () -> List<Rect?>?,
+    private val hasLinks: Boolean,
 ) : MeasurePolicy {
     override fun MeasureScope.measure(
         measurables: List<Measurable>,
         constraints: Constraints,
     ): MeasureResult {
-        // inline content
-        val inlineContentMeasurables = measurables.fastFilter {
-            it.parentData !is TextRangeLayoutParentData
-        }
-        val inlineContentToPlace =
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-700-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 71–105)
 
+ * Displays text with semantics and accessibility information.
+ *
+ * For theme integration, use Material [androidx.compose.material3.Text].
+ *
  * @param text text to display
  * @param modifier for this layout
  * @param style configuration
@@ -2415,42 +2615,106 @@ public fun BasicText(
     minLines: Int = 1,
     color: ColorProducer? = null,
     autoSize: TextAutoSize? = null,
-) {
-    validateMinMaxLines(minLines = minLines, maxLines = maxLines)
-    val selectionRegistrar = LocalSelectionRegistrar.current
-    val selectionController =
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
-## androidx.compose.foundation.text BasicText.kt source (lines 735–769)
+## androidx.compose.foundation.text BasicText.kt source (lines 736–770)
 
-            placements()?.fastMapIndexedNotNull { index, rect ->
-                // PlaceholderRect will be null if it's ellipsized. In that case, the corresponding
-                // inline children won't be measured or placed.
-                rect?.let {
-                    Pair(
+        val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+        // inline content
+        val inlineContentMeasurables =
+            if (!useLookaheadPath || hasLinks) {
+                measurables.fastFilter { it.parentData !is TextRangeLayoutParentData }
+            } else {
+                measurables
+            }
+        val currentPlacements = placements()
+        val inlineContentToPlace =
+            if (useLookaheadPath) {
+                currentPlacements?.fastMapIndexed { index, rect ->
+                    // PlaceholderRect will be null if it's ellipsized. In that case, the
+                    // corresponding inline children won't be placed, but in lookahead we still
+                    // measure with empty constraints so LookaheadDelegate has a measureResult if
+                    // approach places it.
+                    if (rect != null) {
                         inlineContentMeasurables[index].measure(
                             Constraints(
-                                maxWidth = floor(it.width).toInt(),
-                                maxHeight = floor(it.height).toInt(),
+                                maxWidth = floor(rect.width).toInt(),
+                                maxHeight = floor(rect.height).toInt(),
                             )
-                        ),
-                        IntOffset(it.left.fastRoundToInt(), it.top.fastRoundToInt()),
-                    )
+                        )
+                    } else {
+                        if (isLookingAhead) {
+                            inlineContentMeasurables[index].measure(Constraints(0, 0, 0, 0))
+                        }
+                        null
+                    }
                 }
+            } else {
+                null
+            }
+        val legacyInlineContentToPlace =
+            if (!useLookaheadPath) {
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 771–805)
+
+                currentPlacements?.fastMapIndexedNotNull { index, rect ->
+                    // PlaceholderRect will be null if it's ellipsized. In that case, the
+                    // corresponding inline children won't be measured or placed.
+                    rect?.let {
+                        Pair(
+                            inlineContentMeasurables[index].measure(
+                                Constraints(
+                                    maxWidth = floor(it.width).toInt(),
+                                    maxHeight = floor(it.height).toInt(),
+                                )
+                            ),
+                            IntOffset(it.left.fastRoundToInt(), it.top.fastRoundToInt()),
+                        )
+                    }
+                }
+            } else {
+                null
             }
 
         // links
-        val linksMeasurables = measurables.fastFilter { it.parentData is TextRangeLayoutParentData }
         val linksToPlace =
-            measureWithTextRangeMeasureConstraints(
-                measurables = linksMeasurables,
-                shouldMeasureLinks = shouldMeasureLinks,
-            )
+            if (!useLookaheadPath || hasLinks) {
+                val linksMeasurables = measurables.fastFilter {
+                    it.parentData is TextRangeLayoutParentData
+                }
+                measureWithTextRangeMeasureConstraints(
+                    measurables = linksMeasurables,
+                    shouldMeasureLinks = shouldMeasureLinks,
+                )
+            } else {
+                null
+            }
 
         return layout(constraints.maxWidth, constraints.maxHeight) {
             // inline content
-            inlineContentToPlace?.fastForEach { (placeable, position) -> placeable.place(position) }
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 806–840)
+
+            if (inlineContentToPlace != null) {
+                val latestPlacements = placements() ?: currentPlacements
+                for (index in inlineContentToPlace.indices) {
+                    val placeable = inlineContentToPlace[index] ?: continue
+                    val targetRect = latestPlacements?.getOrNull(index) ?: continue
+                    placeable.place(
+                        targetRect.left.fastRoundToInt(),
+                        targetRect.top.fastRoundToInt(),
+                    )
+                }
+            } else {
+                legacyInlineContentToPlace?.fastForEach { (placeable, position) ->
+                    placeable.place(position)
+                }
+            }
             // links
             linksToPlace?.fastForEach { (placeable, measureResult) ->
                 placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
@@ -2458,11 +2722,6 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-71
         }
     }
 }
-
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-735-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 770–804)
 
 /** Measure policy for links only */
 private class LinksTextMeasurePolicy(private val shouldMeasureLinks: () -> Boolean) :
@@ -2476,6 +2735,11 @@ private class LinksTextMeasurePolicy(private val shouldMeasureLinks: () -> Boole
                 measureWithTextRangeMeasureConstraints(
                     measurables = measurables,
                     shouldMeasureLinks = shouldMeasureLinks,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 841–875)
+
                 )
             linksToPlace?.fastForEach { (placeable, measureResult) ->
                 placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
@@ -2499,11 +2763,6 @@ private fun measureWithTextRangeMeasureConstraints(
                 measurable.measure(
                     fitPrioritizingWidth(
                         minWidth = rangeMeasureResult.width,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-770-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 805–839)
-
                         maxWidth = rangeMeasureResult.width,
                         minHeight = rangeMeasureResult.height,
                         maxHeight = rangeMeasureResult.height,
@@ -2515,6 +2774,11 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-77
         null
     }
 }
+
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 876–910)
 
 private fun Modifier.textModifier(
     text: AnnotatedString,
@@ -2539,11 +2803,6 @@ private fun Modifier.textModifier(
             TextAnnotatedStringElement(
                 text = text,
                 style = style,
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-805-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 840–874)
-
                 styleProvider = styleProvider,
                 fontFamilyResolver = fontFamilyResolver,
                 defaultLocaleList = defaultLocaleList,
@@ -2556,6 +2815,11 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-80
                 onPlaceholderLayout = onPlaceholderLayout,
                 selectionController = null,
                 color = color,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 911–945)
+
                 autoSize = autoSize,
                 onShowTranslation = onShowTranslation,
             )
@@ -2579,11 +2843,6 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-80
                 color = color,
                 autoSize = autoSize,
             )
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-840-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 875–909)
-
         return this then selectionController.modifier then selectableTextModifier
     }
 }
@@ -2596,6 +2855,11 @@ private fun LayoutWithLinksAndInlineContent(
     hasInlineContent: Boolean,
     inlineContent: Map<String, InlineTextContent> = mapOf(),
     style: TextStyle? = null,
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 946–980)
+
     styleProvider: (TextStyleScope.() -> Unit)? = null,
     overflow: TextOverflow,
     softWrap: Boolean,
@@ -2619,11 +2883,6 @@ private fun LayoutWithLinksAndInlineContent(
         if (text.hasLinks()) {
             remember(text, textScope) { { textScope?.applyAnnotators() ?: text } }
         } else {
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 910–944)
-
             { text }
         }
 
@@ -2633,14 +2892,31 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-87
             text.resolveInlineContent(inlineContent = inlineContent)
         } else Pair(null, null)
 
+    @OptIn(ExperimentalFoundationApi::class)
+    val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 981–1015)
+
     val measuredPlaceholderPositions =
-        if (hasInlineContent) {
+        if (hasInlineContent && !useLookaheadPath) {
             remember<MutableState<List<Rect?>?>> { mutableStateOf(null) }
+        } else null
+
+    val measuredPlaceholderPositionsRef =
+        if (hasInlineContent && useLookaheadPath) {
+            remember { Ref<List<Rect?>>() }
         } else null
 
     val onPlaceholderLayout: ((List<Rect?>) -> Unit)? =
         if (hasInlineContent) {
-            { measuredPlaceholderPositions?.value = it }
+            if (useLookaheadPath) {
+                { measuredPlaceholderPositionsRef?.value = it }
+            } else {
+                { measuredPlaceholderPositions?.value = it }
+            }
         } else null
 
     if (style != null) {
@@ -2660,79 +2936,4 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-87
             inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
         },
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-910-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 945–979)
-
-        modifier =
-            modifier.textModifier(
-                text = styledText(),
-                style = style,
-                styleProvider = styleProvider,
-                onTextLayout = {
-                    textScope?.textLayoutResult = it
-                    onTextLayout?.invoke(it)
-                },
-                overflow = overflow,
-                softWrap = softWrap,
-                maxLines = maxLines,
-                minLines = minLines,
-                fontFamilyResolver = fontFamilyResolver,
-                defaultLocaleList = defaultLocaleList,
-                placeholders = placeholders,
-                onPlaceholderLayout = onPlaceholderLayout,
-                selectionController = selectionController,
-                color = color,
-                onShowTranslation = onShowTranslation,
-                autoSize = autoSize,
-            ),
-        measurePolicy =
-            if (!hasInlineContent) {
-                LinksTextMeasurePolicy(
-                    shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false }
-                )
-            } else {
-                TextMeasurePolicy(
-                    shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false },
-                    placements = { measuredPlaceholderPositions?.value },
-                )
-            },
-    )
-}
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-945-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
-
-## androidx.compose.foundation.text BasicText.kt source (lines 980–1009)
-
-
-/**
- * This function pre-measures the text on Android platform to warm the platform text layout cache in
- * a background thread before the actual text layout begins.
- */
-@Composable
-@NonRestartableComposable
-internal expect fun BackgroundTextMeasurement(
-    text: String,
-    style: TextStyle,
-    fontFamilyResolver: FontFamily.Resolver,
-    defaultLocaleList: LocaleList,
-    softWrap: Boolean,
-)
-
-/**
- * This function pre-measures the text on Android platform to warm the platform text layout cache in
- * a background thread before the actual text layout begins.
- */
-@Composable
-@NonRestartableComposable
-internal expect fun BackgroundTextMeasurement(
-    text: AnnotatedString,
-    style: TextStyle,
-    fontFamilyResolver: FontFamily.Resolver,
-    defaultLocaleList: LocaleList,
-    placeholders: List<AnnotatedString.Range<Placeholder>>?,
-    softWrap: Boolean,
-)
-
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-980-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
