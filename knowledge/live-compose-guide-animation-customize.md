@@ -82,8 +82,8 @@ sources:
   - id: live-compose-guide-animation-customize-easing-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/customize#easing
-    revision: web:compose-guide-animation-customize:content@sha256:eb0fc1537650d2a224ea39309755fd769a3f5aeace79ad6872085be17745f55a
-    sha256: d8c0d0a12709cdacbb19bf75599ea90214c47e15c03655381faa1c2464db269d
+    revision: web:compose-guide-animation-customize:content@sha256:482ff4857d8a96a0b80b88290b4e9ad8e1faa914dd45cf4955ac7fe91283063c
+    sha256: 167ff64b91f4ab0fffa9c177b21b14aa755fa21da318ef1224607a397d13a9ad
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Duration-based AnimationSpec operations (such as tween or keyframes) use Easing to adjust an animation's fraction. This allows the animating value to speed up and slow down, rather than moving at a constant rate. Fraction is a value between 0 (start) and 1.0 (end) indicating the current point in the animation.
@@ -126,6 +126,25 @@ sources:
       EaseInOut
 
       Compose also provides EaseIn*, EaseOut*, and EaseInOut* presets for the sine, quad, cubic, quart, quint, expo, circ, back, elastic, and bounce curves. Examples are EaseInSine, EaseOutBack, and EaseInOutBounce. For the full list, see Ease and related presets in the API reference.
+
+      For a curve with multiple segments that a single CubicBezierEasing can't represent, create a Path from (0f, 0f) to (1f, 1f) and pass it to PathEasing. The Path must increase monotonically along the x-axis. Don't call close on it:
+
+      val pathEasing = remember {
+          val path = Path().apply {
+              moveTo(0f, 0f)
+              cubicTo(0.05f, 0f, 0.133333f, 0.06f, 0.166666f, 0.4f)
+              cubicTo(0.208333f, 0.82f, 0.25f, 1f, 1f, 1f)
+          }
+          PathEasing(path)
+      }
+      val value by animateFloatAsState(
+          targetValue = 1f,
+          animationSpec = tween(
+              durationMillis = 500,
+              easing = pathEasing
+          ),
+          label = "path easing"
+      )AnimationSnippets.kt
   - id: live-compose-guide-animation-customize-infiniterepeatable-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/customize#infiniterepeatable
@@ -148,8 +167,8 @@ sources:
   - id: live-compose-guide-animation-customize-keyframes-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/customize#keyframes
-    revision: web:compose-guide-animation-customize:content@sha256:0cb123330c12f156b93cf9a273f100b251a9ad61398439dc34b14053941065f0
-    sha256: 5c1eb4e4242ce96de820752ccd088e03b2a93c9802ba26b458a0cde9a3d5bffb
+    revision: web:compose-guide-animation-customize:content@sha256:482ff4857d8a96a0b80b88290b4e9ad8e1faa914dd45cf4955ac7fe91283063c
+    sha256: 3797d603abd837d9605d1b29878c529c291d968b464a59e2795e10151f8706b3
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       keyframes animates based on the snapshot values specified at different timestamps in the duration of the animation. At any given time, the animation value will be interpolated between two keyframe values. For each of these keyframes, Easing can be specified to determine the interpolation curve.
@@ -166,6 +185,20 @@ sources:
               0.4f at 225 // ms
           },
           label = "keyframe"
+      )AnimationSnippets.kt
+
+      To move 2D values such as Offset, IntOffset, or DpOffset along a curved arc between keyframes instead of a straight line, chain using with ArcMode. Choose ArcMode.ArcAbove or ArcMode.ArcBelow for quarter-ellipse arcs, or ArcMode.ArcLinear for a straight segment:
+
+      val offset by animateOffsetAsState(
+          targetValue = Offset(300f, 300f),
+          animationSpec = keyframes {
+              durationMillis = 500
+              // Arc below from 0 ms to 250 ms.
+              Offset(0f, 0f) at 0 using ArcMode.ArcBelow using FastOutSlowInEasing
+              // Arc above from 250 ms to 500 ms.
+              Offset(150f, 200f) at 250 using ArcMode.ArcAbove
+          },
+          label = "keyframe arc mode"
       )AnimationSnippets.kt
   - id: live-compose-guide-animation-customize-keyframes-with-splines-source
     kind: guide
@@ -217,8 +250,8 @@ sources:
   - id: live-compose-guide-animation-customize-repeatable-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/customize#repeatable
-    revision: web:compose-guide-animation-customize:content@sha256:0cb123330c12f156b93cf9a273f100b251a9ad61398439dc34b14053941065f0
-    sha256: 7d8350b7b2823e66575311cde2d4fd9bf03dfbc9518fdc0fe31594d709519022
+    revision: web:compose-guide-animation-customize:content@sha256:482ff4857d8a96a0b80b88290b4e9ad8e1faa914dd45cf4955ac7fe91283063c
+    sha256: 07157435a80c41df448d6fd6f4f5cfd467078af18d9baf706b2978323b7c8d9e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       repeatable runs a duration-based animation (such as tween or keyframes) repeatedly until it reaches the specified iteration count. You can pass the repeatMode parameter to specify whether the animation should repeat by starting from the beginning (RepeatMode.Restart) or from the end (RepeatMode.Reverse).
@@ -231,6 +264,22 @@ sources:
               repeatMode = RepeatMode.Reverse
           ),
           label = "repeatable spec"
+      )AnimationSnippets.kt
+
+      Pass initialStartOffset with a StartOffset to repeatable or infiniteRepeatable to offset only the start of the animation, rather than every iteration. Use StartOffsetType.Delay to wait before starting, or StartOffsetType.FastForward to jump ahead to a specific play time:
+
+      val value by animateFloatAsState(
+          targetValue = 1f,
+          animationSpec = repeatable(
+              iterations = 3,
+              animation = tween(durationMillis = 300),
+              repeatMode = RepeatMode.Reverse,
+              initialStartOffset = StartOffset(
+                  offsetMillis = 100,
+                  offsetType = StartOffsetType.FastForward
+              )
+          ),
+          label = "repeatable start offset"
       )AnimationSnippets.kt
   - id: live-compose-guide-animation-customize-snap-source
     kind: guide
@@ -413,6 +462,7 @@ compose:
         - androidx.compose.animation.core.tween
         - androidx.compose.animation.core.keyframes
         - androidx.compose.animation.core.repeatable
+        - androidx.compose.animation.core.infiniteRepeatable
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -565,6 +615,25 @@ EaseInOut
 
 Compose also provides EaseIn*, EaseOut*, and EaseInOut* presets for the sine, quad, cubic, quart, quint, expo, circ, back, elastic, and bounce curves. Examples are EaseInSine, EaseOutBack, and EaseInOutBounce. For the full list, see Ease and related presets in the API reference.
 
+For a curve with multiple segments that a single CubicBezierEasing can't represent, create a Path from (0f, 0f) to (1f, 1f) and pass it to PathEasing. The Path must increase monotonically along the x-axis. Don't call close on it:
+
+val pathEasing = remember {
+    val path = Path().apply {
+        moveTo(0f, 0f)
+        cubicTo(0.05f, 0f, 0.133333f, 0.06f, 0.166666f, 0.4f)
+        cubicTo(0.208333f, 0.82f, 0.25f, 1f, 1f, 1f)
+    }
+    PathEasing(path)
+}
+val value by animateFloatAsState(
+    targetValue = 1f,
+    animationSpec = tween(
+        durationMillis = 500,
+        easing = pathEasing
+    ),
+    label = "path easing"
+)AnimationSnippets.kt
+
 Sources: [live-compose-guide-animation-customize-easing-source](https://developer.android.com/develop/ui/compose/animation/customize#easing)
 
 ## Repeat an animation infinitely with infiniteRepeatable
@@ -600,6 +669,20 @@ val value by animateFloatAsState(
         0.4f at 225 // ms
     },
     label = "keyframe"
+)AnimationSnippets.kt
+
+To move 2D values such as Offset, IntOffset, or DpOffset along a curved arc between keyframes instead of a straight line, chain using with ArcMode. Choose ArcMode.ArcAbove or ArcMode.ArcBelow for quarter-ellipse arcs, or ArcMode.ArcLinear for a straight segment:
+
+val offset by animateOffsetAsState(
+    targetValue = Offset(300f, 300f),
+    animationSpec = keyframes {
+        durationMillis = 500
+        // Arc below from 0 ms to 250 ms.
+        Offset(0f, 0f) at 0 using ArcMode.ArcBelow using FastOutSlowInEasing
+        // Arc above from 250 ms to 500 ms.
+        Offset(150f, 200f) at 250 using ArcMode.ArcAbove
+    },
+    label = "keyframe arc mode"
 )AnimationSnippets.kt
 
 Sources: [live-compose-guide-animation-customize-keyframes-source](https://developer.android.com/develop/ui/compose/animation/customize#keyframes)
@@ -658,6 +741,22 @@ val value by animateFloatAsState(
         repeatMode = RepeatMode.Reverse
     ),
     label = "repeatable spec"
+)AnimationSnippets.kt
+
+Pass initialStartOffset with a StartOffset to repeatable or infiniteRepeatable to offset only the start of the animation, rather than every iteration. Use StartOffsetType.Delay to wait before starting, or StartOffsetType.FastForward to jump ahead to a specific play time:
+
+val value by animateFloatAsState(
+    targetValue = 1f,
+    animationSpec = repeatable(
+        iterations = 3,
+        animation = tween(durationMillis = 300),
+        repeatMode = RepeatMode.Reverse,
+        initialStartOffset = StartOffset(
+            offsetMillis = 100,
+            offsetType = StartOffsetType.FastForward
+        )
+    ),
+    label = "repeatable start offset"
 )AnimationSnippets.kt
 
 Sources: [live-compose-guide-animation-customize-repeatable-source](https://developer.android.com/develop/ui/compose/animation/customize#repeatable)

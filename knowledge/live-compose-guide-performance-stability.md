@@ -45,27 +45,27 @@ sources:
   - id: live-compose-guide-performance-stability-immutable-objects-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability#immutable-objects
-    revision: web:compose-guide-performance-stability:content@sha256:51ff08733927ce79882bce226503210b1fa0ad201d67c4f63b06c6235d6318bc
-    sha256: c42bb36b8fd0005d2eb9a2dbebdbf6e4b25aed38920cc494c664ac9bbaf5b8ff
+    revision: web:compose-guide-performance-stability:content@sha256:ea864ab9655fb521e2af0d9ec60b1604043d5a7caedcf53e768772c1ea09ad56
+    sha256: 14d0d47757455404633f1da95140b25dde51120a3b37c719d151310ac7bfc68e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       The following snippets demonstrates the general principles behind stability and recomposition.
 
       The Contact class is an immutable data class. This is because all its parameters are primitives defined with the val keyword. Once you create an instance of Contact, you cannot change the value of the object's properties. If you attempted to do so, you would create a new object.
 
-      data class Contact(val name: String, val number: String)
+      data class Contact(val name: String, val number: String)Stability.kt
 
       The ContactRow composable has a parameter of type Contact.
 
       @Composable
       fun ContactRow(contact: Contact, modifier: Modifier = Modifier) {
-         var selected by remember { mutableStateOf(false) }
+          var selected by remember { mutableStateOf(false) }
 
-         Row(modifier) {
-            ContactDetails(contact)
-            ToggleButton(selected, onToggled = { selected = !selected })
-         }
-      }
+          Row(modifier) {
+              ContactDetails(contact)
+              ToggleButton(selected, onToggled = { selected = !selected })
+          }
+      }Stability.kt
 
       Consider what happens when the user clicks the toggle button and the selected state changes:
 
@@ -109,13 +109,13 @@ sources:
   - id: live-compose-guide-performance-stability-mutable-objects-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability#mutable-objects
-    revision: web:compose-guide-performance-stability:content@sha256:51ff08733927ce79882bce226503210b1fa0ad201d67c4f63b06c6235d6318bc
-    sha256: 30041c16f4d96b1e0364f48a1cda27dda3905f78baaf6a6792c66237656b80fc
+    revision: web:compose-guide-performance-stability:content@sha256:ea864ab9655fb521e2af0d9ec60b1604043d5a7caedcf53e768772c1ea09ad56
+    sha256: 936e7df9157e1254ae45ecc7103800c61c5b16b9cc7b7c3ae595e69f35b83336
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       While the preceding example uses an immutable object, it is possible to create a mutable object. Consider the following snippet:
 
-      data class Contact(var name: String, var number: String)
+      data class Contact(var name: String, var number: String)Stability.kt
 
       As each parameter of Contact is now a var, the class is no longer immutable. If its properties changed, Compose wouldn't become aware. This is because Compose only tracks changes to Compose State objects.
 
@@ -292,19 +292,19 @@ The following snippets demonstrates the general principles behind stability and 
 
 The Contact class is an immutable data class. This is because all its parameters are primitives defined with the val keyword. Once you create an instance of Contact, you cannot change the value of the object's properties. If you attempted to do so, you would create a new object.
 
-data class Contact(val name: String, val number: String)
+data class Contact(val name: String, val number: String)Stability.kt
 
 The ContactRow composable has a parameter of type Contact.
 
 @Composable
 fun ContactRow(contact: Contact, modifier: Modifier = Modifier) {
-   var selected by remember { mutableStateOf(false) }
+    var selected by remember { mutableStateOf(false) }
 
-   Row(modifier) {
-      ContactDetails(contact)
-      ToggleButton(selected, onToggled = { selected = !selected })
-   }
-}
+    Row(modifier) {
+        ContactDetails(contact)
+        ToggleButton(selected, onToggled = { selected = !selected })
+    }
+}Stability.kt
 
 Consider what happens when the user clicks the toggle button and the selected state changes:
 
@@ -348,7 +348,7 @@ Sources: [live-compose-guide-performance-stability-main-content-source](https://
 
 While the preceding example uses an immutable object, it is possible to create a mutable object. Consider the following snippet:
 
-data class Contact(var name: String, var number: String)
+data class Contact(var name: String, var number: String)Stability.kt
 
 As each parameter of Contact is now a var, the class is no longer immutable. If its properties changed, Compose wouldn't become aware. This is because Compose only tracks changes to Compose State objects.
 

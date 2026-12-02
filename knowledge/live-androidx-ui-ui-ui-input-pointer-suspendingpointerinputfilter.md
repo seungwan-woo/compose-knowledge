@@ -323,12 +323,12 @@ sources:
        * cancelled and **re-started** when [pointerInput] is recomposed with any different [keys] or the
   - id: live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
+    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
     startLine: 316
     endLine: 350
-    sha256: 7d9b93c0d389976d2c2e3bc0e23cbaec65b739a41223c196585f2c16d43302da
+    sha256: 04fd9800aa05eee6c4531585b092bca06e20fe46b328654c09a57c989478bbb5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * [block] class is different.
@@ -357,8 +357,8 @@ sources:
       public fun Modifier.pointerInput(vararg keys: Any?, block: PointerInputEventHandler): Modifier =
           this then SuspendPointerInputElement(keys = keys, pointerInputEventHandler = block)
 
-      /*
-       * Represents the 'block' lambda passed into [Modifier.pointerInput]. It's used to receive and
+      /**
+       * Represents the `block` lambda passed into [Modifier.pointerInput]. It's used to receive and
        * consume pointer input events.
        */
       public fun interface PointerInputEventHandler {
@@ -906,17 +906,17 @@ sources:
               }
   - id: live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
+    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
     startLine: 71
     endLine: 105
-    sha256: b1fc8bbdef60df8ffeb117527d47f324ccf4f98aabcb4df54c8ae87d3b9f2004
+    sha256: 83e6e2f36e1b205074c1c394cf89d7f297d95adc58a6a1051794a7a9c54ace51
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           public val size: IntSize
 
-          /*
+          /**
            * The additional space applied to each side of the layout area. This can be
            * non-[zero][Size.Zero] when `minimumTouchTargetSize` is set in [pointerInput].
            */
@@ -1812,8 +1812,8 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-line
 public fun Modifier.pointerInput(vararg keys: Any?, block: PointerInputEventHandler): Modifier =
     this then SuspendPointerInputElement(keys = keys, pointerInputEventHandler = block)
 
-/*
- * Represents the 'block' lambda passed into [Modifier.pointerInput]. It's used to receive and
+/**
+ * Represents the `block` lambda passed into [Modifier.pointerInput]. It's used to receive and
  * consume pointer input events.
  */
 public fun interface PointerInputEventHandler {
@@ -1822,7 +1822,7 @@ public fun interface PointerInputEventHandler {
 
 internal class SuspendPointerInputElement(
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
 
 ## androidx.compose.ui.input.pointer SuspendingPointerInputFilter.kt source (lines 351–385)
 
@@ -2308,7 +2308,7 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-line
 
     public val size: IntSize
 
-    /*
+    /**
      * The additional space applied to each side of the layout area. This can be
      * non-[zero][Size.Zero] when `minimumTouchTargetSize` is set in [pointerInput].
      */
@@ -2342,7 +2342,7 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-line
     public suspend fun <T> withTimeoutOrNull(
         timeMillis: Long,
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
 
 ## androidx.compose.ui.input.pointer SuspendingPointerInputFilter.kt source (lines 736–770)
 

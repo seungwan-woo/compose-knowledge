@@ -88,13 +88,40 @@ sources:
   - id: live-compose-guide-animation-value-based-decay-animation-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/value-based#decay-animation
-    revision: web:compose-guide-animation-value-based:content@sha256:710a628250ab278df97358f99cedf98db2fefad109909956223f98c3591c4591
-    sha256: e7add8fe2b6e44bf4129b6e62afff3446ffd37e4c81556a26b46ca0f7e1bf41b
+    revision: web:compose-guide-animation-value-based:content@sha256:8130d38497e92fe81b6bdce5c68e523dfa49e09c3f7d5a80a24a1de6cbe4a83e
+    sha256: d881811d6721d7b11e8e0782c03dfec68b7fae117e33bcc3703a862e7d4a6165
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Unlike TargetBasedAnimation, DecayAnimation doesn't require a targetValue to be provided. Instead, it calculates its targetValue based on the starting conditions, set by initialVelocity and initialValue and the supplied DecayAnimationSpec.
 
-      Decay animations are often used after a fling gesture to slow elements to a stop. The animation velocity starts at the value that initialVelocityVector sets and slows down over time.
+      Decay animations are often used after a fling gesture to slow elements to a stop. The animation velocity starts at the value that initialVelocity sets and slows down over time.
+
+      For most fling animations, use Animatable.animateDecay. To control play time manually on each frame, pass a DecayAnimationSpec such as exponentialDecay to DecayAnimation:
+
+      val anim = remember {
+          DecayAnimation(
+              animationSpec = exponentialDecay(),
+              typeConverter = Float.VectorConverter,
+              initialValue = 0f,
+              initialVelocity = 1000f
+          )
+      }
+      var animationValue by remember { mutableFloatStateOf(0f) }
+
+      LaunchedEffect(anim) {
+          val startTime = withFrameNanos { it }
+
+          do {
+              val playTime = withFrameNanos { it } - startTime
+              animationValue = anim.getValueFromNanos(playTime)
+          } while (!anim.isFinishedFromNanos(playTime))
+      }
+
+      Box(
+          Modifier
+              .size(100.dp)
+              .graphicsLayer { translationX = animationValue }
+      )AnimationSnippets.kt
   - id: live-compose-guide-animation-value-based-encapsulate-transition-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/value-based#encapsulate-transition
@@ -446,7 +473,8 @@ compose:
       relatedIds: []
     - id: live-compose-guide-animation-value-based-decay-animation
       title: DecayAnimation
-      aliases: []
+      aliases:
+        - androidx.compose.animation.core.Animatable
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -623,7 +651,34 @@ Sources: [live-compose-guide-animation-value-based-animation-source](https://dev
 
 Unlike TargetBasedAnimation, DecayAnimation doesn't require a targetValue to be provided. Instead, it calculates its targetValue based on the starting conditions, set by initialVelocity and initialValue and the supplied DecayAnimationSpec.
 
-Decay animations are often used after a fling gesture to slow elements to a stop. The animation velocity starts at the value that initialVelocityVector sets and slows down over time.
+Decay animations are often used after a fling gesture to slow elements to a stop. The animation velocity starts at the value that initialVelocity sets and slows down over time.
+
+For most fling animations, use Animatable.animateDecay. To control play time manually on each frame, pass a DecayAnimationSpec such as exponentialDecay to DecayAnimation:
+
+val anim = remember {
+    DecayAnimation(
+        animationSpec = exponentialDecay(),
+        typeConverter = Float.VectorConverter,
+        initialValue = 0f,
+        initialVelocity = 1000f
+    )
+}
+var animationValue by remember { mutableFloatStateOf(0f) }
+
+LaunchedEffect(anim) {
+    val startTime = withFrameNanos { it }
+
+    do {
+        val playTime = withFrameNanos { it } - startTime
+        animationValue = anim.getValueFromNanos(playTime)
+    } while (!anim.isFinishedFromNanos(playTime))
+}
+
+Box(
+    Modifier
+        .size(100.dp)
+        .graphicsLayer { translationX = animationValue }
+)AnimationSnippets.kt
 
 Sources: [live-compose-guide-animation-value-based-decay-animation-source](https://developer.android.com/develop/ui/compose/animation/value-based#decay-animation)
 

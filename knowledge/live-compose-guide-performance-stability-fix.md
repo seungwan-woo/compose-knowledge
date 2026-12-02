@@ -9,8 +9,8 @@ sources:
   - id: live-compose-guide-performance-stability-fix-annotate-stable-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability/fix#annotate-stable
-    revision: web:compose-guide-performance-stability-fix:content@sha256:414509529224e4d72b1087716a12226489c5669ffe42edcddd41c111e58104ee
-    sha256: 80dd9ace701a84effe51aefc0a41c9d1ecd1b1f7e624aa5677583fb8649d59f0
+    revision: web:compose-guide-performance-stability-fix:content@sha256:db9bf1a472c790540d78049646299e41c7662f4817de7a943d41163fda21a1bb
+    sha256: 07af7b62b4306432b26ac2899db04267df598045ab03ee783deb8e936a6cd416
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       A possible path to resolving stability issues for small classes with inexpensive .equals() checks is to annotate unstable classes with either @Stable or @Immutable.
@@ -32,7 +32,7 @@ sources:
           val id: Long,
           val name: String,
           val price: Long
-      )
+      )Fix.kt
 
       Whether you use the @Immutable or @Stable annotation, the Compose compiler marks the SnackSummary class as stable and compares it using Object.equals().
   - id: live-compose-guide-performance-stability-fix-annotated-classes-source
@@ -100,15 +100,15 @@ sources:
   - id: live-compose-guide-performance-stability-fix-immutable-collections-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability/fix#immutable-collections
-    revision: web:compose-guide-performance-stability-fix:content@sha256:414509529224e4d72b1087716a12226489c5669ffe42edcddd41c111e58104ee
-    sha256: f1eaf1f4cb6f6aa89461ab4fe1ab9a29ff0c981b8df606196d295b16e5f28900
+    revision: web:compose-guide-performance-stability-fix:content@sha256:db9bf1a472c790540d78049646299e41c7662f4817de7a943d41163fda21a1bb
+    sha256: 0e4c51871bc621cf368e59db2af87497f2874c8b0c7b4d2426b687787b36f660
     license: Apache-2.0 (https://developer.android.com/license)
-    excerpt: 2.0.20, enable Strong skipping mode first.
+    excerpt: than 2.0.20, enable Strong skipping mode first.
   - id: live-compose-guide-performance-stability-fix-immutable-collections-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability/fix#immutable-collections
-    revision: web:compose-guide-performance-stability-fix:content@sha256:414509529224e4d72b1087716a12226489c5669ffe42edcddd41c111e58104ee
-    sha256: 4e7e14b0e932d178003acb2bd575a4905de73e2cf31301bad81f0356fb94b75c
+    revision: web:compose-guide-performance-stability-fix:content@sha256:db9bf1a472c790540d78049646299e41c7662f4817de7a943d41163fda21a1bb
+    sha256: 70612290eaa23a1d1a2bc0633ed66d7bd9e73db83b3bb36dc33fa3fe56992292
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       A common reason why Compose considers a class unstable is collections. As noted in the Diagnose stability issues page, the Compose compiler cannot be completely sure that collection interfaces such as List, Map, and Set are truly immutable and therefore marks them as unstable.
@@ -138,9 +138,9 @@ sources:
           // Compose compares category.snacks twice: once in SnackCategory.equals()
           // for CategorySection, and again for HighlightedSnacks.
           HighlightedSnacks(snacks = category.snacks)
-      }
+      }Fix.kt
 
-      Instead of forcing structural equality on collections, preserve the collection's instance reference across emissions (for example, by caching transformations in your ViewModel or with remember) so Compose can skip using instance equality (===). Consider ImmutableList or stability annotations on collection-holding models only when you can't preserve the collection's instance reference and benchmarks confirm that structural equality checks are faster than recomposing. If you're using a Kotlin version lower than
+      Instead of forcing structural equality on collections, preserve the collection's instance reference across emissions (for example, by caching transformations in your ViewModel or with remember) so Compose can skip using instance equality (===). Consider ImmutableList or stability annotations on collection-holding models only when you can't preserve the collection's instance reference and benchmarks confirm that structural equality checks are faster than recomposing. If you're using a Kotlin version lower
   - id: live-compose-guide-performance-stability-fix-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/performance/stability/fix#main-content
@@ -344,7 +344,7 @@ data class SnackSummary(
     val id: Long,
     val name: String,
     val price: Long
-)
+)Fix.kt
 
 Whether you use the @Immutable or @Stable annotation, the Compose compiler marks the SnackSummary class as stable and compares it using Object.equals().
 
@@ -435,15 +435,15 @@ fun CategorySection(category: SnackCategory) {
     // Compose compares category.snacks twice: once in SnackCategory.equals()
     // for CategorySection, and again for HighlightedSnacks.
     HighlightedSnacks(snacks = category.snacks)
-}
+}Fix.kt
 
-Instead of forcing structural equality on collections, preserve the collection's instance reference across emissions (for example, by caching transformations in your ViewModel or with remember) so Compose can skip using instance equality (===). Consider ImmutableList or stability annotations on collection-holding models only when you can't preserve the collection's instance reference and benchmarks confirm that structural equality checks are faster than recomposing. If you're using a Kotlin version lower than
+Instead of forcing structural equality on collections, preserve the collection's instance reference across emissions (for example, by caching transformations in your ViewModel or with remember) so Compose can skip using instance equality (===). Consider ImmutableList or stability annotations on collection-holding models only when you can't preserve the collection's instance reference and benchmarks confirm that structural equality checks are faster than recomposing. If you're using a Kotlin version lower
 
 Sources: [live-compose-guide-performance-stability-fix-immutable-collections-source](https://developer.android.com/develop/ui/compose/performance/stability/fix#immutable-collections)
 
 ## Collections and stability
 
-2.0.20, enable Strong skipping mode first.
+than 2.0.20, enable Strong skipping mode first.
 
 Sources: [live-compose-guide-performance-stability-fix-immutable-collections-2-source](https://developer.android.com/develop/ui/compose/performance/stability/fix#immutable-collections)
 
