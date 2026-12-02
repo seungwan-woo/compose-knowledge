@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "fb5c55cd1890311c6483c4565f74d2a842a8be1b776b08c8b8ecd540406f7ccd",
+    "ATTRIBUTION.md": "46356cdae6f9ca1258d3e692d990839bf81b7f606186dc98334bb453305a4c6a",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "bd87983681de89d75471574642c40ade17e50cba319b395d7c2786be72170fa6",
+    "index/sections.json": "37d4188583db2783e10dacbe3168bea337fad6ea2e8cfa823e6fb9b89b7966e0",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -272,7 +272,8 @@
     "knowledge/tip-20261127.md": "eaa86dc5bf96e760ed04f1a3f3d0acabba7a1d0c30ab30039d9d33e66c478763",
     "knowledge/tip-20261128.md": "865c04ce4c4224dbad1f9b7d5b88d089d37a12915e09f489db8797aea34a2af1",
     "knowledge/tip-20261129.md": "11b3aaeb59bcbdd173f2aa04c7b60ea1cc8625887a83d96954f258a99bbcbbe5",
-    "knowledge/tip-20261201.md": "d591744eb7095e94bf7bcd72a454d14b5b3b4036679b110f631ad15a6ed053ae"
+    "knowledge/tip-20261201.md": "d591744eb7095e94bf7bcd72a454d14b5b3b4036679b110f631ad15a6ed053ae",
+    "knowledge/tip-20261202.md": "7ec267892680251677b62d0851e05cffe8c164ffba76e7c2423b73f524830fc4"
   },
   "inputRevisions": [
     "040ec0cb37c29ce20fb04255a2b43722507a51b2",
@@ -312,6 +313,7 @@
     "ead082131ceb45b8e4fda027c74471103c1cd09f",
     "ef8f0c76924ebe4d2a1da2245a147f4a3dc09cd4",
     "f555a473272f9a3ba856a8ba1e1c8a08b33bfbe6",
+    "f63098aed36739e9bed7a3d544114f75fba2d695",
     "web:android-architecture-introduction:content@sha256:f67817daf913e52c95b03226291a1e33e976c3336ab613395a880f19004507a7",
     "web:android-coroutines-best-practices:content@sha256:48e6344d9e8450c3342af934a887158d3e663dda9170f17d80ad49867c4b0b34",
     "web:android-coroutines-best-practices:content@sha256:a0e5f588c9d1e83dc2d2ea6f200c1e085c6812738e681a6afff428bc01b2feb1",
