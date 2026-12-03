@@ -36,18 +36,18 @@ sources:
   - id: live-compose-guide-components-card-basic-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/card#basic
-    revision: web:compose-guide-components-card:content@sha256:ea347f9fe4f4a29c8ab5c6f775352cecae4157adf7992cb04e2118efabb46c07
-    sha256: e413dd448f931681446b1f7c1008424b74feb15835819fa5ffea9dea667628d8
+    revision: web:compose-guide-components-card:content@sha256:dced646587fba402b7309e49adecdc6c5e72c860a1993901a4384b0cdce5d1a7
+    sha256: 71fa250956070392609f465cdb7c3046380fbbc45cdcca3b6b429b5708009ced
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Card behaves much like other containers in Compose. You declare its content by calling other composables within it. For example, consider how Card contains a call to Text in the following minimal example:
 
       @Composable
       fun CardMinimalExample() {
-          Card() {
+          Card {
               Text(text = "Hello, world!")
           }
-      }
+      }Card.kt
   - id: live-compose-guide-components-card-elevated-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/card#elevated
@@ -297,10 +297,10 @@ Card behaves much like other containers in Compose. You declare its content by c
 
 @Composable
 fun CardMinimalExample() {
-    Card() {
+    Card {
         Text(text = "Hello, world!")
     }
-}
+}Card.kt
 
 Sources: [live-compose-guide-components-card-basic-source](https://developer.android.com/develop/ui/compose/components/card#basic)
 

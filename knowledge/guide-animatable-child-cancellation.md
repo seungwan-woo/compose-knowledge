@@ -9,8 +9,8 @@ tags:
 sources:
   - id: contract-animatable-interruption-result-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
-    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
+    revision: bbfe2bc93802f2996e3b5ba41527bbeca1f36e59
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
     startLine: 205
     endLine: 217
@@ -79,4 +79,4 @@ AI-assisted, reviewed guidance bound to exact raw evidence. Released-version app
 
 Guidance: Interrupting Animatable with another animation, stop, or snapTo throws CancellationException, so subsequent work in that caller does not run normally. A child coroutine ending with CancellationException cancels itself and its own children without cancelling its parent or siblings. Limitation: the isolation claim requires the animation to run in a separate child; a direct animateTo call still interrupts the caller’s sequence. Normal return may be Finished or BoundReached, so require Finished when target completion matters.
 
-Sources: [contract-animatable-interruption-result-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt), [contract-coroutine-normal-child-cancellation-source](https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [contract-animatable-interruption-result-source](https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt), [contract-coroutine-normal-child-cancellation-source](https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt)

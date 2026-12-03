@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-androidview-callback-parameters-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-androidview-factory-reuse-release-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-animatable-interruption-result-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -49,36 +49,36 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-modifier-node-attachment-scope-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-rememberupdatedstate-current-value-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "2f114e53e43d9e3a141b2b86fee685db2f8d7e0a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -17233,7 +17233,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-components-card-basic-source",
     "resource": "https://developer.android.com/develop/ui/compose/components/card#basic",
-    "revision": "web:compose-guide-components-card:content@sha256:ea347f9fe4f4a29c8ab5c6f775352cecae4157adf7992cb04e2118efabb46c07",
+    "revision": "web:compose-guide-components-card:content@sha256:dced646587fba402b7309e49adecdc6c5e72c860a1993901a4384b0cdce5d1a7",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -21529,7 +21529,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-release-notes-versions-source",
     "resource": "https://developer.android.com/jetpack/androidx/releases/compose#versions",
-    "revision": "web:compose-release-notes:content@sha256:79d304004b919aa1a4668102eeb45250a503a35cf099e2bd572a7b946e336440",
+    "revision": "web:compose-release-notes:content@sha256:f5df866e1fa272591fdc112d27e04204883e27cde306d26f0f3b29e750b6e8c0",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
