@@ -519,8 +519,8 @@
         {
           "id": "contract-androidview-factory-reuse-release-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 110,
           "endLine": 165,
@@ -531,8 +531,8 @@
         {
           "id": "contract-androidview-callback-parameters-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 179,
           "endLine": 190,
@@ -581,8 +581,8 @@
         {
           "id": "contract-animatable-interruption-result-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
           "startLine": 205,
           "endLine": 217,
@@ -2142,8 +2142,8 @@
         {
           "id": "contract-launchedeffect-key-lifetime-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
           "startLine": 552,
           "endLine": 569,
@@ -2154,8 +2154,8 @@
         {
           "id": "contract-rememberupdatedstate-current-value-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
           "startLine": 317,
           "endLine": 342,
@@ -2995,8 +2995,8 @@
         {
           "id": "contract-modifier-node-attachment-scope-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
           "startLine": 175,
           "endLine": 192,
@@ -3926,8 +3926,8 @@
         {
           "id": "contract-toggleable-input-disabled-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 125,
           "endLine": 137,
@@ -3938,8 +3938,8 @@
         {
           "id": "contract-toggleable-node-state-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 309,
           "endLine": 348,
@@ -7873,8 +7873,8 @@
         {
           "id": "contract-animatable-interruption-result-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
           "startLine": 205,
           "endLine": 217,
@@ -33351,8 +33351,8 @@
         {
           "id": "contract-toggleable-input-disabled-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 125,
           "endLine": 137,
@@ -33388,8 +33388,8 @@
         {
           "id": "contract-toggleable-node-state-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 309,
           "endLine": 348,
@@ -65100,8 +65100,8 @@
         {
           "id": "contract-launchedeffect-key-lifetime-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
           "startLine": 552,
           "endLine": 569,
@@ -67550,8 +67550,8 @@
         {
           "id": "contract-rememberupdatedstate-current-value-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
           "startLine": 317,
           "endLine": 342,
@@ -87536,8 +87536,8 @@
         {
           "id": "contract-modifier-node-attachment-scope-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
           "startLine": 175,
           "endLine": 192,
@@ -91924,8 +91924,8 @@
         {
           "id": "contract-androidview-callback-parameters-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 179,
           "endLine": 190,
@@ -91961,8 +91961,8 @@
         {
           "id": "contract-androidview-factory-reuse-release-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbfe2bc93802f2996e3b5ba41527bbeca1f36e59/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "bbfe2bc93802f2996e3b5ba41527bbeca1f36e59",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 110,
           "endLine": 165,
@@ -125801,7 +125801,7 @@
     {
       "id": "live-compose-release-notes-compose",
       "title": "Compose",
-      "body": "User Guide\n\nCode Sample\n\nAPI Reference\n\nandroidx.compose\n\nDefine your UI programmatically with composable functions that describe its shape and data dependencies.\n\nCompose is combination of 7 Maven Group Ids within androidx. Each Group contains a targeted subset of functionality, each with its own set of release notes.\n\nThis table explains the groups and links to each set of release notes.\n\nGroupDescription compose.animationBuild animations in their Jetpack Compose applications to enrich the user experience. compose.compilerTransform @Composable functions and enable optimizations with a Kotlin compiler plugin. compose.foundationWrite Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. compose.materialBuild Jetpack Compose UIs with ready to use Material Design Components. This is the higher level entry point of Compose, designed to provide components that match those described at www.material.io. compose.material3Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. compose.runtimeFundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. compose.uiFundamental components of compose UI needed to interact with the device, including layout, drawing, and input.",
+      "body": "User Guide\n\nCode Sample\n\nAPI Reference\n\nandroidx.compose\n\nDefine your UI programmatically with composable functions that describe its shape and data dependencies.\n\nCompose is combination of 7 Maven Group Ids within androidx. Each Group contains a targeted subset of functionality, each with its own set of release notes.\n\nThis table explains the groups and links to each set of release notes.\n\nGroupDescription compose.animationBuild animations in their Jetpack Compose applications to enrich the user experience. compose.compilerTransform @Composable functions and enable optimizations with a Kotlin compiler plugin. compose.foundationWrite Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. compose.materialDeprecated. Build Jetpack Compose UIs with Material Design 2 components. Use Compose Material 3 instead. compose.material3Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. compose.runtimeFundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. compose.uiFundamental components of compose UI needed to interact with the device, including layout, drawing, and input.",
       "aliases": [],
       "requires": [
         {
@@ -125814,10 +125814,10 @@
           "id": "live-compose-release-notes-compose-source",
           "kind": "guide",
           "resource": "https://developer.android.com/jetpack/androidx/releases/compose#compose",
-          "revision": "web:compose-release-notes:content@sha256:c2807107c466cf15f8b58aadab228978c2d4409cdcbc253a3d58c7a94e1db921",
-          "sha256": "dd06dd10df0ac010a06732a896fd99318b269f249d2c169221ff09e72adc30bb",
+          "revision": "web:compose-release-notes:content@sha256:74b0887e8e1370421df544f2f2dbd309cd99afc96e01466052f4f42c304cd830",
+          "sha256": "ecf90ef4a0417efba395b468b797a54c3a2fdae52f31f24fe406d0729eb232b1",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "User Guide\n\nCode Sample\n\nAPI Reference\n\nandroidx.compose\n\nDefine your UI programmatically with composable functions that describe its shape and data dependencies.\n\nCompose is combination of 7 Maven Group Ids within androidx. Each Group contains a targeted subset of functionality, each with its own set of release notes.\n\nThis table explains the groups and links to each set of release notes.\n\nGroupDescription compose.animationBuild animations in their Jetpack Compose applications to enrich the user experience. compose.compilerTransform @Composable functions and enable optimizations with a Kotlin compiler plugin. compose.foundationWrite Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. compose.materialBuild Jetpack Compose UIs with ready to use Material Design Components. This is the higher level entry point of Compose, designed to provide components that match those described at www.material.io. compose.material3Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. compose.runtimeFundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. compose.uiFundamental components of compose UI needed to interact with the device, including layout, drawing, and input."
+          "excerpt": "User Guide\n\nCode Sample\n\nAPI Reference\n\nandroidx.compose\n\nDefine your UI programmatically with composable functions that describe its shape and data dependencies.\n\nCompose is combination of 7 Maven Group Ids within androidx. Each Group contains a targeted subset of functionality, each with its own set of release notes.\n\nThis table explains the groups and links to each set of release notes.\n\nGroupDescription compose.animationBuild animations in their Jetpack Compose applications to enrich the user experience. compose.compilerTransform @Composable functions and enable optimizations with a Kotlin compiler plugin. compose.foundationWrite Jetpack Compose applications with ready to use building blocks and extend foundation to build your own design system pieces. compose.materialDeprecated. Build Jetpack Compose UIs with Material Design 2 components. Use Compose Material 3 instead. compose.material3Build Jetpack Compose UIs with Material Design 3 Components, the next evolution of Material Design. Material 3 includes updated theming and components and Material You personalization features like dynamic color, and is designed to be cohesive with the new Android 12 visual style and system UI. compose.runtimeFundamental building blocks of Compose's programming model and state management, and core runtime for the Compose Compiler Plugin to target. compose.uiFundamental components of compose UI needed to interact with the device, including layout, drawing, and input."
         }
       ],
       "relatedIds": [],
