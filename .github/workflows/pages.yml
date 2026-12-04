@@ -11,6 +11,7 @@ on:
       - 'docs/index.md'
       - 'docs/llms.txt'
       - 'docs/tips/**'
+      - 'tests/visual-*.mjs'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 
@@ -28,6 +29,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - name: Verify educational simulation behavior
+        run: node --test tests/visual-*.mjs
       - name: Render Markdown using Jekyll
         uses: actions/jekyll-build-pages@v1
         with:

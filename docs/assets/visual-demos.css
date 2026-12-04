@@ -1,0 +1,24 @@
+.page-title, .prose { overflow-wrap: anywhere; }
+.tip-visual { border-block: 1px solid var(--border); padding: 24px 0; margin: 30px 0; min-width: 0; }
+.tip-visual figcaption { font-weight: 700; font-size: 1.15rem; margin-bottom: 12px; }
+.visual-flow { display: flex; flex-wrap: wrap; list-style: none; gap: 10px; padding: 0; }
+.visual-flow li { flex: 1 1 150px; border: 1px solid #66819f; padding: 12px; border-radius: 6px; background: #15263a; }
+.visual-flow li + li::before { content: '→ '; color: #7cdeca; }
+.demo-controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; align-items: end; }
+.demo-controls label { display: flex; flex-direction: column; gap: 6px; max-width: 100%; color: #e2ebf7; }
+.demo-controls button,.demo-controls select,.demo-controls input { font: inherit; color: #f1f6ff; background: #1d3047; border: 1px solid #7896b6; border-radius: 5px; min-height: 44px; padding: 8px 12px; max-width: 100%; }
+.demo-controls input[type=range] { padding-inline: 0; width: 230px; accent-color: #80e8d4; }
+.demo-controls button { cursor: pointer; white-space: normal; text-align: start; }
+.demo-controls :focus-visible { outline: 3px solid #90e8d5; outline-offset: 3px; }
+.demo-view { background: #0e1c2e; border: 1px solid var(--border); border-radius: 6px; padding: 16px; overflow-wrap: anywhere; min-width: 0; }
+.demo-box { background: #21496c; color: #eff8ff; border: 1px solid #91ceff; min-height: 50px; padding: 10px; margin-block: 8px; overflow-wrap: anywhere; box-sizing: border-box; max-width: 100%; }
+.demo-row { border-block-end: 1px solid #526983; padding: 10px; font-family: ui-monospace,monospace; }
+.demo-view svg { width: min(100%,420px); display: block; color: #88dfcc; border-inline-start: 1px solid #7896b6; border-block-end: 1px solid #7896b6; margin: 20px 0; }
+.demo-view ul { padding-inline-start: 24px; }
+.demo-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.intrinsic-row { display: grid; grid-template-columns: 1fr 2px 1fr; gap: 10px; align-items: stretch; border: 1px dashed #8ca5c2; margin-block: 10px 24px; padding: 10px; box-sizing: border-box; line-height: 1.5; }
+.intrinsic-row span { min-width: 0; overflow-wrap: anywhere; }
+.demo-divider { background: #f6be8b; }
+.demo-panes { display: grid; gap: 12px; }
+@media (max-width: 440px) { .demo-controls > *, .demo-controls label { width: 100%; } .demo-controls input[type=range] { width: 100%; } .demo-view { padding: 10px; } }
+@media print { .demo-controls, .demo-status { display: none; } .tip-visual { break-inside: avoid; } }
