@@ -180,12 +180,12 @@ sources:
        */
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-1072-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 1072
     endLine: 1106
-    sha256: 456a48b0842791781a932b7737724e30c1466024a56b93c12f057385d1c2d12e
+    sha256: c9755ee0028b420754dd3c02bfe85b1c10be94fbc7e468850c28069052d23291
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           content: @Composable() AnimatedContentScope.(targetState: S) -> Unit,
@@ -218,21 +218,30 @@ sources:
               remember(this) {
                   AnimatedContentTransitionScopeImpl(this, contentAlignment, layoutDirection)
               }
+          // Content lambdas in contentMap are only rebuilt when a new state becomes visible, and they
+          // used to capture the transitionSpec from the composition in which they were built. When an
+          // ongoing transition is reversed without introducing a new state (e.g. a predictive back
+          // gesture seeking back to the previous destination mid-transition), the enter/exit transitions
+          // re-evaluated for already-visible content then came from that stale transitionSpec. For
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1107-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1107
+    endLine: 1141
+    sha256: c27484df4236d465872909ba839a06154cee657f932d6b7b30033d50d8e92b24
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          // example, Navigation ran the forward slideOutOfContainer for the exiting destination instead
+          // of the predictive pop transition (b/553963040). Read the latest transitionSpec through a
+          // State so that re-evaluated enter/exit transitions always use the current transitionSpec.
+          val latestTransitionSpec = rememberUpdatedState(transitionSpec)
           // TODO: remove screen as soon as they are animated out
           val currentlyVisible = remember(this) { mutableStateListOf(currentState) }
           val contentMap =
               remember(this, pendingTargetState) { mutableScatterMapOf<S, @Composable() () -> Unit>() }
           // This is needed for tooling because it could change currentState directly,
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1107-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1107
-    endLine: 1141
-    sha256: a015f56871495f73831a2b9568a5980df8f3a49ab493aa5913113cea1e89ecd1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           // as opposed to changing target only. When that happens we need to clear all the
           // visible content and only display the content for the new current state and target state.
           if (!currentlyVisible.contains(currentState)) {
@@ -259,6 +268,16 @@ sources:
               if (pendingTargetState != currentState) {
                   val pendingKey = contentKey(pendingTargetState)
                   if (pendingKey != contentKey(targetState)) {
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1142-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1142
+    endLine: 1176
+    sha256: 4df008b86438ca9255377b049120f75aa2384ab0b453bafe131eb72bc86064c8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       // Replace the target with the same key if any
                       val id = currentlyVisible.indexOfFirst { contentKey(it) == pendingKey }
                       if (id == -1) {
@@ -268,16 +287,6 @@ sources:
                       }
                   }
               }
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1142-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1142
-    endLine: 1176
-    sha256: 407ac1892cf26414fd7c458e3049698f81253d61a6f3c715c77cc56091e90ae3
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           }
 
           // Currently visible list always keeps the targetState at the end of the list, unless it's
@@ -304,6 +313,16 @@ sources:
           }
 
           val localPendingTargetState = pendingTargetState
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1177-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1177
+    endLine: 1211
+    sha256: 9b666e8d7a076fef0e1c2cd52bbf8e953e2bba9f521a0e213adc4df9eec314b4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           val pendingScope =
               remember(localPendingTargetState) {
                   localPendingTargetState?.let {
@@ -313,16 +332,6 @@ sources:
                           overrideTargetState = it,
                       )
                   }
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1177-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1177
-    endLine: 1211
-    sha256: 2a580dc6c25f9b990fd17b6e8b747a4038343e5c5cc34d7a0eb1f3ca4976e035
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               }
           val mutableContentTransformData =
               remember(pendingScope, mutableTransformSpec) {
@@ -342,32 +351,73 @@ sources:
               contentMap.clear()
               currentlyVisible.toList().fastForEach { stateForContent ->
                   contentMap[stateForContent] = {
+                      // Tracks whether specOnEnter was (re)computed in this composition, in which case it
+                      // already reflects the latest transitionSpec and `enter` below doesn't need to
+                      // invoke transitionSpec again (which may have side effects or be expensive).
+                      var specOnEnterComputed = false
                       val specOnEnter =
                           remember(stateForContent == pendingTargetState) {
+                              specOnEnterComputed = true
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1212-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1212
+    endLine: 1246
+    sha256: cb8002f9264cf1bb5f33949ba8fb4eb2033934637bdcf87dbcd4e30478795903
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                               if (stateForContent == pendingTargetState && pendingScope != null) {
-                                  pendingScope.transitionSpec()
+                                  latestTransitionSpec.value.invoke(pendingScope)
                               } else if (
                                   stateForContent != segment.initialState &&
                                       stateForContent != segment.targetState
                               ) {
-                                  PendingAnimatedContentTransitionScope(
+                                  latestTransitionSpec.value.invoke(
+                                      PendingAnimatedContentTransitionScope(
                                           rootScope,
                                           segment.initialState,
                                           stateForContent,
                                       )
-                                      .transitionSpec()
+                                  )
                               } else {
-                                  rootScope.transitionSpec()
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1212-source
+                                  latestTransitionSpec.value.invoke(rootScope)
+                              }
+                          }
+                      // Re-evaluate the enter transition whenever this content becomes the target of a
+                      // new segment, e.g. when a reversed transition brings exiting content back.
+                      // specOnEnter is only computed when the content is first composed (or becomes the
+                      // pending target), so without this, content returning to view during a predictive
+                      // back gesture started mid-transition kept its original enter transition instead
+                      // of the predictive pop transition (b/553963040). specOnEnter is intentionally
+                      // kept as is, because it also determines the zIndex of content that's already
+                      // placed, which Navigation relies on to track z-order across interruptions; this
+                      // only affects how the content animates back into view.
+                      val enter =
+                          remember(
+                              segment.targetState == stateForContent,
+                              stateForContent == pendingTargetState,
+                          ) {
+                              if (
+                                  !specOnEnterComputed &&
+                                      segment.targetState == stateForContent &&
+                                      segment.initialState != stateForContent &&
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1247-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1212
-    endLine: 1246
-    sha256: 5973cb9de56f97a44b22ff52b895042fb3926e729827d7eeb5e47b46902c4564
+    startLine: 1247
+    endLine: 1281
+    sha256: 3ca4434df01bad0a0b2c805cc1e41775972834d1857503bb6cf4f5ea63139a0b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                      stateForContent != pendingTargetState
+                              ) {
+                                  latestTransitionSpec.value.invoke(rootScope).targetContentEnter
+                              } else {
+                                  specOnEnter.targetContentEnter
                               }
                           }
                       // NOTE: enter and exit for this AnimatedVisibility will be using different spec,
@@ -386,16 +436,28 @@ sources:
                                   stateForContent != segment.initialState &&
                                       stateForContent != segment.targetState
                               ) {
-                                  PendingAnimatedContentTransitionScope(
-                                          rootScope,
-                                          stateForContent,
-                                          segment.initialState,
+                                  latestTransitionSpec.value
+                                      .invoke(
+                                          PendingAnimatedContentTransitionScope(
+                                              rootScope,
+                                              stateForContent,
+                                              segment.initialState,
+                                          )
                                       )
-                                      .transitionSpec()
                                       .initialContentExit
                               } else {
-                                  rootScope.transitionSpec().initialContentExit
+                                  latestTransitionSpec.value.invoke(rootScope).initialContentExit
                               }
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1282-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1282
+    endLine: 1316
+    sha256: 0ba51d4cb39512658b0e56cb5c42bd99baa841e6d781b3eef92c83633d4dae3e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           }
                       val childData = remember {
                           AnimatedContentTransitionScopeImpl.ChildData(stateForContent == targetState)
@@ -403,19 +465,9 @@ sources:
                       // TODO: Will need a custom impl of this to: 1) get the signal for when
                       // the animation is finished, 2) get the target size properly
                       AnimatedEnterExitImpl(
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1247-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1247
-    endLine: 1281
-    sha256: 11f816742ba2ec9b55c6ec993068ce9a9e313624d349eeb51ecb6ac712d1da55
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           this@AnimatedContentImpl,
                           { it == stateForContent },
-                          enter = specOnEnter.targetContentEnter,
+                          enter = enter,
                           exit = exit,
                           modifier =
                               ZIndexModifierElement(specOnEnter.targetContentZIndex, stateForContent)
@@ -441,6 +493,16 @@ sources:
                                       pendingTargetState -> transform.targetTransform
                                       targetState -> transform.initialTransform
                                       else -> null
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1317-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1317
+    endLine: 1351
+    sha256: 96c747cb174f259a818f24b5f55c847a1dcf851a822abd8f605374543d51ac5f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                   }
                               },
                           forceVisible =
@@ -448,16 +510,6 @@ sources:
                                   currentlyVisible.indexOf(stateForContent).let { index ->
                                       index >= 0 &&
                                           index >= currentlyVisible.size - MaxInterruptionRetention
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1282-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1282
-    endLine: 1316
-    sha256: d2ee7d85a2f8a8f764aac612b7a6b6d982d7e63b877e44f7fa8f9043ed5192e9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                                   },
                       ) {
                           // TODO: Should Transition.AnimatedVisibility have an end listener?
@@ -486,6 +538,16 @@ sources:
               content = {
                   currentlyVisible.toList().fastForEach {
                       key(contentKey(it)) { contentMap[it]?.invoke() }
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1352-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1352
+    endLine: 1386
+    sha256: 858b3e959fdd0dda93fb94ddeb9c86c656b3e5a709e960fcfbbea181c0ae7502
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   }
               },
               measurePolicy = remember { AnimatedContentMeasurePolicy(rootScope) },
@@ -493,16 +555,6 @@ sources:
       }
 
       private class AnimatedContentMeasurePolicy(val rootScope: AnimatedContentTransitionScopeImpl<*>) :
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1317-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1317
-    endLine: 1351
-    sha256: 301d8e4f2a630d5ee0f888944b50aa03fc97aa4a17aa6346d471155f49e1cc5e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           MeasurePolicy {
 
           // Temporary state used to pass data from measure to the corresponding placement block in the
@@ -531,6 +583,16 @@ sources:
                           )
                       it.place(offset.x, offset.y)
                   }
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1387-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1387
+    endLine: 1421
+    sha256: a6cbe90b16ce7958d22dfc2f2fc1a8b9382fd4b06579f7298f3c1a551a19bd7f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               }
           }
 
@@ -538,17 +600,7 @@ sources:
               val placeables = approachPlaceables!!
               val maxWidth = approachMaxWidth
               val maxHeight = approachMaxHeight
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1352-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1352
-    endLine: 1386
-    sha256: c2368253512c879706c4a8936212783edf14f5b8af9249c1c67b59eba4ac18a4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
               for (placeable in placeables) {
                   placeable?.let {
                       val offset =
@@ -576,58 +628,6 @@ sources:
                           ?.isTarget == true
                   ) {
                       placeables[index] =
-                          measurable.measure(constraints).also {
-                              targetSize = IntSize(it.width, it.height)
-                          }
-                  }
-              }
-              // Measure the non-target composables after target, since these have no impact on
-              // container size in the size animation.
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1387-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1387
-    endLine: 1421
-    sha256: 7dd8ef87fa0376fdd599c986c366a48a367779fa338f7e564a7060dfa8df8ce1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              measurables.fastForEachIndexed { index, measurable ->
-                  if (placeables[index] == null) {
-                      placeables[index] = measurable.measure(constraints)
-                  }
-              }
-              val (maxWidth, maxHeight) =
-                  if (isLookingAhead) {
-                      targetSize.width to targetSize.height
-                  } else {
-                      var maxW = 0
-                      var maxH = 0
-
-                      // Single loop for both width and height
-                      for (i in placeables.indices) {
-                          val placeable = placeables[i] ?: continue // Skip nulls immediately
-
-                          val data =
-                              measurables[i].parentData as? AnimatedContentTransitionScopeImpl.ChildData
-                          if (data?.isPendingTarget != true) {
-                              if (placeable.width > maxW) maxW = placeable.width
-                              if (placeable.height > maxH) maxH = placeable.height
-                          }
-                      }
-                      maxW to maxH
-                  }
-              if (!isLookingAhead) {
-                  // update currently measured size only during approach
-                  rootScope.measuredSize = IntSize(maxWidth, maxHeight)
-
-                  // Position the children.
-                  approachPlaceables = placeables
-                  approachMaxWidth = maxWidth
-                  approachMaxHeight = maxHeight
-                  return layout(maxWidth, maxHeight, placementBlock = approachPlacementBlock)
-              } else {
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-141-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
@@ -675,14 +675,66 @@ sources:
        * from the edge of the container, or sliding out to the edge of the container.
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-1422-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 1422
     endLine: 1456
-    sha256: f4dfd9b7a9966118aae745bfcee5a43a24618260582b2d1ed8b99caef11b5333
+    sha256: 26416730f99b2a458f149d271450e2e297635c07241f2d297e3784772cae4954
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                          measurable.measure(constraints).also {
+                              targetSize = IntSize(it.width, it.height)
+                          }
+                  }
+              }
+              // Measure the non-target composables after target, since these have no impact on
+              // container size in the size animation.
+              measurables.fastForEachIndexed { index, measurable ->
+                  if (placeables[index] == null) {
+                      placeables[index] = measurable.measure(constraints)
+                  }
+              }
+              val (maxWidth, maxHeight) =
+                  if (isLookingAhead) {
+                      targetSize.width to targetSize.height
+                  } else {
+                      var maxW = 0
+                      var maxH = 0
+
+                      // Single loop for both width and height
+                      for (i in placeables.indices) {
+                          val placeable = placeables[i] ?: continue // Skip nulls immediately
+
+                          val data =
+                              measurables[i].parentData as? AnimatedContentTransitionScopeImpl.ChildData
+                          if (data?.isPendingTarget != true) {
+                              if (placeable.width > maxW) maxW = placeable.width
+                              if (placeable.height > maxH) maxH = placeable.height
+                          }
+                      }
+                      maxW to maxH
+                  }
+              if (!isLookingAhead) {
+                  // update currently measured size only during approach
+                  rootScope.measuredSize = IntSize(maxWidth, maxHeight)
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1457-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1457
+    endLine: 1491
+    sha256: 43884b05af1527303b68363d0fe5ff199abc3af4d27bb6f6b782f5c95a17b9c1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
+                  // Position the children.
+                  approachPlaceables = placeables
+                  approachMaxWidth = maxWidth
+                  approachMaxHeight = maxHeight
+                  return layout(maxWidth, maxHeight, placementBlock = approachPlacementBlock)
+              } else {
                   // Position the children.
                   lookaheadPlaceables = placeables
                   lookaheadMaxWidth = maxWidth
@@ -711,23 +763,23 @@ sources:
               width: Int,
           ) = measurables.fastMaxOfOrNull { it.maxIntrinsicHeight(width) } ?: 0
       }
-
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1492-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1492
+    endLine: 1526
+    sha256: f25a9be1fd2912544695df9e075996a7543d3588dd10638cf0d7e5e8060ef79a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /**
        * A [ModifierNodeElement] that creates and updates a [ZIndexModifierNode] to apply z-index to the
        * content in [AnimatedContent]. This is used to avoid multiple allocations of `Modifier.layout`
        * lambdas.
        */
       private class ZIndexModifierElement(val zIndex: Float, val stateForContent: Any?) :
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1457-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1457
-    endLine: 1491
-    sha256: bdaf1d610919d09556f1b412f4ce95ebda8bd781ca7a55f0b7bb5ddf342507cf
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           ModifierNodeElement<ZIndexModifierNode>() {
           override fun create(): ZIndexModifierNode = ZIndexModifierNode(zIndex, stateForContent)
 
@@ -756,6 +808,16 @@ sources:
 
       /**
        * A [LayoutModifierNode] that applies the specified [zIndex] during placement. This avoids
+  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1527-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: e2a0e05d4ff9fbd003db95dc31f783f674b50786
+    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    startLine: 1527
+    endLine: 1544
+    sha256: e0c75e87d3477e304ac5fc45d12a29439f50c422be9da18fbbda98dfcef1b9f1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
        * allocating a lambda on every placement pass.
        */
       private class ZIndexModifierNode(var zIndex: Float, var stateForContent: Any?) :
@@ -763,16 +825,6 @@ sources:
           override fun MeasureScope.measure(
               measurable: Measurable,
               constraints: Constraints,
-  - id: live-androidx-animation-animation-animation-animatedcontent-lines-1492-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    startLine: 1492
-    endLine: 1502
-    sha256: d3085d3bfa99e74b2b3e2344157ca047bae24c4cd861fe4cd4f6a9eb297680f0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
           ): MeasureResult {
               val placeable = measurable.measure(constraints)
               return layout(placeable.width, placeable.height) {
@@ -2022,7 +2074,6 @@ compose:
       title: androidx.compose.animation AnimatedContent.kt source (lines 1107–1141)
       aliases:
         - androidx.compose.animation.AnimatedContent
-        - androidx.compose.animation.with
       requires:
         - artifact: androidx.compose.animation:animation
           version: null
@@ -2069,8 +2120,7 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-animation-animatedcontent-lines-1282
       title: androidx.compose.animation AnimatedContent.kt source (lines 1282–1316)
-      aliases:
-        - androidx.compose.animation.with
+      aliases: []
       requires:
         - artifact: androidx.compose.animation:animation
           version: null
@@ -2079,7 +2129,8 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-animation-animatedcontent-lines-1317
       title: androidx.compose.animation AnimatedContent.kt source (lines 1317–1351)
-      aliases: []
+      aliases:
+        - androidx.compose.animation.with
       requires:
         - artifact: androidx.compose.animation:animation
           version: null
@@ -2121,8 +2172,7 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-animation-animatedcontent-lines-1422
       title: androidx.compose.animation AnimatedContent.kt source (lines 1422–1456)
-      aliases:
-        - androidx.compose.animation.AnimatedContent
+      aliases: []
       requires:
         - artifact: androidx.compose.animation:animation
           version: null
@@ -2139,13 +2189,23 @@ compose:
         - live-androidx-animation-animation-animation-animatedcontent-lines-1457-source
       relatedIds: []
     - id: live-androidx-animation-animation-animation-animatedcontent-lines-1492
-      title: androidx.compose.animation AnimatedContent.kt source (lines 1492–1502)
-      aliases: []
+      title: androidx.compose.animation AnimatedContent.kt source (lines 1492–1526)
+      aliases:
+        - androidx.compose.animation.AnimatedContent
       requires:
         - artifact: androidx.compose.animation:animation
           version: null
       sourceIds:
         - live-androidx-animation-animation-animation-animatedcontent-lines-1492-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-animation-animatedcontent-lines-1527
+      title: androidx.compose.animation AnimatedContent.kt source (lines 1527–1544)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.animation:animation
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-animation-animatedcontent-lines-1527-source
       relatedIds: []
     - id: live-androidx-animation-animation-animation-animatedcontent-lines-176
       title: androidx.compose.animation AnimatedContent.kt source (lines 176–210)
@@ -2638,16 +2698,25 @@ internal fun <S> Transition<S>.AnimatedContentImpl(
         remember(this) {
             AnimatedContentTransitionScopeImpl(this, contentAlignment, layoutDirection)
         }
+    // Content lambdas in contentMap are only rebuilt when a new state becomes visible, and they
+    // used to capture the transitionSpec from the composition in which they were built. When an
+    // ongoing transition is reversed without introducing a new state (e.g. a predictive back
+    // gesture seeking back to the previous destination mid-transition), the enter/exit transitions
+    // re-evaluated for already-visible content then came from that stale transitionSpec. For
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1072-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1107–1141)
+
+    // example, Navigation ran the forward slideOutOfContainer for the exiting destination instead
+    // of the predictive pop transition (b/553963040). Read the latest transitionSpec through a
+    // State so that re-evaluated enter/exit transitions always use the current transitionSpec.
+    val latestTransitionSpec = rememberUpdatedState(transitionSpec)
     // TODO: remove screen as soon as they are animated out
     val currentlyVisible = remember(this) { mutableStateListOf(currentState) }
     val contentMap =
         remember(this, pendingTargetState) { mutableScatterMapOf<S, @Composable() () -> Unit>() }
     // This is needed for tooling because it could change currentState directly,
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1072-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1107–1141)
-
     // as opposed to changing target only. When that happens we need to clear all the
     // visible content and only display the content for the new current state and target state.
     if (!currentlyVisible.contains(currentState)) {
@@ -2674,6 +2743,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1072
         if (pendingTargetState != currentState) {
             val pendingKey = contentKey(pendingTargetState)
             if (pendingKey != contentKey(targetState)) {
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1107-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1142–1176)
+
                 // Replace the target with the same key if any
                 val id = currentlyVisible.indexOfFirst { contentKey(it) == pendingKey }
                 if (id == -1) {
@@ -2683,11 +2757,6 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1072
                 }
             }
         }
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1107-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1142–1176)
-
     }
 
     // Currently visible list always keeps the targetState at the end of the list, unless it's
@@ -2714,6 +2783,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1107
     }
 
     val localPendingTargetState = pendingTargetState
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1142-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1177–1211)
+
     val pendingScope =
         remember(localPendingTargetState) {
             localPendingTargetState?.let {
@@ -2723,11 +2797,6 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1107
                     overrideTargetState = it,
                 )
             }
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1142-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1177–1211)
-
         }
     val mutableContentTransformData =
         remember(pendingScope, mutableTransformSpec) {
@@ -2747,27 +2816,63 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1142
         contentMap.clear()
         currentlyVisible.toList().fastForEach { stateForContent ->
             contentMap[stateForContent] = {
+                // Tracks whether specOnEnter was (re)computed in this composition, in which case it
+                // already reflects the latest transitionSpec and `enter` below doesn't need to
+                // invoke transitionSpec again (which may have side effects or be expensive).
+                var specOnEnterComputed = false
                 val specOnEnter =
                     remember(stateForContent == pendingTargetState) {
+                        specOnEnterComputed = true
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1177-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1212–1246)
+
                         if (stateForContent == pendingTargetState && pendingScope != null) {
-                            pendingScope.transitionSpec()
+                            latestTransitionSpec.value.invoke(pendingScope)
                         } else if (
                             stateForContent != segment.initialState &&
                                 stateForContent != segment.targetState
                         ) {
-                            PendingAnimatedContentTransitionScope(
+                            latestTransitionSpec.value.invoke(
+                                PendingAnimatedContentTransitionScope(
                                     rootScope,
                                     segment.initialState,
                                     stateForContent,
                                 )
-                                .transitionSpec()
+                            )
                         } else {
-                            rootScope.transitionSpec()
+                            latestTransitionSpec.value.invoke(rootScope)
+                        }
+                    }
+                // Re-evaluate the enter transition whenever this content becomes the target of a
+                // new segment, e.g. when a reversed transition brings exiting content back.
+                // specOnEnter is only computed when the content is first composed (or becomes the
+                // pending target), so without this, content returning to view during a predictive
+                // back gesture started mid-transition kept its original enter transition instead
+                // of the predictive pop transition (b/553963040). specOnEnter is intentionally
+                // kept as is, because it also determines the zIndex of content that's already
+                // placed, which Navigation relies on to track z-order across interruptions; this
+                // only affects how the content animates back into view.
+                val enter =
+                    remember(
+                        segment.targetState == stateForContent,
+                        stateForContent == pendingTargetState,
+                    ) {
+                        if (
+                            !specOnEnterComputed &&
+                                segment.targetState == stateForContent &&
+                                segment.initialState != stateForContent &&
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1177-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1212-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
-## androidx.compose.animation AnimatedContent.kt source (lines 1212–1246)
+## androidx.compose.animation AnimatedContent.kt source (lines 1247–1281)
 
+                                stateForContent != pendingTargetState
+                        ) {
+                            latestTransitionSpec.value.invoke(rootScope).targetContentEnter
+                        } else {
+                            specOnEnter.targetContentEnter
                         }
                     }
                 // NOTE: enter and exit for this AnimatedVisibility will be using different spec,
@@ -2786,16 +2891,23 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1177
                             stateForContent != segment.initialState &&
                                 stateForContent != segment.targetState
                         ) {
-                            PendingAnimatedContentTransitionScope(
-                                    rootScope,
-                                    stateForContent,
-                                    segment.initialState,
+                            latestTransitionSpec.value
+                                .invoke(
+                                    PendingAnimatedContentTransitionScope(
+                                        rootScope,
+                                        stateForContent,
+                                        segment.initialState,
+                                    )
                                 )
-                                .transitionSpec()
                                 .initialContentExit
                         } else {
-                            rootScope.transitionSpec().initialContentExit
+                            latestTransitionSpec.value.invoke(rootScope).initialContentExit
                         }
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1247-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1282–1316)
+
                     }
                 val childData = remember {
                     AnimatedContentTransitionScopeImpl.ChildData(stateForContent == targetState)
@@ -2803,14 +2915,9 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1177
                 // TODO: Will need a custom impl of this to: 1) get the signal for when
                 // the animation is finished, 2) get the target size properly
                 AnimatedEnterExitImpl(
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1212-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1247–1281)
-
                     this@AnimatedContentImpl,
                     { it == stateForContent },
-                    enter = specOnEnter.targetContentEnter,
+                    enter = enter,
                     exit = exit,
                     modifier =
                         ZIndexModifierElement(specOnEnter.targetContentZIndex, stateForContent)
@@ -2836,6 +2943,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1212
                                 pendingTargetState -> transform.targetTransform
                                 targetState -> transform.initialTransform
                                 else -> null
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1282-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1317–1351)
+
                             }
                         },
                     forceVisible =
@@ -2843,11 +2955,6 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1212
                             currentlyVisible.indexOf(stateForContent).let { index ->
                                 index >= 0 &&
                                     index >= currentlyVisible.size - MaxInterruptionRetention
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1247-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1282–1316)
-
                             },
                 ) {
                     // TODO: Should Transition.AnimatedVisibility have an end listener?
@@ -2876,6 +2983,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1247
         content = {
             currentlyVisible.toList().fastForEach {
                 key(contentKey(it)) { contentMap[it]?.invoke() }
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1317-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1352–1386)
+
             }
         },
         measurePolicy = remember { AnimatedContentMeasurePolicy(rootScope) },
@@ -2883,11 +2995,6 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1247
 }
 
 private class AnimatedContentMeasurePolicy(val rootScope: AnimatedContentTransitionScopeImpl<*>) :
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1282-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1317–1351)
-
     MeasurePolicy {
 
     // Temporary state used to pass data from measure to the corresponding placement block in the
@@ -2916,6 +3023,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1282
                     )
                 it.place(offset.x, offset.y)
             }
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1352-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1387–1421)
+
         }
     }
 
@@ -2923,11 +3035,6 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1282
         val placeables = approachPlaceables!!
         val maxWidth = approachMaxWidth
         val maxHeight = approachMaxHeight
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1317-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1352–1386)
-
 
         for (placeable in placeables) {
             placeable?.let {
@@ -2956,55 +3063,8 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1317
                     ?.isTarget == true
             ) {
                 placeables[index] =
-                    measurable.measure(constraints).also {
-                        targetSize = IntSize(it.width, it.height)
-                    }
-            }
-        }
-        // Measure the non-target composables after target, since these have no impact on
-        // container size in the size animation.
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1352-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1387–1421)
-
-        measurables.fastForEachIndexed { index, measurable ->
-            if (placeables[index] == null) {
-                placeables[index] = measurable.measure(constraints)
-            }
-        }
-        val (maxWidth, maxHeight) =
-            if (isLookingAhead) {
-                targetSize.width to targetSize.height
-            } else {
-                var maxW = 0
-                var maxH = 0
-
-                // Single loop for both width and height
-                for (i in placeables.indices) {
-                    val placeable = placeables[i] ?: continue // Skip nulls immediately
-
-                    val data =
-                        measurables[i].parentData as? AnimatedContentTransitionScopeImpl.ChildData
-                    if (data?.isPendingTarget != true) {
-                        if (placeable.width > maxW) maxW = placeable.width
-                        if (placeable.height > maxH) maxH = placeable.height
-                    }
-                }
-                maxW to maxH
-            }
-        if (!isLookingAhead) {
-            // update currently measured size only during approach
-            rootScope.measuredSize = IntSize(maxWidth, maxHeight)
-
-            // Position the children.
-            approachPlaceables = placeables
-            approachMaxWidth = maxWidth
-            approachMaxHeight = maxHeight
-            return layout(maxWidth, maxHeight, placementBlock = approachPlacementBlock)
-        } else {
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1387-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1387-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 141–175)
 
@@ -3048,6 +3108,53 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-141-
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 1422–1456)
 
+                    measurable.measure(constraints).also {
+                        targetSize = IntSize(it.width, it.height)
+                    }
+            }
+        }
+        // Measure the non-target composables after target, since these have no impact on
+        // container size in the size animation.
+        measurables.fastForEachIndexed { index, measurable ->
+            if (placeables[index] == null) {
+                placeables[index] = measurable.measure(constraints)
+            }
+        }
+        val (maxWidth, maxHeight) =
+            if (isLookingAhead) {
+                targetSize.width to targetSize.height
+            } else {
+                var maxW = 0
+                var maxH = 0
+
+                // Single loop for both width and height
+                for (i in placeables.indices) {
+                    val placeable = placeables[i] ?: continue // Skip nulls immediately
+
+                    val data =
+                        measurables[i].parentData as? AnimatedContentTransitionScopeImpl.ChildData
+                    if (data?.isPendingTarget != true) {
+                        if (placeable.width > maxW) maxW = placeable.width
+                        if (placeable.height > maxH) maxH = placeable.height
+                    }
+                }
+                maxW to maxH
+            }
+        if (!isLookingAhead) {
+            // update currently measured size only during approach
+            rootScope.measuredSize = IntSize(maxWidth, maxHeight)
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1422-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1457–1491)
+
+
+            // Position the children.
+            approachPlaceables = placeables
+            approachMaxWidth = maxWidth
+            approachMaxHeight = maxHeight
+            return layout(maxWidth, maxHeight, placementBlock = approachPlacementBlock)
+        } else {
             // Position the children.
             lookaheadPlaceables = placeables
             lookaheadMaxWidth = maxWidth
@@ -3077,17 +3184,17 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-141-
     ) = measurables.fastMaxOfOrNull { it.maxIntrinsicHeight(width) } ?: 0
 }
 
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1457-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1492–1526)
+
+
 /**
  * A [ModifierNodeElement] that creates and updates a [ZIndexModifierNode] to apply z-index to the
  * content in [AnimatedContent]. This is used to avoid multiple allocations of `Modifier.layout`
  * lambdas.
  */
 private class ZIndexModifierElement(val zIndex: Float, val stateForContent: Any?) :
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1422-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1457–1491)
-
     ModifierNodeElement<ZIndexModifierNode>() {
     override fun create(): ZIndexModifierNode = ZIndexModifierNode(zIndex, stateForContent)
 
@@ -3116,6 +3223,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1422
 
 /**
  * A [LayoutModifierNode] that applies the specified [zIndex] during placement. This avoids
+
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1492-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+
+## androidx.compose.animation AnimatedContent.kt source (lines 1527–1544)
+
  * allocating a lambda on every placement pass.
  */
 private class ZIndexModifierNode(var zIndex: Float, var stateForContent: Any?) :
@@ -3123,11 +3235,6 @@ private class ZIndexModifierNode(var zIndex: Float, var stateForContent: Any?) :
     override fun MeasureScope.measure(
         measurable: Measurable,
         constraints: Constraints,
-
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1457-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
-
-## androidx.compose.animation AnimatedContent.kt source (lines 1492–1502)
-
     ): MeasureResult {
         val placeable = measurable.measure(constraints)
         return layout(placeable.width, placeable.height) {
@@ -3140,7 +3247,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1457
 }
 
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1492-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1527-source](https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 176–210)
 

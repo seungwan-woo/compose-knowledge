@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-androidview-callback-parameters-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-androidview-factory-reuse-release-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-animatable-interruption-result-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -49,36 +49,36 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-modifier-node-attachment-scope-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-rememberupdatedstate-current-value-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1c6f8fbb385393c10174a014b563b85a62f92725/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "1c6f8fbb385393c10174a014b563b85a62f92725",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -196,71 +196,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1072-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1107-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1142-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1177-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1212-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1247-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1282-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1317-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1352-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1387-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -273,22 +273,29 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1422-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1457-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1492-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+    "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-animation-animation-animation-animatedcontent-lines-1527-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
+    "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
     "path": "compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -22031,8 +22038,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261116-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4b136e45e42bb34436dd7350b6af1ad8e328b5a5/docs/tips/2026-11-16.md#L104-L109",
-    "revision": "4b136e45e42bb34436dd7350b6af1ad8e328b5a5",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-16.md#L105-L113",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261116-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-16.md#L115-L124",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-16.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22087,8 +22101,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261117-08-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4b136e45e42bb34436dd7350b6af1ad8e328b5a5/docs/tips/2026-11-17.md#L175-L180",
-    "revision": "4b136e45e42bb34436dd7350b6af1ad8e328b5a5",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-17.md#L176-L184",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-17.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261117-09-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-17.md#L186-L213",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-17.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22157,8 +22178,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261118-10-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4b136e45e42bb34436dd7350b6af1ad8e328b5a5/docs/tips/2026-11-18.md#L219-L228",
-    "revision": "4b136e45e42bb34436dd7350b6af1ad8e328b5a5",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-18.md#L220-L232",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-18.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261118-11-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-18.md#L234-L243",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-18.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22227,8 +22255,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261119-10-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/8378af71e04008ef116d6c0000d5e5417d4f480d/docs/tips/2026-11-19.md#L264-L272",
-    "revision": "8378af71e04008ef116d6c0000d5e5417d4f480d",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-19.md#L265-L276",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-19.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261119-11-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-19.md#L278-L296",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-19.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22255,8 +22290,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261120-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/e6a2555b309ca013e29a80f26299b26a221f9562/docs/tips/2026-11-20.md#L67-L88",
-    "revision": "e6a2555b309ca013e29a80f26299b26a221f9562",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-20.md#L68-L92",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-20.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261120-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-20.md#L94-L103",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-20.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22360,8 +22402,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261121-15-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/5b065f7b2c57e404079550472cfd882593b5c18a/docs/tips/2026-11-21.md#L397-L439",
-    "revision": "5b065f7b2c57e404079550472cfd882593b5c18a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-21.md#L398-L443",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-21.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261121-16-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-21.md#L445-L499",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-21.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22388,8 +22437,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261122-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/94a164c9e5fa71c26f29a6e20f74000cdecb1c1c/docs/tips/2026-11-22.md#L90-L138",
-    "revision": "94a164c9e5fa71c26f29a6e20f74000cdecb1c1c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-22.md#L92-L143",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-22.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261122-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-22.md#L145-L157",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-22.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261122-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-22.md#L159-L168",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-22.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22409,8 +22472,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261123-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6d3d3efba39a4e340e05ed835a6012ff019c3dce/docs/tips/2026-11-23.md#L69-L89",
-    "revision": "6d3d3efba39a4e340e05ed835a6012ff019c3dce",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-23.md#L71-L94",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-23.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261123-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-23.md#L96-L108",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-23.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261123-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-23.md#L110-L119",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-23.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22437,8 +22514,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261124-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/2fd909bf4322355e6f85c16b476ea320d0e20a3c/docs/tips/2026-11-24.md#L94-L143",
-    "revision": "2fd909bf4322355e6f85c16b476ea320d0e20a3c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-24.md#L96-L148",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-24.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261124-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-24.md#L150-L171",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-24.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261124-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-24.md#L173-L191",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-24.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22472,8 +22563,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261125-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/73ca847fa4b7fbaab8ce571d4fcb25e9e8c759b6/docs/tips/2026-11-25.md#L67-L123",
-    "revision": "73ca847fa4b7fbaab8ce571d4fcb25e9e8c759b6",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-25.md#L69-L128",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-25.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261125-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-25.md#L130-L151",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-25.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261125-07-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-25.md#L153-L171",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-25.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22507,106 +22612,246 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261126-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/58e2f850b5fc637d50a73d576bd1583e72a13a9c/docs/tips/2026-11-26.md#L72-L136",
-    "revision": "58e2f850b5fc637d50a73d576bd1583e72a13a9c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-26.md#L74-L141",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-26.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261126-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-26.md#L143-L164",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-26.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261126-07-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-26.md#L166-L184",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-26.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261127-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/2489baf2f939b4487a1207ab6b72ecb8737f7b9e/docs/tips/2026-11-27.md#L14-L53",
-    "revision": "2489baf2f939b4487a1207ab6b72ecb8737f7b9e",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-27.md#L15-L58",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-27.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261127-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/2489baf2f939b4487a1207ab6b72ecb8737f7b9e/docs/tips/2026-11-27.md#L55-L91",
-    "revision": "2489baf2f939b4487a1207ab6b72ecb8737f7b9e",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-27.md#L60-L69",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-27.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261127-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-27.md#L72-L111",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-27.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261127-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-27.md#L113-L122",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-27.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261128-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/04c6fca93682d00bcc458030784aed87bdabb27b/docs/tips/2026-11-28.md#L14-L54",
-    "revision": "04c6fca93682d00bcc458030784aed87bdabb27b",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-28.md#L15-L59",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-28.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261128-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/04c6fca93682d00bcc458030784aed87bdabb27b/docs/tips/2026-11-28.md#L56-L94",
-    "revision": "04c6fca93682d00bcc458030784aed87bdabb27b",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-28.md#L61-L70",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-28.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261128-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-28.md#L73-L114",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-28.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261128-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-28.md#L116-L125",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-28.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261129-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/858ca448507a1c7e4f2489ceb396574da41ece90/docs/tips/2026-11-29.md#L14-L92",
-    "revision": "858ca448507a1c7e4f2489ceb396574da41ece90",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-29.md#L15-L97",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-29.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261129-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/858ca448507a1c7e4f2489ceb396574da41ece90/docs/tips/2026-11-29.md#L94-L170",
-    "revision": "858ca448507a1c7e4f2489ceb396574da41ece90",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-29.md#L99-L108",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-11-29.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261129-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-29.md#L111-L190",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-29.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261129-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-29.md#L192-L201",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-29.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261130-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-30.md#L15-L33",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-30.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261130-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-30.md#L35-L44",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-30.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261130-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-30.md#L47-L61",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-30.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261130-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-11-30.md#L63-L72",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-11-30.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "tip-20261201-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/040ec0cb37c29ce20fb04255a2b43722507a51b2/docs/tips/2026-12-01.md#L14-L55",
-    "revision": "040ec0cb37c29ce20fb04255a2b43722507a51b2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-01.md#L15-L60",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-01.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261201-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/040ec0cb37c29ce20fb04255a2b43722507a51b2/docs/tips/2026-12-01.md#L57-L96",
-    "revision": "040ec0cb37c29ce20fb04255a2b43722507a51b2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-01.md#L62-L71",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-01.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261201-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-01.md#L74-L116",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-01.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261201-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-01.md#L118-L127",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-01.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261202-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f63098aed36739e9bed7a3d544114f75fba2d695/docs/tips/2026-12-02.md#L14-L77",
-    "revision": "f63098aed36739e9bed7a3d544114f75fba2d695",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-02.md#L15-L82",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-02.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261202-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f63098aed36739e9bed7a3d544114f75fba2d695/docs/tips/2026-12-02.md#L79-L140",
-    "revision": "f63098aed36739e9bed7a3d544114f75fba2d695",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-02.md#L84-L93",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-02.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261202-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-02.md#L96-L160",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-02.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261202-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-02.md#L162-L171",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-02.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261203-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/2162261df96c9296879214b038adcd8f4d4f4b22/docs/tips/2026-12-03.md#L14-L44",
-    "revision": "2162261df96c9296879214b038adcd8f4d4f4b22",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-03.md#L15-L49",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-03.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261203-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/2162261df96c9296879214b038adcd8f4d4f4b22/docs/tips/2026-12-03.md#L46-L85",
-    "revision": "2162261df96c9296879214b038adcd8f4d4f4b22",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-03.md#L51-L60",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-03.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261203-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-03.md#L63-L105",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-03.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261203-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-03.md#L107-L116",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-03.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261204-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/78d67873492e31520dca6c268eebeefc4bd703ad/docs/tips/2026-12-04.md#L14-L60",
-    "revision": "78d67873492e31520dca6c268eebeefc4bd703ad",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-04.md#L15-L65",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-04.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261204-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/78d67873492e31520dca6c268eebeefc4bd703ad/docs/tips/2026-12-04.md#L62-L113",
-    "revision": "78d67873492e31520dca6c268eebeefc4bd703ad",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-04.md#L67-L94",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-04.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261204-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-04.md#L97-L151",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-04.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261204-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-04.md#L153-L180",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-04.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22619,22 +22864,36 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261205-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52/docs/tips/2026-12-05.md#L18-L56",
-    "revision": "0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-05.md#L19-L61",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-05.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261205-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52/docs/tips/2026-12-05.md#L58-L64",
-    "revision": "0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-05.md#L63-L72",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-05.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261205-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52/docs/tips/2026-12-05.md#L66-L73",
-    "revision": "0b1d04aecc4e5e891a97a9b040c6a0a7b430cf52",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-05.md#L75-L81",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-05.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261205-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-05.md#L83-L93",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "path": "docs/tips/2026-12-05.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261205-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/6f4799754e37e218e4651d9753dcba4a3cfab61e/docs/tips/2026-12-05.md#L95-L104",
+    "revision": "6f4799754e37e218e4651d9753dcba4a3cfab61e",
     "path": "docs/tips/2026-12-05.md",
     "license": "Unspecified (repository-authored content)"
   },
