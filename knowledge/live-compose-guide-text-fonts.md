@@ -262,13 +262,13 @@ sources:
   - id: live-compose-guide-text-fonts-use-downloadable-fonts-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/fonts#use-downloadable-fonts
-    revision: web:compose-guide-text-fonts:content@sha256:d31f4424e59ab9fd899057e3f0099b32f1ac96401088d32e30240c9cadbd6174
-    sha256: 41055d13c83d8ba4b16dfbc1af768890de86e2d687193d6afd3df2acfba3c904
+    revision: web:compose-guide-text-fonts:content@sha256:5120ec9fab4f063ef26e2b134f8247c81eb038e3b8e8ff7711fe4f25cd98242b
+    sha256: c7c433991d04ed69aa13c25d0246b2f4bfd87010600fc379daa6cc854bce814e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To download a font programmatically from within your app, follow these steps:
 
-      Add the dependency: Groovy dependencies { ... implementation "androidx.compose.ui:ui-text-google-fonts:1.13.0" }Kotlin dependencies { ... implementation("androidx.compose.ui:ui-text-google-fonts:1.13.0") }
+      Add the dependency: Groovy dependencies { ... implementation "androidx.compose.ui:ui-text-google-fonts:1.13.1" }Kotlin dependencies { ... implementation("androidx.compose.ui:ui-text-google-fonts:1.13.1") }
 
       Initialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = "com.google.android.gms.fonts", providerPackage = "com.google.android.gms", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.
 
@@ -677,7 +677,7 @@ Sources: [live-compose-guide-text-fonts-use-custom-source](https://developer.and
 
 To download a font programmatically from within your app, follow these steps:
 
-Add the dependency: Groovy dependencies { ... implementation "androidx.compose.ui:ui-text-google-fonts:1.13.0" }Kotlin dependencies { ... implementation("androidx.compose.ui:ui-text-google-fonts:1.13.0") }
+Add the dependency: Groovy dependencies { ... implementation "androidx.compose.ui:ui-text-google-fonts:1.13.1" }Kotlin dependencies { ... implementation("androidx.compose.ui:ui-text-google-fonts:1.13.1") }
 
 Initialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = "com.google.android.gms.fonts", providerPackage = "com.google.android.gms", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.
 

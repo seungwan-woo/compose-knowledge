@@ -23,39 +23,39 @@ sources:
   - id: live-compose-guide-state-groovy-1-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_1
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: 2a976e1d2193b9031e3ccc700e63b9979f410606ab36640dcfb69b72c532eb73
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: 81a4b872a97dda3738b147eac9d4cdd12841f584ac7d27559217d36f28beea8b
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-livedata:1.13.0"
+            implementation "androidx.compose.runtime:runtime-livedata:1.13.1"
       }
 
       RxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
   - id: live-compose-guide-state-groovy-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_2
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: c8e13705db96120fcdca352cab88f5b3bfce3cdc0674be06522ad6760d3c90f9
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: 17aeeb136b7c6d470ab28a0de94b10adcd2d28c214994ef342721094eb34331a
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-rxjava2:1.13.0"
+            implementation "androidx.compose.runtime:runtime-rxjava2:1.13.1"
       }
 
       RxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
   - id: live-compose-guide-state-groovy-3-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#groovy_3
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: da096b667becaa7010706240a812a4fb484a58f48703af6dbff1874d7283f9f1
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: 326683f06c2651c20bee4b47e16a6dec8883ff7ad7e069622abb3a249c84e889
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation "androidx.compose.runtime:runtime-rxjava3:1.13.0"
+            implementation "androidx.compose.runtime:runtime-rxjava3:1.13.1"
       }
   - id: live-compose-guide-state-groovy-source
     kind: guide
@@ -75,35 +75,35 @@ sources:
   - id: live-compose-guide-state-kotlin-1-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_1
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: 5ad51e79add85cc2277aafa8705770beb3e08357395a3fb96c2f2b4ebbae8d1c
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: 0dfe1d823f244703e9e9fe5c93e7c439bb1cf93a28fb4a1222207f79e4625408
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-livedata:1.13.0")
+            implementation("androidx.compose.runtime:runtime-livedata:1.13.1")
       }
   - id: live-compose-guide-state-kotlin-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_2
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: b8f2a5adb20dbb2f90dbac34ffd1f668c707903e001401491b8f55bd5b00522e
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: ec9909301e73a2663c9c3f5bdeb14ebe4938d9383d8372bb1031b0b948bc4fcc
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-rxjava2:1.13.0")
+            implementation("androidx.compose.runtime:runtime-rxjava2:1.13.1")
       }
   - id: live-compose-guide-state-kotlin-3-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/state#kotlin_3
-    revision: web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561
-    sha256: a5455c9090f2a6e31ddb20f8d84fe7028dab3664fa8cc1e9c4f05d0a0ee08054
+    revision: web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b
+    sha256: 475025c9f7e2b05e198f4c02d42b200804a43fcf4629f8ae342815e783dcc42a
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       dependencies {
             ...
-            implementation("androidx.compose.runtime:runtime-rxjava3:1.13.0")
+            implementation("androidx.compose.runtime:runtime-rxjava3:1.13.1")
       }
   - id: live-compose-guide-state-kotlin-source
     kind: guide
@@ -885,7 +885,7 @@ Sources: [live-compose-guide-state-groovy-source](https://developer.android.com/
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-livedata:1.13.0"
+      implementation "androidx.compose.runtime:runtime-livedata:1.13.1"
 }
 
 RxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
@@ -896,7 +896,7 @@ Sources: [live-compose-guide-state-groovy-1-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-rxjava2:1.13.0"
+      implementation "androidx.compose.runtime:runtime-rxjava2:1.13.1"
 }
 
 RxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:
@@ -907,7 +907,7 @@ Sources: [live-compose-guide-state-groovy-2-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation "androidx.compose.runtime:runtime-rxjava3:1.13.0"
+      implementation "androidx.compose.runtime:runtime-rxjava3:1.13.1"
 }
 
 Sources: [live-compose-guide-state-groovy-3-source](https://developer.android.com/develop/ui/compose/state#groovy_3)
@@ -925,7 +925,7 @@ Sources: [live-compose-guide-state-kotlin-source](https://developer.android.com/
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-livedata:1.13.0")
+      implementation("androidx.compose.runtime:runtime-livedata:1.13.1")
 }
 
 Sources: [live-compose-guide-state-kotlin-1-source](https://developer.android.com/develop/ui/compose/state#kotlin_1)
@@ -934,7 +934,7 @@ Sources: [live-compose-guide-state-kotlin-1-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-rxjava2:1.13.0")
+      implementation("androidx.compose.runtime:runtime-rxjava2:1.13.1")
 }
 
 Sources: [live-compose-guide-state-kotlin-2-source](https://developer.android.com/develop/ui/compose/state#kotlin_2)
@@ -943,7 +943,7 @@ Sources: [live-compose-guide-state-kotlin-2-source](https://developer.android.co
 
 dependencies {
       ...
-      implementation("androidx.compose.runtime:runtime-rxjava3:1.13.0")
+      implementation("androidx.compose.runtime:runtime-rxjava3:1.13.1")
 }
 
 Sources: [live-compose-guide-state-kotlin-3-source](https://developer.android.com/develop/ui/compose/state#kotlin_3)

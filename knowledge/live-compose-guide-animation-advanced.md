@@ -9,8 +9,8 @@ sources:
   - id: live-compose-guide-animation-advanced-main-content-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/advanced#main-content
-    revision: web:compose-guide-animation-advanced:content@sha256:51327fbb94bc9e0dd4d6c4715649a59aeadff4eca2b9da2976f600bac9431b55
-    sha256: f2f82bab299653307faf0bbc0e31c7b7350f3b0cb68c52aa8352aa0d4fd52624
+    revision: web:compose-guide-animation-advanced:content@sha256:8ed99543d4c70f0fc64ee272d946d6b83b6d7278cca50e87594d12df456779ad
+    sha256: a98ded67ea26e5aafddb04210d287d0b3a910c2879d5b7c90eb0464bd17cdfda
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       ongoing animation is intercepted.
@@ -18,71 +18,69 @@ sources:
       During a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.
 
       fun Modifier.swipeToDismiss(
+          offsetX: Animatable<Float, AnimationVector1D>,
           onDismissed: () -> Unit
-      ): Modifier = composed {
-          val offsetX = remember { Animatable(0f) }
-          pointerInput(Unit) {
-              // Used to calculate fling decay.
-              val decay = splineBasedDecay<Float>(this)
-              // Use suspend functions for touch events and the Animatable.
-              coroutineScope {
-                  while (true) {
-                      val velocityTracker = VelocityTracker()
-                      // Stop any ongoing animation.
-                      offsetX.stop()
-                      awaitPointerEventScope {
-                          // Detect a touch down event.
-                          val pointerId = awaitFirstDown().id
+      ): Modifier = pointerInput(offsetX, onDismissed) {
+          // Used to calculate fling decay.
+          val decay = splineBasedDecay<Float>(this)
+          // Use suspend functions for touch events and the Animatable.
+          coroutineScope {
+              while (true) {
+                  val velocityTracker = VelocityTracker()
+                  // Stop any ongoing animation.
+                  offsetX.stop()
+                  awaitPointerEventScope {
+                      // Detect a touch down event.
+                      val pointerId = awaitFirstDown().id
 
-                          horizontalDrag(pointerId) { change ->
-                              // Update the animation value with touch events.
-                              launch {
-                                  offsetX.snapTo(
-                                      offsetX.value + change.positionChange().x
-                                  )
-                              }
-                              velocityTracker.addPosition(
-                                  change.uptimeMillis,
-                                  change.position
+                      horizontalDrag(pointerId) { change ->
+                          // Update the animation value with touch events.
+                          launch {
+                              offsetX.snapTo(
+                                  offsetX.value + change.positionChange().x
                               )
                           }
+                          velocityTracker.addPosition(
+                              change.uptimeMillis,
+                              change.position
+                          )
                       }
-                      // No longer receiving touch events. Prepare the animation.
-                      val velocity = velocityTracker.calculateVelocity().x
-                      val targetOffsetX = decay.calculateTargetValue(
-                          offsetX.value,
-                          velocity
-                      )
-                      // The animation stops when it reaches the bounds.
-                      offsetX.updateBounds(
-                          lowerBound = -size.width.toFloat(),
-                          upperBound = size.width.toFloat()
-                      )
+                  }
+                  // No longer receiving touch events. Prepare the animation.
+                  val velocity = velocityTracker.calculateVelocity().x
+                  val targetOffsetX = decay.calculateTargetValue(
+                      offsetX.value,
+                      velocity
+                  )
+                  // The animation stops when it reaches the bounds.
+                  offsetX.updateBounds(
+                      lowerBound = -size.width.toFloat(),
+                      upperBound = size.width.toFloat()
+                  )
+                  launch {
+                      if (targetOffsetX.absoluteValue <= size.width) {
+                          // Not enough velocity; Slide back.
   - id: live-compose-guide-animation-advanced-main-content-3-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/advanced#main-content
-    revision: web:compose-guide-animation-advanced:content@sha256:51327fbb94bc9e0dd4d6c4715649a59aeadff4eca2b9da2976f600bac9431b55
-    sha256: eb44e8127f217d3f7836f7f86163b5c2980fcea0a588e81266a3274c27f2102a
+    revision: web:compose-guide-animation-advanced:content@sha256:8ed99543d4c70f0fc64ee272d946d6b83b6d7278cca50e87594d12df456779ad
+    sha256: 2de74956f6ccedde0eb6448a0fef736d729bf5d3995ff8619ec0fd676de3d525
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      launch {
-                          if (targetOffsetX.absoluteValue <= size.width) {
-                              // Not enough velocity; Slide back.
-                              offsetX.animateTo(
-                                  targetValue = 0f,
-                                  initialVelocity = velocity
-                              )
-                          } else {
-                              // The element was swiped away.
-                              offsetX.animateDecay(velocity, decay)
-                              onDismissed()
-                          }
+      offsetX.animateTo(
+                              targetValue = 0f,
+                              initialVelocity = velocity
+                          )
+                      } else {
+                          // The element was swiped away.
+                          offsetX.animateDecay(velocity, decay)
+                          onDismissed()
                       }
                   }
               }
           }
-              .offset { IntOffset(offsetX.value.roundToInt(), 0) }
-      }AdvancedAnimationSnippets.kt
+      }
+          .offset { IntOffset(offsetX.value.roundToInt(), 0) }AdvancedAnimationSnippets.kt
   - id: live-compose-guide-animation-advanced-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/advanced#main-content
@@ -231,69 +229,67 @@ ongoing animation is intercepted.
 During a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.
 
 fun Modifier.swipeToDismiss(
+    offsetX: Animatable<Float, AnimationVector1D>,
     onDismissed: () -> Unit
-): Modifier = composed {
-    val offsetX = remember { Animatable(0f) }
-    pointerInput(Unit) {
-        // Used to calculate fling decay.
-        val decay = splineBasedDecay<Float>(this)
-        // Use suspend functions for touch events and the Animatable.
-        coroutineScope {
-            while (true) {
-                val velocityTracker = VelocityTracker()
-                // Stop any ongoing animation.
-                offsetX.stop()
-                awaitPointerEventScope {
-                    // Detect a touch down event.
-                    val pointerId = awaitFirstDown().id
+): Modifier = pointerInput(offsetX, onDismissed) {
+    // Used to calculate fling decay.
+    val decay = splineBasedDecay<Float>(this)
+    // Use suspend functions for touch events and the Animatable.
+    coroutineScope {
+        while (true) {
+            val velocityTracker = VelocityTracker()
+            // Stop any ongoing animation.
+            offsetX.stop()
+            awaitPointerEventScope {
+                // Detect a touch down event.
+                val pointerId = awaitFirstDown().id
 
-                    horizontalDrag(pointerId) { change ->
-                        // Update the animation value with touch events.
-                        launch {
-                            offsetX.snapTo(
-                                offsetX.value + change.positionChange().x
-                            )
-                        }
-                        velocityTracker.addPosition(
-                            change.uptimeMillis,
-                            change.position
+                horizontalDrag(pointerId) { change ->
+                    // Update the animation value with touch events.
+                    launch {
+                        offsetX.snapTo(
+                            offsetX.value + change.positionChange().x
                         )
                     }
+                    velocityTracker.addPosition(
+                        change.uptimeMillis,
+                        change.position
+                    )
                 }
-                // No longer receiving touch events. Prepare the animation.
-                val velocity = velocityTracker.calculateVelocity().x
-                val targetOffsetX = decay.calculateTargetValue(
-                    offsetX.value,
-                    velocity
-                )
-                // The animation stops when it reaches the bounds.
-                offsetX.updateBounds(
-                    lowerBound = -size.width.toFloat(),
-                    upperBound = size.width.toFloat()
-                )
+            }
+            // No longer receiving touch events. Prepare the animation.
+            val velocity = velocityTracker.calculateVelocity().x
+            val targetOffsetX = decay.calculateTargetValue(
+                offsetX.value,
+                velocity
+            )
+            // The animation stops when it reaches the bounds.
+            offsetX.updateBounds(
+                lowerBound = -size.width.toFloat(),
+                upperBound = size.width.toFloat()
+            )
+            launch {
+                if (targetOffsetX.absoluteValue <= size.width) {
+                    // Not enough velocity; Slide back.
 
 Sources: [live-compose-guide-animation-advanced-main-content-2-source](https://developer.android.com/develop/ui/compose/animation/advanced#main-content)
 
 ## Introduction
 
-launch {
-                    if (targetOffsetX.absoluteValue <= size.width) {
-                        // Not enough velocity; Slide back.
-                        offsetX.animateTo(
-                            targetValue = 0f,
-                            initialVelocity = velocity
-                        )
-                    } else {
-                        // The element was swiped away.
-                        offsetX.animateDecay(velocity, decay)
-                        onDismissed()
-                    }
+offsetX.animateTo(
+                        targetValue = 0f,
+                        initialVelocity = velocity
+                    )
+                } else {
+                    // The element was swiped away.
+                    offsetX.animateDecay(velocity, decay)
+                    onDismissed()
                 }
             }
         }
     }
-        .offset { IntOffset(offsetX.value.roundToInt(), 0) }
-}AdvancedAnimationSnippets.kt
+}
+    .offset { IntOffset(offsetX.value.roundToInt(), 0) }AdvancedAnimationSnippets.kt
 
 Sources: [live-compose-guide-animation-advanced-main-content-3-source](https://developer.android.com/develop/ui/compose/animation/advanced#main-content)
 

@@ -323,17 +323,17 @@ sources:
                */
   - id: live-androidx-ui-ui-graphics-ui-graphics-color-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
+    revision: f40868662ced629bbdf35a988e5a9d3a9606b76f
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
     startLine: 316
     endLine: 350
-    sha256: 3047663a6edb91c336dc14278a22e70e48c79cd683e405305c447a7e985f7466
+    sha256: ad02855517ad1b0691eded85a577dde042a16a51ef8281b0b2b2753d8cc9ea38
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               @Stable
               public val Unspecified: Color
-                  get() = Color(0f, 0f, 0f, 0f, ColorSpaces.Unspecified)
+                  get() = Color(UnspecifiedColor)
 
               /**
                * Return a [Color] from [hue], [saturation], and [value] (HSV representation).
@@ -1399,7 +1399,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-281-source](https
 
         @Stable
         public val Unspecified: Color
-            get() = Color(0f, 0f, 0f, 0f, ColorSpaces.Unspecified)
+            get() = Color(UnspecifiedColor)
 
         /**
          * Return a [Color] from [hue], [saturation], and [value] (HSV representation).
@@ -1433,7 +1433,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-281-source](https
             return v - (v * s * max(0f, minOf(k, 4 - k, 1f)))
         }
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
 
 ## androidx.compose.ui.graphics Color.kt source (lines 351–385)
 

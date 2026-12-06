@@ -519,8 +519,8 @@
         {
           "id": "contract-androidview-factory-reuse-release-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 110,
           "endLine": 165,
@@ -531,8 +531,8 @@
         {
           "id": "contract-androidview-callback-parameters-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 179,
           "endLine": 190,
@@ -581,8 +581,8 @@
         {
           "id": "contract-animatable-interruption-result-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
           "startLine": 205,
           "endLine": 217,
@@ -1041,49 +1041,6 @@
       "artifact": "androidx.compose.animation:animation",
       "fqn": "androidx.compose.animation.AnimatedVisibility",
       "docTitle": "Guidance: Coordinate exit animations before removing content",
-      "description": "AI-assisted, reviewed guidance bound to exact raw evidence. Released-version applicability is unknown.",
-      "tags": [
-        "Compose",
-        "Android",
-        "curated-guidance"
-      ]
-    },
-    {
-      "id": "guide-animation-test-manual-clock",
-      "title": "Guidance: Advance the test clock to inspect animation frames",
-      "body": "Guidance: Disable automatic clock advancement with mainClock.autoAdvance = false before starting the animation, then advanceTimeBy to reach an intermediate state and assert it. ComposeTestRule exposes mainClock so tests can control animation progress deterministically. Limitation: advanceTimeBy rounds the requested duration up to a multiple of the frame duration; do not assume every requested millisecond maps to an exact animation sample.",
-      "aliases": [
-        "androidx.compose.ui.test.MainTestClock",
-        "androidx.compose.ui.test.MainTestClock.advanceTimeBy",
-        "test animation intermediate state",
-        "manual test clock",
-        "autoAdvance false"
-      ],
-      "requires": [
-        {
-          "artifact": "androidx.compose.ui:ui-test",
-          "version": null
-        }
-      ],
-      "sources": [
-        {
-          "id": "live-compose-guide-animation-testing-main-content-source",
-          "kind": "guide",
-          "resource": "https://developer.android.com/develop/ui/compose/animation/testing#main-content",
-          "revision": "web:compose-guide-animation-testing:content@sha256:0a1b60bb6144f290a9a2e4b5c403e16f61bdd3aa15aed6678a3473c16ac4423b",
-          "sha256": "e69338a67ac768a032db9b3389886d2da444648c68177860399287a9bd3f743c",
-          "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.\n\nComposeTestRule exposes its test clock as mainClock. You can set the autoAdvance property to false to control the clock in your test code. After initiating the animation you want to test, the clock can be moved forward with advanceTimeBy.\n\nOne thing to note here is that advanceTimeBy doesn't move the clock exactly by the specified duration. Rather, it rounds it up to the nearest duration that is a multiple of the frame duration.\n\n@get:Rule\nval rule = createComposeRule()\n\n@Test\nfun testAnimationWithClock() {\n    // Pause animations\n    rule.mainClock.autoAdvance = false\n    var enabled by mutableStateOf(false)\n    rule.setContent {\n        val color by animateColorAsState(\n            targetValue = if (enabled) Color.Red else Color.Green,\n            animationSpec = tween(durationMillis = 250)\n        )\n        Box(Modifier.size(64.dp).background(color))\n    }\n\n    // Initiate the animation.\n    enabled = true\n\n    // Let the animation proceed.\n    rule.mainClock.advanceTimeBy(50L)\n\n    // Compare the result with the image showing the expected result.\n    // `assertAgainGolden` needs to be implemented in your code.\n    rule.onRoot().captureToImage().assertAgainstGolden()\n}AnimationTestingSnippets.kt"
-        }
-      ],
-      "relatedIds": [
-        "live-compose-guide-animation-testing-main-content"
-      ],
-      "docId": "guide-animation-test-manual-clock",
-      "docPath": "knowledge/guide-animation-test-manual-clock.md",
-      "artifact": "androidx.compose.ui:ui-test",
-      "fqn": "androidx.compose.ui.test.MainTestClock",
-      "docTitle": "Guidance: Advance the test clock to inspect animation frames",
       "description": "AI-assisted, reviewed guidance bound to exact raw evidence. Released-version applicability is unknown.",
       "tags": [
         "Compose",
@@ -2142,8 +2099,8 @@
         {
           "id": "contract-launchedeffect-key-lifetime-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
           "startLine": 552,
           "endLine": 569,
@@ -2154,8 +2111,8 @@
         {
           "id": "contract-rememberupdatedstate-current-value-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
           "startLine": 317,
           "endLine": 342,
@@ -2995,8 +2952,8 @@
         {
           "id": "contract-modifier-node-attachment-scope-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
           "startLine": 175,
           "endLine": 192,
@@ -3926,8 +3883,8 @@
         {
           "id": "contract-toggleable-input-disabled-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 125,
           "endLine": 137,
@@ -3938,8 +3895,8 @@
         {
           "id": "contract-toggleable-node-state-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 309,
           "endLine": 348,
@@ -7909,8 +7866,8 @@
         {
           "id": "contract-animatable-interruption-result-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
           "startLine": 205,
           "endLine": 217,
@@ -33387,8 +33344,8 @@
         {
           "id": "contract-toggleable-input-disabled-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 125,
           "endLine": 137,
@@ -33424,8 +33381,8 @@
         {
           "id": "contract-toggleable-node-state-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
           "startLine": 309,
           "endLine": 348,
@@ -65136,8 +65093,8 @@
         {
           "id": "contract-launchedeffect-key-lifetime-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
           "startLine": 552,
           "endLine": 569,
@@ -67586,8 +67543,8 @@
         {
           "id": "contract-rememberupdatedstate-current-value-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
           "startLine": 317,
           "endLine": 342,
@@ -70086,7 +70043,7 @@
     {
       "id": "live-androidx-ui-ui-graphics-ui-graphics-color-lines-316",
       "title": "androidx.compose.ui.graphics Color.kt source (lines 316–350)",
-      "body": "        @Stable\n        public val Unspecified: Color\n            get() = Color(0f, 0f, 0f, 0f, ColorSpaces.Unspecified)\n\n        /**\n         * Return a [Color] from [hue], [saturation], and [value] (HSV representation).\n         *\n         * @param hue The color value in the range (0..360), where 0 is red, 120 is green, and 240\n         *   is blue\n         * @param saturation The amount of [hue] represented in the color in the range (0..1), where\n         *   0 has no color and 1 is fully saturated.\n         * @param alpha Alpha channel to apply to the computed color\n         * @param value The strength of the color, where 0 is black.\n         * @param colorSpace The RGB color space used to calculate the Color from the HSV values.\n         */\n        public fun hsv(\n            hue: Float,\n            saturation: Float,\n            value: Float,\n            alpha: Float = 1f,\n            colorSpace: Rgb = ColorSpaces.Srgb,\n        ): Color {\n            requirePrecondition(hue in 0f..360f && saturation in 0f..1f && value in 0f..1f) {\n                \"HSV ($hue, $saturation, $value) must be in range (0..360, 0..1, 0..1)\"\n            }\n            val red = hsvToRgbComponent(5, hue, saturation, value)\n            val green = hsvToRgbComponent(3, hue, saturation, value)\n            val blue = hsvToRgbComponent(1, hue, saturation, value)\n            return Color(red, green, blue, alpha, colorSpace)\n        }\n\n        private fun hsvToRgbComponent(n: Int, h: Float, s: Float, v: Float): Float {\n            val k = (n.toFloat() + h / 60f) % 6f\n            return v - (v * s * max(0f, minOf(k, 4 - k, 1f)))\n        }",
+      "body": "        @Stable\n        public val Unspecified: Color\n            get() = Color(UnspecifiedColor)\n\n        /**\n         * Return a [Color] from [hue], [saturation], and [value] (HSV representation).\n         *\n         * @param hue The color value in the range (0..360), where 0 is red, 120 is green, and 240\n         *   is blue\n         * @param saturation The amount of [hue] represented in the color in the range (0..1), where\n         *   0 has no color and 1 is fully saturated.\n         * @param alpha Alpha channel to apply to the computed color\n         * @param value The strength of the color, where 0 is black.\n         * @param colorSpace The RGB color space used to calculate the Color from the HSV values.\n         */\n        public fun hsv(\n            hue: Float,\n            saturation: Float,\n            value: Float,\n            alpha: Float = 1f,\n            colorSpace: Rgb = ColorSpaces.Srgb,\n        ): Color {\n            requirePrecondition(hue in 0f..360f && saturation in 0f..1f && value in 0f..1f) {\n                \"HSV ($hue, $saturation, $value) must be in range (0..360, 0..1, 0..1)\"\n            }\n            val red = hsvToRgbComponent(5, hue, saturation, value)\n            val green = hsvToRgbComponent(3, hue, saturation, value)\n            val blue = hsvToRgbComponent(1, hue, saturation, value)\n            return Color(red, green, blue, alpha, colorSpace)\n        }\n\n        private fun hsvToRgbComponent(n: Int, h: Float, s: Float, v: Float): Float {\n            val k = (n.toFloat() + h / 60f) % 6f\n            return v - (v * s * max(0f, minOf(k, 4 - k, 1f)))\n        }",
       "aliases": [
         "androidx.compose.ui.graphics.Color"
       ],
@@ -70100,14 +70057,14 @@
         {
           "id": "live-androidx-ui-ui-graphics-ui-graphics-color-lines-316-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt",
-          "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt",
           "startLine": 316,
           "endLine": 350,
-          "sha256": "3047663a6edb91c336dc14278a22e70e48c79cd683e405305c447a7e985f7466",
+          "sha256": "ad02855517ad1b0691eded85a577dde042a16a51ef8281b0b2b2753d8cc9ea38",
           "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)",
-          "excerpt": "        @Stable\n        public val Unspecified: Color\n            get() = Color(0f, 0f, 0f, 0f, ColorSpaces.Unspecified)\n\n        /**\n         * Return a [Color] from [hue], [saturation], and [value] (HSV representation).\n         *\n         * @param hue The color value in the range (0..360), where 0 is red, 120 is green, and 240\n         *   is blue\n         * @param saturation The amount of [hue] represented in the color in the range (0..1), where\n         *   0 has no color and 1 is fully saturated.\n         * @param alpha Alpha channel to apply to the computed color\n         * @param value The strength of the color, where 0 is black.\n         * @param colorSpace The RGB color space used to calculate the Color from the HSV values.\n         */\n        public fun hsv(\n            hue: Float,\n            saturation: Float,\n            value: Float,\n            alpha: Float = 1f,\n            colorSpace: Rgb = ColorSpaces.Srgb,\n        ): Color {\n            requirePrecondition(hue in 0f..360f && saturation in 0f..1f && value in 0f..1f) {\n                \"HSV ($hue, $saturation, $value) must be in range (0..360, 0..1, 0..1)\"\n            }\n            val red = hsvToRgbComponent(5, hue, saturation, value)\n            val green = hsvToRgbComponent(3, hue, saturation, value)\n            val blue = hsvToRgbComponent(1, hue, saturation, value)\n            return Color(red, green, blue, alpha, colorSpace)\n        }\n\n        private fun hsvToRgbComponent(n: Int, h: Float, s: Float, v: Float): Float {\n            val k = (n.toFloat() + h / 60f) % 6f\n            return v - (v * s * max(0f, minOf(k, 4 - k, 1f)))\n        }"
+          "excerpt": "        @Stable\n        public val Unspecified: Color\n            get() = Color(UnspecifiedColor)\n\n        /**\n         * Return a [Color] from [hue], [saturation], and [value] (HSV representation).\n         *\n         * @param hue The color value in the range (0..360), where 0 is red, 120 is green, and 240\n         *   is blue\n         * @param saturation The amount of [hue] represented in the color in the range (0..1), where\n         *   0 has no color and 1 is fully saturated.\n         * @param alpha Alpha channel to apply to the computed color\n         * @param value The strength of the color, where 0 is black.\n         * @param colorSpace The RGB color space used to calculate the Color from the HSV values.\n         */\n        public fun hsv(\n            hue: Float,\n            saturation: Float,\n            value: Float,\n            alpha: Float = 1f,\n            colorSpace: Rgb = ColorSpaces.Srgb,\n        ): Color {\n            requirePrecondition(hue in 0f..360f && saturation in 0f..1f && value in 0f..1f) {\n                \"HSV ($hue, $saturation, $value) must be in range (0..360, 0..1, 0..1)\"\n            }\n            val red = hsvToRgbComponent(5, hue, saturation, value)\n            val green = hsvToRgbComponent(3, hue, saturation, value)\n            val blue = hsvToRgbComponent(1, hue, saturation, value)\n            return Color(red, green, blue, alpha, colorSpace)\n        }\n\n        private fun hsvToRgbComponent(n: Int, h: Float, s: Float, v: Float): Float {\n            val k = (n.toFloat() + h / 60f) % 6f\n            return v - (v * s * max(0f, minOf(k, 4 - k, 1f)))\n        }"
         }
       ],
       "relatedIds": [],
@@ -87572,8 +87529,8 @@
         {
           "id": "contract-modifier-node-attachment-scope-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
           "startLine": 175,
           "endLine": 192,
@@ -91960,8 +91917,8 @@
         {
           "id": "contract-androidview-callback-parameters-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 179,
           "endLine": 190,
@@ -91997,8 +91954,8 @@
         {
           "id": "contract-androidview-factory-reuse-release-source",
           "kind": "code",
-          "resource": "https://android.googlesource.com/platform/frameworks/support/+/e2a0e05d4ff9fbd003db95dc31f783f674b50786/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-          "revision": "e2a0e05d4ff9fbd003db95dc31f783f674b50786",
+          "resource": "https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+          "revision": "f40868662ced629bbdf35a988e5a9d3a9606b76f",
           "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
           "startLine": 110,
           "endLine": 165,
@@ -96208,7 +96165,7 @@
     {
       "id": "live-compose-guide-animation-advanced-main-content-2",
       "title": "Introduction",
-      "body": "ongoing animation is intercepted.\n\nDuring a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.\n\nfun Modifier.swipeToDismiss(\n    onDismissed: () -> Unit\n): Modifier = composed {\n    val offsetX = remember { Animatable(0f) }\n    pointerInput(Unit) {\n        // Used to calculate fling decay.\n        val decay = splineBasedDecay<Float>(this)\n        // Use suspend functions for touch events and the Animatable.\n        coroutineScope {\n            while (true) {\n                val velocityTracker = VelocityTracker()\n                // Stop any ongoing animation.\n                offsetX.stop()\n                awaitPointerEventScope {\n                    // Detect a touch down event.\n                    val pointerId = awaitFirstDown().id\n\n                    horizontalDrag(pointerId) { change ->\n                        // Update the animation value with touch events.\n                        launch {\n                            offsetX.snapTo(\n                                offsetX.value + change.positionChange().x\n                            )\n                        }\n                        velocityTracker.addPosition(\n                            change.uptimeMillis,\n                            change.position\n                        )\n                    }\n                }\n                // No longer receiving touch events. Prepare the animation.\n                val velocity = velocityTracker.calculateVelocity().x\n                val targetOffsetX = decay.calculateTargetValue(\n                    offsetX.value,\n                    velocity\n                )\n                // The animation stops when it reaches the bounds.\n                offsetX.updateBounds(\n                    lowerBound = -size.width.toFloat(),\n                    upperBound = size.width.toFloat()\n                )",
+      "body": "ongoing animation is intercepted.\n\nDuring a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.\n\nfun Modifier.swipeToDismiss(\n    offsetX: Animatable<Float, AnimationVector1D>,\n    onDismissed: () -> Unit\n): Modifier = pointerInput(offsetX, onDismissed) {\n    // Used to calculate fling decay.\n    val decay = splineBasedDecay<Float>(this)\n    // Use suspend functions for touch events and the Animatable.\n    coroutineScope {\n        while (true) {\n            val velocityTracker = VelocityTracker()\n            // Stop any ongoing animation.\n            offsetX.stop()\n            awaitPointerEventScope {\n                // Detect a touch down event.\n                val pointerId = awaitFirstDown().id\n\n                horizontalDrag(pointerId) { change ->\n                    // Update the animation value with touch events.\n                    launch {\n                        offsetX.snapTo(\n                            offsetX.value + change.positionChange().x\n                        )\n                    }\n                    velocityTracker.addPosition(\n                        change.uptimeMillis,\n                        change.position\n                    )\n                }\n            }\n            // No longer receiving touch events. Prepare the animation.\n            val velocity = velocityTracker.calculateVelocity().x\n            val targetOffsetX = decay.calculateTargetValue(\n                offsetX.value,\n                velocity\n            )\n            // The animation stops when it reaches the bounds.\n            offsetX.updateBounds(\n                lowerBound = -size.width.toFloat(),\n                upperBound = size.width.toFloat()\n            )\n            launch {\n                if (targetOffsetX.absoluteValue <= size.width) {\n                    // Not enough velocity; Slide back.",
       "aliases": [
         "androidx.compose.animation.core.Animatable"
       ],
@@ -96223,10 +96180,10 @@
           "id": "live-compose-guide-animation-advanced-main-content-2-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/animation/advanced#main-content",
-          "revision": "web:compose-guide-animation-advanced:content@sha256:51327fbb94bc9e0dd4d6c4715649a59aeadff4eca2b9da2976f600bac9431b55",
-          "sha256": "f2f82bab299653307faf0bbc0e31c7b7350f3b0cb68c52aa8352aa0d4fd52624",
+          "revision": "web:compose-guide-animation-advanced:content@sha256:8ed99543d4c70f0fc64ee272d946d6b83b6d7278cca50e87594d12df456779ad",
+          "sha256": "a98ded67ea26e5aafddb04210d287d0b3a910c2879d5b7c90eb0464bd17cdfda",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "ongoing animation is intercepted.\n\nDuring a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.\n\nfun Modifier.swipeToDismiss(\n    onDismissed: () -> Unit\n): Modifier = composed {\n    val offsetX = remember { Animatable(0f) }\n    pointerInput(Unit) {\n        // Used to calculate fling decay.\n        val decay = splineBasedDecay<Float>(this)\n        // Use suspend functions for touch events and the Animatable.\n        coroutineScope {\n            while (true) {\n                val velocityTracker = VelocityTracker()\n                // Stop any ongoing animation.\n                offsetX.stop()\n                awaitPointerEventScope {\n                    // Detect a touch down event.\n                    val pointerId = awaitFirstDown().id\n\n                    horizontalDrag(pointerId) { change ->\n                        // Update the animation value with touch events.\n                        launch {\n                            offsetX.snapTo(\n                                offsetX.value + change.positionChange().x\n                            )\n                        }\n                        velocityTracker.addPosition(\n                            change.uptimeMillis,\n                            change.position\n                        )\n                    }\n                }\n                // No longer receiving touch events. Prepare the animation.\n                val velocity = velocityTracker.calculateVelocity().x\n                val targetOffsetX = decay.calculateTargetValue(\n                    offsetX.value,\n                    velocity\n                )\n                // The animation stops when it reaches the bounds.\n                offsetX.updateBounds(\n                    lowerBound = -size.width.toFloat(),\n                    upperBound = size.width.toFloat()\n                )"
+          "excerpt": "ongoing animation is intercepted.\n\nDuring a drag event, the modifier uses snapTo to update the Animatable value with the value calculated from touch events. For fling, Compose provides VelocityTracker to record drag events and calculate velocity. The velocity can be fed directly to animateDecay for the fling animation. To slide the offset value back to the original position, the modifier specifies the target offset value of 0f with the animateTo method.\n\nfun Modifier.swipeToDismiss(\n    offsetX: Animatable<Float, AnimationVector1D>,\n    onDismissed: () -> Unit\n): Modifier = pointerInput(offsetX, onDismissed) {\n    // Used to calculate fling decay.\n    val decay = splineBasedDecay<Float>(this)\n    // Use suspend functions for touch events and the Animatable.\n    coroutineScope {\n        while (true) {\n            val velocityTracker = VelocityTracker()\n            // Stop any ongoing animation.\n            offsetX.stop()\n            awaitPointerEventScope {\n                // Detect a touch down event.\n                val pointerId = awaitFirstDown().id\n\n                horizontalDrag(pointerId) { change ->\n                    // Update the animation value with touch events.\n                    launch {\n                        offsetX.snapTo(\n                            offsetX.value + change.positionChange().x\n                        )\n                    }\n                    velocityTracker.addPosition(\n                        change.uptimeMillis,\n                        change.position\n                    )\n                }\n            }\n            // No longer receiving touch events. Prepare the animation.\n            val velocity = velocityTracker.calculateVelocity().x\n            val targetOffsetX = decay.calculateTargetValue(\n                offsetX.value,\n                velocity\n            )\n            // The animation stops when it reaches the bounds.\n            offsetX.updateBounds(\n                lowerBound = -size.width.toFloat(),\n                upperBound = size.width.toFloat()\n            )\n            launch {\n                if (targetOffsetX.absoluteValue <= size.width) {\n                    // Not enough velocity; Slide back."
         }
       ],
       "relatedIds": [],
@@ -96244,7 +96201,7 @@
     {
       "id": "live-compose-guide-animation-advanced-main-content-3",
       "title": "Introduction",
-      "body": "launch {\n                    if (targetOffsetX.absoluteValue <= size.width) {\n                        // Not enough velocity; Slide back.\n                        offsetX.animateTo(\n                            targetValue = 0f,\n                            initialVelocity = velocity\n                        )\n                    } else {\n                        // The element was swiped away.\n                        offsetX.animateDecay(velocity, decay)\n                        onDismissed()\n                    }\n                }\n            }\n        }\n    }\n        .offset { IntOffset(offsetX.value.roundToInt(), 0) }\n}AdvancedAnimationSnippets.kt",
+      "body": "offsetX.animateTo(\n                        targetValue = 0f,\n                        initialVelocity = velocity\n                    )\n                } else {\n                    // The element was swiped away.\n                    offsetX.animateDecay(velocity, decay)\n                    onDismissed()\n                }\n            }\n        }\n    }\n}\n    .offset { IntOffset(offsetX.value.roundToInt(), 0) }AdvancedAnimationSnippets.kt",
       "aliases": [],
       "requires": [
         {
@@ -96257,10 +96214,10 @@
           "id": "live-compose-guide-animation-advanced-main-content-3-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/animation/advanced#main-content",
-          "revision": "web:compose-guide-animation-advanced:content@sha256:51327fbb94bc9e0dd4d6c4715649a59aeadff4eca2b9da2976f600bac9431b55",
-          "sha256": "eb44e8127f217d3f7836f7f86163b5c2980fcea0a588e81266a3274c27f2102a",
+          "revision": "web:compose-guide-animation-advanced:content@sha256:8ed99543d4c70f0fc64ee272d946d6b83b6d7278cca50e87594d12df456779ad",
+          "sha256": "2de74956f6ccedde0eb6448a0fef736d729bf5d3995ff8619ec0fd676de3d525",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "launch {\n                    if (targetOffsetX.absoluteValue <= size.width) {\n                        // Not enough velocity; Slide back.\n                        offsetX.animateTo(\n                            targetValue = 0f,\n                            initialVelocity = velocity\n                        )\n                    } else {\n                        // The element was swiped away.\n                        offsetX.animateDecay(velocity, decay)\n                        onDismissed()\n                    }\n                }\n            }\n        }\n    }\n        .offset { IntOffset(offsetX.value.roundToInt(), 0) }\n}AdvancedAnimationSnippets.kt"
+          "excerpt": "offsetX.animateTo(\n                        targetValue = 0f,\n                        initialVelocity = velocity\n                    )\n                } else {\n                    // The element was swiped away.\n                    offsetX.animateDecay(velocity, decay)\n                    onDismissed()\n                }\n            }\n        }\n    }\n}\n    .offset { IntOffset(offsetX.value.roundToInt(), 0) }AdvancedAnimationSnippets.kt"
         }
       ],
       "relatedIds": [],
@@ -98608,7 +98565,7 @@
     {
       "id": "live-compose-guide-animation-testing-main-content",
       "title": "Introduction",
-      "body": "Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.\n\nComposeTestRule exposes its test clock as mainClock. You can set the autoAdvance property to false to control the clock in your test code. After initiating the animation you want to test, the clock can be moved forward with advanceTimeBy.\n\nOne thing to note here is that advanceTimeBy doesn't move the clock exactly by the specified duration. Rather, it rounds it up to the nearest duration that is a multiple of the frame duration.\n\n@get:Rule\nval rule = createComposeRule()\n\n@Test\nfun testAnimationWithClock() {\n    // Pause animations\n    rule.mainClock.autoAdvance = false\n    var enabled by mutableStateOf(false)\n    rule.setContent {\n        val color by animateColorAsState(\n            targetValue = if (enabled) Color.Red else Color.Green,\n            animationSpec = tween(durationMillis = 250)\n        )\n        Box(Modifier.size(64.dp).background(color))\n    }\n\n    // Initiate the animation.\n    enabled = true\n\n    // Let the animation proceed.\n    rule.mainClock.advanceTimeBy(50L)\n\n    // Compare the result with the image showing the expected result.\n    // `assertAgainGolden` needs to be implemented in your code.\n    rule.onRoot().captureToImage().assertAgainstGolden()\n}AnimationTestingSnippets.kt",
+      "body": "Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.\n\nComposeTestRule exposes its test clock as mainClock. You can set the autoAdvance property to false to control the clock in your test code. After initiating the animation you want to test, the clock can be moved forward with advanceTimeBy.\n\nOne thing to note here is that advanceTimeBy doesn't move the clock exactly by the specified duration. Rather, it rounds it up to the nearest duration that is a multiple of the frame duration.\n\n@get:Rule\nval rule = createComposeRule()\n\n@Test\nfun testAnimationWithClock() {\n    // Pause animations\n    rule.mainClock.autoAdvance = false\n    var enabled by mutableStateOf(false)\n    rule.setContent {\n        val color by animateColorAsState(\n            targetValue = if (enabled) Color.Red else Color.Green,\n            animationSpec = tween(durationMillis = 250)\n        )\n        Box(Modifier.size(64.dp).background(color))\n    }\n\n    // Initiate the animation.\n    enabled = true\n\n    // Let the animation proceed.\n    rule.mainClock.advanceTimeBy(50L)\n\n    // Compare the result with the image showing the expected result.\n    // `assertAgainstGolden` needs to be implemented in your code.\n    rule.onRoot().captureToImage().assertAgainstGolden()\n}AnimationTestingSnippets.kt",
       "aliases": [],
       "requires": [
         {
@@ -98621,10 +98578,10 @@
           "id": "live-compose-guide-animation-testing-main-content-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/animation/testing#main-content",
-          "revision": "web:compose-guide-animation-testing:content@sha256:0a1b60bb6144f290a9a2e4b5c403e16f61bdd3aa15aed6678a3473c16ac4423b",
-          "sha256": "e69338a67ac768a032db9b3389886d2da444648c68177860399287a9bd3f743c",
+          "revision": "web:compose-guide-animation-testing:content@sha256:285233ddceb698d946c1f8d3a0bc90f21494b22237299d2df9bd16d817e1b818",
+          "sha256": "853fc4e87ecfd8f3b453c0a3f181e65fe70c4f43329df6d4da6ada3c7dee6d55",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.\n\nComposeTestRule exposes its test clock as mainClock. You can set the autoAdvance property to false to control the clock in your test code. After initiating the animation you want to test, the clock can be moved forward with advanceTimeBy.\n\nOne thing to note here is that advanceTimeBy doesn't move the clock exactly by the specified duration. Rather, it rounds it up to the nearest duration that is a multiple of the frame duration.\n\n@get:Rule\nval rule = createComposeRule()\n\n@Test\nfun testAnimationWithClock() {\n    // Pause animations\n    rule.mainClock.autoAdvance = false\n    var enabled by mutableStateOf(false)\n    rule.setContent {\n        val color by animateColorAsState(\n            targetValue = if (enabled) Color.Red else Color.Green,\n            animationSpec = tween(durationMillis = 250)\n        )\n        Box(Modifier.size(64.dp).background(color))\n    }\n\n    // Initiate the animation.\n    enabled = true\n\n    // Let the animation proceed.\n    rule.mainClock.advanceTimeBy(50L)\n\n    // Compare the result with the image showing the expected result.\n    // `assertAgainGolden` needs to be implemented in your code.\n    rule.onRoot().captureToImage().assertAgainstGolden()\n}AnimationTestingSnippets.kt"
+          "excerpt": "Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.\n\nComposeTestRule exposes its test clock as mainClock. You can set the autoAdvance property to false to control the clock in your test code. After initiating the animation you want to test, the clock can be moved forward with advanceTimeBy.\n\nOne thing to note here is that advanceTimeBy doesn't move the clock exactly by the specified duration. Rather, it rounds it up to the nearest duration that is a multiple of the frame duration.\n\n@get:Rule\nval rule = createComposeRule()\n\n@Test\nfun testAnimationWithClock() {\n    // Pause animations\n    rule.mainClock.autoAdvance = false\n    var enabled by mutableStateOf(false)\n    rule.setContent {\n        val color by animateColorAsState(\n            targetValue = if (enabled) Color.Red else Color.Green,\n            animationSpec = tween(durationMillis = 250)\n        )\n        Box(Modifier.size(64.dp).background(color))\n    }\n\n    // Initiate the animation.\n    enabled = true\n\n    // Let the animation proceed.\n    rule.mainClock.advanceTimeBy(50L)\n\n    // Compare the result with the image showing the expected result.\n    // `assertAgainstGolden` needs to be implemented in your code.\n    rule.onRoot().captureToImage().assertAgainstGolden()\n}AnimationTestingSnippets.kt"
         }
       ],
       "relatedIds": [],
@@ -114492,7 +114449,7 @@
     {
       "id": "live-compose-guide-performance-tracing-set-composition",
       "title": "Composition tracing setup",
-      "body": "To try out the composition tracing in your project, you need to update to at least the following versions:\n\nAndroid Studio Flamingo\n\nCompose UI: 1.3.0\n\nCompose Compiler: 1.3.0\n\nThe device or emulator you run your trace on must also be at minimum API level 30.\n\nAdditionally, you need to add a new dependency on Compose Runtime Tracing:\n\nimplementation(\"androidx.compose.runtime:runtime-tracing:1.13.0\")\n\nIf you are using the Compose BOM, you don't have to specify the version:\n\nval composeBom = platform(\"androidx.compose:compose-bom:2026.11.01\")\nimplementation(composeBom)\n// ...\n\n// dependency without a version\nimplementation(\"androidx.compose.runtime:runtime-tracing\")\n\nWith this dependency, when you take a system trace that includes recomposition, you can see the composable functions automatically.",
+      "body": "To try out the composition tracing in your project, you need to update to at least the following versions:\n\nAndroid Studio Flamingo\n\nCompose UI: 1.3.0\n\nCompose Compiler: 1.3.0\n\nThe device or emulator you run your trace on must also be at minimum API level 30.\n\nAdditionally, you need to add a new dependency on Compose Runtime Tracing:\n\nimplementation(\"androidx.compose.runtime:runtime-tracing:1.13.1\")\n\nIf you are using the Compose BOM, you don't have to specify the version:\n\nval composeBom = platform(\"androidx.compose:compose-bom:2026.12.00\")\nimplementation(composeBom)\n// ...\n\n// dependency without a version\nimplementation(\"androidx.compose.runtime:runtime-tracing\")\n\nWith this dependency, when you take a system trace that includes recomposition, you can see the composable functions automatically.",
       "aliases": [],
       "requires": [
         {
@@ -114505,10 +114462,10 @@
           "id": "live-compose-guide-performance-tracing-set-composition-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/tooling/tracing#set-composition",
-          "revision": "web:compose-guide-performance-tracing:content@sha256:cbdf546dc63bd016eb41923da552aef4dda61b3cbde9b18d0edc3669e16bf94b",
-          "sha256": "36f88b44d7e8411c24bbc71b663030d3a3cd62bf3c411bb0c154a541731fdf52",
+          "revision": "web:compose-guide-performance-tracing:content@sha256:4ee63e07b2bbe5563832e8055ce943cf0f0c73d733e8263ee530ee7d61818f53",
+          "sha256": "1725a747335038f1997e25a9bf507214e87411e918aa97cc6ba1f95be69ddbc5",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "To try out the composition tracing in your project, you need to update to at least the following versions:\n\nAndroid Studio Flamingo\n\nCompose UI: 1.3.0\n\nCompose Compiler: 1.3.0\n\nThe device or emulator you run your trace on must also be at minimum API level 30.\n\nAdditionally, you need to add a new dependency on Compose Runtime Tracing:\n\nimplementation(\"androidx.compose.runtime:runtime-tracing:1.13.0\")\n\nIf you are using the Compose BOM, you don't have to specify the version:\n\nval composeBom = platform(\"androidx.compose:compose-bom:2026.11.01\")\nimplementation(composeBom)\n// ...\n\n// dependency without a version\nimplementation(\"androidx.compose.runtime:runtime-tracing\")\n\nWith this dependency, when you take a system trace that includes recomposition, you can see the composable functions automatically."
+          "excerpt": "To try out the composition tracing in your project, you need to update to at least the following versions:\n\nAndroid Studio Flamingo\n\nCompose UI: 1.3.0\n\nCompose Compiler: 1.3.0\n\nThe device or emulator you run your trace on must also be at minimum API level 30.\n\nAdditionally, you need to add a new dependency on Compose Runtime Tracing:\n\nimplementation(\"androidx.compose.runtime:runtime-tracing:1.13.1\")\n\nIf you are using the Compose BOM, you don't have to specify the version:\n\nval composeBom = platform(\"androidx.compose:compose-bom:2026.12.00\")\nimplementation(composeBom)\n// ...\n\n// dependency without a version\nimplementation(\"androidx.compose.runtime:runtime-tracing\")\n\nWith this dependency, when you take a system trace that includes recomposition, you can see the composable functions automatically."
         }
       ],
       "relatedIds": [],
@@ -115891,7 +115848,7 @@
     {
       "id": "live-compose-guide-state-groovy-1",
       "title": "Groovy",
-      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-livedata:1.13.0\"\n}\n\nRxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:",
+      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-livedata:1.13.1\"\n}\n\nRxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:",
       "aliases": [
         "androidx.compose.runtime.State"
       ],
@@ -115906,10 +115863,10 @@
           "id": "live-compose-guide-state-groovy-1-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#groovy_1",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "2a976e1d2193b9031e3ccc700e63b9979f410606ab36640dcfb69b72c532eb73",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "81a4b872a97dda3738b147eac9d4cdd12841f584ac7d27559217d36f28beea8b",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-livedata:1.13.0\"\n}\n\nRxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:"
+          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-livedata:1.13.1\"\n}\n\nRxJava2: subscribeAsState() subscribeAsState() are extension functions that transform RxJava2's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:"
         }
       ],
       "relatedIds": [],
@@ -115927,7 +115884,7 @@
     {
       "id": "live-compose-guide-state-groovy-2",
       "title": "Groovy",
-      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava2:1.13.0\"\n}\n\nRxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:",
+      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava2:1.13.1\"\n}\n\nRxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:",
       "aliases": [
         "androidx.compose.runtime.State"
       ],
@@ -115942,10 +115899,10 @@
           "id": "live-compose-guide-state-groovy-2-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#groovy_2",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "c8e13705db96120fcdca352cab88f5b3bfce3cdc0674be06522ad6760d3c90f9",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "17aeeb136b7c6d470ab28a0de94b10adcd2d28c214994ef342721094eb34331a",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava2:1.13.0\"\n}\n\nRxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:"
+          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava2:1.13.1\"\n}\n\nRxJava3: subscribeAsState() subscribeAsState() are extension functions that transform RxJava3's reactive streams (e.g. Single, Observable, Completable) into Compose State. The following dependency is required in the build.gradle file:"
         }
       ],
       "relatedIds": [],
@@ -115963,7 +115920,7 @@
     {
       "id": "live-compose-guide-state-groovy-3",
       "title": "Groovy",
-      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava3:1.13.0\"\n}",
+      "body": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava3:1.13.1\"\n}",
       "aliases": [],
       "requires": [
         {
@@ -115976,10 +115933,10 @@
           "id": "live-compose-guide-state-groovy-3-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#groovy_3",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "da096b667becaa7010706240a812a4fb484a58f48703af6dbff1874d7283f9f1",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "326683f06c2651c20bee4b47e16a6dec8883ff7ad7e069622abb3a249c84e889",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava3:1.13.0\"\n}"
+          "excerpt": "dependencies {\n      ...\n      implementation \"androidx.compose.runtime:runtime-rxjava3:1.13.1\"\n}"
         }
       ],
       "relatedIds": [],
@@ -116031,7 +115988,7 @@
     {
       "id": "live-compose-guide-state-kotlin-1",
       "title": "Kotlin",
-      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-livedata:1.13.0\")\n}",
+      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-livedata:1.13.1\")\n}",
       "aliases": [],
       "requires": [
         {
@@ -116044,10 +116001,10 @@
           "id": "live-compose-guide-state-kotlin-1-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#kotlin_1",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "5ad51e79add85cc2277aafa8705770beb3e08357395a3fb96c2f2b4ebbae8d1c",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "0dfe1d823f244703e9e9fe5c93e7c439bb1cf93a28fb4a1222207f79e4625408",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-livedata:1.13.0\")\n}"
+          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-livedata:1.13.1\")\n}"
         }
       ],
       "relatedIds": [],
@@ -116065,7 +116022,7 @@
     {
       "id": "live-compose-guide-state-kotlin-2",
       "title": "Kotlin",
-      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava2:1.13.0\")\n}",
+      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava2:1.13.1\")\n}",
       "aliases": [],
       "requires": [
         {
@@ -116078,10 +116035,10 @@
           "id": "live-compose-guide-state-kotlin-2-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#kotlin_2",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "b8f2a5adb20dbb2f90dbac34ffd1f668c707903e001401491b8f55bd5b00522e",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "ec9909301e73a2663c9c3f5bdeb14ebe4938d9383d8372bb1031b0b948bc4fcc",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava2:1.13.0\")\n}"
+          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava2:1.13.1\")\n}"
         }
       ],
       "relatedIds": [],
@@ -116099,7 +116056,7 @@
     {
       "id": "live-compose-guide-state-kotlin-3",
       "title": "Kotlin",
-      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava3:1.13.0\")\n}",
+      "body": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava3:1.13.1\")\n}",
       "aliases": [],
       "requires": [
         {
@@ -116112,10 +116069,10 @@
           "id": "live-compose-guide-state-kotlin-3-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/state#kotlin_3",
-          "revision": "web:compose-guide-state:content@sha256:31ad5798c11e6d4be464d0440f54a4aec18b0e68be28eb05dd61df874cc1e561",
-          "sha256": "a5455c9090f2a6e31ddb20f8d84fe7028dab3664fa8cc1e9c4f05d0a0ee08054",
+          "revision": "web:compose-guide-state:content@sha256:8e6ecec14135af08307f3dad976fa555e4efcf7b9c7c022b81d5b48ce02f7a1b",
+          "sha256": "475025c9f7e2b05e198f4c02d42b200804a43fcf4629f8ae342815e783dcc42a",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava3:1.13.0\")\n}"
+          "excerpt": "dependencies {\n      ...\n      implementation(\"androidx.compose.runtime:runtime-rxjava3:1.13.1\")\n}"
         }
       ],
       "relatedIds": [],
@@ -119775,7 +119732,7 @@
     {
       "id": "live-compose-guide-text-fonts-use-downloadable-fonts",
       "title": "Use downloadable fonts programmatically",
-      "body": "To download a font programmatically from within your app, follow these steps:\n\nAdd the dependency: Groovy dependencies { ... implementation \"androidx.compose.ui:ui-text-google-fonts:1.13.0\" }Kotlin dependencies { ... implementation(\"androidx.compose.ui:ui-text-google-fonts:1.13.0\") }\n\nInitialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = \"com.google.android.gms.fonts\", providerPackage = \"com.google.android.gms\", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.\n\nDefine a FontFamily: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font(googleFont = fontName, fontProvider = provider) )TextDownloadableFontsSnippets.kt You can query for other parameters for your font like weight and style with FontWeight and FontStyle respectively: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font( googleFont = fontName, fontProvider = provider, weight = FontWeight.Bold, style = FontStyle.Italic ) )TextDownloadableFontsSnippets.kt\n\nConfigure the FontFamily to be used in your Text composable function:\n\nText(\n    fontFamily = fontFamily, text = \"Hello World!\"\n)TextDownloadableFontsSnippets.kt\n\nYou can also define Typography to use your FontFamily:\n\nval MyTypography = Typography(\n    bodyMedium = TextStyle(\n        fontFamily = fontFamily, fontWeight = FontWeight.Normal, fontSize = 12.sp/*...*/\n    ),\n    bodyLarge = TextStyle(\n        fontFamily =",
+      "body": "To download a font programmatically from within your app, follow these steps:\n\nAdd the dependency: Groovy dependencies { ... implementation \"androidx.compose.ui:ui-text-google-fonts:1.13.1\" }Kotlin dependencies { ... implementation(\"androidx.compose.ui:ui-text-google-fonts:1.13.1\") }\n\nInitialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = \"com.google.android.gms.fonts\", providerPackage = \"com.google.android.gms\", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.\n\nDefine a FontFamily: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font(googleFont = fontName, fontProvider = provider) )TextDownloadableFontsSnippets.kt You can query for other parameters for your font like weight and style with FontWeight and FontStyle respectively: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font( googleFont = fontName, fontProvider = provider, weight = FontWeight.Bold, style = FontStyle.Italic ) )TextDownloadableFontsSnippets.kt\n\nConfigure the FontFamily to be used in your Text composable function:\n\nText(\n    fontFamily = fontFamily, text = \"Hello World!\"\n)TextDownloadableFontsSnippets.kt\n\nYou can also define Typography to use your FontFamily:\n\nval MyTypography = Typography(\n    bodyMedium = TextStyle(\n        fontFamily = fontFamily, fontWeight = FontWeight.Normal, fontSize = 12.sp/*...*/\n    ),\n    bodyLarge = TextStyle(\n        fontFamily =",
       "aliases": [
         "androidx.compose.ui.text.font.Font",
         "androidx.compose.ui.text.font.FontFamily",
@@ -119792,10 +119749,10 @@
           "id": "live-compose-guide-text-fonts-use-downloadable-fonts-source",
           "kind": "guide",
           "resource": "https://developer.android.com/develop/ui/compose/text/fonts#use-downloadable-fonts",
-          "revision": "web:compose-guide-text-fonts:content@sha256:d31f4424e59ab9fd899057e3f0099b32f1ac96401088d32e30240c9cadbd6174",
-          "sha256": "41055d13c83d8ba4b16dfbc1af768890de86e2d687193d6afd3df2acfba3c904",
+          "revision": "web:compose-guide-text-fonts:content@sha256:5120ec9fab4f063ef26e2b134f8247c81eb038e3b8e8ff7711fe4f25cd98242b",
+          "sha256": "c7c433991d04ed69aa13c25d0246b2f4bfd87010600fc379daa6cc854bce814e",
           "license": "Apache-2.0 (https://developer.android.com/license)",
-          "excerpt": "To download a font programmatically from within your app, follow these steps:\n\nAdd the dependency: Groovy dependencies { ... implementation \"androidx.compose.ui:ui-text-google-fonts:1.13.0\" }Kotlin dependencies { ... implementation(\"androidx.compose.ui:ui-text-google-fonts:1.13.0\") }\n\nInitialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = \"com.google.android.gms.fonts\", providerPackage = \"com.google.android.gms\", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.\n\nDefine a FontFamily: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font(googleFont = fontName, fontProvider = provider) )TextDownloadableFontsSnippets.kt You can query for other parameters for your font like weight and style with FontWeight and FontStyle respectively: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font( googleFont = fontName, fontProvider = provider, weight = FontWeight.Bold, style = FontStyle.Italic ) )TextDownloadableFontsSnippets.kt\n\nConfigure the FontFamily to be used in your Text composable function:\n\nText(\n    fontFamily = fontFamily, text = \"Hello World!\"\n)TextDownloadableFontsSnippets.kt\n\nYou can also define Typography to use your FontFamily:\n\nval MyTypography = Typography(\n    bodyMedium = TextStyle(\n        fontFamily = fontFamily, fontWeight = FontWeight.Normal, fontSize = 12.sp/*...*/\n    ),\n    bodyLarge = TextStyle(\n        fontFamily ="
+          "excerpt": "To download a font programmatically from within your app, follow these steps:\n\nAdd the dependency: Groovy dependencies { ... implementation \"androidx.compose.ui:ui-text-google-fonts:1.13.1\" }Kotlin dependencies { ... implementation(\"androidx.compose.ui:ui-text-google-fonts:1.13.1\") }\n\nInitialize the GoogleFont.Provider with the credentials for Google Fonts: val provider = GoogleFont.Provider( providerAuthority = \"com.google.android.gms.fonts\", providerPackage = \"com.google.android.gms\", certificates = R.array.com_google_android_gms_fonts_certs )TextDownloadableFontsSnippets.kt The parameters the provider receives are: The font provider authority for Google Fonts. The font provider package to verify the identity of the provider. A list of sets of hashes for the certificates to verify the identity of the provider. You can find the hashes required for the Google Fonts provider in the font_certs.xml file in the Jetchat sample app.\n\nDefine a FontFamily: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font(googleFont = fontName, fontProvider = provider) )TextDownloadableFontsSnippets.kt You can query for other parameters for your font like weight and style with FontWeight and FontStyle respectively: // ... import androidx.compose.ui.text.googlefonts.GoogleFont import androidx.compose.ui.text.font.FontFamily import androidx.compose.ui.text.googlefonts.Font // ... val fontName = GoogleFont(\"Lobster Two\") val fontFamily = FontFamily( Font( googleFont = fontName, fontProvider = provider, weight = FontWeight.Bold, style = FontStyle.Italic ) )TextDownloadableFontsSnippets.kt\n\nConfigure the FontFamily to be used in your Text composable function:\n\nText(\n    fontFamily = fontFamily, text = \"Hello World!\"\n)TextDownloadableFontsSnippets.kt\n\nYou can also define Typography to use your FontFamily:\n\nval MyTypography = Typography(\n    bodyMedium = TextStyle(\n        fontFamily = fontFamily, fontWeight = FontWeight.Normal, fontSize = 12.sp/*...*/\n    ),\n    bodyLarge = TextStyle(\n        fontFamily ="
         }
       ],
       "relatedIds": [],

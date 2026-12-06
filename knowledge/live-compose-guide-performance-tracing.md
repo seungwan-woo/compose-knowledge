@@ -165,8 +165,8 @@ sources:
   - id: live-compose-guide-performance-tracing-set-composition-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/tooling/tracing#set-composition
-    revision: web:compose-guide-performance-tracing:content@sha256:cbdf546dc63bd016eb41923da552aef4dda61b3cbde9b18d0edc3669e16bf94b
-    sha256: 36f88b44d7e8411c24bbc71b663030d3a3cd62bf3c411bb0c154a541731fdf52
+    revision: web:compose-guide-performance-tracing:content@sha256:4ee63e07b2bbe5563832e8055ce943cf0f0c73d733e8263ee530ee7d61818f53
+    sha256: 1725a747335038f1997e25a9bf507214e87411e918aa97cc6ba1f95be69ddbc5
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To try out the composition tracing in your project, you need to update to at least the following versions:
@@ -181,11 +181,11 @@ sources:
 
       Additionally, you need to add a new dependency on Compose Runtime Tracing:
 
-      implementation("androidx.compose.runtime:runtime-tracing:1.13.0")
+      implementation("androidx.compose.runtime:runtime-tracing:1.13.1")
 
       If you are using the Compose BOM, you don't have to specify the version:
 
-      val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+      val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
       implementation(composeBom)
       // ...
 
@@ -533,11 +533,11 @@ The device or emulator you run your trace on must also be at minimum API level 3
 
 Additionally, you need to add a new dependency on Compose Runtime Tracing:
 
-implementation("androidx.compose.runtime:runtime-tracing:1.13.0")
+implementation("androidx.compose.runtime:runtime-tracing:1.13.1")
 
 If you are using the Compose BOM, you don't have to specify the version:
 
-val composeBom = platform("androidx.compose:compose-bom:2026.11.01")
+val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
 implementation(composeBom)
 // ...
 

@@ -43,8 +43,8 @@ sources:
   - id: live-compose-guide-animation-testing-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/testing#main-content
-    revision: web:compose-guide-animation-testing:content@sha256:0a1b60bb6144f290a9a2e4b5c403e16f61bdd3aa15aed6678a3473c16ac4423b
-    sha256: e69338a67ac768a032db9b3389886d2da444648c68177860399287a9bd3f743c
+    revision: web:compose-guide-animation-testing:content@sha256:285233ddceb698d946c1f8d3a0bc90f21494b22237299d2df9bd16d817e1b818
+    sha256: 853fc4e87ecfd8f3b453c0a3f181e65fe70c4f43329df6d4da6ada3c7dee6d55
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Compose offers ComposeTestRule that lets you write tests for animations in a deterministic manner with full control over the test clock. This lets you verify intermediate animation values. In addition, a test can run quicker than the actual duration of the animation.
@@ -76,7 +76,7 @@ sources:
           rule.mainClock.advanceTimeBy(50L)
 
           // Compare the result with the image showing the expected result.
-          // `assertAgainGolden` needs to be implemented in your code.
+          // `assertAgainstGolden` needs to be implemented in your code.
           rule.onRoot().captureToImage().assertAgainstGolden()
       }AnimationTestingSnippets.kt
   - id: live-compose-guide-animation-testing-optimize-tests-source
@@ -231,7 +231,7 @@ fun testAnimationWithClock() {
     rule.mainClock.advanceTimeBy(50L)
 
     // Compare the result with the image showing the expected result.
-    // `assertAgainGolden` needs to be implemented in your code.
+    // `assertAgainstGolden` needs to be implemented in your code.
     rule.onRoot().captureToImage().assertAgainstGolden()
 }AnimationTestingSnippets.kt
 
