@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "698777fe3eff6782509c4b94dbd6a54c66b8a188d84b5ac9b8c240f95d0b3067",
+    "ATTRIBUTION.md": "19212abdf9c654de54eddfca2dabbc4e81d9a04aee01ab7f3bfb6a076ed9f111",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "ea8cdc9ab350ebd4d4d41e9e8a812aa5459b625a3ea98ef7c1f043e2d2946c7f",
+    "index/sections.json": "3fdd80e635cd97ab3a9a5901fc6458c4ac5b2d7eb7ce9b23ec6f688b00519a35",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -275,7 +275,8 @@
     "knowledge/tip-20261203.md": "c119ad083e1897d5a02d9137769977be2bf0d0662bcdf1852786141b35dd9eb7",
     "knowledge/tip-20261204.md": "f46e9582f15a73b48ea9c2ad08b400a0995b22ea48a554484576ecd327a43a96",
     "knowledge/tip-20261205.md": "e1fc6ea2a76682c0135795dfc424923c3bdd566d7ddcbdc8e320d1c100871b14",
-    "knowledge/tip-20261206.md": "4eefae24062ecb227d2bfe7eaa7bdd540c2eda2e2acf6d09a42663ab1732f693"
+    "knowledge/tip-20261206.md": "4eefae24062ecb227d2bfe7eaa7bdd540c2eda2e2acf6d09a42663ab1732f693",
+    "knowledge/tip-20261207.md": "da4a6361c17f14d376b3c94ebb92d34830f70f69e87e390c3d4bdd6f0e4bb470"
   },
   "inputRevisions": [
     "058aec35cb127974f0335c47b6a85b2e75390d72",
@@ -300,6 +301,7 @@
     "85adb4710d1b88293d5b912df1c6104e6fe38c41",
     "8de702c6c9d4767607f43e6228825c60ae1c6841",
     "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "aadd7d9dee1d504a00045eb6ca200ee567f30ac2",
     "aecce470261af232883b790016ce79fc51c962ca",
     "androidx.compose.material3:material3-android:1.3.2@sha256:3329e1a97328bbeda1e9c4f8305037ef6c13ab227af31b8ea65f757c2e791162",
     "androidx.compose.material3:material3-android:1.3.2@sha256:e58d105a4fcf1f65a6b2838ca8a6fe40b5784b5dba9ddcf27aabcdfc92b3e4e2",
