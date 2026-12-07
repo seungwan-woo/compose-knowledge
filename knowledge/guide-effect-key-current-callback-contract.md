@@ -9,8 +9,8 @@ tags:
 sources:
   - id: contract-launchedeffect-key-lifetime-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt
-    revision: f40868662ced629bbdf35a988e5a9d3a9606b76f
+    resource: https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt
+    revision: b97a56c7d89c9eea6a2626cada1658972ce9253f
     path: compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt
     startLine: 552
     endLine: 569
@@ -37,8 +37,8 @@ sources:
       }
   - id: contract-rememberupdatedstate-current-value-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
-    revision: f40868662ced629bbdf35a988e5a9d3a9606b76f
+    resource: https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
+    revision: b97a56c7d89c9eea6a2626cada1658972ce9253f
     path: compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
     startLine: 317
     endLine: 342
@@ -104,4 +104,4 @@ AI-assisted, reviewed guidance bound to exact raw evidence. Released-version app
 
 Guidance: LaunchedEffect launches on entry, cancels and relaunches when its key changes, and cancels on composition exit. Put values that must restart work in its keys. For a changing callback or parameter that must stay current without restarting the operation, create rememberUpdatedState during composition and read its returned State inside the long-lived effect. Limitation: do not route event-handler jobs through a MutableState effect key; use rememberCoroutineScope to launch jobs from callbacks.
 
-Sources: [contract-launchedeffect-key-lifetime-source](https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt), [contract-rememberupdatedstate-current-value-source](https://android.googlesource.com/platform/frameworks/support/+/f40868662ced629bbdf35a988e5a9d3a9606b76f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt)
+Sources: [contract-launchedeffect-key-lifetime-source](https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt), [contract-rememberupdatedstate-current-value-source](https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt)
