@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "19212abdf9c654de54eddfca2dabbc4e81d9a04aee01ab7f3bfb6a076ed9f111",
+    "ATTRIBUTION.md": "6ccfdb59d39e362341713db31e1ca176aac521f7c3be3b079184accca6e5910a",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "3fdd80e635cd97ab3a9a5901fc6458c4ac5b2d7eb7ce9b23ec6f688b00519a35",
+    "index/sections.json": "a7b22dc7803f92eb174fb0e21cfbc185368b98646849e96b80ebceb455767c59",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -276,7 +276,8 @@
     "knowledge/tip-20261204.md": "f46e9582f15a73b48ea9c2ad08b400a0995b22ea48a554484576ecd327a43a96",
     "knowledge/tip-20261205.md": "e1fc6ea2a76682c0135795dfc424923c3bdd566d7ddcbdc8e320d1c100871b14",
     "knowledge/tip-20261206.md": "4eefae24062ecb227d2bfe7eaa7bdd540c2eda2e2acf6d09a42663ab1732f693",
-    "knowledge/tip-20261207.md": "da4a6361c17f14d376b3c94ebb92d34830f70f69e87e390c3d4bdd6f0e4bb470"
+    "knowledge/tip-20261207.md": "da4a6361c17f14d376b3c94ebb92d34830f70f69e87e390c3d4bdd6f0e4bb470",
+    "knowledge/tip-20261208.md": "1d918165e8b8ebc64f13810db5709211c5958b0dc0ee36a7a2587ff14ab7e2f5"
   },
   "inputRevisions": [
     "058aec35cb127974f0335c47b6a85b2e75390d72",
@@ -306,6 +307,7 @@
     "androidx.compose.material3:material3-android:1.3.2@sha256:3329e1a97328bbeda1e9c4f8305037ef6c13ab227af31b8ea65f757c2e791162",
     "androidx.compose.material3:material3-android:1.3.2@sha256:e58d105a4fcf1f65a6b2838ca8a6fe40b5784b5dba9ddcf27aabcdfc92b3e4e2",
     "androidx.compose.ui:ui-android:1.7.8@sha256:0d72b414bba41ea48dc599cbd06d326cb860aa511bdf42fe8cbce07690cad8fc",
+    "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
     "b97a56c7d89c9eea6a2626cada1658972ce9253f",
     "c395005ece1a96fa54b051898031ab98a90323e9",
     "e12ff7d8fbe4c462632102feaaa7a6b646079a90",
