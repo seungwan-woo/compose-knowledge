@@ -23017,6 +23017,48 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261209-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L14-L16",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261209-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L18-L104",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261209-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L106-L111",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261209-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L113-L117",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261209-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L119-L121",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261209-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/43d149dbb10eaa4e62410e439c4d3ed7061e1047/docs/tips/2026-12-09.md#L123-L131",
+    "revision": "43d149dbb10eaa4e62410e439c4d3ed7061e1047",
+    "path": "docs/tips/2026-12-09.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "unknown-reference-source",
     "resource": "https://raw.githubusercontent.com/androidx/androidx/07bb66ae1eada12632eb10c75246d7b2c5ba6ede/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt",
     "revision": "07bb66ae1eada12632eb10c75246d7b2c5ba6ede",
