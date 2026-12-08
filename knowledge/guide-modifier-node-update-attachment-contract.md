@@ -9,8 +9,8 @@ tags:
 sources:
   - id: contract-modifier-node-attachment-scope-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    revision: b97a56c7d89c9eea6a2626cada1658972ce9253f
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
     startLine: 175
     endLine: 192
@@ -98,4 +98,4 @@ AI-assisted, reviewed guidance bound to exact raw evidence. Released-version app
 
 Guidance: Keep ModifierNodeElement immutable with consistent equals/hashCode. create builds the node when first applied; when equality detects changed inputs at the same position, update copies current properties into the existing node. Launch attachment-bound work in node.coroutineScope: it is accessible between onAttach and onDetach, throws if accessed while detached, and is cancelled after onDetach returns. Limitation: this establishes configuration updates and cleanup of that coroutine scope, not arbitrary external-resource cleanup or all reset/reattachment behavior.
 
-Sources: [live-compose-custom-modifiers-node-element-source](https://developer.android.com/develop/ui/compose/custom-modifiers#node-element), [contract-modifier-node-attachment-scope-source](https://android.googlesource.com/platform/frameworks/support/+/b97a56c7d89c9eea6a2626cada1658972ce9253f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
+Sources: [live-compose-custom-modifiers-node-element-source](https://developer.android.com/develop/ui/compose/custom-modifiers#node-element), [contract-modifier-node-attachment-scope-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)

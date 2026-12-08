@@ -53,14 +53,19 @@ sources:
       import kotlin.math.abs
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 1016
     endLine: 1050
-    sha256: 4005529ea00fb47b5dcb40b538e9f942b16aa82cdbf3efe1b7a46632b1b9e2b6
+    sha256: a593852894acd0b69821f3a41dc4b1b284d60be4f3534f920637fc8ae3c0a93c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
+       * @param animation animation that will be repeated
+       * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
+       *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
+       * @param initialStartOffset offsets the start of the animation
        */
       @Stable
       public fun <T> infiniteRepeatable(
@@ -91,21 +96,21 @@ sources:
       /**
        * Returns an [AnimationSpec] that is the same as [animationSpec] with a delay of [startDelayNanos].
        */
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1051-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 1051
+    endLine: 1085
+    sha256: ba1c4615fed2ab758bc3c4ad3f6a420db6c5b3cf6675c3c07da02a8661dc4d00
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       @Stable
       internal fun <T> delayed(animationSpec: AnimationSpec<T>, startDelayNanos: Long): AnimationSpec<T> =
           StartDelayAnimationSpec(animationSpec, startDelayNanos)
 
       /**
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1051-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 1051
-    endLine: 1085
-    sha256: e82bc7e1864db641129cdbb5076e52a5f04bfb79795df74aa56b8c7334cf5391
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
        * A [VectorizedAnimationSpec] that wraps [vectorizedAnimationSpec], giving it a start delay of
        * [startDelayNanos].
        */
@@ -136,10 +141,6 @@ sources:
                   vectorizedAnimationSpec.getVelocityFromNanos(
                       playTimeNanos = playTimeNanos - startDelayNanos,
                       initialValue = initialValue,
-                      targetValue = targetValue,
-                      initialVelocity = initialVelocity,
-                  )
-              }
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
@@ -187,14 +188,19 @@ sources:
        * [InterruptionAwareAnimationSpec] overrides this fallback so [Transition] instead uses
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 1086
     endLine: 1120
-    sha256: d141fd368290ce136ea2b2c8bfc409311be29d9420ec11aa27b4ccd188d8c874
+    sha256: 1e6331449f6f3212a8b670c930ada9da14b507e970c4d23e0326ff10f4345e81
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+                      targetValue = targetValue,
+                      initialVelocity = initialVelocity,
+                  )
+              }
+
           override fun getValueFromNanos(
               playTimeNanos: Long,
               initialValue: V,
@@ -224,22 +230,21 @@ sources:
                   other.vectorizedAnimationSpec == vectorizedAnimationSpec
           }
       }
-
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1121-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 1121
+    endLine: 1145
+    sha256: 027a858ef71d6c7da51483441dcecac9100faaa8ec41e09f7fa46f83719af274
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
       /** An [AnimationSpec] that wraps [animationSpec], giving it a start delay of [startDelayNanos]. */
       @Immutable
       private class StartDelayAnimationSpec<T>(
           val animationSpec: AnimationSpec<T>,
           val startDelayNanos: Long,
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1121-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 1121
-    endLine: 1140
-    sha256: a04b682c584ac8603ab1be21017d1beba624699a8bf8ccd57d9a3f1d4c7b97c7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
       ) : AnimationSpec<T> {
           override fun <V : AnimationVector> vectorize(
               converter: TwoWayConverter<T, V>
@@ -486,12 +491,12 @@ sources:
       // This is an inline of Long so that when adding a StartOffset param to the end of constructor
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 316
     endLine: 350
-    sha256: eae74216c92d09232ddf9ba72818271b158aa64c8b1c3daa507f80a56c790cd6
+    sha256: ffab263ea4bd00b9d60be245c32e9af341501d18de6c40951135bcfb15ae5733
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       // param list, it won't be confused with/clash with the mask param generated by constructors.
@@ -505,6 +510,9 @@ sources:
            * [StartOffsetType.Delay] delays the start of the animation by [offsetMillis], whereas
            * [StartOffsetType.FastForward] starts the animation right away from [offsetMillis] in the
            * animation.
+           *
+           * @param offsetMillis number of milliseconds to offset the start of the animation.
+           * @param offsetType the offset type of the provided [StartOffset].
            */
           public constructor(
               offsetMillis: Int,
@@ -526,19 +534,19 @@ sources:
 
       /**
        * [RepeatableSpec] takes another [DurationBasedAnimationSpec] and plays it [iterations] times. For
-       * creating infinitely repeating animation spec, consider using [InfiniteRepeatableSpec].
-       *
-       * __Note__: When repeating in the [RepeatMode.Reverse] mode, it's highly recommended to have an
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 351
     endLine: 385
-    sha256: 9cfa454bf06e1ba00be5672803e0e10109ac81fca41c05aff212c36819272a09
+    sha256: f9c54ab0eab8efa67d350c44280ba0361bb758211e80f304ea15feffb8b786aa
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * creating infinitely repeating animation spec, consider using [InfiniteRepeatableSpec].
+       *
+       * __Note__: When repeating in the [RepeatMode.Reverse] mode, it's highly recommended to have an
        * __odd__ number of iterations. Otherwise, the animation may jump to the end value when it finishes
        * the last iteration.
        *
@@ -571,9 +579,6 @@ sources:
           ) : this(iterations, animation, repeatMode, StartOffset(0))
 
           override fun <V : AnimationVector> vectorize(
-              converter: TwoWayConverter<T, V>
-          ): VectorizedFiniteAnimationSpec<V> {
-              return VectorizedRepeatableSpec(
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
@@ -621,14 +626,17 @@ sources:
            */
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 386
     endLine: 420
-    sha256: fd060de682de37b99b0ea9d1758ea985e1f24b3d1680b2e62df17502df3454f4
+    sha256: 7615d5d284f2465d025bba1c4d1c3979867b57b7ba635b669f5125cccfc31532
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              converter: TwoWayConverter<T, V>
+          ): VectorizedFiniteAnimationSpec<V> {
+              return VectorizedRepeatableSpec(
                   iterations,
                   animation.vectorize(converter),
                   repeatMode,
@@ -661,19 +669,19 @@ sources:
        * For non-infinite repeating animations, consider [RepeatableSpec].
        *
        * [initialStartOffset] can be used to either delay the start of the animation or to fast forward
-       * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
-       * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
-       *
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 421
     endLine: 455
-    sha256: 26282f4e174ef99b1d7009165a001ac0bb7490f317aa90982e9a4d84e7691a39
+    sha256: 7f82ff0dd2654120b156879e972641ff94cb28407e4a8441e63797250b3d7c7a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
+       * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
+       *
        * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
        * @param animation the [AnimationSpec] to be repeated
        * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
@@ -706,19 +714,19 @@ sources:
                           animation.config.durationMillis == 0 && animation.config.delayMillis == 0
                       is KeyframesWithSplineSpec ->
                           animation.config.durationMillis == 0 && animation.config.delayMillis == 0
-                      is ArcAnimationSpec -> animation.durationMillis == 0 && animation.delayMillis == 0
-                      else -> false
-                  }
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-456-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 456
     endLine: 490
-    sha256: 1e4830a75f7a65eab39da1dc5df34421300211b9380aa3762061b889b4ee0f81
+    sha256: 5ec4dfaf2b8c8a427f784a816f2f98fb098bf380824b8be4eb9721738663ca45
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+                      is ArcAnimationSpec -> animation.durationMillis == 0 && animation.delayMillis == 0
+                      else -> false
+                  }
               if (isZeroDuration) {
                   throw IllegalArgumentException(
                       "Animation to be infinitely repeated cannot have a" + " 0-duration"
@@ -750,20 +758,19 @@ sources:
                   initialStartOffset.hashCode()
           }
       }
-
-      /** Repeat mode for [RepeatableSpec] and [VectorizedRepeatableSpec]. */
-      public enum class RepeatMode {
-          /** [Restart] will restart the animation and animate from the start value to the end value. */
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-491-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 491
     endLine: 525
-    sha256: 5361aa898082863cc7adebe4850dda6e0ac8e595fe2bbd934190bf5241c77669
+    sha256: a071db5279f24dac7539550d604b889cb645598f2caf82724c7543d796f4a9dc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      /** Repeat mode for [RepeatableSpec] and [VectorizedRepeatableSpec]. */
+      public enum class RepeatMode {
+          /** [Restart] will restart the animation and animate from the start value to the end value. */
           Restart,
 
           /** [Reverse] will reverse the last iteration as the animation repeats. */
@@ -796,19 +803,19 @@ sources:
       }
 
       /** Shared configuration class used as DSL for keyframe based animations. */
-      public sealed class KeyframesSpecBaseConfig<T, E : KeyframeBaseEntity<T>> {
-          /**
-           * Duration of the animation in milliseconds. The minimum is `0` and defaults to
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 526
     endLine: 560
-    sha256: b0e0d8f8edaa6ffdb53266ef19eabfb2fe9a88c8e7cc85a20cf3ea0258b3bccd
+    sha256: 4fa20ada13aadb306a6681fc1d659554ddb848c4955caac48cf32f72e6c4282b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |
+      public sealed class KeyframesSpecBaseConfig<T, E : KeyframeBaseEntity<T>> {
+          /**
+           * Duration of the animation in milliseconds. The minimum is `0` and defaults to
            * [DefaultDurationMillis]
            */
           @get:IntRange(from = 0L)
@@ -840,20 +847,19 @@ sources:
               keyframes[timeStamp] = entity
               return entity
           }
-
-          /**
-           * Adds a keyframe so that the animation value will be the value specified at a fraction of the
-           * total [durationMillis] set. It's recommended that you always set [durationMillis] before
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 561
     endLine: 595
-    sha256: 1c1aa641beb834c1e703b553c8dd6e2a632839c6d3cb7aa5e87d07badfc0eaa6
+    sha256: 6cba94dde38a93173cda7758300aab49de3e4531ebe1bea0efa0e55f8eca8c48
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          /**
+           * Adds a keyframe so that the animation value will be the value specified at a fraction of the
+           * total [durationMillis] set. It's recommended that you always set [durationMillis] before
            * calling [atFraction]. For example:
            *
            * @sample androidx.compose.animation.core.samples.floatAtFractionSample
@@ -886,19 +892,19 @@ sources:
       }
 
       /**
-       * [KeyframesSpec] creates a [VectorizedKeyframesSpec] animation.
-       *
-       * [VectorizedKeyframesSpec] animates based on the values defined at different timestamps in the
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-596-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 596
     endLine: 630
-    sha256: d78082d5a29451a1a4ffa9b0d0d822d2987d4d02467127b23069fe1cd23c12a7
+    sha256: f670ff0c0f08dbd7dcd92890f9442375cf6f0c39631efdc2a8470a453f4548bd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * [KeyframesSpec] creates a [VectorizedKeyframesSpec] animation.
+       *
+       * [VectorizedKeyframesSpec] animates based on the values defined at different timestamps in the
        * duration of the animation (i.e. different keyframes). Each keyframe can be defined using
        * [KeyframesSpecConfig.at]. [VectorizedKeyframesSpec] allows very specific animation definitions
        * with a precision to millisecond.
@@ -931,19 +937,19 @@ sources:
            *
            * @sample androidx.compose.animation.core.samples.KeyframesBuilderForPosition
            * @see keyframes
-           */
-          public class KeyframesSpecConfig<T> : KeyframesSpecBaseConfig<T, KeyframeEntity<T>>() {
-              @OptIn(ExperimentalAnimationSpecApi::class)
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-631-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 631
     endLine: 665
-    sha256: 6e48907e64d5d32c397d629ace02a39296a092329823de1e514ad368deeec302
+    sha256: b429e62f6b3da51720b6c6ecf4db3dba225c8c9ee7696aac042c20566ed7ada5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+           */
+          public class KeyframesSpecConfig<T> : KeyframesSpecBaseConfig<T, KeyframeEntity<T>>() {
+              @OptIn(ExperimentalAnimationSpecApi::class)
               override fun createEntityFor(value: T): KeyframeEntity<T> = KeyframeEntity(value)
 
               /**
@@ -976,19 +982,19 @@ sources:
               ): KeyframeEntity<T> {
                   return at((durationMillis * fraction).fastRoundToInt())
               }
-
-              /**
-               * Adds an [Easing] for the interval started with the just provided timestamp. For example:
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-666-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 666
     endLine: 700
-    sha256: f8ed76c01bc96093633cd9510ec7bb4322ac5f302e8c279d6bd5a3e1b5a4b19f
+    sha256: 577d05db216775487181351fe0712c213df56540498ff1538ec1dc103557e215
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
+              /**
+               * Adds an [Easing] for the interval started with the just provided timestamp. For example:
                * 0f at 50 with LinearEasing
                *
                * @sample androidx.compose.animation.core.samples.KeyframesBuilderWithEasing
@@ -1021,19 +1027,19 @@ sources:
                * E.g.: [RectToVector] assigns its values as `[left, top, right, bottom]` so the pairs of
                * dimensions animated as arcs are: `[left, top]` and `[right, bottom]`.
                */
-              public infix fun KeyframeEntity<T>.using(arcMode: ArcMode): KeyframeEntity<T> {
-                  this.arcMode = arcMode
-                  return this
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-701-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 701
     endLine: 735
-    sha256: d24d113dd70c7361bcb6d87c1232f6a5b1549630b49fedf5ea92cae5c126b027
+    sha256: 5720461073d55f234a775f53adec8f20eb923fbee12159c89ee9acf4657ad9c5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              public infix fun KeyframeEntity<T>.using(arcMode: ArcMode): KeyframeEntity<T> {
+                  this.arcMode = arcMode
+                  return this
               }
           }
 
@@ -1066,9 +1072,6 @@ sources:
                   timestamps = timestamps,
                   keyframes = timeToInfoMap,
                   durationMillis = config.durationMillis,
-                  delayMillis = config.delayMillis,
-                  defaultEasing = LinearEasing,
-                  initialArcMode = ArcLinear,
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-71-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
@@ -1116,14 +1119,17 @@ sources:
           ): VectorizedTweenSpec<V> = VectorizedTweenSpec<V>(durationMillis, delay, easing)
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 736
     endLine: 770
-    sha256: 5c40de65a9e48b18e4a9cbd224ef2d7e6768a0232e0189805f52e6e2a5e73ed2
+    sha256: e8e73e246faad548c96cdbc1367f5123cdc58855cc1fd4534e05c9d00c7fec72
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  delayMillis = config.delayMillis,
+                  defaultEasing = LinearEasing,
+                  initialArcMode = ArcLinear,
               )
           }
 
@@ -1156,19 +1162,19 @@ sources:
        * Monotone cubic Hermite spline to interpolate between the values in [config].
        *
        * [KeyframesWithSplineSpec] may be used to animate any n-dimensional values, but you'll likely use
-       * it most to animate positional 2D values such as [Offset]. For example:
-       *
-       * @sample androidx.compose.animation.core.samples.KeyframesBuilderForOffsetWithSplines
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 771
     endLine: 805
-    sha256: 6b70521683c0a23206418ff8ab667b049e4645aa9d4d0d836b9c0eb5a6436849
+    sha256: 8aa2d1b1d024d692f86742e8430942317ede24dfdafb71ee28493683a2d72ef9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * it most to animate positional 2D values such as [Offset]. For example:
+       *
+       * @sample androidx.compose.animation.core.samples.KeyframesBuilderForOffsetWithSplines
        *
        * You may also provide a [periodicBias] value (between 0f and 1f) to make a periodic spline.
        * Periodic splines adjust the initial and final velocity to be the same. This is useful to create
@@ -1184,6 +1190,8 @@ sources:
        *
        * @sample androidx.compose.animation.core.samples.KeyframesBuilderForIntOffsetWithSplines
        * @sample androidx.compose.animation.core.samples.KeyframesBuilderForDpOffsetWithSplines
+       * @param config Keyframe configuration of the spline, should contain the set of values, timestamps
+       *   and easing curves to animate through.
        * @see keyframesWithSpline
        */
       @Immutable
@@ -1199,21 +1207,21 @@ sources:
            * @param config Keyframe configuration of the spline, should contain the set of values,
            *   timestamps and easing curves to animate through.
            * @param periodicBias A value from 0f to 1f, indicating how much the starting or ending
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-806-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 806
+    endLine: 840
+    sha256: 16d813c2d01788e069597c278a0b815b541833083900741f7fc336a1462e3fe4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            *   velocities are modified respectively to achieve periodicity.
            */
           public constructor(
               config: KeyframesWithSplineSpecConfig<T>,
               @FloatRange(0.0, 1.0) periodicBias: Float,
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-806-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 806
-    endLine: 840
-    sha256: a4ed5ee3875aca2e88c7fd28dc2a72627f0e349d4cfa43eab483d7f886ba05fc
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           ) : this(config) {
               this.periodicBias = periodicBias
           }
@@ -1244,21 +1252,21 @@ sources:
                   timeToVectorMap[key] = Pair(converter.convertToVector(value.value), value.easing)
               }
               if (!keyframes.contains(0)) {
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-841-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 841
+    endLine: 875
+    sha256: fe5cd8cd15367642e5d3afbdeaf50fdb18fa6b76e4d7a8939bd40d9e8958a7e6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   timestamps.add(0, 0)
               }
               if (!keyframes.contains(config.durationMillis)) {
                   timestamps.add(config.durationMillis)
               }
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-841-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 841
-    endLine: 875
-    sha256: 8b99ba8897447f282cec5e4aac87814d57b7ba2530d6f8d4c6abe82257bc6820
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               timestamps.sort()
               return VectorizedMonoSplineKeyframesSpec(
                   timestamps = timestamps,
@@ -1289,21 +1297,21 @@ sources:
        * The optional [visibilityThreshold] defines when the animation should be considered to be visually
        * close enough to round off to its target.
        *
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-876-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 876
+    endLine: 910
+    sha256: afa4938bf09a7c3bbf875402d2dba0b10623211c9163e98123fd4a866a54b72b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param dampingRatio damping ratio of the spring. [Spring.DampingRatioNoBouncy] by default.
        * @param stiffness stiffness of the spring. [Spring.StiffnessMedium] by default.
        * @param visibilityThreshold optionally specifies the visibility threshold.
        */
       @Stable
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-876-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 876
-    endLine: 910
-    sha256: ba27279db5178e698d8dc1e3e68157ac060c1d23da25a4aeeac896cd7054da5c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       public fun <T> spring(
           dampingRatio: Float = Spring.DampingRatioNoBouncy,
           stiffness: Float = Spring.StiffnessMedium,
@@ -1334,21 +1342,21 @@ sources:
       public fun <T> keyframes(init: KeyframesSpecConfig<T>.() -> Unit): KeyframesSpec<T> {
           return KeyframesSpec(KeyframesSpecConfig<T>().apply(init))
       }
-
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-911-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 911
+    endLine: 945
+    sha256: c50ab4372a6db0dc887d737968cd879757ddc60da681873090c55474a00f8453
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /**
        * Creates a [KeyframesWithSplineSpec] animation, initialized with [init].
        *
        * For more details on implementation, see [KeyframesWithSplineSpec].
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-911-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 911
-    endLine: 945
-    sha256: 50badbeb89aebda9d0c21697d5452c47b7967cbe23faf85567660e05ad24356f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *
        * Use overload that takes a [Float] parameter to use periodic splines.
        *
@@ -1379,21 +1387,21 @@ sources:
        *
        * The [periodicBias] value (from 0.0 to 1.0) indicates how much of the original starting and final
        * velocity are modified to achieve periodicity:
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-946-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 946
+    endLine: 980
+    sha256: 2045b4f0e8c4d1ff31dfedbddbc614e60dcb3c9c45676761b9d147c63a54b14c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * - 0f: Modifies only the starting velocity to match the final velocity
        * - 1f: Modifies only the final velocity to match the starting velocity
        * - 0.5f: Modifies both velocities equally, picking the average between the two
        *
        * @param periodicBias A value from 0f to 1f, indicating how much the starting or ending velocities
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-946-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 946
-    endLine: 980
-    sha256: 1d9d77cc8401b1ef34fb9bf20a5ea6ece40e90072ef5aca55749b7c266a44181
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   are modified respectively to achieve periodicity.
        * @param init Initialization function for the [KeyframesWithSplineSpec] animation
        * @see KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig
@@ -1424,21 +1432,21 @@ sources:
        *
        * @param iterations the total count of iterations, should be greater than 1 to repeat.
        * @param animation animation that will be repeated
+  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-981-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    startLine: 981
+    endLine: 1015
+    sha256: 18a96f0c4359e8ea9ee4720d1f9dcbe4d63bc30ba194bc85c7231286e1105e42
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
        *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
        * @param initialStartOffset offsets the start of the animation
        */
       @Stable
-  - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-981-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    startLine: 981
-    endLine: 1015
-    sha256: 3521df6142274113389114478aee25ee3d9cd836051c6c2b09afa16a0fb13fb4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       public fun <T> repeatable(
           iterations: Int,
           animation: DurationBasedAnimationSpec<T>,
@@ -1469,11 +1477,6 @@ sources:
        * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
        * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
        *
-       * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
-       * @param animation animation that will be repeated
-       * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
-       *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
-       * @param initialStartOffset offsets the start of the animation
 compose:
   id: live-androidx-animation-animation-core-animation-core-animationspec
   artifact: androidx.compose.animation:animation-core
@@ -1508,7 +1511,8 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1051
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 1051–1085)
-      aliases: []
+      aliases:
+        - androidx.compose.animation.core.AnimationSpec
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -1535,8 +1539,7 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1086
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 1086–1120)
-      aliases:
-        - androidx.compose.animation.core.AnimationSpec
+      aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -1544,7 +1547,7 @@ compose:
         - live-androidx-animation-animation-core-animation-core-animationspec-lines-1086-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-1121
-      title: androidx.compose.animation.core AnimationSpec.kt source (lines 1121–1140)
+      title: androidx.compose.animation.core AnimationSpec.kt source (lines 1121–1145)
       aliases:
         - androidx.compose.animation.core.AnimationSpec
       requires:
@@ -1623,8 +1626,6 @@ compose:
         - androidx.compose.animation.core.StartOffsetType
         - androidx.compose.animation.core.StartOffset
         - androidx.compose.animation.core.RepeatableSpec
-        - androidx.compose.animation.core.InfiniteRepeatableSpec
-        - androidx.compose.animation.core.RepeatMode
         - androidx.compose.animation.core.repeatable
         - androidx.compose.animation.core.infiniteRepeatable
       requires:
@@ -1682,7 +1683,6 @@ compose:
         - androidx.compose.animation.core.AnimationSpec
         - androidx.compose.animation.core.TweenSpec
         - androidx.compose.animation.core.DurationBasedAnimationSpec
-        - androidx.compose.animation.core.ArcAnimationSpec
         - androidx.compose.animation.core.StartOffset
         - androidx.compose.animation.core.InfiniteRepeatableSpec
         - androidx.compose.animation.core.RepeatMode
@@ -1700,9 +1700,8 @@ compose:
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-456
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 456–490)
       aliases:
-        - androidx.compose.animation.core.RepeatableSpec
+        - androidx.compose.animation.core.ArcAnimationSpec
         - androidx.compose.animation.core.InfiniteRepeatableSpec
-        - androidx.compose.animation.core.RepeatMode
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -1713,9 +1712,9 @@ compose:
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 491–525)
       aliases:
         - androidx.compose.animation.core.DurationBasedAnimationSpec
+        - androidx.compose.animation.core.RepeatableSpec
+        - androidx.compose.animation.core.RepeatMode
         - androidx.compose.animation.core.SnapSpec
-        - androidx.compose.animation.core.KeyframesSpecBaseConfig
-        - androidx.compose.animation.core.KeyframeBaseEntity
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -1725,6 +1724,8 @@ compose:
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-526
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 526–560)
       aliases:
+        - androidx.compose.animation.core.KeyframesSpecBaseConfig
+        - androidx.compose.animation.core.KeyframeBaseEntity
         - androidx.compose.animation.core.keyframes
       requires:
         - artifact: androidx.compose.animation:animation-core
@@ -1736,7 +1737,6 @@ compose:
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 561–595)
       aliases:
         - androidx.compose.animation.core.KeyframeBaseEntity
-        - androidx.compose.animation.core.KeyframesSpec
         - androidx.compose.animation.core.keyframes
       requires:
         - artifact: androidx.compose.animation:animation-core
@@ -1748,7 +1748,6 @@ compose:
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 596–630)
       aliases:
         - androidx.compose.animation.core.DurationBasedAnimationSpec
-        - androidx.compose.animation.core.KeyframesSpecBaseConfig
         - androidx.compose.animation.core.KeyframesSpec
         - androidx.compose.animation.core.KeyframesWithSplineSpec
         - androidx.compose.animation.core.tween
@@ -1762,6 +1761,7 @@ compose:
     - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-631
       title: androidx.compose.animation.core AnimationSpec.kt source (lines 631–665)
       aliases:
+        - androidx.compose.animation.core.KeyframesSpecBaseConfig
         - androidx.compose.animation.core.keyframes
       requires:
         - artifact: androidx.compose.animation:animation-core
@@ -1866,7 +1866,6 @@ compose:
       aliases:
         - androidx.compose.animation.core.SpringSpec
         - androidx.compose.animation.core.KeyframesSpec
-        - androidx.compose.animation.core.KeyframesWithSplineSpec
         - androidx.compose.animation.core.spring
         - androidx.compose.animation.core.keyframes
         - androidx.compose.animation.core.keyframesWithSpline
@@ -1970,6 +1969,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 1016–1050)
 
+ * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
+ * @param animation animation that will be repeated
+ * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
+ *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
+ * @param initialStartOffset offsets the start of the animation
  */
 @Stable
 public fun <T> infiniteRepeatable(
@@ -2000,16 +2004,16 @@ public fun <T> infiniteRepeatable(
 /**
  * Returns an [AnimationSpec] that is the same as [animationSpec] with a delay of [startDelayNanos].
  */
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 1051–1085)
+
 @Stable
 internal fun <T> delayed(animationSpec: AnimationSpec<T>, startDelayNanos: Long): AnimationSpec<T> =
     StartDelayAnimationSpec(animationSpec, startDelayNanos)
 
 /**
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 1051–1085)
-
  * A [VectorizedAnimationSpec] that wraps [vectorizedAnimationSpec], giving it a start delay of
  * [startDelayNanos].
  */
@@ -2040,13 +2044,8 @@ private class StartDelayVectorizedAnimationSpec<V : AnimationVector>(
             vectorizedAnimationSpec.getVelocityFromNanos(
                 playTimeNanos = playTimeNanos - startDelayNanos,
                 initialValue = initialValue,
-                targetValue = targetValue,
-                initialVelocity = initialVelocity,
-            )
-        }
 
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 106–140)
 
@@ -2090,6 +2089,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 1086–1120)
 
+                targetValue = targetValue,
+                initialVelocity = initialVelocity,
+            )
+        }
+
     override fun getValueFromNanos(
         playTimeNanos: Long,
         initialValue: V,
@@ -2120,16 +2124,16 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
     }
 }
 
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 1121–1145)
+
 /** An [AnimationSpec] that wraps [animationSpec], giving it a start delay of [startDelayNanos]. */
 @Immutable
 private class StartDelayAnimationSpec<T>(
     val animationSpec: AnimationSpec<T>,
     val startDelayNanos: Long,
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 1121–1140)
-
 ) : AnimationSpec<T> {
     override fun <V : AnimationVector> vectorize(
         converter: TwoWayConverter<T, V>
@@ -2151,7 +2155,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 }
 
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 141–175)
 
@@ -2366,6 +2370,9 @@ public value class StartOffset private constructor(internal val value: Long) {
      * [StartOffsetType.Delay] delays the start of the animation by [offsetMillis], whereas
      * [StartOffsetType.FastForward] starts the animation right away from [offsetMillis] in the
      * animation.
+     *
+     * @param offsetMillis number of milliseconds to offset the start of the animation.
+     * @param offsetType the offset type of the provided [StartOffset].
      */
     public constructor(
         offsetMillis: Int,
@@ -2387,14 +2394,14 @@ public value class StartOffset private constructor(internal val value: Long) {
 
 /**
  * [RepeatableSpec] takes another [DurationBasedAnimationSpec] and plays it [iterations] times. For
- * creating infinitely repeating animation spec, consider using [InfiniteRepeatableSpec].
- *
- * __Note__: When repeating in the [RepeatMode.Reverse] mode, it's highly recommended to have an
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 351–385)
 
+ * creating infinitely repeating animation spec, consider using [InfiniteRepeatableSpec].
+ *
+ * __Note__: When repeating in the [RepeatMode.Reverse] mode, it's highly recommended to have an
  * __odd__ number of iterations. Otherwise, the animation may jump to the end value when it finishes
  * the last iteration.
  *
@@ -2427,11 +2434,8 @@ public class RepeatableSpec<T>(
     ) : this(iterations, animation, repeatMode, StartOffset(0))
 
     override fun <V : AnimationVector> vectorize(
-        converter: TwoWayConverter<T, V>
-    ): VectorizedFiniteAnimationSpec<V> {
-        return VectorizedRepeatableSpec(
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 36–70)
 
@@ -2475,6 +2479,9 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 386–420)
 
+        converter: TwoWayConverter<T, V>
+    ): VectorizedFiniteAnimationSpec<V> {
+        return VectorizedRepeatableSpec(
             iterations,
             animation.vectorize(converter),
             repeatMode,
@@ -2507,14 +2514,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
  * For non-infinite repeating animations, consider [RepeatableSpec].
  *
  * [initialStartOffset] can be used to either delay the start of the animation or to fast forward
- * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
- * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
- *
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 421–455)
 
+ * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
+ * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
+ *
  * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
  * @param animation the [AnimationSpec] to be repeated
  * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
@@ -2547,14 +2554,14 @@ public class InfiniteRepeatableSpec<T>(
                     animation.config.durationMillis == 0 && animation.config.delayMillis == 0
                 is KeyframesWithSplineSpec ->
                     animation.config.durationMillis == 0 && animation.config.delayMillis == 0
-                is ArcAnimationSpec -> animation.durationMillis == 0 && animation.delayMillis == 0
-                else -> false
-            }
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 456–490)
 
+                is ArcAnimationSpec -> animation.durationMillis == 0 && animation.delayMillis == 0
+                else -> false
+            }
         if (isZeroDuration) {
             throw IllegalArgumentException(
                 "Animation to be infinitely repeated cannot have a" + " 0-duration"
@@ -2587,14 +2594,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
     }
 }
 
-/** Repeat mode for [RepeatableSpec] and [VectorizedRepeatableSpec]. */
-public enum class RepeatMode {
-    /** [Restart] will restart the animation and animate from the start value to the end value. */
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 491–525)
 
+/** Repeat mode for [RepeatableSpec] and [VectorizedRepeatableSpec]. */
+public enum class RepeatMode {
+    /** [Restart] will restart the animation and animate from the start value to the end value. */
     Restart,
 
     /** [Reverse] will reverse the last iteration as the animation repeats. */
@@ -2627,14 +2634,14 @@ public class SnapSpec<T>(public val delay: Int = 0) : DurationBasedAnimationSpec
 }
 
 /** Shared configuration class used as DSL for keyframe based animations. */
-public sealed class KeyframesSpecBaseConfig<T, E : KeyframeBaseEntity<T>> {
-    /**
-     * Duration of the animation in milliseconds. The minimum is `0` and defaults to
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 526–560)
 
+public sealed class KeyframesSpecBaseConfig<T, E : KeyframeBaseEntity<T>> {
+    /**
+     * Duration of the animation in milliseconds. The minimum is `0` and defaults to
      * [DefaultDurationMillis]
      */
     @get:IntRange(from = 0L)
@@ -2667,14 +2674,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
         return entity
     }
 
-    /**
-     * Adds a keyframe so that the animation value will be the value specified at a fraction of the
-     * total [durationMillis] set. It's recommended that you always set [durationMillis] before
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 561–595)
 
+    /**
+     * Adds a keyframe so that the animation value will be the value specified at a fraction of the
+     * total [durationMillis] set. It's recommended that you always set [durationMillis] before
      * calling [atFraction]. For example:
      *
      * @sample androidx.compose.animation.core.samples.floatAtFractionSample
@@ -2707,14 +2714,14 @@ public sealed class KeyframeBaseEntity<T>(internal val value: T, internal var ea
 }
 
 /**
- * [KeyframesSpec] creates a [VectorizedKeyframesSpec] animation.
- *
- * [VectorizedKeyframesSpec] animates based on the values defined at different timestamps in the
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 596–630)
 
+ * [KeyframesSpec] creates a [VectorizedKeyframesSpec] animation.
+ *
+ * [VectorizedKeyframesSpec] animates based on the values defined at different timestamps in the
  * duration of the animation (i.e. different keyframes). Each keyframe can be defined using
  * [KeyframesSpecConfig.at]. [VectorizedKeyframesSpec] allows very specific animation definitions
  * with a precision to millisecond.
@@ -2747,14 +2754,14 @@ public class KeyframesSpec<T>(public val config: KeyframesSpecConfig<T>) :
      *
      * @sample androidx.compose.animation.core.samples.KeyframesBuilderForPosition
      * @see keyframes
-     */
-    public class KeyframesSpecConfig<T> : KeyframesSpecBaseConfig<T, KeyframeEntity<T>>() {
-        @OptIn(ExperimentalAnimationSpecApi::class)
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 631–665)
 
+     */
+    public class KeyframesSpecConfig<T> : KeyframesSpecBaseConfig<T, KeyframeEntity<T>>() {
+        @OptIn(ExperimentalAnimationSpecApi::class)
         override fun createEntityFor(value: T): KeyframeEntity<T> = KeyframeEntity(value)
 
         /**
@@ -2788,13 +2795,13 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
             return at((durationMillis * fraction).fastRoundToInt())
         }
 
-        /**
-         * Adds an [Easing] for the interval started with the just provided timestamp. For example:
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 666–700)
 
+
+        /**
+         * Adds an [Easing] for the interval started with the just provided timestamp. For example:
          * 0f at 50 with LinearEasing
          *
          * @sample androidx.compose.animation.core.samples.KeyframesBuilderWithEasing
@@ -2827,14 +2834,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
          * E.g.: [RectToVector] assigns its values as `[left, top, right, bottom]` so the pairs of
          * dimensions animated as arcs are: `[left, top]` and `[right, bottom]`.
          */
-        public infix fun KeyframeEntity<T>.using(arcMode: ArcMode): KeyframeEntity<T> {
-            this.arcMode = arcMode
-            return this
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 701–735)
 
+        public infix fun KeyframeEntity<T>.using(arcMode: ArcMode): KeyframeEntity<T> {
+            this.arcMode = arcMode
+            return this
         }
     }
 
@@ -2867,11 +2874,8 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
             timestamps = timestamps,
             keyframes = timeToInfoMap,
             durationMillis = config.durationMillis,
-            delayMillis = config.delayMillis,
-            defaultEasing = LinearEasing,
-            initialArcMode = ArcLinear,
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 71–105)
 
@@ -2915,6 +2919,9 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 736–770)
 
+            delayMillis = config.delayMillis,
+            defaultEasing = LinearEasing,
+            initialArcMode = ArcLinear,
         )
     }
 
@@ -2947,14 +2954,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
  * Monotone cubic Hermite spline to interpolate between the values in [config].
  *
  * [KeyframesWithSplineSpec] may be used to animate any n-dimensional values, but you'll likely use
- * it most to animate positional 2D values such as [Offset]. For example:
- *
- * @sample androidx.compose.animation.core.samples.KeyframesBuilderForOffsetWithSplines
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 771–805)
 
+ * it most to animate positional 2D values such as [Offset]. For example:
+ *
+ * @sample androidx.compose.animation.core.samples.KeyframesBuilderForOffsetWithSplines
  *
  * You may also provide a [periodicBias] value (between 0f and 1f) to make a periodic spline.
  * Periodic splines adjust the initial and final velocity to be the same. This is useful to create
@@ -2970,6 +2977,8 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
  *
  * @sample androidx.compose.animation.core.samples.KeyframesBuilderForIntOffsetWithSplines
  * @sample androidx.compose.animation.core.samples.KeyframesBuilderForDpOffsetWithSplines
+ * @param config Keyframe configuration of the spline, should contain the set of values, timestamps
+ *   and easing curves to animate through.
  * @see keyframesWithSpline
  */
 @Immutable
@@ -2985,16 +2994,16 @@ public class KeyframesWithSplineSpec<T>(public val config: KeyframesWithSplineSp
      * @param config Keyframe configuration of the spline, should contain the set of values,
      *   timestamps and easing curves to animate through.
      * @param periodicBias A value from 0f to 1f, indicating how much the starting or ending
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 806–840)
+
      *   velocities are modified respectively to achieve periodicity.
      */
     public constructor(
         config: KeyframesWithSplineSpecConfig<T>,
         @FloatRange(0.0, 1.0) periodicBias: Float,
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 806–840)
-
     ) : this(config) {
         this.periodicBias = periodicBias
     }
@@ -3025,16 +3034,16 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
             timeToVectorMap[key] = Pair(converter.convertToVector(value.value), value.easing)
         }
         if (!keyframes.contains(0)) {
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 841–875)
+
             timestamps.add(0, 0)
         }
         if (!keyframes.contains(config.durationMillis)) {
             timestamps.add(config.durationMillis)
         }
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 841–875)
-
         timestamps.sort()
         return VectorizedMonoSplineKeyframesSpec(
             timestamps = timestamps,
@@ -3065,16 +3074,16 @@ public fun <T> tween(
  * The optional [visibilityThreshold] defines when the animation should be considered to be visually
  * close enough to round off to its target.
  *
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 876–910)
+
  * @param dampingRatio damping ratio of the spring. [Spring.DampingRatioNoBouncy] by default.
  * @param stiffness stiffness of the spring. [Spring.StiffnessMedium] by default.
  * @param visibilityThreshold optionally specifies the visibility threshold.
  */
 @Stable
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 876–910)
-
 public fun <T> spring(
     dampingRatio: Float = Spring.DampingRatioNoBouncy,
     stiffness: Float = Spring.StiffnessMedium,
@@ -3106,15 +3115,15 @@ public fun <T> keyframes(init: KeyframesSpecConfig<T>.() -> Unit): KeyframesSpec
     return KeyframesSpec(KeyframesSpecConfig<T>().apply(init))
 }
 
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 911–945)
+
+
 /**
  * Creates a [KeyframesWithSplineSpec] animation, initialized with [init].
  *
  * For more details on implementation, see [KeyframesWithSplineSpec].
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 911–945)
-
  *
  * Use overload that takes a [Float] parameter to use periodic splines.
  *
@@ -3145,16 +3154,16 @@ public fun <T> keyframesWithSpline(
  *
  * The [periodicBias] value (from 0.0 to 1.0) indicates how much of the original starting and final
  * velocity are modified to achieve periodicity:
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 946–980)
+
  * - 0f: Modifies only the starting velocity to match the final velocity
  * - 1f: Modifies only the final velocity to match the starting velocity
  * - 0.5f: Modifies both velocities equally, picking the average between the two
  *
  * @param periodicBias A value from 0f to 1f, indicating how much the starting or ending velocities
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 946–980)
-
  *   are modified respectively to achieve periodicity.
  * @param init Initialization function for the [KeyframesWithSplineSpec] animation
  * @see KeyframesWithSplineSpec.KeyframesWithSplineSpecConfig
@@ -3185,16 +3194,16 @@ public fun <T> keyframesWithSpline(
  *
  * @param iterations the total count of iterations, should be greater than 1 to repeat.
  * @param animation animation that will be repeated
+
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+
+## androidx.compose.animation.core AnimationSpec.kt source (lines 981–1015)
+
  * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
  *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
  * @param initialStartOffset offsets the start of the animation
  */
 @Stable
-
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
-
-## androidx.compose.animation.core AnimationSpec.kt source (lines 981–1015)
-
 public fun <T> repeatable(
     iterations: Int,
     animation: DurationBasedAnimationSpec<T>,
@@ -3225,10 +3234,5 @@ public fun <T> repeatable(
  * the animation to a given play time. This start offset will **not** be repeated, whereas the delay
  * in the [animation] (if any) will be repeated. By default, the amount of offset is 0.
  *
- * @sample androidx.compose.animation.core.samples.InfiniteProgressIndicator
- * @param animation animation that will be repeated
- * @param repeatMode whether animation should repeat by starting from the beginning (i.e.
- *   [RepeatMode.Restart]) or from the end (i.e. [RepeatMode.Reverse])
- * @param initialStartOffset offsets the start of the animation
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
