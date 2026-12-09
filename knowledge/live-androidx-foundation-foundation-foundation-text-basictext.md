@@ -53,14 +53,18 @@ sources:
       import androidx.compose.runtime.mutableStateOf
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 1016
     endLine: 1050
-    sha256: 5f70fbc5049e926b6519f0f230e41655291a2a2de5fb2f7a638e732769acd405
+    sha256: ca852aa4ca4a5464d8402d7a1dd36c8c23cd0989e6d8e0529f22734e5840ee7a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              content = {
+                  textScope?.LinksComposables()
+                  inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
+              },
               modifier =
                   modifier.textModifier(
                       text = styledText(),
@@ -92,20 +96,20 @@ sources:
                       TextMeasurePolicy(
                           shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false },
                           placements =
-                              if (useLookaheadPath) {
-                                  { measuredPlaceholderPositionsRef?.value }
-                              } else {
-                                  { measuredPlaceholderPositions?.value }
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 1051
     endLine: 1085
-    sha256: 61e751ec91d6db9ce1e8d353c28cb943d7d4ac1f4c7a783b916d2c444595d8eb
+    sha256: f4a74b775b8e817250212cd901507eccd7f2823956746b53a89bb0c1dce75ddc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              if (useOptimizedInlineContent) {
+                                  { measuredPlaceholderPositionsRef?.value }
+                              } else {
+                                  { measuredPlaceholderPositions?.value }
                               },
                           hasLinks = textScope != null,
                       )
@@ -137,10 +141,6 @@ sources:
           text: AnnotatedString,
           style: TextStyle,
           fontFamilyResolver: FontFamily.Resolver,
-          defaultLocaleList: LocaleList,
-          placeholders: List<AnnotatedString.Range<Placeholder>>?,
-          softWrap: Boolean,
-      )
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
@@ -186,6 +186,20 @@ sources:
           val finalModifier =
               if (selectionController != null || onTextLayout != null || autoSize != null) {
                   modifier.textModifier(
+  - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1086-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    startLine: 1086
+    endLine: 1090
+    sha256: eb520ffd55d8b49033ec7b09f6e3f20168845d5ea14a64e36f67e72a8eb9392e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+          defaultLocaleList: LocaleList,
+          placeholders: List<AnnotatedString.Range<Placeholder>>?,
+          softWrap: Boolean,
+      )
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-141-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
@@ -1043,25 +1057,27 @@ sources:
           autoSize: TextAutoSize? = null,
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 736
     endLine: 770
-    sha256: 129366118281cd5fc9450844d2695ace8a5c67788cef9bbcbe85a3d92ee1125c
+    sha256: fea40a251873ba3813017c06a6950b444c9e6ea4bba85fe89288b127e12b337a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+              val useOptimizedInlineContent =
+                  ComposeFoundationFlags.isTextLookaheadOptimizationEnabled ||
+                      ComposeFoundationFlags.isBasicTextInlineContentOptimizationEnabled
               // inline content
               val inlineContentMeasurables =
-                  if (!useLookaheadPath || hasLinks) {
+                  if (!useOptimizedInlineContent || hasLinks) {
                       measurables.fastFilter { it.parentData !is TextRangeLayoutParentData }
                   } else {
                       measurables
                   }
               val currentPlacements = placements()
               val inlineContentToPlace =
-                  if (useLookaheadPath) {
+                  if (useOptimizedInlineContent) {
                       currentPlacements?.fastMapIndexed { index, rect ->
                           // PlaceholderRect will be null if it's ellipsized. In that case, the
                           // corresponding inline children won't be placed, but in lookahead we still
@@ -1084,18 +1100,18 @@ sources:
                   } else {
                       null
                   }
-              val legacyInlineContentToPlace =
-                  if (!useLookaheadPath) {
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 771
     endLine: 805
-    sha256: 8a592aff83db506b582154482e598367781f16c70a21f480888af121884bde61
+    sha256: ec049c2da10dac5d5ae509fc9e00a32e7a2c74946e6d19e3da498c25b76b55c8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+              val legacyInlineContentToPlace =
+                  if (!useOptimizedInlineContent) {
                       currentPlacements?.fastMapIndexedNotNull { index, rect ->
                           // PlaceholderRect will be null if it's ellipsized. In that case, the
                           // corresponding inline children won't be measured or placed.
@@ -1117,7 +1133,7 @@ sources:
 
               // links
               val linksToPlace =
-                  if (!useLookaheadPath || hasLinks) {
+                  if (!useOptimizedInlineContent || hasLinks) {
                       val linksMeasurables = measurables.fastFilter {
                           it.parentData is TextRangeLayoutParentData
                       }
@@ -1128,19 +1144,18 @@ sources:
                   } else {
                       null
                   }
-
-              return layout(constraints.maxWidth, constraints.maxHeight) {
-                  // inline content
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 806
     endLine: 840
-    sha256: 349851cef53001932d4e7975671e6ed4e4596a0c3ed35b7d8de4909a85b837e2
+    sha256: b3da7c668a8d3eed8f5111984118faaa8977673f3789adcf56d37a611c57a031
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              return layout(constraints.maxWidth, constraints.maxHeight) {
+                  // inline content
                   if (inlineContentToPlace != null) {
                       val latestPlacements = placements() ?: currentPlacements
                       for (index in inlineContentToPlace.indices) {
@@ -1174,18 +1189,18 @@ sources:
               return layout(constraints.maxWidth, constraints.maxHeight) {
                   val linksToPlace =
                       measureWithTextRangeMeasureConstraints(
-                          measurables = measurables,
-                          shouldMeasureLinks = shouldMeasureLinks,
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 841
     endLine: 875
-    sha256: 4562057b853a87212b6ea70e1572830f70d51cd142a0e91b80d37c3a7c788ac7
+    sha256: 51940e7fa8bf81d8839c18178f58310ec760f059844c8f4408573213d4ca75a5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+                          measurables = measurables,
+                          shouldMeasureLinks = shouldMeasureLinks,
                       )
                   linksToPlace?.fastForEach { (placeable, measureResult) ->
                       placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
@@ -1219,17 +1234,18 @@ sources:
           } else {
               null
           }
-      }
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 876
     endLine: 910
-    sha256: 37bd4428b9592d49314565c7d4093289d8e0f9746df68ffbea24f25272041d83
+    sha256: 96f8da67949072ca25ff123e0f7da8ce6c650f4e3baf3a88eb79fae66978769a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
+      }
+
       private fun Modifier.textModifier(
           text: AnnotatedString,
           style: TextStyle? = null,
@@ -1263,18 +1279,18 @@ sources:
                       minLines = minLines,
                       placeholders = placeholders,
                       onPlaceholderLayout = onPlaceholderLayout,
-                      selectionController = null,
-                      color = color,
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 911
     endLine: 945
-    sha256: 14e7da1f108a4b63915d8c5343186b3dccf1fb7856e2fa63f9bd9b60ebbd35b0
+    sha256: 90ac07bdb2bb32462b58668af74f69d00d984358a0a9c055fae94dd7a4521153
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      selectionController = null,
+                      color = color,
                       autoSize = autoSize,
                       onShowTranslation = onShowTranslation,
                   )
@@ -1308,18 +1324,18 @@ sources:
           text: AnnotatedString,
           onTextLayout: ((TextLayoutResult) -> Unit)?,
           hasInlineContent: Boolean,
-          inlineContent: Map<String, InlineTextContent> = mapOf(),
-          style: TextStyle? = null,
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 946
     endLine: 980
-    sha256: 5a25798d38b43c78a6100ae3fdf97288278dab8a3412303c7534f971a7289cf1
+    sha256: 89c08ec7334894ef63489028cc4c034fef6e2ea37580465c5089c9b7b9083774
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+          inlineContent: Map<String, InlineTextContent> = mapOf(),
+          style: TextStyle? = null,
           styleProvider: (TextStyleScope.() -> Unit)? = null,
           overflow: TextOverflow,
           softWrap: Boolean,
@@ -1353,30 +1369,33 @@ sources:
               } else Pair(null, null)
 
           @OptIn(ExperimentalFoundationApi::class)
-          val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 981
     endLine: 1015
-    sha256: f9feb3dd0afd9a01e0634101249074f05889f9e2561ace3163cf2ffe5daf97eb
+    sha256: 8df8e82b068199dc0bc194f8cd6c0e9c0ae1f28e5d36326de708c42c87f04bae
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          val useOptimizedInlineContent =
+              ComposeFoundationFlags.isTextLookaheadOptimizationEnabled ||
+                  ComposeFoundationFlags.isBasicTextInlineContentOptimizationEnabled
+
           val measuredPlaceholderPositions =
-              if (hasInlineContent && !useLookaheadPath) {
+              if (hasInlineContent && !useOptimizedInlineContent) {
                   remember<MutableState<List<Rect?>?>> { mutableStateOf(null) }
               } else null
 
           val measuredPlaceholderPositionsRef =
-              if (hasInlineContent && useLookaheadPath) {
+              if (hasInlineContent && useOptimizedInlineContent) {
                   remember { Ref<List<Rect?>>() }
               } else null
 
           val onPlaceholderLayout: ((List<Rect?>) -> Unit)? =
               if (hasInlineContent) {
-                  if (useLookaheadPath) {
+                  if (useOptimizedInlineContent) {
                       { measuredPlaceholderPositionsRef?.value = it }
                   } else {
                       { measuredPlaceholderPositions?.value = it }
@@ -1395,10 +1414,6 @@ sources:
           }
 
           Layout(
-              content = {
-                  textScope?.LinksComposables()
-                  inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
-              },
 compose:
   id: live-androidx-foundation-foundation-foundation-text-basictext
   artifact: androidx.compose.foundation:foundation
@@ -1439,6 +1454,15 @@ compose:
           version: null
       sourceIds:
         - live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source
+      relatedIds: []
+    - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-1086
+      title: androidx.compose.foundation.text BasicText.kt source (lines 1086–1090)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.foundation:foundation
+          version: null
+      sourceIds:
+        - live-androidx-foundation-foundation-foundation-text-basictext-lines-1086-source
       relatedIds: []
     - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-141
       title: androidx.compose.foundation.text BasicText.kt source (lines 141–175)
@@ -1740,6 +1764,10 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1-
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 1016–1050)
 
+        content = {
+            textScope?.LinksComposables()
+            inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
+        },
         modifier =
             modifier.textModifier(
                 text = styledText(),
@@ -1771,15 +1799,15 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1-
                 TextMeasurePolicy(
                     shouldMeasureLinks = { textScope?.let { it.shouldMeasureLinks() } ?: false },
                     placements =
-                        if (useLookaheadPath) {
-                            { measuredPlaceholderPositionsRef?.value }
-                        } else {
-                            { measuredPlaceholderPositions?.value }
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 1051–1085)
 
+                        if (useOptimizedInlineContent) {
+                            { measuredPlaceholderPositionsRef?.value }
+                        } else {
+                            { measuredPlaceholderPositions?.value }
                         },
                     hasLinks = textScope != null,
                 )
@@ -1811,12 +1839,8 @@ internal expect fun BackgroundTextMeasurement(
     text: AnnotatedString,
     style: TextStyle,
     fontFamilyResolver: FontFamily.Resolver,
-    defaultLocaleList: LocaleList,
-    placeholders: List<AnnotatedString.Range<Placeholder>>?,
-    softWrap: Boolean,
-)
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 106–140)
 
@@ -1857,6 +1881,16 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-10
             modifier.textModifier(
 
 Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+
+## androidx.compose.foundation.text BasicText.kt source (lines 1086–1090)
+
+    defaultLocaleList: LocaleList,
+    placeholders: List<AnnotatedString.Range<Placeholder>>?,
+    softWrap: Boolean,
+)
+
+
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 141–175)
 
@@ -2620,17 +2654,19 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-71
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 736–770)
 
-        val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
+        val useOptimizedInlineContent =
+            ComposeFoundationFlags.isTextLookaheadOptimizationEnabled ||
+                ComposeFoundationFlags.isBasicTextInlineContentOptimizationEnabled
         // inline content
         val inlineContentMeasurables =
-            if (!useLookaheadPath || hasLinks) {
+            if (!useOptimizedInlineContent || hasLinks) {
                 measurables.fastFilter { it.parentData !is TextRangeLayoutParentData }
             } else {
                 measurables
             }
         val currentPlacements = placements()
         val inlineContentToPlace =
-            if (useLookaheadPath) {
+            if (useOptimizedInlineContent) {
                 currentPlacements?.fastMapIndexed { index, rect ->
                     // PlaceholderRect will be null if it's ellipsized. In that case, the
                     // corresponding inline children won't be placed, but in lookahead we still
@@ -2653,13 +2689,13 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-71
             } else {
                 null
             }
-        val legacyInlineContentToPlace =
-            if (!useLookaheadPath) {
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 771–805)
 
+        val legacyInlineContentToPlace =
+            if (!useOptimizedInlineContent) {
                 currentPlacements?.fastMapIndexedNotNull { index, rect ->
                     // PlaceholderRect will be null if it's ellipsized. In that case, the
                     // corresponding inline children won't be measured or placed.
@@ -2681,7 +2717,7 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-73
 
         // links
         val linksToPlace =
-            if (!useLookaheadPath || hasLinks) {
+            if (!useOptimizedInlineContent || hasLinks) {
                 val linksMeasurables = measurables.fastFilter {
                     it.parentData is TextRangeLayoutParentData
                 }
@@ -2693,13 +2729,13 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-73
                 null
             }
 
-        return layout(constraints.maxWidth, constraints.maxHeight) {
-            // inline content
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 806–840)
 
+        return layout(constraints.maxWidth, constraints.maxHeight) {
+            // inline content
             if (inlineContentToPlace != null) {
                 val latestPlacements = placements() ?: currentPlacements
                 for (index in inlineContentToPlace.indices) {
@@ -2733,13 +2769,13 @@ private class LinksTextMeasurePolicy(private val shouldMeasureLinks: () -> Boole
         return layout(constraints.maxWidth, constraints.maxHeight) {
             val linksToPlace =
                 measureWithTextRangeMeasureConstraints(
-                    measurables = measurables,
-                    shouldMeasureLinks = shouldMeasureLinks,
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 841–875)
 
+                    measurables = measurables,
+                    shouldMeasureLinks = shouldMeasureLinks,
                 )
             linksToPlace?.fastForEach { (placeable, measureResult) ->
                 placeable.place(measureResult?.invoke() ?: IntOffset.Zero)
@@ -2773,12 +2809,12 @@ private fun measureWithTextRangeMeasureConstraints(
     } else {
         null
     }
-}
 
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 876–910)
+
+}
 
 private fun Modifier.textModifier(
     text: AnnotatedString,
@@ -2813,13 +2849,13 @@ private fun Modifier.textModifier(
                 minLines = minLines,
                 placeholders = placeholders,
                 onPlaceholderLayout = onPlaceholderLayout,
-                selectionController = null,
-                color = color,
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 911–945)
 
+                selectionController = null,
+                color = color,
                 autoSize = autoSize,
                 onShowTranslation = onShowTranslation,
             )
@@ -2853,13 +2889,13 @@ private fun LayoutWithLinksAndInlineContent(
     text: AnnotatedString,
     onTextLayout: ((TextLayoutResult) -> Unit)?,
     hasInlineContent: Boolean,
-    inlineContent: Map<String, InlineTextContent> = mapOf(),
-    style: TextStyle? = null,
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 946–980)
 
+    inlineContent: Map<String, InlineTextContent> = mapOf(),
+    style: TextStyle? = null,
     styleProvider: (TextStyleScope.() -> Unit)? = null,
     overflow: TextOverflow,
     softWrap: Boolean,
@@ -2893,26 +2929,28 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-91
         } else Pair(null, null)
 
     @OptIn(ExperimentalFoundationApi::class)
-    val useLookaheadPath = ComposeFoundationFlags.isTextLookaheadOptimizationEnabled
 
-
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 981–1015)
 
+    val useOptimizedInlineContent =
+        ComposeFoundationFlags.isTextLookaheadOptimizationEnabled ||
+            ComposeFoundationFlags.isBasicTextInlineContentOptimizationEnabled
+
     val measuredPlaceholderPositions =
-        if (hasInlineContent && !useLookaheadPath) {
+        if (hasInlineContent && !useOptimizedInlineContent) {
             remember<MutableState<List<Rect?>?>> { mutableStateOf(null) }
         } else null
 
     val measuredPlaceholderPositionsRef =
-        if (hasInlineContent && useLookaheadPath) {
+        if (hasInlineContent && useOptimizedInlineContent) {
             remember { Ref<List<Rect?>>() }
         } else null
 
     val onPlaceholderLayout: ((List<Rect?>) -> Unit)? =
         if (hasInlineContent) {
-            if (useLookaheadPath) {
+            if (useOptimizedInlineContent) {
                 { measuredPlaceholderPositionsRef?.value = it }
             } else {
                 { measuredPlaceholderPositions?.value = it }
@@ -2931,9 +2969,5 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-94
     }
 
     Layout(
-        content = {
-            textScope?.LinksComposables()
-            inlineComposables?.let { InlineChildren(text = text, inlineContents = it) }
-        },
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)

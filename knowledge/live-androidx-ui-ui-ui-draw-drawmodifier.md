@@ -321,21 +321,23 @@ sources:
           }
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 316
     endLine: 350
-    sha256: 8f462ef558e63ff3bb8033b016c4269315f1391f166706fab4d146d444638487
+    sha256: 4f5f813682c2ddaeec3ab4ede86e268e960077ebdfac02f90d59f8bc6b2e3a73
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
       
           private fun getOrBuildCachedDrawBlock(contentDrawScope: ContentDrawScope): DrawResult {
               if (!isCacheValid) {
                   cacheDrawScope.apply {
                       drawResult = null
                       this.contentDrawScope = contentDrawScope
-                      observeReads { block() }
+                      observeReads {
+                          val _ = block()
+                      }
                       checkPreconditionNotNull(drawResult) {
                           "DrawResult not defined, did you forget to call onDraw?"
                       }
@@ -362,17 +364,18 @@ sources:
           internal var cacheParams: BuildDrawCacheParams = EmptyBuildDrawCacheParams
           internal var drawResult: DrawResult? = null
           internal var contentDrawScope: ContentDrawScope? = null
-          internal var graphicsContextProvider: (() -> GraphicsContext)? = null
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 351
     endLine: 385
-    sha256: 392abfc90a6334c356d63ac29f427c07bab0d80a71797f8d4490dac2a437fe99
+    sha256: 2640c2c3a8deafd8942186e3963ae180f18685715eccf368302b3dfaf5f04e46
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          internal var graphicsContextProvider: (() -> GraphicsContext)? = null
+
           /** Provides the dimensions of the current drawing environment */
           public val size: Size
               get() = cacheParams.size
@@ -406,8 +409,6 @@ sources:
               layoutDirection: LayoutDirection = this@CacheDrawScope.layoutDirection,
               size: IntSize = this@CacheDrawScope.size.toIntSize(),
               block: ContentDrawScope.() -> Unit,
-          ) {
-              val scope = contentDrawScope!!
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
@@ -455,14 +456,16 @@ sources:
            *
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 386
     endLine: 420
-    sha256: f4f6661f7a11957207044cc114c4b8f25e1aa8509bae99f0701ebdbeda123e33
+    sha256: 1703d2203665f81211430b982259de118ab730c4e345b754fbb6af3db6c775d9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          ) {
+              val scope = contentDrawScope!!
               with(scope) {
                   val prevDensity = drawContext.density
                   val prevLayoutDirection = drawContext.layoutDirection
@@ -496,18 +499,18 @@ sources:
 
           public override val density: Float
               get() = cacheParams.density.density
-
-          public override val fontScale: Float
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 421
     endLine: 455
-    sha256: 6ed36cc047e24fc516e74b85fc2bcb13f70548fc5a48fbc47c363629bc2528b9
+    sha256: 623e2e79a91ce1bc8811a416e7ce84137093b2f8bda0f3ad13a5273cc9f30b75
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+      
+          public override val fontScale: Float
               get() = cacheParams.density.fontScale
       }
 
@@ -541,17 +544,18 @@ sources:
           override fun InspectorInfo.inspectableProperties() {
               name = "drawWithContent"
               properties["onDraw"] = onDraw
-          }
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-456-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 456
-    endLine: 477
-    sha256: 9b25a00edf91d0310a0b8c8ee1d3667f45ed1d97c343a48fd7055f31db04f56d
+    endLine: 479
+    sha256: b972f71238b41f4f4b10ec058ec20ae6acde86ed07af6440e3a19cb024225b1f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+          }
+
           override fun equals(other: Any?): Boolean {
               if (this === other) return true
               if (other !is DrawWithContentElement) return false
@@ -757,7 +761,7 @@ compose:
         - live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-456
-      title: androidx.compose.ui.draw DrawModifier.kt source (lines 456–477)
+      title: androidx.compose.ui.draw DrawModifier.kt source (lines 456–479)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui
@@ -1071,7 +1075,9 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-281-source](https://and
             cacheDrawScope.apply {
                 drawResult = null
                 this.contentDrawScope = contentDrawScope
-                observeReads { block() }
+                observeReads {
+                    val _ = block()
+                }
                 checkPreconditionNotNull(drawResult) {
                     "DrawResult not defined, did you forget to call onDraw?"
                 }
@@ -1098,12 +1104,12 @@ public class CacheDrawScope internal constructor() : Density {
     internal var cacheParams: BuildDrawCacheParams = EmptyBuildDrawCacheParams
     internal var drawResult: DrawResult? = null
     internal var contentDrawScope: ContentDrawScope? = null
-    internal var graphicsContextProvider: (() -> GraphicsContext)? = null
 
-
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 351–385)
+
+    internal var graphicsContextProvider: (() -> GraphicsContext)? = null
 
     /** Provides the dimensions of the current drawing environment */
     public val size: Size
@@ -1138,10 +1144,8 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source](https://and
         layoutDirection: LayoutDirection = this@CacheDrawScope.layoutDirection,
         size: IntSize = this@CacheDrawScope.size.toIntSize(),
         block: ContentDrawScope.() -> Unit,
-    ) {
-        val scope = contentDrawScope!!
 
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 36–70)
 
@@ -1185,6 +1189,8 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-36-source](https://andr
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 386–420)
 
+    ) {
+        val scope = contentDrawScope!!
         with(scope) {
             val prevDensity = drawContext.density
             val prevLayoutDirection = drawContext.layoutDirection
@@ -1219,12 +1225,12 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-36-source](https://andr
     public override val density: Float
         get() = cacheParams.density.density
 
-    public override val fontScale: Float
-
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 421–455)
 
+
+    public override val fontScale: Float
         get() = cacheParams.density.fontScale
 }
 
@@ -1258,12 +1264,12 @@ private class DrawWithContentElement(val onDraw: ContentDrawScope.() -> Unit) :
     override fun InspectorInfo.inspectableProperties() {
         name = "drawWithContent"
         properties["onDraw"] = onDraw
+
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+
+## androidx.compose.ui.draw DrawModifier.kt source (lines 456–479)
+
     }
-
-
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
-
-## androidx.compose.ui.draw DrawModifier.kt source (lines 456–477)
 
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
@@ -1288,7 +1294,7 @@ private class DrawWithContentModifier(var onDraw: ContentDrawScope.() -> Unit) :
 }
 
 
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 71–105)
 

@@ -637,15 +637,15 @@ sources:
               ) {
   - id: live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
-    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
     startLine: 526
     endLine: 560
-    sha256: 37fad01ac76d41b3705a16108b364f8fc353d57979bd717528ee3d5ca545f3e9
+    sha256: 95dc89a5415a25e198858924c1c8b21e2ffe05c16e057f6ff35d81f404255e96
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                  performFling(velocity)
+                  val _ = performFling(velocity)
               }
 
               override val isInProgress: Boolean
@@ -951,12 +951,12 @@ sources:
       ): Modifier =
   - id: live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
-    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
+    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt
     startLine: 736
     endLine: 770
-    sha256: 9aa8e16035876bfcd6c8a9a56af74f7cc836eb42981091505dbe519fbc0dc306
+    sha256: 163e36524e6bdb1399b27f034f4aba8657a784b4a6fd45a6391cfc71747a82d0
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
       
@@ -964,7 +964,7 @@ sources:
               if (overscroll != null && shouldDispatchOverscroll) {
                   overscroll.applyToFling(availableVelocity, performFling)
               } else {
-                  performFling(availableVelocity)
+                  val _ = performFling(availableVelocity)
               }
           }
 
@@ -1984,7 +1984,7 @@ Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lin
 
 ## androidx.compose.foundation.gestures Scrollable.kt source (lines 526–560)
 
-            performFling(velocity)
+            val _ = performFling(velocity)
         }
 
         override val isInProgress: Boolean
@@ -2020,7 +2020,7 @@ Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lin
         reverseScrolling: Boolean,
     ): Boolean {
 
-Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt)
+Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt)
 
 ## androidx.compose.foundation.gestures Scrollable.kt source (lines 561–595)
 
@@ -2269,7 +2269,7 @@ Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lin
         if (overscroll != null && shouldDispatchOverscroll) {
             overscroll.applyToFling(availableVelocity, performFling)
         } else {
-            performFling(availableVelocity)
+            val _ = performFling(availableVelocity)
         }
     }
 
@@ -2300,7 +2300,7 @@ Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lin
                                     source = SideEffect,
                                 )
 
-Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt)
+Sources: [live-androidx-foundation-foundation-foundation-gestures-scrollable-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/gestures/Scrollable.kt)
 
 ## androidx.compose.foundation.gestures Scrollable.kt source (lines 771–805)
 

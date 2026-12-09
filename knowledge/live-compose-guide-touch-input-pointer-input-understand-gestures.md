@@ -173,8 +173,8 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-understand-gestures-event-consumption-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures#event-consumption
-    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:1552875e2d6e089ff7b812d2722de7e1616239abf9d6d98dea6f8540f21b042a
-    sha256: 5c03b2b8f3587af1fbbfcdce952fffa7e85f3fdb17c5c4cd19b6655231bd397f
+    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:10985b40d245e3d2beb6d510ea24bc2675d9c6a59512d2cb50fd7dd5115d2433
+    sha256: 51ea7ff9ce923ef7f8f5dd3e96b0db3e179c671c6f37e9293d02ff3dbf4d25b2
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       When more than one composable has a gesture handler assigned to it, those handlers shouldn't conflict. For example, take a look at this UI:
@@ -182,13 +182,14 @@ sources:
       When a user taps the bookmark button, the button's onClick lambda handles that gesture. When a user taps on any other part of the list item, the ListItem handles that gesture and navigates to the article. In terms of pointer input, the Button must consume this event, so that its parent knows not to react to it anymore. Gestures included in out-of-the-box components and the common gesture modifiers include this consumption behavior, but if you are writing your own custom gesture, you must consume events manually. You do this with the PointerInputChange.consume method:
 
       Modifier.pointerInput(Unit) {
-
           awaitEachGesture {
-              while (true) {
+              val down = awaitFirstDown(requireUnconsumed = false)
+              down.consume()
+              do {
                   val event = awaitPointerEvent()
                   // consume all changes
                   event.changes.forEach { it.consume() }
-              }
+              } while (event.changes.any { it.pressed })
           }
       }UnderstandGesturesSnippets.kt
 
@@ -196,14 +197,20 @@ sources:
 
       Modifier.pointerInput(Unit) {
           awaitEachGesture {
-              while (true) {
+              val down = awaitFirstDown(requireUnconsumed = false)
+              if (down.isConsumed) {
+                  // A pointer is consumed by another gesture handler
+              } else {
+                  // Handle unconsumed down event
+              }
+              do {
                   val event = awaitPointerEvent()
                   if (event.changes.any { it.isConsumed }) {
                       // A pointer is consumed by another gesture handler
                   } else {
                       // Handle unconsumed event
                   }
-              }
+              } while (event.changes.any { it.pressed })
           }
       }UnderstandGesturesSnippets.kt
   - id: live-compose-guide-touch-input-pointer-input-understand-gestures-event-dispatching-source
@@ -671,13 +678,14 @@ When more than one composable has a gesture handler assigned to it, those handle
 When a user taps the bookmark button, the button's onClick lambda handles that gesture. When a user taps on any other part of the list item, the ListItem handles that gesture and navigates to the article. In terms of pointer input, the Button must consume this event, so that its parent knows not to react to it anymore. Gestures included in out-of-the-box components and the common gesture modifiers include this consumption behavior, but if you are writing your own custom gesture, you must consume events manually. You do this with the PointerInputChange.consume method:
 
 Modifier.pointerInput(Unit) {
-
     awaitEachGesture {
-        while (true) {
+        val down = awaitFirstDown(requireUnconsumed = false)
+        down.consume()
+        do {
             val event = awaitPointerEvent()
             // consume all changes
             event.changes.forEach { it.consume() }
-        }
+        } while (event.changes.any { it.pressed })
     }
 }UnderstandGesturesSnippets.kt
 
@@ -685,14 +693,20 @@ Consuming an event does not stop the event propagation to other composables. A c
 
 Modifier.pointerInput(Unit) {
     awaitEachGesture {
-        while (true) {
+        val down = awaitFirstDown(requireUnconsumed = false)
+        if (down.isConsumed) {
+            // A pointer is consumed by another gesture handler
+        } else {
+            // Handle unconsumed down event
+        }
+        do {
             val event = awaitPointerEvent()
             if (event.changes.any { it.isConsumed }) {
                 // A pointer is consumed by another gesture handler
             } else {
                 // Handle unconsumed event
             }
-        }
+        } while (event.changes.any { it.pressed })
     }
 }UnderstandGesturesSnippets.kt
 
