@@ -51,286 +51,22 @@ sources:
       import androidx.compose.ui.text.style.lerp
       import androidx.compose.ui.unit.LayoutDirection
       import androidx.compose.ui.unit.TextUnit
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1011-source
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1015-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1011
-    endLine: 1045
-    sha256: 77e3dca6bc3b58dd7225727d2ba56ecb3277b2a8e2545fa6a7d083c2ea12205c
+    startLine: 1015
+    endLine: 1049
+    sha256: 4287bf30f347ce918b301123ddb109531a12e2a0b656d8f647d0cb7e8511757f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * Scaling those low bits by `(1 shl width) - 1` turns each `1` bit into a full mask of `1`s across
-       * that field:
-       * - 2-bit fields (`hyphens`, `platformStyle`): `(other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK`
-       * - 3-bit field (`textMotion`): `(other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK`
-       * - 4-bit fields (`textAlign`, `textDirection`): `(other and FOUR_BIT_LOW_BITS) *
-       *   FOUR_BIT_FIELD_MASK`
-       * - 8-bit field (`lineBreak`): `(other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK`
-       * - 1-bit field (`textIndent`): `other and HAS_TEXT_INDENT`
-       * - 34-bit field (`lineHeight`, bits 30..63): `-((other ushr 30) and 1L)` gives
-       *   `0xFFFF_FFFF_FFFF_FFFFL` when set or `0L` when unset; shifting left by 30 masks bits 30..63.
-       *
-       * Bit 0 ([PARA_HAS_EXTRAS]) is cleared on return and set again by [ParagraphStyle] when `extras` is
-       * known.
-       */
-      @Suppress("NOTHING_TO_INLINE")
-      private inline fun mergeParagraphBits(base: Long, other: Long): Long {
-          val mask =
-              ((other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK) or
-                  ((other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK) or
-                  ((other and FOUR_BIT_LOW_BITS) * FOUR_BIT_FIELD_MASK) or
-                  ((other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK) or
-                  (other and HAS_TEXT_INDENT) or
-                  (-((other ushr LINE_HEIGHT_SHIFT) and 1L) shl LINE_HEIGHT_SHIFT)
-          return ((base and mask.inv()) or (other and mask)) and PARA_HAS_EXTRAS.inv()
-      }
-
-      /**
-       * Resolves all unset fields in [bits] to their concrete layout defaults for [direction] directly in
-       * packed bit form, avoiding unpacking and re-packing 8 individual properties during
-       * [resolveParagraphStyleDefaults].
-       *
-       * Specifically:
-       * - `textIndent`: sets [HAS_TEXT_INDENT] (`1L shl 16`). If `extras?.textIndent` is `null`,
-       *   [ParagraphStyle.textIndent] decodes [HAS_TEXT_INDENT] with `extras == null` as
-       *   [TextIndent.None].
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1046-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1046
-    endLine: 1080
-    sha256: 4bd09e8aa9770c7fc2ce37fae580562415e495d4ba2ccb2700946939b3d989d9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * - `hyphens`: if unset (`0`), sets code `1` (`1L shl HYPHENS_SHIFT` = [Hyphens.None]).
-       * - `textMotion`: if unset (`0`), sets code `1` (`1L shl TEXT_MOTION_SHIFT` = [TextMotion.Static]).
-       * - `textAlign`: if unset (`0`), packs [TextAlign.Start].
-       * - `textDirection`: resolves [TextDirection.Unspecified] (`0`) to [TextDirection.Ltr] (`1`) or
-       *   [TextDirection.Rtl] (`2`), and resolves [TextDirection.Content] (`3`) to
-       *   [TextDirection.ContentOrLtr] (`4`) or [TextDirection.ContentOrRtl] (`5`) based on [direction]
-       *   (`resolvedDirection = textDirection + if (Ltr) 1 else 2`).
-       * - `lineBreak`: if unset (`0`), sets [LINE_BREAK_SIMPLE] ([LineBreak.Simple]).
-       * - `lineHeight` and `platformStyle` have no layout-time bit fallback (`lineHeight` remains
-       *   [TextUnit.Unspecified] when unset, and `platformStyle` remains `null`).
-       */
-      @Suppress("NOTHING_TO_INLINE")
-      private inline fun resolveParagraphBits(bits: Long, direction: LayoutDirection): Long {
-          var resolved = bits or HAS_TEXT_INDENT
-          if (bits and HYPHENS_MASK == 0L) resolved = resolved or (1L shl HYPHENS_SHIFT)
-          if (bits and TEXT_MOTION_MASK == 0L) resolved = resolved or (1L shl TEXT_MOTION_SHIFT)
-          if (bits and TEXT_ALIGN_MASK == 0L) {
-              resolved = resolved or ((TextAlign.Start.value * 2L + 1) shl TEXT_ALIGN_SHIFT)
-          }
-          // Unspecified becomes Ltr or Rtl, and Content becomes ContentOrLtr or ContentOrRtl.
-          val textDirection = unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT)
-          if (textDirection == 0 || textDirection == TextDirection.Content.value) {
-              val resolvedDirection = textDirection + if (direction == LayoutDirection.Ltr) 1 else 2
-              resolved =
-                  (resolved and TEXT_DIRECTION_MASK.inv()) or
-                      ((resolvedDirection * 2L + 1) shl TEXT_DIRECTION_SHIFT)
-          }
-          if (bits and LINE_BREAK_MASK == 0L) resolved = resolved or LINE_BREAK_SIMPLE
-          return resolved
-      }
-
-      /**
-       * Packs a set [lineHeight] into bits 30..63 of `ParagraphStyle.bits`, or returns `0L` when
-       * [lineHeight] is [TextUnit.Unspecified].
-       *
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 106
-    endLine: 140
-    sha256: 27f5dc5f55fa5d4f446ab5b924f8619e0e93371e9c138a99554be2177c2ca551
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          )
-
-      /**
-       * Paragraph styling configuration.
-       *
-       * Defines styling parameters that apply to a whole paragraph (e.g., alignment, line height).
-       *
-       * In contrast to [SpanStyle] which applies at character level, [ParagraphStyle] separates the
-       * marked text into a new paragraph, as if a line feed character was inserted.
-       *
-       * @sample androidx.compose.ui.text.samples.ParagraphStyleSample
-       * @sample androidx.compose.ui.text.samples.ParagraphStyleAnnotatedStringsSample
-       * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderPushParagraphStyleSample
-       * @property textAlign alignment of the text within the lines of the paragraph.
-       * @property textDirection algorithm used to resolve the final text direction: Left To Right or
-       *   Right To Left.
-       * @property lineHeight line height
-       * @property textIndent paragraph indentation
-       * @property platformStyle platform-specific parameters
-       * @property lineHeightStyle line height distribution configuration
-       * @property lineBreak line breaking rules.
-       * @property hyphens hyphenation configuration.
-       * @property textMotion character placement optimization.
-       * @see Paragraph
-       * @see AnnotatedString
-       * @see SpanStyle
-       * @see TextStyle
-       */
-      @Immutable
-      public class ParagraphStyle
-      internal constructor(
-          bits: Long,
-          public val lineHeightStyle: LineHeightStyle?,
-          /**
-           * Rare fields ([textIndent], [platformStyle], [textMotion]) that only make a
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1081-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1081
-    endLine: 1115
-    sha256: d99fa03e1d3e2bbaabd0395e31c658945d44afa6d53ff737417bca5dfa1c9ff2
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * Checks that [lineHeight] is not less than zero via [checkPrecondition]. Callers can build a
-       * [TextUnit] with any float (and `TextUnit(Float.NaN)` has `isSpecified == true` and fails
-       * `value >= 0f` just like values below zero).
-       */
-      @Suppress("NOTHING_TO_INLINE")
-      private inline fun packLineHeightBits(lineHeight: TextUnit): Long {
-          if (lineHeight.isUnspecified) return 0L
-          // Since we are checking if it's negative, no need to convert Sp into Px at this point.
-          val value = lineHeight.value
-          checkPrecondition(value >= 0f) { "lineHeight can't be negative ($value)" }
-          val unit = if (lineHeight.isEm) HAS_LINE_HEIGHT or LINE_HEIGHT_IS_EM else HAS_LINE_HEIGHT
-          return unit or (value.toRawBits().toLong() shl LINE_HEIGHT_VALUE_SHIFT)
-      }
-
-      /**
-       * Packs [ParagraphStyle] fields into the 64-bit `bits` word. Leaves bit 0 ([PARA_HAS_EXTRAS]) at
-       * `0`; [ParagraphStyle] sets bit 0 when `extras` is not `null`.
-       */
-      internal fun packParagraphStyleBits(
-          textAlign: TextAlign,
-          textDirection: TextDirection,
-          lineHeight: TextUnit,
-          textIndent: TextIndent?,
-          platformStyle: PlatformParagraphStyle?,
-          lineBreak: LineBreak,
-          hyphens: Hyphens,
-          textMotion: TextMotion?,
-      ): Long {
-          var bits = 0L
-          // Hyphens.value is in 0..MAX_HYPHENS_VALUE (0 = Unspecified, 1 = None, 2 = Auto); capacity is
-          // locked at compile time by CHECK_HYPHENS_CAPACITY and tested by StyleDomainLockTest.
-          val hyphensValue = hyphens.value
-          if (hyphensValue != 0) {
-              bits =
-                  (((hyphensValue - 1) and HYPHENS_VALUE_MASK).toLong() shl (HYPHENS_SHIFT + 1)) or
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1116-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1116
-    endLine: 1150
-    sha256: 50751e731eb815796ebf8d4014007e9ae2291a6fc2b7a729d7fe138a3a095310
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      (1L shl HYPHENS_SHIFT)
-          }
-          if (platformStyle != null) {
-              bits =
-                  bits or
-                      if (platformStyle == PlatformParagraphStyle.Default) DEFAULT_PLATFORM_STYLE
-                      else CUSTOM_PLATFORM_STYLE
-          }
-          if (textMotion != null) {
-              bits =
-                  bits or
-                      when (textMotion) {
-                          TextMotion.Static -> 1L shl TEXT_MOTION_SHIFT
-                          TextMotion.Animated -> ANIMATED_MOTION
-                          else -> CUSTOM_MOTION
-                      }
-          }
-          // TextAlign.value is in 0..MAX_TEXT_ALIGN_VALUE (0 = Unspecified, 1..6 = Left..End); capacity
-          // is locked at compile time by CHECK_TEXT_ALIGN_CAPACITY and tested by StyleDomainLockTest.
-          val align = textAlign.value
-          if (align != 0) {
-              bits =
-                  bits or ((((align and TEXT_ALIGN_MAX_RAW).toLong() shl 1) or 1L) shl TEXT_ALIGN_SHIFT)
-          }
-          // TextDirection.value is in 0..MAX_TEXT_DIRECTION_VALUE (0 = Unspecified, 1..5 =
-          // Ltr..ContentOrRtl); capacity is locked at compile time by CHECK_TEXT_DIRECTION_CAPACITY and
-          // tested by StyleDomainLockTest.
-          val direction = textDirection.value
-          if (direction != 0) {
-              bits =
-                  bits or
-                      ((((direction and TEXT_DIRECTION_MAX_RAW).toLong() shl 1) or 1L) shl
-                          TEXT_DIRECTION_SHIFT)
-          }
-          if (textIndent != null) bits = bits or HAS_TEXT_INDENT
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1151-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1151
-    endLine: 1185
-    sha256: 03c5ce5ed3a7f018b2fa983d8974eafc13441cb9e41fd8dbd9437cadc2457e8d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          // LineBreak packs Strategy (byte 0, 0..3), Strictness (byte 1, 0..4), and WordBreak (byte 2,
-          // 0..2); capacities are locked by CHECK_LINE_BREAK_*_CAPACITY and tested by
-          // StyleDomainLockTest.
-          val lineBreakMask = lineBreak.mask
-          if (lineBreak.isSpecified) {
-              val strategy = lineBreakMask and LINE_BREAK_STRATEGY_MASK
-              val strictness =
-                  (lineBreakMask ushr LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) and LINE_BREAK_STRICTNESS_MASK
-              val wordBreak =
-                  (lineBreakMask ushr LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT) and LINE_BREAK_WORD_BREAK_MASK
-              val code =
-                  1 or
-                      (strategy shl LINE_BREAK_PACKED_STRATEGY_SHIFT) or
-                      (strictness shl LINE_BREAK_PACKED_STRICTNESS_SHIFT) or
-                      (wordBreak shl LINE_BREAK_PACKED_WORD_BREAK_SHIFT)
-              bits = bits or (code.toLong() shl LINE_BREAK_SHIFT)
-          }
-          return bits or packLineHeightBits(lineHeight)
-      }
-
-      /**
-       * Strips preset values from [textIndent], [platformStyle], and [textMotion] that already live in
-       * `ParagraphStyle.bits` ([TextIndent.None], [PlatformParagraphStyle.Default], [TextMotion.Static],
-       * [TextMotion.Animated]). Makes a [ParagraphStyleExtras] object only if a custom value remains.
-       */
-      internal fun createParagraphStyleExtras(
-          textIndent: TextIndent?,
-          platformStyle: PlatformParagraphStyle?,
-          textMotion: TextMotion?,
+    excerpt: |-
       ): ParagraphStyleExtras? {
           val normalizedIndent = if (textIndent == TextIndent.None) null else textIndent
           val normalizedPlatform =
               if (platformStyle == PlatformParagraphStyle.Default) null else platformStyle
           val normalizedMotion =
               if (textMotion == TextMotion.Static || textMotion == TextMotion.Animated) null
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1186
-    endLine: 1220
-    sha256: fe8f3cc4c4084f3aaa16fa0054806cb2d4637aeff374a222a57872de5d614b10
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               else textMotion
           return if (normalizedIndent == null && normalizedPlatform == null && normalizedMotion == null) {
               null
@@ -360,22 +96,22 @@ sources:
               else if (textMotion == TextMotion.Static || textMotion == TextMotion.Animated) null
               else textMotion
           if (
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1050-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 1050
+    endLine: 1084
+    sha256: acfc73d5ff63d59ab8c49907a4c49237fc796d1edbc4e1c290e77744c6b5ffa6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               thisExtras != null &&
                   thisExtras.matches(mergedTextIndent, mergedPlatformStyle, mergedTextMotion)
           ) {
               return thisExtras
           }
           return if (
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1221-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1221
-    endLine: 1255
-    sha256: 652d4c805f8fc0f70cb47c16550f3f0ec65bf9343fb66dffb188893be712cec3
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               mergedTextIndent == null && mergedPlatformStyle == null && mergedTextMotion == null
           ) {
               null
@@ -398,11 +134,6 @@ sources:
        */
       @Stable
       public fun lerp(start: ParagraphStyle, stop: ParagraphStyle, fraction: Float): ParagraphStyle {
-          if (start.legacyParagraphStyle != null) {
-              return ParagraphStyle(
-                  lerp(start.legacyParagraphStyle, stop.legacyParagraphStyle!!, fraction)
-              )
-          }
           // `if` instead of lerpDiscrete, which would box each value class.
           val discrete = if (fraction < 0.5f) start else stop
           return createParagraphStyle(
@@ -410,17 +141,61 @@ sources:
               textDirection = discrete.textDirection,
               lineHeight = lerpTextUnitInheritable(start.lineHeight, stop.lineHeight, fraction),
               textIndent =
-                  if (start.extras?.textIndent == null && stop.extras?.textIndent == null) {
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256-source
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1256
-    endLine: 1290
-    sha256: 4345aa1a271de02bd1eb4ec0d52c10a7e200205acf3f2efa2e413141f8870cb8
+    startLine: 106
+    endLine: 139
+    sha256: deed3f4ec6170d1ba481f8612f658ad1847b56cf3dd0440cb1c839532ac6e195
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      @Immutable
+      public class ParagraphStyle
+      internal constructor(
+          bits: Long,
+          public val lineHeightStyle: LineHeightStyle?,
+          /**
+           * Rare fields ([textIndent], [platformStyle], [textMotion]) that only make a
+           * [ParagraphStyleExtras] object when set to a custom value. Preset values ([TextIndent.None],
+           * [PlatformParagraphStyle.Default], [TextMotion.Static], [TextMotion.Animated]) live in [bits],
+           * so [extras] stays `null`.
+           */
+          internal val extras: ParagraphStyleExtras?,
+      ) : AnnotatedString.Annotation {
+
+          /**
+           * 64-bit packed word for [ParagraphStyle] enum, flag, and preset fields.
+           *
+           * ### Bit Layout (`bits 0..63`, LSB first)
+           *
+           * ```
+           *  63                            32  31  30 29    25 24    23 22    20 19    18  17  16 15   12 11    8 7     5 4    3 2    1   0
+           * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
+           * |     lineHeight.toRawBits()     |em |lh | unused |wordBrk |strictns|strategy|lb |ti |textDir|textAln|textMtn|platSt|hyphen|ext|
+           * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
+           *  <----------- 32 bits ---------->  1   1   5 bits   2 bits   3 bits   2 bits   1   1   4 bits  4 bits  3 bits 2 bits 2 bits  1
+           *                                   <--- 34 bits --> <------------- 8 bits ------------>
+           * ```
+           *
+           * |Bits    |Width|Field / Meaning                                                                |
+           * |--------|-----|-------------------------------------------------------------------------------|
+           * |`0`     |1    |[PARA_HAS_EXTRAS]: `1` iff [extras] `!= null` (enforced by primary constructor)|
+           * |`1..2`  |2    |[hyphens]: `0` = Unspecified, `1` (`0b01`) = None, `3` (`0b11`) = Auto         |
+           * |`3..4`  |2    |[platformStyle]: `0` = null, `1` (`0b01`) = Default, `3` (`0b11`) = in [extras]|
+           * |`5..7`  |3    |[textMotion]: `0` = null, `1` = Static, `3` = Animated, `5` = in [extras]      |
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1085-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 1085
+    endLine: 1119
+    sha256: 28133fd8fbd02a51ed4eaf1e08b2fa34cb644f3f36f93b028ec99af059addab2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  if (start.extras?.textIndent == null && stop.extras?.textIndent == null) {
                       TextIndent.None
                   } else {
                       lerp(
@@ -455,34 +230,21 @@ sources:
           lineHeight: TextUnit = TextUnit.Unspecified,
           textIndent: TextIndent? = null,
           platformStyle: PlatformParagraphStyle? = null,
-          lineHeightStyle: LineHeightStyle? = null,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1291-source
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1120-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1291
-    endLine: 1325
-    sha256: b462e989ac2369bdab22bbb5b5b25b0a051ea1e5a8032d0bda08db75e3a35788
+    startLine: 1120
+    endLine: 1154
+    sha256: 6e454ac4125278c1fe1e28a01642d65f172af6e715fbabcd2b89fa61c0402206
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          lineHeightStyle: LineHeightStyle? = null,
           lineBreak: LineBreak = LineBreak.Unspecified,
           hyphens: Hyphens = Hyphens.Unspecified,
           textMotion: TextMotion? = null,
       ): ParagraphStyle {
-          if (!PackedTextStylesLatch.isEnabled) {
-              return createLegacyParagraphStyle(
-                  textAlign,
-                  textDirection,
-                  lineHeight,
-                  textIndent,
-                  platformStyle,
-                  lineHeightStyle,
-                  lineBreak,
-                  hyphens,
-                  textMotion,
-              )
-          }
           val bits =
               packParagraphStyleBits(
                   textAlign,
@@ -501,68 +263,28 @@ sources:
               if (bits and (HAS_TEXT_INDENT or PLATFORM_STYLE_MASK or TEXT_MOTION_MASK) == 0L) {
                   /* extras = */ null
               } else {
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1326
-    endLine: 1360
-    sha256: 28a2893af3ff88f154dc4df26ea91fe26e779561f8186ee8046cf53c38d26f4c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   createParagraphStyleExtras(textIndent, platformStyle, textMotion)
               },
           )
       }
-
-      private fun createLegacyParagraphStyle(
-          textAlign: TextAlign,
-          textDirection: TextDirection,
-          lineHeight: TextUnit,
-          textIndent: TextIndent?,
-          platformStyle: PlatformParagraphStyle?,
-          lineHeightStyle: LineHeightStyle?,
-          lineBreak: LineBreak,
-          hyphens: Hyphens,
-          textMotion: TextMotion?,
-      ): ParagraphStyle =
-          ParagraphStyle(
-              LegacyParagraphStyle(
-                  textAlign = textAlign,
-                  textDirection = textDirection,
-                  lineHeight = lineHeight,
-                  textIndent = textIndent,
-                  platformStyle = platformStyle,
-                  lineHeightStyle = lineHeightStyle,
-                  lineBreak = lineBreak,
-                  hyphens = hyphens,
-                  textMotion = textMotion,
-              )
-          )
 
       /** Fills in all unset fields for [direction], reusing one object per dir when unset. */
       internal fun resolveParagraphStyleDefaults(
           style: ParagraphStyle,
           direction: LayoutDirection,
       ): ParagraphStyle {
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1361-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 1361
-    endLine: 1375
-    sha256: 00ef7b385593283c6c5006ae3cadf19b66611add3cc81b1a8cc86b4a40a1ef36
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-          if (style.legacyParagraphStyle != null) {
-              return ParagraphStyle(
-                  resolveLegacyParagraphStyleDefaults(style.legacyParagraphStyle, direction)
-              )
-          }
           if (style.isDefaultFast()) {
               return if (direction == LayoutDirection.Ltr) {
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1155-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 1155
+    endLine: 1162
+    sha256: 9bc447029bcc40004b4584b6c44af9141ae8fe749cc87684b623c0eaec7e2add
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
                   BoxedStyleValues.ResolvedDefaultParagraphStyleLtr
               } else {
                   BoxedStyleValues.ResolvedDefaultParagraphStyleRtl
@@ -570,56 +292,18 @@ sources:
           }
           return style.withResolvedDefaults(direction)
       }
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-140-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 141
-    endLine: 170
-    sha256: 274867f5e0929a41d690a37b91908db48e6e2eaf2a6670f0504211ef279fa0b8
+    startLine: 140
+    endLine: 174
+    sha256: c473f369f3c407107c376eee2340b10236b469bddd492a00aba289d2706e0350
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-           * [ParagraphStyleExtras] object when set to a custom value. Preset values ([TextIndent.None],
-           * [PlatformParagraphStyle.Default], [TextMotion.Static], [TextMotion.Animated]) live in [bits],
-           * so [extras] stays `null`.
-           */
-          internal val extras: ParagraphStyleExtras?,
-          internal val legacyParagraphStyle: LegacyParagraphStyle?,
-      ) : AnnotatedString.Annotation {
-
-          /**
-           * 64-bit packed word for [ParagraphStyle] enum, flag, and preset fields.
-           *
-           * ### Bit Layout (`bits 0..63`, LSB first)
-           *
-           * ```
-           *  63                            32  31  30 29    25 24    23 22    20 19    18  17  16 15   12 11    8 7     5 4    3 2    1   0
-           * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
-           * |     lineHeight.toRawBits()     |em |lh | unused |wordBrk |strictns|strategy|lb |ti |textDir|textAln|textMtn|platSt|hyphen|ext|
-           * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
-           *  <----------- 32 bits ---------->  1   1   5 bits   2 bits   3 bits   2 bits   1   1   4 bits  4 bits  3 bits 2 bits 2 bits  1
-           *                                   <--- 34 bits --> <------------- 8 bits ------------>
-           * ```
-           *
-           * |Bits    |Width|Field / Meaning                                                                |
-           * |--------|-----|-------------------------------------------------------------------------------|
-           * |`0`     |1    |[PARA_HAS_EXTRAS]: `1` iff [extras] `!= null` (enforced by primary constructor)|
-           * |`1..2`  |2    |[hyphens]: `0` = Unspecified, `1` (`0b01`) = None, `3` (`0b11`) = Auto         |
-           * |`3..4`  |2    |[platformStyle]: `0` = null, `1` (`0b01`) = Default, `3` (`0b11`) = in [extras]|
-           * |`5..7`  |3    |[textMotion]: `0` = null, `1` = Static, `3` = Animated, `5` = in [extras]      |
            * |`8..11` |4    |[textAlign]: `0` = Unspecified, else `(value shl 1) or 1` (`value` in `1..6`)  |
            * |`12..15`|4    |[textDirection]: `0` = Unspecified, else `(value shl 1) or 1` (`value` `1..5`) |
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 171
-    endLine: 205
-    sha256: e7f4e28ac7670a7ff81717eb2ac6ab22cc0d5462b99423c8713d8a8ba563fe43
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * |`16`    |1    |[HAS_TEXT_INDENT]: `1` if [textIndent] is set ([TextIndent.None] if no extras) |
            * |`17..24`|8    |[lineBreak]: bit 17 = set, `18..19` strategy, `20..22` strictness, `23..24` wb |
            * |`25..29`|5    |Unused (always `0`)                                                            |
@@ -634,13 +318,7 @@ sources:
           internal val bits: Long =
               if (extras == null) bits and PARA_HAS_EXTRAS.inv() else bits or PARA_HAS_EXTRAS
 
-          public constructor() :
-              this(
-                  0L,
-                  null,
-                  null,
-                  if (PackedTextStylesLatch.isEnabled) null else defaultLegacyParagraphStyle(null),
-              )
+          public constructor() : this(0L, null, null)
 
           /**
            * @param textAlign alignment of the text within the lines of the paragraph.
@@ -655,20 +333,20 @@ sources:
            * @param textMotion character placement optimization.
            */
           public constructor(
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-206-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 206
-    endLine: 240
-    sha256: 855916e71ff721d82145055dff45058d2f230b4c011ca3384c23adf76371b062
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               textAlign: TextAlign = TextAlign.Unspecified,
               textDirection: TextDirection = TextDirection.Unspecified,
               lineHeight: TextUnit = TextUnit.Unspecified,
               textIndent: TextIndent? = null,
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-175-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 175
+    endLine: 209
+    sha256: b158cf3d8583fbc028544d67c6cb0bab522600d72ac38ab769c025ff178c0f9d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
               platformStyle: PlatformParagraphStyle? = null,
               lineHeightStyle: LineHeightStyle? = null,
               lineBreak: LineBreak = LineBreak.Unspecified,
@@ -676,111 +354,53 @@ sources:
               textMotion: TextMotion? = null,
           ) : this(
               bits =
-                  if (PackedTextStylesLatch.isEnabled) {
-                      packParagraphStyleBits(
-                          textAlign,
-                          textDirection,
-                          lineHeight,
-                          textIndent,
-                          platformStyle,
-                          lineBreak,
-                          hyphens,
-                          textMotion,
-                      )
-                  } else {
-                      0L
-                  },
+                  packParagraphStyleBits(
+                      textAlign,
+                      textDirection,
+                      lineHeight,
+                      textIndent,
+                      platformStyle,
+                      lineBreak,
+                      hyphens,
+                      textMotion,
+                  ),
               lineHeightStyle = lineHeightStyle,
-              extras =
-                  if (PackedTextStylesLatch.isEnabled) {
-                      createParagraphStyleExtras(textIndent, platformStyle, textMotion)
-                  } else {
-                      null
-                  },
-              legacyParagraphStyle =
-                  if (PackedTextStylesLatch.isEnabled) {
-                      null
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 241
-    endLine: 275
-    sha256: 5ce1826df24164c3d41a28d9adf9602d5301e2724972e262888f88bd1ef27285
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  } else {
-                      LegacyParagraphStyle(
-                          textAlign = textAlign,
-                          textDirection = textDirection,
-                          lineHeight = lineHeight,
-                          textIndent = textIndent,
-                          platformStyle = platformStyle,
-                          lineHeightStyle = lineHeightStyle,
-                          lineBreak = lineBreak,
-                          hyphens = hyphens,
-                          textMotion = textMotion,
-                      )
-                  },
+              extras = createParagraphStyleExtras(textIndent, platformStyle, textMotion),
           )
 
           public val textAlign: TextAlign
-              get() =
-                  if (legacyParagraphStyle != null) {
-                      legacyParagraphStyle.textAlign
-                  } else {
-                      TextAlign(unpackParagraphField(bits, TEXT_ALIGN_MASK, TEXT_ALIGN_SHIFT))
-                  }
+              get() = TextAlign(unpackParagraphField(bits, TEXT_ALIGN_MASK, TEXT_ALIGN_SHIFT))
 
           public val textDirection: TextDirection
-              get() =
-                  if (legacyParagraphStyle != null) {
-                      legacyParagraphStyle.textDirection
-                  } else {
-                      TextDirection(unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT))
-                  }
+              get() = TextDirection(unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT))
 
           public val lineHeight: TextUnit
               get() {
-                  if (legacyParagraphStyle != null) return legacyParagraphStyle.lineHeight
                   val bits = bits
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 276
-    endLine: 310
-    sha256: 91596b488541cc0c58127318e6864ec7737aefde2e276a32fa98320b59077595
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   if (bits and HAS_LINE_HEIGHT == 0L) return TextUnit.Unspecified
                   val value = Float.fromBits((bits ushr LINE_HEIGHT_VALUE_SHIFT).toInt())
                   return if (bits and LINE_HEIGHT_IS_EM != 0L) value.em else value.sp
               }
-
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-210-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 210
+    endLine: 244
+    sha256: e837fd22448f44683adae6e9fc7f2e12e9d44548047f9e0dcce659715655928a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           public val textIndent: TextIndent?
-              get() =
-                  if (legacyParagraphStyle != null) {
-                      legacyParagraphStyle.textIndent
-                  } else {
-                      extras?.textIndent ?: if (bits and HAS_TEXT_INDENT != 0L) TextIndent.None else null
-                  }
+              get() = extras?.textIndent ?: if (bits and HAS_TEXT_INDENT != 0L) TextIndent.None else null
 
           public val platformStyle: PlatformParagraphStyle?
               get() =
-                  if (legacyParagraphStyle != null) {
-                      legacyParagraphStyle.platformStyle
-                  } else {
-                      extras?.platformStyle
-                          ?: if (bits and PLATFORM_STYLE_MASK != 0L) PlatformParagraphStyle.Default
-                          else null
-                  }
+                  extras?.platformStyle
+                      ?: if (bits and PLATFORM_STYLE_MASK != 0L) PlatformParagraphStyle.Default else null
 
           public val lineBreak: LineBreak
               get() {
-                  if (legacyParagraphStyle != null) return legacyParagraphStyle.lineBreak
                   val bits = bits
                   if (bits and LINE_BREAK_MASK == 0L) return LineBreak.Unspecified
                   val strategy =
@@ -790,16 +410,6 @@ sources:
                   val wordBreak =
                       (bits ushr LINE_BREAK_WORD_BREAK_SHIFT).toInt() and LINE_BREAK_WORD_BREAK_MASK
                   return LineBreak(
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 311
-    endLine: 345
-    sha256: 19667a5760e2a6e6fa134939915d373da8a609ba26d3fbb2e65897023262287b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       strategy or
                           (strictness shl LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) or
                           (wordBreak shl LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT)
@@ -808,7 +418,6 @@ sources:
 
           public val hyphens: Hyphens
               get() {
-                  if (legacyParagraphStyle != null) return legacyParagraphStyle.hyphens
                   val code = (bits and HYPHENS_MASK).toInt()
                   // Codes 1 and 3 are None (1) and Auto (2).
                   return if (code == 0) Hyphens.Unspecified
@@ -817,16 +426,22 @@ sources:
 
           public val textMotion: TextMotion?
               get() =
-                  if (legacyParagraphStyle != null) {
-                      legacyParagraphStyle.textMotion
-                  } else {
-                      extras?.textMotion
-                          ?: when (bits and TEXT_MOTION_MASK) {
-                              0L -> null
-                              ANIMATED_MOTION -> TextMotion.Animated
-                              else -> TextMotion.Static
-                          }
-                  }
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-245-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 245
+    endLine: 279
+    sha256: 32252675076417ac4e409f1129b71b52e6ae8da2ce63f71749f7001ad4014115
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  extras?.textMotion
+                      ?: when (bits and TEXT_MOTION_MASK) {
+                          0L -> null
+                          ANIMATED_MOTION -> TextMotion.Animated
+                          else -> TextMotion.Static
+                      }
 
           @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
           @get:JvmName("getTextAlign-buA522U") // b/320819734
@@ -835,16 +450,6 @@ sources:
               get() = this.textAlign
 
           @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-346-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 346
-    endLine: 380
-    sha256: 0e4eb19b83df3c1169b9238abb46425d1b36d4650046fa367ccce8f46d9406cf
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           @get:JvmName("getTextDirection-mmuk1to") // b/320819734
           @Suppress("unused", "RedundantNullableReturnType", "PropertyName")
           public val deprecated_boxing_textDirection: TextDirection?
@@ -866,6 +471,16 @@ sources:
               "ParagraphStyle constructors that take nullable TextAlign, " +
                   "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
                   "where these parameters are non-nullable. Null value has been replaced by a special " +
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-280-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 280
+    endLine: 314
+    sha256: f5a90aa4e73a31d7572e3966157938c3892c6767b493aab3d2a8f574ceac902d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   "Unspecified object for performance reason.",
               level = DeprecationLevel.HIDDEN,
           )
@@ -880,61 +495,6 @@ sources:
               hyphens: Hyphens? = null,
               textMotion: TextMotion? = null,
           ) : this(
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 36
-    endLine: 70
-    sha256: 891b3734e1e1c5643c708f1d137f2688458487f8fd862173d928f74cb7605239
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      import androidx.compose.ui.unit.em
-      import androidx.compose.ui.unit.isUnspecified
-      import androidx.compose.ui.unit.sp
-      import kotlin.jvm.JvmField
-      import kotlin.jvm.JvmName
-
-      internal val DefaultParagraphStyle =
-          if (PackedTextStylesLatch.isEnabled) {
-              ParagraphStyle(0L, null, null)
-          } else {
-              ParagraphStyle(DefaultLegacyParagraphStyle)
-          }
-
-      private fun defaultLegacyParagraphStyle(lineHeightStyle: LineHeightStyle?): LegacyParagraphStyle =
-          if (lineHeightStyle == null) {
-              DefaultLegacyParagraphStyle
-          } else {
-              LegacyParagraphStyle(lineHeightStyle = lineHeightStyle)
-          }
-
-      /**
-       * Rare [ParagraphStyle] fields that do not fit in the packed bits. Holds a custom [TextIndent], a
-       * custom [PlatformParagraphStyle], or a custom [TextMotion].
-       */
-      @Immutable
-      internal class ParagraphStyleExtras(
-          @JvmField val textIndent: TextIndent?,
-          @JvmField val platformStyle: PlatformParagraphStyle?,
-          @JvmField val textMotion: TextMotion?,
-      ) {
-          @Suppress("NOTHING_TO_INLINE")
-          inline fun matches(
-              textIndent: TextIndent?,
-              platformStyle: PlatformParagraphStyle?,
-              textMotion: TextMotion?,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 381
-    endLine: 415
-    sha256: d4b28b5b29e96737409cbcb234f00003de642796dd3212ae19a6781f89086a93
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               textAlign = textAlign ?: TextAlign.Unspecified,
               textDirection = textDirection ?: TextDirection.Unspecified,
               lineHeight = lineHeight,
@@ -956,6 +516,16 @@ sources:
               textAlign: TextAlign? = null,
               textDirection: TextDirection? = null,
               lineHeight: TextUnit = TextUnit.Unspecified,
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-315-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 315
+    endLine: 349
+    sha256: ebb9f3ddf9670faba87ca753bbf57712474f499f66aa7cef4013d7a0559bb2f1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textIndent: TextIndent? = null,
           ) : this(
               textAlign = textAlign ?: TextAlign.Unspecified,
@@ -970,16 +540,6 @@ sources:
           )
 
           @Deprecated(
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 416
-    endLine: 450
-    sha256: d558590439b132f8d7717115390228964b4ce464caeea5df6c1e24de4d9dacc2
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               "ParagraphStyle constructors that do not take new stable parameters " +
                   "like LineHeightStyle, LineBreak, Hyphens are deprecated. Please use the new stable " +
                   "constructors.",
@@ -1001,6 +561,16 @@ sources:
               lineHeightStyle = lineHeightStyle,
               lineBreak = LineBreak.Unspecified,
               hyphens = Hyphens.Unspecified,
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-350-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 350
+    endLine: 384
+    sha256: 8ef59a3eb814da7d7a4283caebb23d1c81af74db7c4ef37b881cc49e43dbe75c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textMotion = null,
           )
 
@@ -1015,16 +585,6 @@ sources:
               textDirection: TextDirection? = null,
               lineHeight: TextUnit = TextUnit.Unspecified,
               textIndent: TextIndent? = null,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 451
-    endLine: 485
-    sha256: c72e2c331f61e51c0df6e119b3031bbdd6e2a4f4fac0df695d5390cc8358ac2b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               platformStyle: PlatformParagraphStyle? = null,
               lineHeightStyle: LineHeightStyle? = null,
               lineBreak: LineBreak? = null,
@@ -1046,37 +606,75 @@ sources:
           // guarantees `extras == null` without a second field read.
           @Suppress("NOTHING_TO_INLINE")
           internal inline fun isDefaultFast(): Boolean = bits == 0L && lineHeightStyle == null
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 36
+    endLine: 70
+    sha256: fa0e2ec55668e39a40723085aed7fc8c2ba9cdfe2c6957182593d04f9805916b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      import androidx.compose.ui.unit.em
+      import androidx.compose.ui.unit.isUnspecified
+      import androidx.compose.ui.unit.sp
+      import kotlin.jvm.JvmField
+      import kotlin.jvm.JvmName
 
-          internal fun isDefault(): Boolean {
-              if (legacyParagraphStyle != null) {
-                  return legacyParagraphStyle === DefaultLegacyParagraphStyle ||
-                      legacyParagraphStyle == DefaultLegacyParagraphStyle
-              }
-              return isDefaultFast()
+      internal val DefaultParagraphStyle = ParagraphStyle(0L, null, null)
+
+      /**
+       * Rare [ParagraphStyle] fields that do not fit in the packed bits. Holds a custom [TextIndent], a
+       * custom [PlatformParagraphStyle], or a custom [TextMotion].
+       */
+      @Immutable
+      internal class ParagraphStyleExtras(
+          @JvmField val textIndent: TextIndent?,
+          @JvmField val platformStyle: PlatformParagraphStyle?,
+          @JvmField val textMotion: TextMotion?,
+      ) {
+          @Suppress("NOTHING_TO_INLINE")
+          inline fun matches(
+              textIndent: TextIndent?,
+              platformStyle: PlatformParagraphStyle?,
+              textMotion: TextMotion?,
+          ): Boolean =
+              this.textIndent === textIndent &&
+                  this.platformStyle === platformStyle &&
+                  this.textMotion === textMotion
+
+          override fun equals(other: Any?): Boolean {
+              if (this === other) return true
+              if (other !is ParagraphStyleExtras) return false
+              return textIndent == other.textIndent &&
+                  platformStyle == other.platformStyle &&
+                  textMotion == other.textMotion
           }
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-385-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 385
+    endLine: 419
+    sha256: f2953df9a39020372b0694f856a1d668525717428a96591cff4ab6c7691e1c9b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
+          internal fun isDefault(): Boolean = isDefaultFast()
 
           /**
            * Returns a new paragraph style that is a combination of this style and the given [other]
            * style.
            *
            * If the given paragraph style is null, returns this paragraph style.
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 486
-    endLine: 520
-    sha256: ab5f701dfb2667645321f76177611656e0977dd6619471ebc8781aca84ef55fc
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            *
            * @param other style to merge
            */
           @Stable
           public fun merge(other: ParagraphStyle? = null): ParagraphStyle {
               if (other == null || other === this) return this
-              if (legacyParagraphStyle != null) return mergeLegacy(other)
               if (other.isDefaultFast()) return this
               if (isDefaultFast()) return other
               val otherBits = other.bits
@@ -1098,6 +696,16 @@ sources:
                       else thisExtras?.textMotion
                   extras =
                       when {
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-420-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 420
+    endLine: 454
+    sha256: ab7fc31f79f6ed76ab6585b83bb92bfa29a7ab8ecfdfbe5d4586788620dfc2b8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           thisExtras != null &&
                               thisExtras.matches(textIndent, platformStyle, textMotion) -> thisExtras
                           otherExtras != null &&
@@ -1105,27 +713,9 @@ sources:
                           else -> createParagraphStyleExtras(textIndent, platformStyle, textMotion)
                       }
               }
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 521
-    endLine: 555
-    sha256: 1750aeeccc5f2d4dad6e23933b6f3184ef7114dd93a60c3287795c02b7ff28ab
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               if (sameAs(bits, lineHeightStyle, extras)) return this
               if (other.sameAs(bits, lineHeightStyle, extras)) return other
               return ParagraphStyle(bits, lineHeightStyle, extras)
-          }
-
-          private fun mergeLegacy(other: ParagraphStyle): ParagraphStyle {
-              val legacy = legacyParagraphStyle!!
-              val mergedLegacy = legacy.merge(other.legacyParagraphStyle)
-              if (mergedLegacy === legacy) return this
-              if (mergedLegacy === other.legacyParagraphStyle) return other
-              return ParagraphStyle(mergedLegacy)
           }
 
           internal fun fastMerge(
@@ -1139,29 +729,6 @@ sources:
               hyphens: Hyphens,
               textMotion: TextMotion?,
           ): ParagraphStyle {
-              if (legacyParagraphStyle != null) {
-                  return fastMergeLegacy(
-                      textAlign,
-                      textDirection,
-                      lineHeight,
-                      textIndent,
-                      platformStyle,
-                      lineHeightStyle,
-                      lineBreak,
-                      hyphens,
-                      textMotion,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 556
-    endLine: 590
-    sha256: 3f2995c504fd701f53854b974a21b4406f8fd782d9ed4656ff12c0f8c186e5ea
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  )
-              }
               // prioritize the parameters to Text in diffs here
               /** textAlign: TextAlign? lineHeight: TextUnit */
               // any new vals should do a pre-merge check here
@@ -1174,6 +741,16 @@ sources:
                       textIndent == null &&
                       platformStyle == null &&
                       lineHeightStyle == null &&
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-455-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 455
+    endLine: 489
+    sha256: e309ae9f1231b4be8368b7a22a9ac357518722f317c9f86fb5755b2981d96fd0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       lineBreak == LineBreak.Unspecified &&
                       hyphens == Hyphens.Unspecified &&
                       textMotion == null
@@ -1195,16 +772,6 @@ sources:
                       lineHeight,
                       textIndent,
                       platformStyle,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 591
-    endLine: 625
-    sha256: d09d4f9f704b774032a2c81011403667e8f4efbffdd62f1898d9aab1d0bb32e8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       lineBreak,
                       hyphens,
                       textMotion,
@@ -1219,52 +786,20 @@ sources:
                       mergeParagraphStyleExtras(this.extras, textIndent, platformStyle, textMotion)
                   }
               if (sameAs(bits, mergedLineHeightStyle, extras)) return this
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-490-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 490
+    endLine: 524
+    sha256: 2c09950973a7dce71a82417478efae19b51ba637950b9331e3c2ad5dc9e6735a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               return ParagraphStyle(bits, mergedLineHeightStyle, extras)
           }
 
-          private fun fastMergeLegacy(
-              textAlign: TextAlign,
-              textDirection: TextDirection,
-              lineHeight: TextUnit,
-              textIndent: TextIndent?,
-              platformStyle: PlatformParagraphStyle?,
-              lineHeightStyle: LineHeightStyle?,
-              lineBreak: LineBreak,
-              hyphens: Hyphens,
-              textMotion: TextMotion?,
-          ): ParagraphStyle {
-              val legacy = legacyParagraphStyle!!
-              val mergedLegacy =
-                  legacy.fastMerge(
-                      textAlign = textAlign,
-                      textDirection = textDirection,
-                      lineHeight = lineHeight,
-                      textIndent = textIndent,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 626
-    endLine: 660
-    sha256: 0aec65e9446e4c1417d5675283a0147eabe3b7414bacb64ee59d310bc3aa1a10
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                      platformStyle = platformStyle,
-                      lineHeightStyle = lineHeightStyle,
-                      lineBreak = lineBreak,
-                      hyphens = hyphens,
-                      textMotion = textMotion,
-                  )
-              return if (mergedLegacy === legacy) this else ParagraphStyle(mergedLegacy)
-          }
-
           internal fun withResolvedDefaults(direction: LayoutDirection): ParagraphStyle {
-              if (legacyParagraphStyle != null) {
-                  return ParagraphStyle(
-                      resolveLegacyParagraphStyleDefaults(legacyParagraphStyle, direction)
-                  )
-              }
               val resolved = resolveParagraphBits(bits, direction)
               return if (resolved == bits) this else ParagraphStyle(resolved, lineHeightStyle, extras)
           }
@@ -1285,16 +820,6 @@ sources:
               textIndent: TextIndent? = this.textIndent,
           ): ParagraphStyle {
               return copy(
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 661
-    endLine: 695
-    sha256: 44c0928494650a11381aefd698785698c655c5a26eab9ce56b78f83ad9dbc38e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   textAlign = textAlign ?: TextAlign.Unspecified,
                   textDirection = textDirection ?: TextDirection.Unspecified,
                   lineHeight = lineHeight,
@@ -1306,7 +831,17 @@ sources:
                   textMotion = this.textMotion,
               )
           }
-
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-525-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 525
+    endLine: 559
+    sha256: 32c192661c189f490aad7080e51805597174cc4cf81051a6f205584623c38edd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           @Deprecated(
               "ParagraphStyle copy constructors that do not take new stable parameters " +
                   "like LineHeightStyle, LineBreak, Hyphens are deprecated. Please use the new stable " +
@@ -1330,16 +865,6 @@ sources:
                   lineHeightStyle = lineHeightStyle,
                   lineBreak = this.lineBreak,
                   hyphens = this.hyphens,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-696-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 696
-    endLine: 730
-    sha256: 2001dd57a3d281a4a9063ed59d1bb6c39abe36bc740e589a2cc075eb6630d818
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   textMotion = this.textMotion,
               )
           }
@@ -1351,6 +876,16 @@ sources:
               level = DeprecationLevel.HIDDEN,
           )
           public fun copy(
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-560-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 560
+    endLine: 594
+    sha256: 493c140065f112206fb87c97186915527af6268e17485a432b913a36ea22168c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textAlign: TextAlign? = this.textAlign,
               textDirection: TextDirection? = this.textDirection,
               lineHeight: TextUnit = this.lineHeight,
@@ -1375,61 +910,6 @@ sources:
 
           @Deprecated(
               "ParagraphStyle copy constructors that take nullable TextAlign, " +
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 71
-    endLine: 105
-    sha256: 1cf164d58ddce71786436fa90e0a62f66fb1b477d006c38f00ee8184cf86af10
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          ): Boolean =
-              this.textIndent === textIndent &&
-                  this.platformStyle === platformStyle &&
-                  this.textMotion === textMotion
-
-          override fun equals(other: Any?): Boolean {
-              if (this === other) return true
-              if (other !is ParagraphStyleExtras) return false
-              return textIndent == other.textIndent &&
-                  platformStyle == other.platformStyle &&
-                  textMotion == other.textMotion
-          }
-
-          override fun hashCode(): Int {
-              var result = textIndent?.hashCode() ?: 0
-              result = 31 * result + (platformStyle?.hashCode() ?: 0)
-              result = 31 * result + (textMotion?.hashCode() ?: 0)
-              return result
-          }
-      }
-
-      @Suppress("NOTHING_TO_INLINE")
-      internal inline fun ParagraphStyle(
-          bits: Long,
-          lineHeightStyle: LineHeightStyle?,
-          extras: ParagraphStyleExtras?,
-      ): ParagraphStyle = ParagraphStyle(bits, lineHeightStyle, extras, null)
-
-      @Suppress("NOTHING_TO_INLINE")
-      internal inline fun ParagraphStyle(legacyParagraphStyle: LegacyParagraphStyle): ParagraphStyle =
-          ParagraphStyle(
-              0L,
-              legacyParagraphStyle.lineHeightStyle,
-              null,
-              if (PackedTextStylesLatch.isEnabled) null else legacyParagraphStyle,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 731
-    endLine: 765
-    sha256: b2780697c299057bf049c4ed77deb92c8de3a62d687a57f381a03622fc07f775
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
                   "where these parameters are non-nullable. Null value has been replaced by a special " +
                   "Unspecified object for performance reason.",
@@ -1441,6 +921,16 @@ sources:
               lineHeight: TextUnit = this.lineHeight,
               textIndent: TextIndent? = this.textIndent,
               platformStyle: PlatformParagraphStyle? = this.platformStyle,
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-595-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 595
+    endLine: 629
+    sha256: a4f56953a0c93a11fcfabab3749344272e0650202893aeeea180dc4321e543b3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               lineHeightStyle: LineHeightStyle? = this.lineHeightStyle,
               lineBreak: LineBreak? = this.lineBreak,
               hyphens: Hyphens? = this.hyphens,
@@ -1465,42 +955,27 @@ sources:
               lineHeight: TextUnit = this.lineHeight,
               textIndent: TextIndent? = this.textIndent,
               platformStyle: PlatformParagraphStyle? = this.platformStyle,
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 766
-    endLine: 800
-    sha256: 70850da45c68fe1fae4605b27283047bbbd2f3f8bf8da138293c6800db5fa298
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               lineHeightStyle: LineHeightStyle? = this.lineHeightStyle,
               lineBreak: LineBreak = this.lineBreak,
               hyphens: Hyphens = this.hyphens,
               textMotion: TextMotion? = this.textMotion,
           ): ParagraphStyle {
-              if (legacyParagraphStyle != null) {
-                  return ParagraphStyle(
-                      legacyParagraphStyle.copy(
-                          textAlign = textAlign,
-                          textDirection = textDirection,
-                          lineHeight = lineHeight,
-                          textIndent = textIndent,
-                          platformStyle = platformStyle,
-                          lineHeightStyle = lineHeightStyle,
-                          lineBreak = lineBreak,
-                          hyphens = hyphens,
-                          textMotion = textMotion,
-                      )
-                  )
-              }
               return ParagraphStyle(
                   textAlign = textAlign,
                   textDirection = textDirection,
                   lineHeight = lineHeight,
                   textIndent = textIndent,
                   platformStyle = platformStyle,
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-630-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 630
+    endLine: 664
+    sha256: 14fc17e603db0eed9bb51a1e3f180a720423d69a912ec6ab2a597589d14f18ca
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   lineHeightStyle = lineHeightStyle,
                   lineBreak = lineBreak,
                   hyphens = hyphens,
@@ -1510,25 +985,13 @@ sources:
 
           public override fun equals(other: Any?): Boolean {
               if (this === other) return true
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 801
-    endLine: 835
-    sha256: 636df1929cca0f66be1902242fdde7f7a2557c729d7818cf1d792549b405e372
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               if (other !is ParagraphStyle) return false
-              if (legacyParagraphStyle != null) return legacyParagraphStyle == other.legacyParagraphStyle
               return bits == other.bits &&
                   lineHeightStyle == other.lineHeightStyle &&
                   extras == other.extras
           }
 
           public override fun hashCode(): Int {
-              if (legacyParagraphStyle != null) return legacyParagraphStyle.hashCode()
               var result = mixLongHash(bits)
               result = 31 * result + (lineHeightStyle?.hashCode() ?: 0)
               result = 31 * result + (extras?.hashCode() ?: 0)
@@ -1548,6 +1011,16 @@ sources:
            *    [packParagraphStyleBits] return raw field bits with bit 0 cleared, while [ParagraphStyle]
            *    sets [PARA_HAS_EXTRAS] when `extras != null`.
            * 3. Uses `===` on [lineHeightStyle] and [extras] since [merge], [fastMerge], and
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-665-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 665
+    endLine: 699
+    sha256: 20b6d6e4d61e459ebdac773537322a7dbc86f3c58320c40a27d1f4ab3fbebe0a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            *    [withResolvedDefaults] reuse those objects when their fields do not change.
            */
           private fun sameAs(
@@ -1555,22 +1028,11 @@ sources:
               lineHeightStyle: LineHeightStyle?,
               extras: ParagraphStyleExtras?,
           ): Boolean =
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-836-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 836
-    endLine: 870
-    sha256: 3cd100cdf80b0dd3a49889fc4a6a3b615f1c339787cfd308a5312b9c04e6269d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               this.bits and PARA_HAS_EXTRAS.inv() == bits &&
                   this.lineHeightStyle === lineHeightStyle &&
                   this.extras === extras
 
           public override fun toString(): String {
-              if (legacyParagraphStyle != null) return legacyParagraphStyle.toString()
               return "ParagraphStyle(" +
                   "textAlign=$textAlign, " +
                   "textDirection=$textDirection, " +
@@ -1594,22 +1056,22 @@ sources:
       //   5..7    textMotion       1 = Static, 3 = Animated, 5 = custom value in extras
       //   8..11   textAlign        (value shl 1) or 1
       //   12..15  textDirection    (value shl 1) or 1
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-700-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 700
+    endLine: 734
+    sha256: 27ae682bca1102afb214b77b73058f050ccbda1f2b7d7c87320023efe4dbd71c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       //   16      textIndent set; TextIndent.None unless extras has one
       //   17..24  lineBreak        bit 17 = set, 18..19 strategy, 20..22 strictness, 23..24 word break
       //   30..63  lineHeight       bit 30 = set, bit 31 = em, 32..63 = raw float bits
       private const val PARA_HAS_EXTRAS = 1L
       private const val TWO_BIT_FIELD_MASK = 0x3L
       private const val THREE_BIT_FIELD_MASK = 0x7L
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-871-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 871
-    endLine: 905
-    sha256: 40f4f7f956048842f956af2a6fcbdefbbf68a90cd0ceead61d689795eef457ba
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       private const val FOUR_BIT_FIELD_MASK = 0xFL
       private const val LINE_BREAK_FIELD_MASK = 0xFFL
       private const val HYPHENS_SHIFT = 1
@@ -1639,22 +1101,67 @@ sources:
       private const val LINE_BREAK_STRATEGY_BITS = 2
       private const val LINE_BREAK_STRATEGY_MASK = (1 shl LINE_BREAK_STRATEGY_BITS) - 1
       private const val LINE_BREAK_STRICTNESS_SHIFT = 20
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 71
+    endLine: 105
+    sha256: e1c28480cd20735e34ea9e979a695d9230f8309cb22f2952b35b952938d5843b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
+          override fun hashCode(): Int {
+              var result = textIndent?.hashCode() ?: 0
+              result = 31 * result + (platformStyle?.hashCode() ?: 0)
+              result = 31 * result + (textMotion?.hashCode() ?: 0)
+              return result
+          }
+      }
+
+      /**
+       * Paragraph styling configuration.
+       *
+       * Defines styling parameters that apply to a whole paragraph (e.g., alignment, line height).
+       *
+       * In contrast to [SpanStyle] which applies at character level, [ParagraphStyle] separates the
+       * marked text into a new paragraph, as if a line feed character was inserted.
+       *
+       * @sample androidx.compose.ui.text.samples.ParagraphStyleSample
+       * @sample androidx.compose.ui.text.samples.ParagraphStyleAnnotatedStringsSample
+       * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderPushParagraphStyleSample
+       * @property textAlign alignment of the text within the lines of the paragraph.
+       * @property textDirection algorithm used to resolve the final text direction: Left To Right or
+       *   Right To Left.
+       * @property lineHeight line height
+       * @property textIndent paragraph indentation
+       * @property platformStyle platform-specific parameters
+       * @property lineHeightStyle line height distribution configuration
+       * @property lineBreak line breaking rules.
+       * @property hyphens hyphenation configuration.
+       * @property textMotion character placement optimization.
+       * @see Paragraph
+       * @see AnnotatedString
+       * @see SpanStyle
+       * @see TextStyle
+       */
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-735-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 735
+    endLine: 769
+    sha256: 1a574d6479087299758a96f4f2129ee79bc8dff0a85a95babfb96482c803729b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       private const val LINE_BREAK_STRICTNESS_BITS = 3
       private const val LINE_BREAK_STRICTNESS_MASK = (1 shl LINE_BREAK_STRICTNESS_BITS) - 1
       private const val LINE_BREAK_WORD_BREAK_SHIFT = 23
       private const val LINE_BREAK_WORD_BREAK_BITS = 2
       private const val LINE_BREAK_WORD_BREAK_MASK = (1 shl LINE_BREAK_WORD_BREAK_BITS) - 1
       private const val LINE_BREAK_PACKED_STRATEGY_SHIFT = 1
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-906-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 906
-    endLine: 940
-    sha256: ca684f561537e18006e2dbeb4df831955ecf86a89f3f27497e95f8f5b27849cb
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       private const val LINE_BREAK_PACKED_STRICTNESS_SHIFT = 3
       private const val LINE_BREAK_PACKED_WORD_BREAK_SHIFT = 6
       private const val LINE_BREAK_UNPACKED_STRICTNESS_SHIFT = 8
@@ -1684,22 +1191,22 @@ sources:
           val mixed = bits * GOLDEN_RATIO_64
           return (mixed xor (mixed ushr 32)).toInt()
       }
-
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-770-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 770
+    endLine: 804
+    sha256: e321d1075ef419d66700e51bbff79b2261697c931548ba54ec4e0390746c26ea
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /** Mixes all bits of [hash] with the 32-bit Murmur3 tail mix. */
       @Suppress("NOTHING_TO_INLINE")
       internal inline fun murmurFinalize32(hash: Int): Int {
           var h = hash
           h = h xor (h ushr 16)
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-941-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 941
-    endLine: 975
-    sha256: 5969a4c7118ce6f124cb70a7256258e677264ceb7bb22c3ccbd593da891371df
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           h *= -0x7a143595 // 0x85ebca6b
           h = h xor (h ushr 13)
           h *= -0x3d4d51cb // 0xc2b2ae35
@@ -1729,22 +1236,22 @@ sources:
       // Widen TEXT_DIRECTION_VALUE_BITS and TEXT_DIRECTION_MASK if a new TextDirection value is added.
       @Suppress("unused")
       private const val CHECK_TEXT_DIRECTION_CAPACITY =
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-805-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 805
+    endLine: 839
+    sha256: 7aedeae9fe20fe09dd84114468c03f7605ead9e429bb9e72a32c2f3a9d3fa41b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
           1 / (1 - ((TEXT_DIRECTION_MAX_RAW - TextDirection.MAX_TEXT_DIRECTION_VALUE) ushr 31))
 
       // Fails with `Division by zero` if MAX_LINE_BREAK_STRATEGY_VALUE exceeds
       // LINE_BREAK_STRATEGY_MASK (3).
       // Widen LINE_BREAK_STRATEGY_BITS and LINE_BREAK_MASK if a new LineBreak.Strategy is added.
       @Suppress("unused")
-  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-976-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
-    startLine: 976
-    endLine: 1010
-    sha256: daa4cd5fb76761d01cb4e2414ac0e07daf72dd5d6dcd36b0a5cd48ee88862858
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       private const val CHECK_LINE_BREAK_STRATEGY_CAPACITY =
           1 / (1 - ((LINE_BREAK_STRATEGY_MASK - MAX_LINE_BREAK_STRATEGY_VALUE) ushr 31))
 
@@ -1773,13 +1280,231 @@ sources:
       @Suppress("NOTHING_TO_INLINE")
       private inline fun unpackParagraphField(bits: Long, mask: Long, shift: Int): Int =
           ((bits and mask) ushr (shift + 1)).toInt()
-
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-840-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 840
+    endLine: 874
+    sha256: 64af65e311e0752b53085100f5ce02e68da6b55feab7f68f28dad85d53a1578b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       /**
        * Merges all 8 packed [ParagraphStyle] fields from [other] into [base] in one pass (`O(1)` bit ops
        * instead of 8 branches).
        *
        * Each field in `ParagraphStyle.bits` stores an odd code (`(payload shl 1) or 1`) when set and `0`
        * when unset. Thus the low bit of each field is `1` if and only if that field is set in [other].
+       * Scaling those low bits by `(1 shl width) - 1` turns each `1` bit into a full mask of `1`s across
+       * that field:
+       * - 2-bit fields (`hyphens`, `platformStyle`): `(other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK`
+       * - 3-bit field (`textMotion`): `(other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK`
+       * - 4-bit fields (`textAlign`, `textDirection`): `(other and FOUR_BIT_LOW_BITS) *
+       *   FOUR_BIT_FIELD_MASK`
+       * - 8-bit field (`lineBreak`): `(other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK`
+       * - 1-bit field (`textIndent`): `other and HAS_TEXT_INDENT`
+       * - 34-bit field (`lineHeight`, bits 30..63): `-((other ushr 30) and 1L)` gives
+       *   `0xFFFF_FFFF_FFFF_FFFFL` when set or `0L` when unset; shifting left by 30 masks bits 30..63.
+       *
+       * Bit 0 ([PARA_HAS_EXTRAS]) is cleared on return and set again by [ParagraphStyle] when `extras` is
+       * known.
+       */
+      @Suppress("NOTHING_TO_INLINE")
+      private inline fun mergeParagraphBits(base: Long, other: Long): Long {
+          val mask =
+              ((other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK) or
+                  ((other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK) or
+                  ((other and FOUR_BIT_LOW_BITS) * FOUR_BIT_FIELD_MASK) or
+                  ((other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK) or
+                  (other and HAS_TEXT_INDENT) or
+                  (-((other ushr LINE_HEIGHT_SHIFT) and 1L) shl LINE_HEIGHT_SHIFT)
+          return ((base and mask.inv()) or (other and mask)) and PARA_HAS_EXTRAS.inv()
+      }
+
+      /**
+       * Resolves all unset fields in [bits] to their concrete layout defaults for [direction] directly in
+       * packed bit form, avoiding unpacking and re-packing 8 individual properties during
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-875-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 875
+    endLine: 909
+    sha256: 85a4e1c02aa2ff09cd66a5e8d51a54fc5621584f50f9275af79b3c41401cab0b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * [resolveParagraphStyleDefaults].
+       *
+       * Specifically:
+       * - `textIndent`: sets [HAS_TEXT_INDENT] (`1L shl 16`). If `extras?.textIndent` is `null`,
+       *   [ParagraphStyle.textIndent] decodes [HAS_TEXT_INDENT] with `extras == null` as
+       *   [TextIndent.None].
+       * - `hyphens`: if unset (`0`), sets code `1` (`1L shl HYPHENS_SHIFT` = [Hyphens.None]).
+       * - `textMotion`: if unset (`0`), sets code `1` (`1L shl TEXT_MOTION_SHIFT` = [TextMotion.Static]).
+       * - `textAlign`: if unset (`0`), packs [TextAlign.Start].
+       * - `textDirection`: resolves [TextDirection.Unspecified] (`0`) to [TextDirection.Ltr] (`1`) or
+       *   [TextDirection.Rtl] (`2`), and resolves [TextDirection.Content] (`3`) to
+       *   [TextDirection.ContentOrLtr] (`4`) or [TextDirection.ContentOrRtl] (`5`) based on [direction]
+       *   (`resolvedDirection = textDirection + if (Ltr) 1 else 2`).
+       * - `lineBreak`: if unset (`0`), sets [LINE_BREAK_SIMPLE] ([LineBreak.Simple]).
+       * - `lineHeight` and `platformStyle` have no layout-time bit fallback (`lineHeight` remains
+       *   [TextUnit.Unspecified] when unset, and `platformStyle` remains `null`).
+       */
+      @Suppress("NOTHING_TO_INLINE")
+      private inline fun resolveParagraphBits(bits: Long, direction: LayoutDirection): Long {
+          var resolved = bits or HAS_TEXT_INDENT
+          if (bits and HYPHENS_MASK == 0L) resolved = resolved or (1L shl HYPHENS_SHIFT)
+          if (bits and TEXT_MOTION_MASK == 0L) resolved = resolved or (1L shl TEXT_MOTION_SHIFT)
+          if (bits and TEXT_ALIGN_MASK == 0L) {
+              resolved = resolved or ((TextAlign.Start.value * 2L + 1) shl TEXT_ALIGN_SHIFT)
+          }
+          // Unspecified becomes Ltr or Rtl, and Content becomes ContentOrLtr or ContentOrRtl.
+          val textDirection = unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT)
+          if (textDirection == 0 || textDirection == TextDirection.Content.value) {
+              val resolvedDirection = textDirection + if (direction == LayoutDirection.Ltr) 1 else 2
+              resolved =
+                  (resolved and TEXT_DIRECTION_MASK.inv()) or
+                      ((resolvedDirection * 2L + 1) shl TEXT_DIRECTION_SHIFT)
+          }
+          if (bits and LINE_BREAK_MASK == 0L) resolved = resolved or LINE_BREAK_SIMPLE
+          return resolved
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-910-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 910
+    endLine: 944
+    sha256: cf7694d0f671def89d5c16623329a3b701b6e90562611fa4e6f88432bb6a90b5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      }
+
+      /**
+       * Packs a set [lineHeight] into bits 30..63 of `ParagraphStyle.bits`, or returns `0L` when
+       * [lineHeight] is [TextUnit.Unspecified].
+       *
+       * Checks that [lineHeight] is not less than zero via [checkPrecondition]. Callers can build a
+       * [TextUnit] with any float (and `TextUnit(Float.NaN)` has `isSpecified == true` and fails
+       * `value >= 0f` just like values below zero).
+       */
+      @Suppress("NOTHING_TO_INLINE")
+      private inline fun packLineHeightBits(lineHeight: TextUnit): Long {
+          if (lineHeight.isUnspecified) return 0L
+          // Since we are checking if it's negative, no need to convert Sp into Px at this point.
+          val value = lineHeight.value
+          checkPrecondition(value >= 0f) { "lineHeight can't be negative ($value)" }
+          val unit = if (lineHeight.isEm) HAS_LINE_HEIGHT or LINE_HEIGHT_IS_EM else HAS_LINE_HEIGHT
+          return unit or (value.toRawBits().toLong() shl LINE_HEIGHT_VALUE_SHIFT)
+      }
+
+      /**
+       * Packs [ParagraphStyle] fields into the 64-bit `bits` word. Leaves bit 0 ([PARA_HAS_EXTRAS]) at
+       * `0`; [ParagraphStyle] sets bit 0 when `extras` is not `null`.
+       */
+      internal fun packParagraphStyleBits(
+          textAlign: TextAlign,
+          textDirection: TextDirection,
+          lineHeight: TextUnit,
+          textIndent: TextIndent?,
+          platformStyle: PlatformParagraphStyle?,
+          lineBreak: LineBreak,
+          hyphens: Hyphens,
+          textMotion: TextMotion?,
+      ): Long {
+          var bits = 0L
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-945-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 945
+    endLine: 979
+    sha256: daf7027fef4dc26d65e58705ee7f5ccb1646d28ea14887be67c79570debe6bde
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          // Hyphens.value is in 0..MAX_HYPHENS_VALUE (0 = Unspecified, 1 = None, 2 = Auto); capacity is
+          // locked at compile time by CHECK_HYPHENS_CAPACITY and tested by StyleDomainLockTest.
+          val hyphensValue = hyphens.value
+          if (hyphensValue != 0) {
+              bits =
+                  (((hyphensValue - 1) and HYPHENS_VALUE_MASK).toLong() shl (HYPHENS_SHIFT + 1)) or
+                      (1L shl HYPHENS_SHIFT)
+          }
+          if (platformStyle != null) {
+              bits =
+                  bits or
+                      if (platformStyle == PlatformParagraphStyle.Default) DEFAULT_PLATFORM_STYLE
+                      else CUSTOM_PLATFORM_STYLE
+          }
+          if (textMotion != null) {
+              bits =
+                  bits or
+                      when (textMotion) {
+                          TextMotion.Static -> 1L shl TEXT_MOTION_SHIFT
+                          TextMotion.Animated -> ANIMATED_MOTION
+                          else -> CUSTOM_MOTION
+                      }
+          }
+          // TextAlign.value is in 0..MAX_TEXT_ALIGN_VALUE (0 = Unspecified, 1..6 = Left..End); capacity
+          // is locked at compile time by CHECK_TEXT_ALIGN_CAPACITY and tested by StyleDomainLockTest.
+          val align = textAlign.value
+          if (align != 0) {
+              bits =
+                  bits or ((((align and TEXT_ALIGN_MAX_RAW).toLong() shl 1) or 1L) shl TEXT_ALIGN_SHIFT)
+          }
+          // TextDirection.value is in 0..MAX_TEXT_DIRECTION_VALUE (0 = Unspecified, 1..5 =
+          // Ltr..ContentOrRtl); capacity is locked at compile time by CHECK_TEXT_DIRECTION_CAPACITY and
+          // tested by StyleDomainLockTest.
+          val direction = textDirection.value
+          if (direction != 0) {
+  - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-980-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt
+    startLine: 980
+    endLine: 1014
+    sha256: affc4a2af5f8b5b0ca1b66a2a334b64b0f1bfa70de2e5bca8c969e85bb612a81
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+              bits =
+                  bits or
+                      ((((direction and TEXT_DIRECTION_MAX_RAW).toLong() shl 1) or 1L) shl
+                          TEXT_DIRECTION_SHIFT)
+          }
+          if (textIndent != null) bits = bits or HAS_TEXT_INDENT
+          // LineBreak packs Strategy (byte 0, 0..3), Strictness (byte 1, 0..4), and WordBreak (byte 2,
+          // 0..2); capacities are locked by CHECK_LINE_BREAK_*_CAPACITY and tested by
+          // StyleDomainLockTest.
+          val lineBreakMask = lineBreak.mask
+          if (lineBreak.isSpecified) {
+              val strategy = lineBreakMask and LINE_BREAK_STRATEGY_MASK
+              val strictness =
+                  (lineBreakMask ushr LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) and LINE_BREAK_STRICTNESS_MASK
+              val wordBreak =
+                  (lineBreakMask ushr LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT) and LINE_BREAK_WORD_BREAK_MASK
+              val code =
+                  1 or
+                      (strategy shl LINE_BREAK_PACKED_STRATEGY_SHIFT) or
+                      (strictness shl LINE_BREAK_PACKED_STRICTNESS_SHIFT) or
+                      (wordBreak shl LINE_BREAK_PACKED_WORD_BREAK_SHIFT)
+              bits = bits or (code.toLong() shl LINE_BREAK_SHIFT)
+          }
+          return bits or packLineHeightBits(lineHeight)
+      }
+
+      /**
+       * Strips preset values from [textIndent], [platformStyle], and [textMotion] that already live in
+       * `ParagraphStyle.bits` ([TextIndent.None], [PlatformParagraphStyle.Default], [TextMotion.Static],
+       * [TextMotion.Animated]). Makes a [ParagraphStyleExtras] object only if a custom value remains.
+       */
+      internal fun createParagraphStyleExtras(
+          textIndent: TextIndent?,
+          platformStyle: PlatformParagraphStyle?,
+          textMotion: TextMotion?,
 compose:
   id: live-androidx-ui-ui-text-ui-text-paragraphstyle
   artifact: androidx.compose.ui:ui-text
@@ -1794,28 +1519,28 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1011
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1011–1045)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1015
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1015–1049)
+      aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1011-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1015-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1046
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1046–1080)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1050
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1050–1084)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
+        - androidx.compose.ui.text.lerp
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1046-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1050-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 106–140)
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 106–139)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
@@ -1824,46 +1549,8 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1081
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1081–1115)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1081-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1116
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1116–1150)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1116-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1151
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1151–1185)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1151-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1186–1220)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1221
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1221–1255)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1085
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1085–1119)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
         - androidx.compose.ui.text.lerp
@@ -1871,113 +1558,93 @@ compose:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1221-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1085-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1256–1290)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-        - androidx.compose.ui.text.lerp
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1291
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1291–1325)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1120
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1120–1154)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1291-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1120-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1326–1360)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1361
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1361–1375)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1361-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 141–170)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 171–205)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1155
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 1155–1162)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1155-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-206
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 206–240)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-140
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 140–174)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-206-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-140-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 241–275)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-175
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 175–209)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-175-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 276–310)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-210
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 210–244)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-210-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 311–345)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-346
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 346–380)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-245
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 245–279)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-346-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-245-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-280
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 280–314)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-280-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-315
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 315–349)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-315-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-350
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 350–384)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-350-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36
       title: androidx.compose.ui.text ParagraphStyle.kt source (lines 36–70)
@@ -1989,104 +1656,104 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 381–415)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-385
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 385–419)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-385-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 416–450)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-420
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 420–454)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-420-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 451–485)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-455
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 455–489)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-455-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-490
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 490–524)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-490-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-525
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 525–559)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-525-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-560
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 560–594)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-560-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-595
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 595–629)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-595-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-630
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 630–664)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-630-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-665
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 665–699)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-665-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-700
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 700–734)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 486–520)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 521–555)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 556–590)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 591–625)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 626–660)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 661–695)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-696
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 696–730)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-696-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-700-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71
       title: androidx.compose.ui.text ParagraphStyle.kt source (lines 71–105)
@@ -2098,83 +1765,82 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 731–765)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-735
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 735–769)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-735-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 766–800)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 801–835)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-836
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 836–870)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-836-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-871
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 871–905)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-770
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 770–804)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-871-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-770-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-906
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 906–940)
-      aliases:
-        - androidx.compose.ui.text.ParagraphStyle
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-906-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-941
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 941–975)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-805
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 805–839)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-941-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-805-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-976
-      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 976–1010)
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-840
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 840–874)
       aliases:
         - androidx.compose.ui.text.ParagraphStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-976-source
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-840-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-875
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 875–909)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-875-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-910
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 910–944)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-910-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-945
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 945–979)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-945-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-980
+      title: androidx.compose.ui.text ParagraphStyle.kt source (lines 980–1014)
+      aliases:
+        - androidx.compose.ui.text.ParagraphStyle
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-980-source
       relatedIds: []
 ---
 
@@ -2222,248 +1888,14 @@ import androidx.compose.ui.unit.TextUnit
 
 Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
 
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1011–1045)
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 1015–1049)
 
- * Scaling those low bits by `(1 shl width) - 1` turns each `1` bit into a full mask of `1`s across
- * that field:
- * - 2-bit fields (`hyphens`, `platformStyle`): `(other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK`
- * - 3-bit field (`textMotion`): `(other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK`
- * - 4-bit fields (`textAlign`, `textDirection`): `(other and FOUR_BIT_LOW_BITS) *
- *   FOUR_BIT_FIELD_MASK`
- * - 8-bit field (`lineBreak`): `(other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK`
- * - 1-bit field (`textIndent`): `other and HAS_TEXT_INDENT`
- * - 34-bit field (`lineHeight`, bits 30..63): `-((other ushr 30) and 1L)` gives
- *   `0xFFFF_FFFF_FFFF_FFFFL` when set or `0L` when unset; shifting left by 30 masks bits 30..63.
- *
- * Bit 0 ([PARA_HAS_EXTRAS]) is cleared on return and set again by [ParagraphStyle] when `extras` is
- * known.
- */
-@Suppress("NOTHING_TO_INLINE")
-private inline fun mergeParagraphBits(base: Long, other: Long): Long {
-    val mask =
-        ((other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK) or
-            ((other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK) or
-            ((other and FOUR_BIT_LOW_BITS) * FOUR_BIT_FIELD_MASK) or
-            ((other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK) or
-            (other and HAS_TEXT_INDENT) or
-            (-((other ushr LINE_HEIGHT_SHIFT) and 1L) shl LINE_HEIGHT_SHIFT)
-    return ((base and mask.inv()) or (other and mask)) and PARA_HAS_EXTRAS.inv()
-}
-
-/**
- * Resolves all unset fields in [bits] to their concrete layout defaults for [direction] directly in
- * packed bit form, avoiding unpacking and re-packing 8 individual properties during
- * [resolveParagraphStyleDefaults].
- *
- * Specifically:
- * - `textIndent`: sets [HAS_TEXT_INDENT] (`1L shl 16`). If `extras?.textIndent` is `null`,
- *   [ParagraphStyle.textIndent] decodes [HAS_TEXT_INDENT] with `extras == null` as
- *   [TextIndent.None].
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1011-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1046–1080)
-
- * - `hyphens`: if unset (`0`), sets code `1` (`1L shl HYPHENS_SHIFT` = [Hyphens.None]).
- * - `textMotion`: if unset (`0`), sets code `1` (`1L shl TEXT_MOTION_SHIFT` = [TextMotion.Static]).
- * - `textAlign`: if unset (`0`), packs [TextAlign.Start].
- * - `textDirection`: resolves [TextDirection.Unspecified] (`0`) to [TextDirection.Ltr] (`1`) or
- *   [TextDirection.Rtl] (`2`), and resolves [TextDirection.Content] (`3`) to
- *   [TextDirection.ContentOrLtr] (`4`) or [TextDirection.ContentOrRtl] (`5`) based on [direction]
- *   (`resolvedDirection = textDirection + if (Ltr) 1 else 2`).
- * - `lineBreak`: if unset (`0`), sets [LINE_BREAK_SIMPLE] ([LineBreak.Simple]).
- * - `lineHeight` and `platformStyle` have no layout-time bit fallback (`lineHeight` remains
- *   [TextUnit.Unspecified] when unset, and `platformStyle` remains `null`).
- */
-@Suppress("NOTHING_TO_INLINE")
-private inline fun resolveParagraphBits(bits: Long, direction: LayoutDirection): Long {
-    var resolved = bits or HAS_TEXT_INDENT
-    if (bits and HYPHENS_MASK == 0L) resolved = resolved or (1L shl HYPHENS_SHIFT)
-    if (bits and TEXT_MOTION_MASK == 0L) resolved = resolved or (1L shl TEXT_MOTION_SHIFT)
-    if (bits and TEXT_ALIGN_MASK == 0L) {
-        resolved = resolved or ((TextAlign.Start.value * 2L + 1) shl TEXT_ALIGN_SHIFT)
-    }
-    // Unspecified becomes Ltr or Rtl, and Content becomes ContentOrLtr or ContentOrRtl.
-    val textDirection = unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT)
-    if (textDirection == 0 || textDirection == TextDirection.Content.value) {
-        val resolvedDirection = textDirection + if (direction == LayoutDirection.Ltr) 1 else 2
-        resolved =
-            (resolved and TEXT_DIRECTION_MASK.inv()) or
-                ((resolvedDirection * 2L + 1) shl TEXT_DIRECTION_SHIFT)
-    }
-    if (bits and LINE_BREAK_MASK == 0L) resolved = resolved or LINE_BREAK_SIMPLE
-    return resolved
-}
-
-/**
- * Packs a set [lineHeight] into bits 30..63 of `ParagraphStyle.bits`, or returns `0L` when
- * [lineHeight] is [TextUnit.Unspecified].
- *
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1046-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 106–140)
-
-    )
-
-/**
- * Paragraph styling configuration.
- *
- * Defines styling parameters that apply to a whole paragraph (e.g., alignment, line height).
- *
- * In contrast to [SpanStyle] which applies at character level, [ParagraphStyle] separates the
- * marked text into a new paragraph, as if a line feed character was inserted.
- *
- * @sample androidx.compose.ui.text.samples.ParagraphStyleSample
- * @sample androidx.compose.ui.text.samples.ParagraphStyleAnnotatedStringsSample
- * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderPushParagraphStyleSample
- * @property textAlign alignment of the text within the lines of the paragraph.
- * @property textDirection algorithm used to resolve the final text direction: Left To Right or
- *   Right To Left.
- * @property lineHeight line height
- * @property textIndent paragraph indentation
- * @property platformStyle platform-specific parameters
- * @property lineHeightStyle line height distribution configuration
- * @property lineBreak line breaking rules.
- * @property hyphens hyphenation configuration.
- * @property textMotion character placement optimization.
- * @see Paragraph
- * @see AnnotatedString
- * @see SpanStyle
- * @see TextStyle
- */
-@Immutable
-public class ParagraphStyle
-internal constructor(
-    bits: Long,
-    public val lineHeightStyle: LineHeightStyle?,
-    /**
-     * Rare fields ([textIndent], [platformStyle], [textMotion]) that only make a
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1081–1115)
-
- * Checks that [lineHeight] is not less than zero via [checkPrecondition]. Callers can build a
- * [TextUnit] with any float (and `TextUnit(Float.NaN)` has `isSpecified == true` and fails
- * `value >= 0f` just like values below zero).
- */
-@Suppress("NOTHING_TO_INLINE")
-private inline fun packLineHeightBits(lineHeight: TextUnit): Long {
-    if (lineHeight.isUnspecified) return 0L
-    // Since we are checking if it's negative, no need to convert Sp into Px at this point.
-    val value = lineHeight.value
-    checkPrecondition(value >= 0f) { "lineHeight can't be negative ($value)" }
-    val unit = if (lineHeight.isEm) HAS_LINE_HEIGHT or LINE_HEIGHT_IS_EM else HAS_LINE_HEIGHT
-    return unit or (value.toRawBits().toLong() shl LINE_HEIGHT_VALUE_SHIFT)
-}
-
-/**
- * Packs [ParagraphStyle] fields into the 64-bit `bits` word. Leaves bit 0 ([PARA_HAS_EXTRAS]) at
- * `0`; [ParagraphStyle] sets bit 0 when `extras` is not `null`.
- */
-internal fun packParagraphStyleBits(
-    textAlign: TextAlign,
-    textDirection: TextDirection,
-    lineHeight: TextUnit,
-    textIndent: TextIndent?,
-    platformStyle: PlatformParagraphStyle?,
-    lineBreak: LineBreak,
-    hyphens: Hyphens,
-    textMotion: TextMotion?,
-): Long {
-    var bits = 0L
-    // Hyphens.value is in 0..MAX_HYPHENS_VALUE (0 = Unspecified, 1 = None, 2 = Auto); capacity is
-    // locked at compile time by CHECK_HYPHENS_CAPACITY and tested by StyleDomainLockTest.
-    val hyphensValue = hyphens.value
-    if (hyphensValue != 0) {
-        bits =
-            (((hyphensValue - 1) and HYPHENS_VALUE_MASK).toLong() shl (HYPHENS_SHIFT + 1)) or
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1081-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1116–1150)
-
-                (1L shl HYPHENS_SHIFT)
-    }
-    if (platformStyle != null) {
-        bits =
-            bits or
-                if (platformStyle == PlatformParagraphStyle.Default) DEFAULT_PLATFORM_STYLE
-                else CUSTOM_PLATFORM_STYLE
-    }
-    if (textMotion != null) {
-        bits =
-            bits or
-                when (textMotion) {
-                    TextMotion.Static -> 1L shl TEXT_MOTION_SHIFT
-                    TextMotion.Animated -> ANIMATED_MOTION
-                    else -> CUSTOM_MOTION
-                }
-    }
-    // TextAlign.value is in 0..MAX_TEXT_ALIGN_VALUE (0 = Unspecified, 1..6 = Left..End); capacity
-    // is locked at compile time by CHECK_TEXT_ALIGN_CAPACITY and tested by StyleDomainLockTest.
-    val align = textAlign.value
-    if (align != 0) {
-        bits =
-            bits or ((((align and TEXT_ALIGN_MAX_RAW).toLong() shl 1) or 1L) shl TEXT_ALIGN_SHIFT)
-    }
-    // TextDirection.value is in 0..MAX_TEXT_DIRECTION_VALUE (0 = Unspecified, 1..5 =
-    // Ltr..ContentOrRtl); capacity is locked at compile time by CHECK_TEXT_DIRECTION_CAPACITY and
-    // tested by StyleDomainLockTest.
-    val direction = textDirection.value
-    if (direction != 0) {
-        bits =
-            bits or
-                ((((direction and TEXT_DIRECTION_MAX_RAW).toLong() shl 1) or 1L) shl
-                    TEXT_DIRECTION_SHIFT)
-    }
-    if (textIndent != null) bits = bits or HAS_TEXT_INDENT
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1116-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1151–1185)
-
-    // LineBreak packs Strategy (byte 0, 0..3), Strictness (byte 1, 0..4), and WordBreak (byte 2,
-    // 0..2); capacities are locked by CHECK_LINE_BREAK_*_CAPACITY and tested by
-    // StyleDomainLockTest.
-    val lineBreakMask = lineBreak.mask
-    if (lineBreak.isSpecified) {
-        val strategy = lineBreakMask and LINE_BREAK_STRATEGY_MASK
-        val strictness =
-            (lineBreakMask ushr LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) and LINE_BREAK_STRICTNESS_MASK
-        val wordBreak =
-            (lineBreakMask ushr LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT) and LINE_BREAK_WORD_BREAK_MASK
-        val code =
-            1 or
-                (strategy shl LINE_BREAK_PACKED_STRATEGY_SHIFT) or
-                (strictness shl LINE_BREAK_PACKED_STRICTNESS_SHIFT) or
-                (wordBreak shl LINE_BREAK_PACKED_WORD_BREAK_SHIFT)
-        bits = bits or (code.toLong() shl LINE_BREAK_SHIFT)
-    }
-    return bits or packLineHeightBits(lineHeight)
-}
-
-/**
- * Strips preset values from [textIndent], [platformStyle], and [textMotion] that already live in
- * `ParagraphStyle.bits` ([TextIndent.None], [PlatformParagraphStyle.Default], [TextMotion.Static],
- * [TextMotion.Animated]). Makes a [ParagraphStyleExtras] object only if a custom value remains.
- */
-internal fun createParagraphStyleExtras(
-    textIndent: TextIndent?,
-    platformStyle: PlatformParagraphStyle?,
-    textMotion: TextMotion?,
 ): ParagraphStyleExtras? {
     val normalizedIndent = if (textIndent == TextIndent.None) null else textIndent
     val normalizedPlatform =
         if (platformStyle == PlatformParagraphStyle.Default) null else platformStyle
     val normalizedMotion =
         if (textMotion == TextMotion.Static || textMotion == TextMotion.Animated) null
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1151-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1186–1220)
-
         else textMotion
     return if (normalizedIndent == null && normalizedPlatform == null && normalizedMotion == null) {
         null
@@ -2493,17 +1925,17 @@ internal fun mergeParagraphStyleExtras(
         else if (textMotion == TextMotion.Static || textMotion == TextMotion.Animated) null
         else textMotion
     if (
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1015-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 1050–1084)
+
         thisExtras != null &&
             thisExtras.matches(mergedTextIndent, mergedPlatformStyle, mergedTextMotion)
     ) {
         return thisExtras
     }
     return if (
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1221–1255)
-
         mergedTextIndent == null && mergedPlatformStyle == null && mergedTextMotion == null
     ) {
         null
@@ -2526,11 +1958,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186-source](htt
  */
 @Stable
 public fun lerp(start: ParagraphStyle, stop: ParagraphStyle, fraction: Float): ParagraphStyle {
-    if (start.legacyParagraphStyle != null) {
-        return ParagraphStyle(
-            lerp(start.legacyParagraphStyle, stop.legacyParagraphStyle!!, fraction)
-        )
-    }
     // `if` instead of lerpDiscrete, which would box each value class.
     val discrete = if (fraction < 0.5f) start else stop
     return createParagraphStyle(
@@ -2538,12 +1965,51 @@ public fun lerp(start: ParagraphStyle, stop: ParagraphStyle, fraction: Float): P
         textDirection = discrete.textDirection,
         lineHeight = lerpTextUnitInheritable(start.lineHeight, stop.lineHeight, fraction),
         textIndent =
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1050-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 106–139)
+
+@Immutable
+public class ParagraphStyle
+internal constructor(
+    bits: Long,
+    public val lineHeightStyle: LineHeightStyle?,
+    /**
+     * Rare fields ([textIndent], [platformStyle], [textMotion]) that only make a
+     * [ParagraphStyleExtras] object when set to a custom value. Preset values ([TextIndent.None],
+     * [PlatformParagraphStyle.Default], [TextMotion.Static], [TextMotion.Animated]) live in [bits],
+     * so [extras] stays `null`.
+     */
+    internal val extras: ParagraphStyleExtras?,
+) : AnnotatedString.Annotation {
+
+    /**
+     * 64-bit packed word for [ParagraphStyle] enum, flag, and preset fields.
+     *
+     * ### Bit Layout (`bits 0..63`, LSB first)
+     *
+     * ```
+     *  63                            32  31  30 29    25 24    23 22    20 19    18  17  16 15   12 11    8 7     5 4    3 2    1   0
+     * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
+     * |     lineHeight.toRawBits()     |em |lh | unused |wordBrk |strictns|strategy|lb |ti |textDir|textAln|textMtn|platSt|hyphen|ext|
+     * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
+     *  <----------- 32 bits ---------->  1   1   5 bits   2 bits   3 bits   2 bits   1   1   4 bits  4 bits  3 bits 2 bits 2 bits  1
+     *                                   <--- 34 bits --> <------------- 8 bits ------------>
+     * ```
+     *
+     * |Bits    |Width|Field / Meaning                                                                |
+     * |--------|-----|-------------------------------------------------------------------------------|
+     * |`0`     |1    |[PARA_HAS_EXTRAS]: `1` iff [extras] `!= null` (enforced by primary constructor)|
+     * |`1..2`  |2    |[hyphens]: `0` = Unspecified, `1` (`0b01`) = None, `3` (`0b11`) = Auto         |
+     * |`3..4`  |2    |[platformStyle]: `0` = null, `1` (`0b01`) = Default, `3` (`0b11`) = in [extras]|
+     * |`5..7`  |3    |[textMotion]: `0` = null, `1` = Static, `3` = Animated, `5` = in [extras]      |
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 1085–1119)
+
             if (start.extras?.textIndent == null && stop.extras?.textIndent == null) {
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1221-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1256–1290)
-
                 TextIndent.None
             } else {
                 lerp(
@@ -2578,29 +2044,16 @@ internal fun createParagraphStyle(
     lineHeight: TextUnit = TextUnit.Unspecified,
     textIndent: TextIndent? = null,
     platformStyle: PlatformParagraphStyle? = null,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1085-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 1120–1154)
+
     lineHeightStyle: LineHeightStyle? = null,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1291–1325)
-
     lineBreak: LineBreak = LineBreak.Unspecified,
     hyphens: Hyphens = Hyphens.Unspecified,
     textMotion: TextMotion? = null,
 ): ParagraphStyle {
-    if (!PackedTextStylesLatch.isEnabled) {
-        return createLegacyParagraphStyle(
-            textAlign,
-            textDirection,
-            lineHeight,
-            textIndent,
-            platformStyle,
-            lineHeightStyle,
-            lineBreak,
-            hyphens,
-            textMotion,
-        )
-    }
     val bits =
         packParagraphStyleBits(
             textAlign,
@@ -2619,58 +2072,23 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256-source](htt
         if (bits and (HAS_TEXT_INDENT or PLATFORM_STYLE_MASK or TEXT_MOTION_MASK) == 0L) {
             /* extras = */ null
         } else {
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1291-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1326–1360)
-
             createParagraphStyleExtras(textIndent, platformStyle, textMotion)
         },
     )
 }
-
-private fun createLegacyParagraphStyle(
-    textAlign: TextAlign,
-    textDirection: TextDirection,
-    lineHeight: TextUnit,
-    textIndent: TextIndent?,
-    platformStyle: PlatformParagraphStyle?,
-    lineHeightStyle: LineHeightStyle?,
-    lineBreak: LineBreak,
-    hyphens: Hyphens,
-    textMotion: TextMotion?,
-): ParagraphStyle =
-    ParagraphStyle(
-        LegacyParagraphStyle(
-            textAlign = textAlign,
-            textDirection = textDirection,
-            lineHeight = lineHeight,
-            textIndent = textIndent,
-            platformStyle = platformStyle,
-            lineHeightStyle = lineHeightStyle,
-            lineBreak = lineBreak,
-            hyphens = hyphens,
-            textMotion = textMotion,
-        )
-    )
 
 /** Fills in all unset fields for [direction], reusing one object per dir when unset. */
 internal fun resolveParagraphStyleDefaults(
     style: ParagraphStyle,
     direction: LayoutDirection,
 ): ParagraphStyle {
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 1361–1375)
-
-    if (style.legacyParagraphStyle != null) {
-        return ParagraphStyle(
-            resolveLegacyParagraphStyleDefaults(style.legacyParagraphStyle, direction)
-        )
-    }
     if (style.isDefaultFast()) {
         return if (direction == LayoutDirection.Ltr) {
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1120-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 1155–1162)
+
             BoxedStyleValues.ResolvedDefaultParagraphStyleLtr
         } else {
             BoxedStyleValues.ResolvedDefaultParagraphStyleRtl
@@ -2680,45 +2098,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326-source](htt
 }
 
 
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1361-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1155-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
 
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 141–170)
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 140–174)
 
-     * [ParagraphStyleExtras] object when set to a custom value. Preset values ([TextIndent.None],
-     * [PlatformParagraphStyle.Default], [TextMotion.Static], [TextMotion.Animated]) live in [bits],
-     * so [extras] stays `null`.
-     */
-    internal val extras: ParagraphStyleExtras?,
-    internal val legacyParagraphStyle: LegacyParagraphStyle?,
-) : AnnotatedString.Annotation {
-
-    /**
-     * 64-bit packed word for [ParagraphStyle] enum, flag, and preset fields.
-     *
-     * ### Bit Layout (`bits 0..63`, LSB first)
-     *
-     * ```
-     *  63                            32  31  30 29    25 24    23 22    20 19    18  17  16 15   12 11    8 7     5 4    3 2    1   0
-     * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
-     * |     lineHeight.toRawBits()     |em |lh | unused |wordBrk |strictns|strategy|lb |ti |textDir|textAln|textMtn|platSt|hyphen|ext|
-     * +--------------------------------+---+---+--------+--------+--------+--------+---+---+-------+-------+-------+------+------+---+
-     *  <----------- 32 bits ---------->  1   1   5 bits   2 bits   3 bits   2 bits   1   1   4 bits  4 bits  3 bits 2 bits 2 bits  1
-     *                                   <--- 34 bits --> <------------- 8 bits ------------>
-     * ```
-     *
-     * |Bits    |Width|Field / Meaning                                                                |
-     * |--------|-----|-------------------------------------------------------------------------------|
-     * |`0`     |1    |[PARA_HAS_EXTRAS]: `1` iff [extras] `!= null` (enforced by primary constructor)|
-     * |`1..2`  |2    |[hyphens]: `0` = Unspecified, `1` (`0b01`) = None, `3` (`0b11`) = Auto         |
-     * |`3..4`  |2    |[platformStyle]: `0` = null, `1` (`0b01`) = Default, `3` (`0b11`) = in [extras]|
-     * |`5..7`  |3    |[textMotion]: `0` = null, `1` = Static, `3` = Animated, `5` = in [extras]      |
      * |`8..11` |4    |[textAlign]: `0` = Unspecified, else `(value shl 1) or 1` (`value` in `1..6`)  |
      * |`12..15`|4    |[textDirection]: `0` = Unspecified, else `(value shl 1) or 1` (`value` `1..5`) |
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 171–205)
-
      * |`16`    |1    |[HAS_TEXT_INDENT]: `1` if [textIndent] is set ([TextIndent.None] if no extras) |
      * |`17..24`|8    |[lineBreak]: bit 17 = set, `18..19` strategy, `20..22` strictness, `23..24` wb |
      * |`25..29`|5    |Unused (always `0`)                                                            |
@@ -2733,13 +2118,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source](http
     internal val bits: Long =
         if (extras == null) bits and PARA_HAS_EXTRAS.inv() else bits or PARA_HAS_EXTRAS
 
-    public constructor() :
-        this(
-            0L,
-            null,
-            null,
-            if (PackedTextStylesLatch.isEnabled) null else defaultLegacyParagraphStyle(null),
-        )
+    public constructor() : this(0L, null, null)
 
     /**
      * @param textAlign alignment of the text within the lines of the paragraph.
@@ -2754,15 +2133,15 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source](http
      * @param textMotion character placement optimization.
      */
     public constructor(
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 206–240)
-
         textAlign: TextAlign = TextAlign.Unspecified,
         textDirection: TextDirection = TextDirection.Unspecified,
         lineHeight: TextUnit = TextUnit.Unspecified,
         textIndent: TextIndent? = null,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-140-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 175–209)
+
         platformStyle: PlatformParagraphStyle? = null,
         lineHeightStyle: LineHeightStyle? = null,
         lineBreak: LineBreak = LineBreak.Unspecified,
@@ -2770,101 +2149,49 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171-source](http
         textMotion: TextMotion? = null,
     ) : this(
         bits =
-            if (PackedTextStylesLatch.isEnabled) {
-                packParagraphStyleBits(
-                    textAlign,
-                    textDirection,
-                    lineHeight,
-                    textIndent,
-                    platformStyle,
-                    lineBreak,
-                    hyphens,
-                    textMotion,
-                )
-            } else {
-                0L
-            },
+            packParagraphStyleBits(
+                textAlign,
+                textDirection,
+                lineHeight,
+                textIndent,
+                platformStyle,
+                lineBreak,
+                hyphens,
+                textMotion,
+            ),
         lineHeightStyle = lineHeightStyle,
-        extras =
-            if (PackedTextStylesLatch.isEnabled) {
-                createParagraphStyleExtras(textIndent, platformStyle, textMotion)
-            } else {
-                null
-            },
-        legacyParagraphStyle =
-            if (PackedTextStylesLatch.isEnabled) {
-                null
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-206-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 241–275)
-
-            } else {
-                LegacyParagraphStyle(
-                    textAlign = textAlign,
-                    textDirection = textDirection,
-                    lineHeight = lineHeight,
-                    textIndent = textIndent,
-                    platformStyle = platformStyle,
-                    lineHeightStyle = lineHeightStyle,
-                    lineBreak = lineBreak,
-                    hyphens = hyphens,
-                    textMotion = textMotion,
-                )
-            },
+        extras = createParagraphStyleExtras(textIndent, platformStyle, textMotion),
     )
 
     public val textAlign: TextAlign
-        get() =
-            if (legacyParagraphStyle != null) {
-                legacyParagraphStyle.textAlign
-            } else {
-                TextAlign(unpackParagraphField(bits, TEXT_ALIGN_MASK, TEXT_ALIGN_SHIFT))
-            }
+        get() = TextAlign(unpackParagraphField(bits, TEXT_ALIGN_MASK, TEXT_ALIGN_SHIFT))
 
     public val textDirection: TextDirection
-        get() =
-            if (legacyParagraphStyle != null) {
-                legacyParagraphStyle.textDirection
-            } else {
-                TextDirection(unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT))
-            }
+        get() = TextDirection(unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT))
 
     public val lineHeight: TextUnit
         get() {
-            if (legacyParagraphStyle != null) return legacyParagraphStyle.lineHeight
             val bits = bits
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 276–310)
-
             if (bits and HAS_LINE_HEIGHT == 0L) return TextUnit.Unspecified
             val value = Float.fromBits((bits ushr LINE_HEIGHT_VALUE_SHIFT).toInt())
             return if (bits and LINE_HEIGHT_IS_EM != 0L) value.em else value.sp
         }
 
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-175-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 210–244)
+
     public val textIndent: TextIndent?
-        get() =
-            if (legacyParagraphStyle != null) {
-                legacyParagraphStyle.textIndent
-            } else {
-                extras?.textIndent ?: if (bits and HAS_TEXT_INDENT != 0L) TextIndent.None else null
-            }
+        get() = extras?.textIndent ?: if (bits and HAS_TEXT_INDENT != 0L) TextIndent.None else null
 
     public val platformStyle: PlatformParagraphStyle?
         get() =
-            if (legacyParagraphStyle != null) {
-                legacyParagraphStyle.platformStyle
-            } else {
-                extras?.platformStyle
-                    ?: if (bits and PLATFORM_STYLE_MASK != 0L) PlatformParagraphStyle.Default
-                    else null
-            }
+            extras?.platformStyle
+                ?: if (bits and PLATFORM_STYLE_MASK != 0L) PlatformParagraphStyle.Default else null
 
     public val lineBreak: LineBreak
         get() {
-            if (legacyParagraphStyle != null) return legacyParagraphStyle.lineBreak
             val bits = bits
             if (bits and LINE_BREAK_MASK == 0L) return LineBreak.Unspecified
             val strategy =
@@ -2874,11 +2201,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241-source](http
             val wordBreak =
                 (bits ushr LINE_BREAK_WORD_BREAK_SHIFT).toInt() and LINE_BREAK_WORD_BREAK_MASK
             return LineBreak(
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 311–345)
-
                 strategy or
                     (strictness shl LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) or
                     (wordBreak shl LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT)
@@ -2887,7 +2209,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source](http
 
     public val hyphens: Hyphens
         get() {
-            if (legacyParagraphStyle != null) return legacyParagraphStyle.hyphens
             val code = (bits and HYPHENS_MASK).toInt()
             // Codes 1 and 3 are None (1) and Auto (2).
             return if (code == 0) Hyphens.Unspecified
@@ -2896,16 +2217,17 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source](http
 
     public val textMotion: TextMotion?
         get() =
-            if (legacyParagraphStyle != null) {
-                legacyParagraphStyle.textMotion
-            } else {
-                extras?.textMotion
-                    ?: when (bits and TEXT_MOTION_MASK) {
-                        0L -> null
-                        ANIMATED_MOTION -> TextMotion.Animated
-                        else -> TextMotion.Static
-                    }
-            }
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-210-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 245–279)
+
+            extras?.textMotion
+                ?: when (bits and TEXT_MOTION_MASK) {
+                    0L -> null
+                    ANIMATED_MOTION -> TextMotion.Animated
+                    else -> TextMotion.Static
+                }
 
     @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
     @get:JvmName("getTextAlign-buA522U") // b/320819734
@@ -2914,11 +2236,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source](http
         get() = this.textAlign
 
     @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 346–380)
-
     @get:JvmName("getTextDirection-mmuk1to") // b/320819734
     @Suppress("unused", "RedundantNullableReturnType", "PropertyName")
     public val deprecated_boxing_textDirection: TextDirection?
@@ -2940,6 +2257,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source](http
         "ParagraphStyle constructors that take nullable TextAlign, " +
             "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
             "where these parameters are non-nullable. Null value has been replaced by a special " +
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-245-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 280–314)
+
             "Unspecified object for performance reason.",
         level = DeprecationLevel.HIDDEN,
     )
@@ -2954,51 +2276,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source](http
         hyphens: Hyphens? = null,
         textMotion: TextMotion? = null,
     ) : this(
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-346-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 36–70)
-
-import androidx.compose.ui.unit.em
-import androidx.compose.ui.unit.isUnspecified
-import androidx.compose.ui.unit.sp
-import kotlin.jvm.JvmField
-import kotlin.jvm.JvmName
-
-internal val DefaultParagraphStyle =
-    if (PackedTextStylesLatch.isEnabled) {
-        ParagraphStyle(0L, null, null)
-    } else {
-        ParagraphStyle(DefaultLegacyParagraphStyle)
-    }
-
-private fun defaultLegacyParagraphStyle(lineHeightStyle: LineHeightStyle?): LegacyParagraphStyle =
-    if (lineHeightStyle == null) {
-        DefaultLegacyParagraphStyle
-    } else {
-        LegacyParagraphStyle(lineHeightStyle = lineHeightStyle)
-    }
-
-/**
- * Rare [ParagraphStyle] fields that do not fit in the packed bits. Holds a custom [TextIndent], a
- * custom [PlatformParagraphStyle], or a custom [TextMotion].
- */
-@Immutable
-internal class ParagraphStyleExtras(
-    @JvmField val textIndent: TextIndent?,
-    @JvmField val platformStyle: PlatformParagraphStyle?,
-    @JvmField val textMotion: TextMotion?,
-) {
-    @Suppress("NOTHING_TO_INLINE")
-    inline fun matches(
-        textIndent: TextIndent?,
-        platformStyle: PlatformParagraphStyle?,
-        textMotion: TextMotion?,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 381–415)
-
         textAlign = textAlign ?: TextAlign.Unspecified,
         textDirection = textDirection ?: TextDirection.Unspecified,
         lineHeight = lineHeight,
@@ -3020,6 +2297,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source](https
         textAlign: TextAlign? = null,
         textDirection: TextDirection? = null,
         lineHeight: TextUnit = TextUnit.Unspecified,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-280-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 315–349)
+
         textIndent: TextIndent? = null,
     ) : this(
         textAlign = textAlign ?: TextAlign.Unspecified,
@@ -3034,11 +2316,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source](https
     )
 
     @Deprecated(
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 416–450)
-
         "ParagraphStyle constructors that do not take new stable parameters " +
             "like LineHeightStyle, LineBreak, Hyphens are deprecated. Please use the new stable " +
             "constructors.",
@@ -3060,6 +2337,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source](http
         lineHeightStyle = lineHeightStyle,
         lineBreak = LineBreak.Unspecified,
         hyphens = Hyphens.Unspecified,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-315-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 350–384)
+
         textMotion = null,
     )
 
@@ -3074,11 +2356,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source](http
         textDirection: TextDirection? = null,
         lineHeight: TextUnit = TextUnit.Unspecified,
         textIndent: TextIndent? = null,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 451–485)
-
         platformStyle: PlatformParagraphStyle? = null,
         lineHeightStyle: LineHeightStyle? = null,
         lineBreak: LineBreak? = null,
@@ -3101,31 +2378,64 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416-source](http
     @Suppress("NOTHING_TO_INLINE")
     internal inline fun isDefaultFast(): Boolean = bits == 0L && lineHeightStyle == null
 
-    internal fun isDefault(): Boolean {
-        if (legacyParagraphStyle != null) {
-            return legacyParagraphStyle === DefaultLegacyParagraphStyle ||
-                legacyParagraphStyle == DefaultLegacyParagraphStyle
-        }
-        return isDefaultFast()
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-350-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 36–70)
+
+import androidx.compose.ui.unit.em
+import androidx.compose.ui.unit.isUnspecified
+import androidx.compose.ui.unit.sp
+import kotlin.jvm.JvmField
+import kotlin.jvm.JvmName
+
+internal val DefaultParagraphStyle = ParagraphStyle(0L, null, null)
+
+/**
+ * Rare [ParagraphStyle] fields that do not fit in the packed bits. Holds a custom [TextIndent], a
+ * custom [PlatformParagraphStyle], or a custom [TextMotion].
+ */
+@Immutable
+internal class ParagraphStyleExtras(
+    @JvmField val textIndent: TextIndent?,
+    @JvmField val platformStyle: PlatformParagraphStyle?,
+    @JvmField val textMotion: TextMotion?,
+) {
+    @Suppress("NOTHING_TO_INLINE")
+    inline fun matches(
+        textIndent: TextIndent?,
+        platformStyle: PlatformParagraphStyle?,
+        textMotion: TextMotion?,
+    ): Boolean =
+        this.textIndent === textIndent &&
+            this.platformStyle === platformStyle &&
+            this.textMotion === textMotion
+
+    override fun equals(other: Any?): Boolean {
+        if (this === other) return true
+        if (other !is ParagraphStyleExtras) return false
+        return textIndent == other.textIndent &&
+            platformStyle == other.platformStyle &&
+            textMotion == other.textMotion
     }
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 385–419)
+
+
+    internal fun isDefault(): Boolean = isDefaultFast()
 
     /**
      * Returns a new paragraph style that is a combination of this style and the given [other]
      * style.
      *
      * If the given paragraph style is null, returns this paragraph style.
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 486–520)
-
      *
      * @param other style to merge
      */
     @Stable
     public fun merge(other: ParagraphStyle? = null): ParagraphStyle {
         if (other == null || other === this) return this
-        if (legacyParagraphStyle != null) return mergeLegacy(other)
         if (other.isDefaultFast()) return this
         if (isDefaultFast()) return other
         val otherBits = other.bits
@@ -3147,6 +2457,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source](http
                 else thisExtras?.textMotion
             extras =
                 when {
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-385-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 420–454)
+
                     thisExtras != null &&
                         thisExtras.matches(textIndent, platformStyle, textMotion) -> thisExtras
                     otherExtras != null &&
@@ -3154,22 +2469,9 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source](http
                     else -> createParagraphStyleExtras(textIndent, platformStyle, textMotion)
                 }
         }
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 521–555)
-
         if (sameAs(bits, lineHeightStyle, extras)) return this
         if (other.sameAs(bits, lineHeightStyle, extras)) return other
         return ParagraphStyle(bits, lineHeightStyle, extras)
-    }
-
-    private fun mergeLegacy(other: ParagraphStyle): ParagraphStyle {
-        val legacy = legacyParagraphStyle!!
-        val mergedLegacy = legacy.merge(other.legacyParagraphStyle)
-        if (mergedLegacy === legacy) return this
-        if (mergedLegacy === other.legacyParagraphStyle) return other
-        return ParagraphStyle(mergedLegacy)
     }
 
     internal fun fastMerge(
@@ -3183,24 +2485,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486-source](http
         hyphens: Hyphens,
         textMotion: TextMotion?,
     ): ParagraphStyle {
-        if (legacyParagraphStyle != null) {
-            return fastMergeLegacy(
-                textAlign,
-                textDirection,
-                lineHeight,
-                textIndent,
-                platformStyle,
-                lineHeightStyle,
-                lineBreak,
-                hyphens,
-                textMotion,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 556–590)
-
-            )
-        }
         // prioritize the parameters to Text in diffs here
         /** textAlign: TextAlign? lineHeight: TextUnit */
         // any new vals should do a pre-merge check here
@@ -3213,6 +2497,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source](http
                 textIndent == null &&
                 platformStyle == null &&
                 lineHeightStyle == null &&
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-420-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 455–489)
+
                 lineBreak == LineBreak.Unspecified &&
                 hyphens == Hyphens.Unspecified &&
                 textMotion == null
@@ -3234,11 +2523,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source](http
                 lineHeight,
                 textIndent,
                 platformStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 591–625)
-
                 lineBreak,
                 hyphens,
                 textMotion,
@@ -3253,47 +2537,15 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556-source](http
                 mergeParagraphStyleExtras(this.extras, textIndent, platformStyle, textMotion)
             }
         if (sameAs(bits, mergedLineHeightStyle, extras)) return this
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-455-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 490–524)
+
         return ParagraphStyle(bits, mergedLineHeightStyle, extras)
     }
 
-    private fun fastMergeLegacy(
-        textAlign: TextAlign,
-        textDirection: TextDirection,
-        lineHeight: TextUnit,
-        textIndent: TextIndent?,
-        platformStyle: PlatformParagraphStyle?,
-        lineHeightStyle: LineHeightStyle?,
-        lineBreak: LineBreak,
-        hyphens: Hyphens,
-        textMotion: TextMotion?,
-    ): ParagraphStyle {
-        val legacy = legacyParagraphStyle!!
-        val mergedLegacy =
-            legacy.fastMerge(
-                textAlign = textAlign,
-                textDirection = textDirection,
-                lineHeight = lineHeight,
-                textIndent = textIndent,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 626–660)
-
-                platformStyle = platformStyle,
-                lineHeightStyle = lineHeightStyle,
-                lineBreak = lineBreak,
-                hyphens = hyphens,
-                textMotion = textMotion,
-            )
-        return if (mergedLegacy === legacy) this else ParagraphStyle(mergedLegacy)
-    }
-
     internal fun withResolvedDefaults(direction: LayoutDirection): ParagraphStyle {
-        if (legacyParagraphStyle != null) {
-            return ParagraphStyle(
-                resolveLegacyParagraphStyleDefaults(legacyParagraphStyle, direction)
-            )
-        }
         val resolved = resolveParagraphBits(bits, direction)
         return if (resolved == bits) this else ParagraphStyle(resolved, lineHeightStyle, extras)
     }
@@ -3314,11 +2566,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591-source](http
         textIndent: TextIndent? = this.textIndent,
     ): ParagraphStyle {
         return copy(
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 661–695)
-
             textAlign = textAlign ?: TextAlign.Unspecified,
             textDirection = textDirection ?: TextDirection.Unspecified,
             lineHeight = lineHeight,
@@ -3330,6 +2577,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source](http
             textMotion = this.textMotion,
         )
     }
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-490-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 525–559)
+
 
     @Deprecated(
         "ParagraphStyle copy constructors that do not take new stable parameters " +
@@ -3354,11 +2606,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source](http
             lineHeightStyle = lineHeightStyle,
             lineBreak = this.lineBreak,
             hyphens = this.hyphens,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 696–730)
-
             textMotion = this.textMotion,
         )
     }
@@ -3370,6 +2617,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source](http
         level = DeprecationLevel.HIDDEN,
     )
     public fun copy(
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-525-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 560–594)
+
         textAlign: TextAlign? = this.textAlign,
         textDirection: TextDirection? = this.textDirection,
         lineHeight: TextUnit = this.lineHeight,
@@ -3394,51 +2646,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source](http
 
     @Deprecated(
         "ParagraphStyle copy constructors that take nullable TextAlign, " +
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-696-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 71–105)
-
-    ): Boolean =
-        this.textIndent === textIndent &&
-            this.platformStyle === platformStyle &&
-            this.textMotion === textMotion
-
-    override fun equals(other: Any?): Boolean {
-        if (this === other) return true
-        if (other !is ParagraphStyleExtras) return false
-        return textIndent == other.textIndent &&
-            platformStyle == other.platformStyle &&
-            textMotion == other.textMotion
-    }
-
-    override fun hashCode(): Int {
-        var result = textIndent?.hashCode() ?: 0
-        result = 31 * result + (platformStyle?.hashCode() ?: 0)
-        result = 31 * result + (textMotion?.hashCode() ?: 0)
-        return result
-    }
-}
-
-@Suppress("NOTHING_TO_INLINE")
-internal inline fun ParagraphStyle(
-    bits: Long,
-    lineHeightStyle: LineHeightStyle?,
-    extras: ParagraphStyleExtras?,
-): ParagraphStyle = ParagraphStyle(bits, lineHeightStyle, extras, null)
-
-@Suppress("NOTHING_TO_INLINE")
-internal inline fun ParagraphStyle(legacyParagraphStyle: LegacyParagraphStyle): ParagraphStyle =
-    ParagraphStyle(
-        0L,
-        legacyParagraphStyle.lineHeightStyle,
-        null,
-        if (PackedTextStylesLatch.isEnabled) null else legacyParagraphStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 731–765)
-
             "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
             "where these parameters are non-nullable. Null value has been replaced by a special " +
             "Unspecified object for performance reason.",
@@ -3450,6 +2657,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source](https
         lineHeight: TextUnit = this.lineHeight,
         textIndent: TextIndent? = this.textIndent,
         platformStyle: PlatformParagraphStyle? = this.platformStyle,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-560-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 595–629)
+
         lineHeightStyle: LineHeightStyle? = this.lineHeightStyle,
         lineBreak: LineBreak? = this.lineBreak,
         hyphens: Hyphens? = this.hyphens,
@@ -3474,37 +2686,22 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source](https
         lineHeight: TextUnit = this.lineHeight,
         textIndent: TextIndent? = this.textIndent,
         platformStyle: PlatformParagraphStyle? = this.platformStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 766–800)
-
         lineHeightStyle: LineHeightStyle? = this.lineHeightStyle,
         lineBreak: LineBreak = this.lineBreak,
         hyphens: Hyphens = this.hyphens,
         textMotion: TextMotion? = this.textMotion,
     ): ParagraphStyle {
-        if (legacyParagraphStyle != null) {
-            return ParagraphStyle(
-                legacyParagraphStyle.copy(
-                    textAlign = textAlign,
-                    textDirection = textDirection,
-                    lineHeight = lineHeight,
-                    textIndent = textIndent,
-                    platformStyle = platformStyle,
-                    lineHeightStyle = lineHeightStyle,
-                    lineBreak = lineBreak,
-                    hyphens = hyphens,
-                    textMotion = textMotion,
-                )
-            )
-        }
         return ParagraphStyle(
             textAlign = textAlign,
             textDirection = textDirection,
             lineHeight = lineHeight,
             textIndent = textIndent,
             platformStyle = platformStyle,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-595-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 630–664)
+
             lineHeightStyle = lineHeightStyle,
             lineBreak = lineBreak,
             hyphens = hyphens,
@@ -3514,20 +2711,13 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731-source](http
 
     public override fun equals(other: Any?): Boolean {
         if (this === other) return true
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 801–835)
-
         if (other !is ParagraphStyle) return false
-        if (legacyParagraphStyle != null) return legacyParagraphStyle == other.legacyParagraphStyle
         return bits == other.bits &&
             lineHeightStyle == other.lineHeightStyle &&
             extras == other.extras
     }
 
     public override fun hashCode(): Int {
-        if (legacyParagraphStyle != null) return legacyParagraphStyle.hashCode()
         var result = mixLongHash(bits)
         result = 31 * result + (lineHeightStyle?.hashCode() ?: 0)
         result = 31 * result + (extras?.hashCode() ?: 0)
@@ -3547,6 +2737,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source](http
      *    [packParagraphStyleBits] return raw field bits with bit 0 cleared, while [ParagraphStyle]
      *    sets [PARA_HAS_EXTRAS] when `extras != null`.
      * 3. Uses `===` on [lineHeightStyle] and [extras] since [merge], [fastMerge], and
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-630-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 665–699)
+
      *    [withResolvedDefaults] reuse those objects when their fields do not change.
      */
     private fun sameAs(
@@ -3554,17 +2749,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source](http
         lineHeightStyle: LineHeightStyle?,
         extras: ParagraphStyleExtras?,
     ): Boolean =
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 836–870)
-
         this.bits and PARA_HAS_EXTRAS.inv() == bits &&
             this.lineHeightStyle === lineHeightStyle &&
             this.extras === extras
 
     public override fun toString(): String {
-        if (legacyParagraphStyle != null) return legacyParagraphStyle.toString()
         return "ParagraphStyle(" +
             "textAlign=$textAlign, " +
             "textDirection=$textDirection, " +
@@ -3588,17 +2777,17 @@ Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801-source](http
 //   5..7    textMotion       1 = Static, 3 = Animated, 5 = custom value in extras
 //   8..11   textAlign        (value shl 1) or 1
 //   12..15  textDirection    (value shl 1) or 1
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 700–734)
+
 //   16      textIndent set; TextIndent.None unless extras has one
 //   17..24  lineBreak        bit 17 = set, 18..19 strategy, 20..22 strictness, 23..24 word break
 //   30..63  lineHeight       bit 30 = set, bit 31 = em, 32..63 = raw float bits
 private const val PARA_HAS_EXTRAS = 1L
 private const val TWO_BIT_FIELD_MASK = 0x3L
 private const val THREE_BIT_FIELD_MASK = 0x7L
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-836-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 871–905)
-
 private const val FOUR_BIT_FIELD_MASK = 0xFL
 private const val LINE_BREAK_FIELD_MASK = 0xFFL
 private const val HYPHENS_SHIFT = 1
@@ -3628,17 +2817,57 @@ private const val LINE_BREAK_STRATEGY_SHIFT = 18
 private const val LINE_BREAK_STRATEGY_BITS = 2
 private const val LINE_BREAK_STRATEGY_MASK = (1 shl LINE_BREAK_STRATEGY_BITS) - 1
 private const val LINE_BREAK_STRICTNESS_SHIFT = 20
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-700-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 71–105)
+
+
+    override fun hashCode(): Int {
+        var result = textIndent?.hashCode() ?: 0
+        result = 31 * result + (platformStyle?.hashCode() ?: 0)
+        result = 31 * result + (textMotion?.hashCode() ?: 0)
+        return result
+    }
+}
+
+/**
+ * Paragraph styling configuration.
+ *
+ * Defines styling parameters that apply to a whole paragraph (e.g., alignment, line height).
+ *
+ * In contrast to [SpanStyle] which applies at character level, [ParagraphStyle] separates the
+ * marked text into a new paragraph, as if a line feed character was inserted.
+ *
+ * @sample androidx.compose.ui.text.samples.ParagraphStyleSample
+ * @sample androidx.compose.ui.text.samples.ParagraphStyleAnnotatedStringsSample
+ * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderPushParagraphStyleSample
+ * @property textAlign alignment of the text within the lines of the paragraph.
+ * @property textDirection algorithm used to resolve the final text direction: Left To Right or
+ *   Right To Left.
+ * @property lineHeight line height
+ * @property textIndent paragraph indentation
+ * @property platformStyle platform-specific parameters
+ * @property lineHeightStyle line height distribution configuration
+ * @property lineBreak line breaking rules.
+ * @property hyphens hyphenation configuration.
+ * @property textMotion character placement optimization.
+ * @see Paragraph
+ * @see AnnotatedString
+ * @see SpanStyle
+ * @see TextStyle
+ */
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 735–769)
+
 private const val LINE_BREAK_STRICTNESS_BITS = 3
 private const val LINE_BREAK_STRICTNESS_MASK = (1 shl LINE_BREAK_STRICTNESS_BITS) - 1
 private const val LINE_BREAK_WORD_BREAK_SHIFT = 23
 private const val LINE_BREAK_WORD_BREAK_BITS = 2
 private const val LINE_BREAK_WORD_BREAK_MASK = (1 shl LINE_BREAK_WORD_BREAK_BITS) - 1
 private const val LINE_BREAK_PACKED_STRATEGY_SHIFT = 1
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-871-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 906–940)
-
 private const val LINE_BREAK_PACKED_STRICTNESS_SHIFT = 3
 private const val LINE_BREAK_PACKED_WORD_BREAK_SHIFT = 6
 private const val LINE_BREAK_UNPACKED_STRICTNESS_SHIFT = 8
@@ -3669,16 +2898,16 @@ internal inline fun mixLongHash(bits: Long): Int {
     return (mixed xor (mixed ushr 32)).toInt()
 }
 
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-735-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 770–804)
+
+
 /** Mixes all bits of [hash] with the 32-bit Murmur3 tail mix. */
 @Suppress("NOTHING_TO_INLINE")
 internal inline fun murmurFinalize32(hash: Int): Int {
     var h = hash
     h = h xor (h ushr 16)
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-906-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 941–975)
-
     h *= -0x7a143595 // 0x85ebca6b
     h = h xor (h ushr 13)
     h *= -0x3d4d51cb // 0xc2b2ae35
@@ -3708,17 +2937,17 @@ private const val CHECK_TEXT_ALIGN_CAPACITY =
 // Widen TEXT_DIRECTION_VALUE_BITS and TEXT_DIRECTION_MASK if a new TextDirection value is added.
 @Suppress("unused")
 private const val CHECK_TEXT_DIRECTION_CAPACITY =
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-770-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 805–839)
+
     1 / (1 - ((TEXT_DIRECTION_MAX_RAW - TextDirection.MAX_TEXT_DIRECTION_VALUE) ushr 31))
 
 // Fails with `Division by zero` if MAX_LINE_BREAK_STRATEGY_VALUE exceeds
 // LINE_BREAK_STRATEGY_MASK (3).
 // Widen LINE_BREAK_STRATEGY_BITS and LINE_BREAK_MASK if a new LineBreak.Strategy is added.
 @Suppress("unused")
-
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-941-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
-
-## androidx.compose.ui.text ParagraphStyle.kt source (lines 976–1010)
-
 private const val CHECK_LINE_BREAK_STRATEGY_CAPACITY =
     1 / (1 - ((LINE_BREAK_STRATEGY_MASK - MAX_LINE_BREAK_STRATEGY_VALUE) ushr 31))
 
@@ -3748,11 +2977,205 @@ private const val CHECK_LINE_BREAK_WORD_BREAK_CAPACITY =
 private inline fun unpackParagraphField(bits: Long, mask: Long, shift: Int): Int =
     ((bits and mask) ushr (shift + 1)).toInt()
 
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-805-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 840–874)
+
 /**
  * Merges all 8 packed [ParagraphStyle] fields from [other] into [base] in one pass (`O(1)` bit ops
  * instead of 8 branches).
  *
  * Each field in `ParagraphStyle.bits` stores an odd code (`(payload shl 1) or 1`) when set and `0`
  * when unset. Thus the low bit of each field is `1` if and only if that field is set in [other].
+ * Scaling those low bits by `(1 shl width) - 1` turns each `1` bit into a full mask of `1`s across
+ * that field:
+ * - 2-bit fields (`hyphens`, `platformStyle`): `(other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK`
+ * - 3-bit field (`textMotion`): `(other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK`
+ * - 4-bit fields (`textAlign`, `textDirection`): `(other and FOUR_BIT_LOW_BITS) *
+ *   FOUR_BIT_FIELD_MASK`
+ * - 8-bit field (`lineBreak`): `(other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK`
+ * - 1-bit field (`textIndent`): `other and HAS_TEXT_INDENT`
+ * - 34-bit field (`lineHeight`, bits 30..63): `-((other ushr 30) and 1L)` gives
+ *   `0xFFFF_FFFF_FFFF_FFFFL` when set or `0L` when unset; shifting left by 30 masks bits 30..63.
+ *
+ * Bit 0 ([PARA_HAS_EXTRAS]) is cleared on return and set again by [ParagraphStyle] when `extras` is
+ * known.
+ */
+@Suppress("NOTHING_TO_INLINE")
+private inline fun mergeParagraphBits(base: Long, other: Long): Long {
+    val mask =
+        ((other and TWO_BIT_LOW_BITS) * TWO_BIT_FIELD_MASK) or
+            ((other and THREE_BIT_LOW_BITS) * THREE_BIT_FIELD_MASK) or
+            ((other and FOUR_BIT_LOW_BITS) * FOUR_BIT_FIELD_MASK) or
+            ((other and LINE_BREAK_LOW_BIT) * LINE_BREAK_FIELD_MASK) or
+            (other and HAS_TEXT_INDENT) or
+            (-((other ushr LINE_HEIGHT_SHIFT) and 1L) shl LINE_HEIGHT_SHIFT)
+    return ((base and mask.inv()) or (other and mask)) and PARA_HAS_EXTRAS.inv()
+}
 
-Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-976-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+/**
+ * Resolves all unset fields in [bits] to their concrete layout defaults for [direction] directly in
+ * packed bit form, avoiding unpacking and re-packing 8 individual properties during
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-840-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 875–909)
+
+ * [resolveParagraphStyleDefaults].
+ *
+ * Specifically:
+ * - `textIndent`: sets [HAS_TEXT_INDENT] (`1L shl 16`). If `extras?.textIndent` is `null`,
+ *   [ParagraphStyle.textIndent] decodes [HAS_TEXT_INDENT] with `extras == null` as
+ *   [TextIndent.None].
+ * - `hyphens`: if unset (`0`), sets code `1` (`1L shl HYPHENS_SHIFT` = [Hyphens.None]).
+ * - `textMotion`: if unset (`0`), sets code `1` (`1L shl TEXT_MOTION_SHIFT` = [TextMotion.Static]).
+ * - `textAlign`: if unset (`0`), packs [TextAlign.Start].
+ * - `textDirection`: resolves [TextDirection.Unspecified] (`0`) to [TextDirection.Ltr] (`1`) or
+ *   [TextDirection.Rtl] (`2`), and resolves [TextDirection.Content] (`3`) to
+ *   [TextDirection.ContentOrLtr] (`4`) or [TextDirection.ContentOrRtl] (`5`) based on [direction]
+ *   (`resolvedDirection = textDirection + if (Ltr) 1 else 2`).
+ * - `lineBreak`: if unset (`0`), sets [LINE_BREAK_SIMPLE] ([LineBreak.Simple]).
+ * - `lineHeight` and `platformStyle` have no layout-time bit fallback (`lineHeight` remains
+ *   [TextUnit.Unspecified] when unset, and `platformStyle` remains `null`).
+ */
+@Suppress("NOTHING_TO_INLINE")
+private inline fun resolveParagraphBits(bits: Long, direction: LayoutDirection): Long {
+    var resolved = bits or HAS_TEXT_INDENT
+    if (bits and HYPHENS_MASK == 0L) resolved = resolved or (1L shl HYPHENS_SHIFT)
+    if (bits and TEXT_MOTION_MASK == 0L) resolved = resolved or (1L shl TEXT_MOTION_SHIFT)
+    if (bits and TEXT_ALIGN_MASK == 0L) {
+        resolved = resolved or ((TextAlign.Start.value * 2L + 1) shl TEXT_ALIGN_SHIFT)
+    }
+    // Unspecified becomes Ltr or Rtl, and Content becomes ContentOrLtr or ContentOrRtl.
+    val textDirection = unpackParagraphField(bits, TEXT_DIRECTION_MASK, TEXT_DIRECTION_SHIFT)
+    if (textDirection == 0 || textDirection == TextDirection.Content.value) {
+        val resolvedDirection = textDirection + if (direction == LayoutDirection.Ltr) 1 else 2
+        resolved =
+            (resolved and TEXT_DIRECTION_MASK.inv()) or
+                ((resolvedDirection * 2L + 1) shl TEXT_DIRECTION_SHIFT)
+    }
+    if (bits and LINE_BREAK_MASK == 0L) resolved = resolved or LINE_BREAK_SIMPLE
+    return resolved
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 910–944)
+
+}
+
+/**
+ * Packs a set [lineHeight] into bits 30..63 of `ParagraphStyle.bits`, or returns `0L` when
+ * [lineHeight] is [TextUnit.Unspecified].
+ *
+ * Checks that [lineHeight] is not less than zero via [checkPrecondition]. Callers can build a
+ * [TextUnit] with any float (and `TextUnit(Float.NaN)` has `isSpecified == true` and fails
+ * `value >= 0f` just like values below zero).
+ */
+@Suppress("NOTHING_TO_INLINE")
+private inline fun packLineHeightBits(lineHeight: TextUnit): Long {
+    if (lineHeight.isUnspecified) return 0L
+    // Since we are checking if it's negative, no need to convert Sp into Px at this point.
+    val value = lineHeight.value
+    checkPrecondition(value >= 0f) { "lineHeight can't be negative ($value)" }
+    val unit = if (lineHeight.isEm) HAS_LINE_HEIGHT or LINE_HEIGHT_IS_EM else HAS_LINE_HEIGHT
+    return unit or (value.toRawBits().toLong() shl LINE_HEIGHT_VALUE_SHIFT)
+}
+
+/**
+ * Packs [ParagraphStyle] fields into the 64-bit `bits` word. Leaves bit 0 ([PARA_HAS_EXTRAS]) at
+ * `0`; [ParagraphStyle] sets bit 0 when `extras` is not `null`.
+ */
+internal fun packParagraphStyleBits(
+    textAlign: TextAlign,
+    textDirection: TextDirection,
+    lineHeight: TextUnit,
+    textIndent: TextIndent?,
+    platformStyle: PlatformParagraphStyle?,
+    lineBreak: LineBreak,
+    hyphens: Hyphens,
+    textMotion: TextMotion?,
+): Long {
+    var bits = 0L
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-910-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 945–979)
+
+    // Hyphens.value is in 0..MAX_HYPHENS_VALUE (0 = Unspecified, 1 = None, 2 = Auto); capacity is
+    // locked at compile time by CHECK_HYPHENS_CAPACITY and tested by StyleDomainLockTest.
+    val hyphensValue = hyphens.value
+    if (hyphensValue != 0) {
+        bits =
+            (((hyphensValue - 1) and HYPHENS_VALUE_MASK).toLong() shl (HYPHENS_SHIFT + 1)) or
+                (1L shl HYPHENS_SHIFT)
+    }
+    if (platformStyle != null) {
+        bits =
+            bits or
+                if (platformStyle == PlatformParagraphStyle.Default) DEFAULT_PLATFORM_STYLE
+                else CUSTOM_PLATFORM_STYLE
+    }
+    if (textMotion != null) {
+        bits =
+            bits or
+                when (textMotion) {
+                    TextMotion.Static -> 1L shl TEXT_MOTION_SHIFT
+                    TextMotion.Animated -> ANIMATED_MOTION
+                    else -> CUSTOM_MOTION
+                }
+    }
+    // TextAlign.value is in 0..MAX_TEXT_ALIGN_VALUE (0 = Unspecified, 1..6 = Left..End); capacity
+    // is locked at compile time by CHECK_TEXT_ALIGN_CAPACITY and tested by StyleDomainLockTest.
+    val align = textAlign.value
+    if (align != 0) {
+        bits =
+            bits or ((((align and TEXT_ALIGN_MAX_RAW).toLong() shl 1) or 1L) shl TEXT_ALIGN_SHIFT)
+    }
+    // TextDirection.value is in 0..MAX_TEXT_DIRECTION_VALUE (0 = Unspecified, 1..5 =
+    // Ltr..ContentOrRtl); capacity is locked at compile time by CHECK_TEXT_DIRECTION_CAPACITY and
+    // tested by StyleDomainLockTest.
+    val direction = textDirection.value
+    if (direction != 0) {
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-945-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)
+
+## androidx.compose.ui.text ParagraphStyle.kt source (lines 980–1014)
+
+        bits =
+            bits or
+                ((((direction and TEXT_DIRECTION_MAX_RAW).toLong() shl 1) or 1L) shl
+                    TEXT_DIRECTION_SHIFT)
+    }
+    if (textIndent != null) bits = bits or HAS_TEXT_INDENT
+    // LineBreak packs Strategy (byte 0, 0..3), Strictness (byte 1, 0..4), and WordBreak (byte 2,
+    // 0..2); capacities are locked by CHECK_LINE_BREAK_*_CAPACITY and tested by
+    // StyleDomainLockTest.
+    val lineBreakMask = lineBreak.mask
+    if (lineBreak.isSpecified) {
+        val strategy = lineBreakMask and LINE_BREAK_STRATEGY_MASK
+        val strictness =
+            (lineBreakMask ushr LINE_BREAK_UNPACKED_STRICTNESS_SHIFT) and LINE_BREAK_STRICTNESS_MASK
+        val wordBreak =
+            (lineBreakMask ushr LINE_BREAK_UNPACKED_WORD_BREAK_SHIFT) and LINE_BREAK_WORD_BREAK_MASK
+        val code =
+            1 or
+                (strategy shl LINE_BREAK_PACKED_STRATEGY_SHIFT) or
+                (strictness shl LINE_BREAK_PACKED_STRICTNESS_SHIFT) or
+                (wordBreak shl LINE_BREAK_PACKED_WORD_BREAK_SHIFT)
+        bits = bits or (code.toLong() shl LINE_BREAK_SHIFT)
+    }
+    return bits or packLineHeightBits(lineHeight)
+}
+
+/**
+ * Strips preset values from [textIndent], [platformStyle], and [textMotion] that already live in
+ * `ParagraphStyle.bits` ([TextIndent.None], [PlatformParagraphStyle.Default], [TextMotion.Static],
+ * [TextMotion.Animated]). Makes a [ParagraphStyleExtras] object only if a custom value remains.
+ */
+internal fun createParagraphStyleExtras(
+    textIndent: TextIndent?,
+    platformStyle: PlatformParagraphStyle?,
+    textMotion: TextMotion?,
+
+Sources: [live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-980-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt)

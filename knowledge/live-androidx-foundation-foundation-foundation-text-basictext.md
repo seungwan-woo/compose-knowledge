@@ -427,12 +427,12 @@ sources:
        *
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 316
     endLine: 350
-    sha256: 0dab05b6163883b97da792c011680d8d086125d1bba060de9ab29493b8a2e0fc
+    sha256: e50d64e4f053d06178e1c59f39d135d8634723c68be8c9c709853e7bd1052aa6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param text text to display
@@ -455,7 +455,7 @@ sources:
        *   defined in [styleProvider]
        */
       @Composable
-      public fun BasicText(
+      internal fun BasicText(
           text: String,
           styleProvider: TextStyleScope.() -> Unit,
           modifier: Modifier = Modifier,
@@ -607,12 +607,12 @@ sources:
        *   parameter contains paragraph information, size, baselines, and other details. Use this callback
   - id: live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
-    revision: 0937beea8bede1bcd93266d43e8bdb00df41db4b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt
     startLine: 421
     endLine: 455
-    sha256: e65ec4397e1dec307782c40e5bd694e2b98e81cff977e20ead9a74ab3d432a75
+    sha256: d5b1888c077e3f557de42a142eaf50fcc2fdfd43e6580b5c74106f6c97a653db
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *   to add decoration or functionality, such as drawing selection. Note that when using this
@@ -632,7 +632,7 @@ sources:
        *   defined in [styleProvider]
        */
       @Composable
-      public fun BasicText(
+      internal fun BasicText(
           text: AnnotatedString,
           styleProvider: TextStyleScope.() -> Unit,
           modifier: Modifier = Modifier,
@@ -2114,7 +2114,7 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-28
  *   defined in [styleProvider]
  */
 @Composable
-public fun BasicText(
+internal fun BasicText(
     text: String,
     styleProvider: TextStyleScope.() -> Unit,
     modifier: Modifier = Modifier,
@@ -2130,7 +2130,7 @@ public fun BasicText(
     val selectionController =
         if (selectionRegistrar != null) {
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 351–385)
 
@@ -2271,7 +2271,7 @@ Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-38
  *   defined in [styleProvider]
  */
 @Composable
-public fun BasicText(
+internal fun BasicText(
     text: AnnotatedString,
     styleProvider: TextStyleScope.() -> Unit,
     modifier: Modifier = Modifier,
@@ -2290,7 +2290,7 @@ public fun BasicText(
             val backgroundSelectionColor = LocalTextSelectionColors.current.backgroundColor
             val selectableId =
 
-Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
+Sources: [live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt)
 
 ## androidx.compose.foundation.text BasicText.kt source (lines 456–490)
 

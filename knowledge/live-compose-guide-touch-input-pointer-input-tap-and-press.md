@@ -52,70 +52,89 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-tap-and-press-double-tap-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#double-tap
-    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20
-    sha256: 238d6c5d88d17a4051d7023bebd4dad902b0cda5db5f16f7bde3bbe8e8dd91b3
+    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977
+    sha256: 584638a857483a4aeb8f99a595885eab7f237178d3ca5335d0dde161c5945cf9
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Sometimes clickable and combinedClickable do not include enough information to respond to the interaction in the correct way. For example, composables might need access to the position within the composable's bounds where the interaction took place.
 
       Let's look at the image detail screen again. A best practice is to make it possible to zoom in on the image by double tapping:
 
-      As you can see in the video, zooming in occurs around the position of the tap event. The result is different when we zoom in on the left part of the image versus the right part. We can use the pointerInput modifier in combination with the detectTapGestures to incorporate the tap position into our calculation:
+      As you can see in the video, zooming in occurs around the position of the tap event. The result is different when you zoom in on the left part of the image versus the right part. You can use the pointerInput modifier in combination with detectTapGestures to incorporate the tap position into your calculation:
 
-      var zoomed by remember { mutableStateOf(false) }
-      var zoomOffset by remember { mutableStateOf(Offset.Zero) }
-      Image(
-          painter = rememberAsyncImagePainter(model = photo.highResUrl),
-          contentDescription = null,
-          modifier = modifier
-              .pointerInput(Unit) {
-                  detectTapGestures(
-                      onDoubleTap = { tapOffset ->
-                          zoomOffset = if (zoomed) Offset.Zero else
-                              calculateOffset(tapOffset, size)
-                          zoomed = !zoomed
-                      }
-                  )
-              }
-              .graphicsLayer {
-                  scaleX = if (zoomed) 2f else 1f
-                  scaleY = if (zoomed) 2f else 1f
-                  translationX = zoomOffset.x
-                  translationY = zoomOffset.y
-              }
-      )TapAndPress.kt
+      @Composable
+      private fun ImageWithZoom(photo: Photo, modifier: Modifier = Modifier) {
+          var zoomed by remember { mutableStateOf(false) }
+          var zoomOffset by remember { mutableStateOf(Offset.Zero) }
+          Image(
+              painter = rememberAsyncImagePainter(model = photo.highResUrl),
+              contentDescription = null,
+              modifier = modifier
+                  .pointerInput(Unit) {
+                      detectTapGestures(
+                          onDoubleTap = { tapOffset ->
+                              zoomOffset = if (zoomed) Offset.Zero else
+                                  calculateOffset(tapOffset, size)
+                              zoomed = !zoomed
+                          }
+                      )
+                  }
+                  .graphicsLayer {
+                      scaleX = if (zoomed) 2f else 1f
+                      scaleY = if (zoomed) 2f else 1f
+                      translationX = zoomOffset.x
+                      translationY = zoomOffset.y
+                  }
+          )
+      }
+
+      private fun calculateOffset(tapOffset: Offset, size: IntSize): Offset {
+          val offsetX = (-(tapOffset.x - (size.width / 2f)) * 2f)
+              .coerceIn(-size.width / 2f, size.width / 2f)
+          return Offset(offsetX, 0f)
+      }TapAndPress.kt
   - id: live-compose-guide-touch-input-pointer-input-tap-and-press-long-press-show-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#long-press-show
-    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20
-    sha256: 7963989314ff22626598cdbf69a6eb83909d7c28d1e4459fc1b20b7c0209739c
+    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977
+    sha256: 6b47f01b16d4f8c4c8b73926cd5fa697a0338d41bab30f9c359cbd9f41c31373
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       combinedClickable lets you add double tap or long-press behavior in addition to normal click behavior. You can use combinedClickable to show a context menu when a user touches and holds a grid image:
 
-      var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
-      val haptics = LocalHapticFeedback.current
-      LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
-          items(photos, { it.id }) { photo ->
-              ImageItem(
-                  photo,
-                  Modifier
-                      .combinedClickable(
-                          onClick = { activePhotoId = photo.id },
-                          onLongClick = {
-                              haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                              contextMenuPhotoId = photo.id
-                          },
-                          onLongClickLabel = stringResource(R.string.open_context_menu)
-                      )
+      @Composable
+      private fun ImageGridContextMenu(photos: List<Photo>) {
+          var activePhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+          var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+          val haptics = LocalHapticFeedback.current
+          LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
+              items(photos, { it.id }) { photo ->
+                  ImageItem(
+                      photo,
+                      Modifier
+                          .combinedClickable(
+                              onClick = { activePhotoId = photo.id },
+                              onLongClick = {
+                                  haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                                  contextMenuPhotoId = photo.id
+                              },
+                              onLongClickLabel = stringResource(R.string.open_context_menu)
+                          )
+                  )
+              }
+          }
+          if (contextMenuPhotoId != null) {
+              PhotoActionsSheet(
+                  photo = photos.first { it.id == contextMenuPhotoId },
+                  onDismissSheet = { contextMenuPhotoId = null }
               )
           }
-      }
-      if (contextMenuPhotoId != null) {
-          PhotoActionsSheet(
-              photo = photos.first { it.id == contextMenuPhotoId },
-              onDismissSheet = { contextMenuPhotoId = null }
-          )
+          if (activePhotoId != null) {
+              FullScreenImage(
+                  photo = photos.first { it.id == activePhotoId },
+                  onDismiss = { activePhotoId = null }
+              )
+          }
       }TapAndPress.kt
 
       As a best practice, you should include haptic feedback when the user long-presses elements, which is why the snippet includes the performHapticFeedback invocation.
@@ -138,15 +157,15 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-tap-and-press-recommended-for-you-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#recommended_for_you
-    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20
-    sha256: 1023b4f84e8675424e380e40b37aff044c220af66611bd3897b0ac3cf3a3a2dc
+    revision: web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977
+    sha256: 7ade54e49e0da1becb49abaceb1bf231a0c38e836f7b5f04c53839775df15223
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Note: link text is displayed when JavaScript is off
 
       Understand gestures
 
-      Material Design 2 in Compose
+      Material Design 3 in Compose
 
       Kotlin for Jetpack Compose
   - id: live-compose-guide-touch-input-pointer-input-tap-and-press-respond-tap-source
@@ -220,7 +239,7 @@ compose:
         - live-compose-guide-touch-input-pointer-input-tap-and-press-double-tap-source
       relatedIds: []
     - id: live-compose-guide-touch-input-pointer-input-tap-and-press-long-press-show
-      title: Long-press to show a contextual context menu
+      title: Long-press to show a context menu
       aliases:
         - androidx.compose.foundation.combinedClickable
       requires:
@@ -311,60 +330,79 @@ Sometimes clickable and combinedClickable do not include enough information to r
 
 Let's look at the image detail screen again. A best practice is to make it possible to zoom in on the image by double tapping:
 
-As you can see in the video, zooming in occurs around the position of the tap event. The result is different when we zoom in on the left part of the image versus the right part. We can use the pointerInput modifier in combination with the detectTapGestures to incorporate the tap position into our calculation:
+As you can see in the video, zooming in occurs around the position of the tap event. The result is different when you zoom in on the left part of the image versus the right part. You can use the pointerInput modifier in combination with detectTapGestures to incorporate the tap position into your calculation:
 
-var zoomed by remember { mutableStateOf(false) }
-var zoomOffset by remember { mutableStateOf(Offset.Zero) }
-Image(
-    painter = rememberAsyncImagePainter(model = photo.highResUrl),
-    contentDescription = null,
-    modifier = modifier
-        .pointerInput(Unit) {
-            detectTapGestures(
-                onDoubleTap = { tapOffset ->
-                    zoomOffset = if (zoomed) Offset.Zero else
-                        calculateOffset(tapOffset, size)
-                    zoomed = !zoomed
-                }
-            )
-        }
-        .graphicsLayer {
-            scaleX = if (zoomed) 2f else 1f
-            scaleY = if (zoomed) 2f else 1f
-            translationX = zoomOffset.x
-            translationY = zoomOffset.y
-        }
-)TapAndPress.kt
+@Composable
+private fun ImageWithZoom(photo: Photo, modifier: Modifier = Modifier) {
+    var zoomed by remember { mutableStateOf(false) }
+    var zoomOffset by remember { mutableStateOf(Offset.Zero) }
+    Image(
+        painter = rememberAsyncImagePainter(model = photo.highResUrl),
+        contentDescription = null,
+        modifier = modifier
+            .pointerInput(Unit) {
+                detectTapGestures(
+                    onDoubleTap = { tapOffset ->
+                        zoomOffset = if (zoomed) Offset.Zero else
+                            calculateOffset(tapOffset, size)
+                        zoomed = !zoomed
+                    }
+                )
+            }
+            .graphicsLayer {
+                scaleX = if (zoomed) 2f else 1f
+                scaleY = if (zoomed) 2f else 1f
+                translationX = zoomOffset.x
+                translationY = zoomOffset.y
+            }
+    )
+}
+
+private fun calculateOffset(tapOffset: Offset, size: IntSize): Offset {
+    val offsetX = (-(tapOffset.x - (size.width / 2f)) * 2f)
+        .coerceIn(-size.width / 2f, size.width / 2f)
+    return Offset(offsetX, 0f)
+}TapAndPress.kt
 
 Sources: [live-compose-guide-touch-input-pointer-input-tap-and-press-double-tap-source](https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#double-tap)
 
-## Long-press to show a contextual context menu
+## Long-press to show a context menu
 
 combinedClickable lets you add double tap or long-press behavior in addition to normal click behavior. You can use combinedClickable to show a context menu when a user touches and holds a grid image:
 
-var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
-val haptics = LocalHapticFeedback.current
-LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
-    items(photos, { it.id }) { photo ->
-        ImageItem(
-            photo,
-            Modifier
-                .combinedClickable(
-                    onClick = { activePhotoId = photo.id },
-                    onLongClick = {
-                        haptics.performHapticFeedback(HapticFeedbackType.LongPress)
-                        contextMenuPhotoId = photo.id
-                    },
-                    onLongClickLabel = stringResource(R.string.open_context_menu)
-                )
+@Composable
+private fun ImageGridContextMenu(photos: List<Photo>) {
+    var activePhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+    var contextMenuPhotoId by rememberSaveable { mutableStateOf<Int?>(null) }
+    val haptics = LocalHapticFeedback.current
+    LazyVerticalGrid(columns = GridCells.Adaptive(minSize = 128.dp)) {
+        items(photos, { it.id }) { photo ->
+            ImageItem(
+                photo,
+                Modifier
+                    .combinedClickable(
+                        onClick = { activePhotoId = photo.id },
+                        onLongClick = {
+                            haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                            contextMenuPhotoId = photo.id
+                        },
+                        onLongClickLabel = stringResource(R.string.open_context_menu)
+                    )
+            )
+        }
+    }
+    if (contextMenuPhotoId != null) {
+        PhotoActionsSheet(
+            photo = photos.first { it.id == contextMenuPhotoId },
+            onDismissSheet = { contextMenuPhotoId = null }
         )
     }
-}
-if (contextMenuPhotoId != null) {
-    PhotoActionsSheet(
-        photo = photos.first { it.id == contextMenuPhotoId },
-        onDismissSheet = { contextMenuPhotoId = null }
-    )
+    if (activePhotoId != null) {
+        FullScreenImage(
+            photo = photos.first { it.id == activePhotoId },
+            onDismiss = { activePhotoId = null }
+        )
+    }
 }TapAndPress.kt
 
 As a best practice, you should include haptic feedback when the user long-presses elements, which is why the snippet includes the performHapticFeedback invocation.
@@ -391,7 +429,7 @@ Note: link text is displayed when JavaScript is off
 
 Understand gestures
 
-Material Design 2 in Compose
+Material Design 3 in Compose
 
 Kotlin for Jetpack Compose
 

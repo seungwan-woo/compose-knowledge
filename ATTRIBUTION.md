@@ -13,23 +13,9 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 ```json
 [
   {
-    "id": "contract-androidview-callback-parameters-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
-    "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "contract-androidview-factory-reuse-release-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
-    "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
     "id": "contract-animatable-interruption-result-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -49,36 +35,36 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-modifier-node-attachment-scope-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-rememberupdatedstate-current-value-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -4102,8 +4088,8 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictext-lines-316-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
-    "revision": "0937beea8bede1bcd93266d43e8bdb00df41db4b",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -4130,8 +4116,8 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictext-lines-421-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/0937beea8bede1bcd93266d43e8bdb00df41db4b/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
-    "revision": "0937beea8bede1bcd93266d43e8bdb00df41db4b",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicText.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -4263,71 +4249,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-100-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-1026-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-1021-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-1061-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-1056-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-135-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-170-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-205-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-240-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-275-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-310-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-345-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -4340,141 +4326,141 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-380-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-415-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-450-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-485-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-520-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-555-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-590-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-625-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-65-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-660-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-695-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-730-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-755-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-756-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-790-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-791-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-825-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-826-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-860-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-861-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-895-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-896-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-921-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-956-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-951-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-991-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
-    "revision": "eb1efed658db573673a1e8bc5f9beaa131cac0e2",
+    "id": "live-androidx-foundation-foundation-foundation-text-basictextfield-lines-986-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/BasicTextField.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -4545,6 +4531,13 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "id": "live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-377-source",
     "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt",
     "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-412-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -12082,519 +12075,449 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1016-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1051-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1086-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1121-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1156-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1191-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1226-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1261-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1296-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1331-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1366-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1401-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1436-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1471-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1506-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1541-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1576-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1611-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1646-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1681-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1716-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1751-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1786-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1821-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1856-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1891-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1926-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1961-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1996-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2031-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2066-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2101-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2136-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2171-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2206-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2241-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2276-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2311-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2346-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2381-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2416-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2451-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-246-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2486-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2521-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2556-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2591-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-281-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-316-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-351-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-386-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-421-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-456-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-491-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-526-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-561-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-596-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-631-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-666-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-701-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-736-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-771-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-806-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-841-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-876-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-911-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-946-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-annotatedstring-lines-981-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -12690,275 +12613,233 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1011-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1015-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1046-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1050-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1081-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1085-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1116-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1120-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1151-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1155-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1186-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-140-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1221-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-175-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1256-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-210-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1291-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-245-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1326-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-280-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-1361-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-315-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-171-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-206-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-241-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-276-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-311-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-346-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-350-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-381-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-385-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-416-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-420-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-451-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-455-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-486-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-490-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-521-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-525-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-556-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-560-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-591-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-595-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-626-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-630-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-661-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-665-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-696-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-700-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-731-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-735-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-766-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-770-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-801-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-805-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-836-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-840-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-871-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-875-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-906-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-910-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-941-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-945-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-976-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-paragraphstyle-lines-980-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/ParagraphStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -12970,359 +12851,268 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1006-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1013-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1041-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1048-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1076-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1083-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1111-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1118-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1146-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1153-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1181-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1188-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1216-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1223-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1251-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1258-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1286-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1293-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1321-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1328-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1356-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1363-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1391-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1398-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1426-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1433-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1461-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1468-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1496-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1503-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1531-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1538-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1566-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1573-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1601-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1608-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1636-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1643-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1671-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1678-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1706-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1713-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1741-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1748-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1776-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1783-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1811-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1818-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1846-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1853-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1881-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1888-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1916-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1923-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1951-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1958-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1986-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-1993-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2021-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2056-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2091-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2028-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2126-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2161-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2196-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2231-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2266-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2301-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2336-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2371-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2406-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2441-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-246-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-2476-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-281-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-306-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-313-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-341-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-348-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -13334,135 +13124,135 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-376-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-383-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-411-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-418-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-446-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-453-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-481-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-488-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-516-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-523-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-551-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-558-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-586-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-593-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-621-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-628-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-656-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-663-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-691-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-698-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-726-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-733-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-761-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-768-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-796-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-803-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-831-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-838-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-866-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-873-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-901-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-908-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-936-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-943-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-971-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-spanstyle-lines-978-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/SpanStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -13474,352 +13264,345 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1010-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1043-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1045-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1080-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1115-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1150-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1185-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1220-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1255-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1290-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1325-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1360-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1393-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1395-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1430-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1498-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1533-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1568-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1603-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1638-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1673-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1708-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
-    "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1743-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-238-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-240-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-273-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-275-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-308-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-310-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-343-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-345-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-378-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-380-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-413-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-415-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-448-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-450-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-483-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-485-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-518-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-520-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-553-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-555-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-590-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-625-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-660-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-693-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-695-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-730-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-765-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-800-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-835-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-870-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-905-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-940-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-973-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
-    "revision": "9f2d8dbb1abcac474493625d39046a7d76e2fb22",
+    "id": "live-androidx-ui-ui-text-ui-text-textstyle-lines-975-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -15575,92 +15358,92 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-246-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-281-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-351-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-386-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-ui-ui-unit-ui-unit-dp-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -15778,8 +15561,8 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-ui-viewinterop-android-view-lines-237-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -15806,8 +15589,8 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-ui-viewinterop-android-view-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
-    "revision": "e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
+    "revision": "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "path": "compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -16864,13 +16647,13 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-animation-shared-elements-understand-scopes-2-source",
     "resource": "https://developer.android.com/develop/ui/compose/animation/shared-elements#understand-scopes",
-    "revision": "web:compose-guide-animation-shared-elements:content@sha256:06b1d217693e5cbea55c09b31e4ecf1db470ae64ad4cb10a0dbb7d28fd13ca25",
+    "revision": "web:compose-guide-animation-shared-elements:content@sha256:b04c4e477a16b00bffd983197ba5912ac096ad4df862610b8c3468f7a4b78d00",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
     "id": "live-compose-guide-animation-shared-elements-understand-scopes-source",
     "resource": "https://developer.android.com/develop/ui/compose/animation/shared-elements#understand-scopes",
-    "revision": "web:compose-guide-animation-shared-elements:content@sha256:876c534c7cfa71ac03aa93791063ac67d0dd4321b1b6d49a6e9badf401796c7d",
+    "revision": "web:compose-guide-animation-shared-elements:content@sha256:b04c4e477a16b00bffd983197ba5912ac096ad4df862610b8c3468f7a4b78d00",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -16972,7 +16755,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-animation-value-based-targetbasedanimation-source",
     "resource": "https://developer.android.com/develop/ui/compose/animation/value-based#targetbasedanimation",
-    "revision": "web:compose-guide-animation-value-based:content@sha256:710a628250ab278df97358f99cedf98db2fefad109909956223f98c3591c4591",
+    "revision": "web:compose-guide-animation-value-based:content@sha256:a6f35a710245d4911da15f6995b50987f7bd5cc676b61641c08f5baa9d39ea3d",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20920,7 +20703,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-touch-input-pointer-input-multi-touch-main-content-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/multi-touch#main-content",
-    "revision": "web:compose-guide-touch-input-pointer-input-multi-touch:content@sha256:135355fab6c346847a3a817f712a3826f9abf65178c95a4e5ab70d8cd53ac462",
+    "revision": "web:compose-guide-touch-input-pointer-input-multi-touch:content@sha256:bd5b50bf5ae65068cf46fdbf66b6b518a9337e38aa7d74391213d647a01e8d1c",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20938,13 +20721,13 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-touch-input-pointer-input-tap-and-press-double-tap-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#double-tap",
-    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20",
+    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
     "id": "live-compose-guide-touch-input-pointer-input-tap-and-press-long-press-show-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#long-press-show",
-    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20",
+    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20956,7 +20739,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-touch-input-pointer-input-tap-and-press-recommended-for-you-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/pointer-input/tap-and-press#recommended_for_you",
-    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:71542c15fb624e6fb6cc5a4131bb8620b26e72cc4aa18e8b9888492590582d20",
+    "revision": "web:compose-guide-touch-input-pointer-input-tap-and-press:content@sha256:501585657809f3922a2fb52371e8d6e53dbba2c5f003e9de367c7dca879f9977",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {

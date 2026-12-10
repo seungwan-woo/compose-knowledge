@@ -370,14 +370,15 @@ sources:
   - id: live-compose-guide-animation-shared-elements-understand-scopes-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/shared-elements#understand-scopes
-    revision: web:compose-guide-animation-shared-elements:content@sha256:06b1d217693e5cbea55c09b31e4ecf1db470ae64ad4cb10a0dbb7d28fd13ca25
-    sha256: 1d831067163ebbad65be85889bf3b01bcd6c1cdcec3dc65378582ce5c33818e2
+    revision: web:compose-guide-animation-shared-elements:content@sha256:b04c4e477a16b00bffd983197ba5912ac096ad4df862610b8c3468f7a4b78d00
+    sha256: d823a0e0948ab55eff5b4fc1495fb8f99fc5edef306d86ee13911e6ecaf68462
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      val animatedVisibilityScope = LocalNavAnimatedVisibilityScope.current
+      IllegalStateException("No SharedElementScope found")
+                          val animatedVisibilityScope = LocalNavAnimatedVisibilityScope.current
                               ?: throw IllegalStateException("No AnimatedVisibility found")
+                          // ...
                       }
-                      // ...
                   }
               }
           }
@@ -401,8 +402,8 @@ sources:
   - id: live-compose-guide-animation-shared-elements-understand-scopes-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/shared-elements#understand-scopes
-    revision: web:compose-guide-animation-shared-elements:content@sha256:876c534c7cfa71ac03aa93791063ac67d0dd4321b1b6d49a6e9badf401796c7d
-    sha256: a1e07bfb1dd20f07a2ff645f4620bc2caeb8788cb411720befa47fd1d014850a
+    revision: web:compose-guide-animation-shared-elements:content@sha256:b04c4e477a16b00bffd983197ba5912ac096ad4df862610b8c3468f7a4b78d00
+    sha256: 73a099a28da1f7bc202af737b5ca0ff35bdc2af99ae13cfc184e20e4496b218f
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To use Modifier.sharedElement(), the composable needs to be in a SharedTransitionScope. The SharedTransitionLayout or SharedTransitionScope composable provides this scope. Make sure to place it at the same top-level point in your UI hierarchy that contains the elements you want to share.
@@ -417,7 +418,9 @@ sources:
       @Composable
       private fun SharedElementScope_CompositionLocal() {
           // An example of how to use composition locals to pass around the shared transition scope, far down your UI tree.
-          // ...
+          var state by remember {
+              mutableStateOf(false)
+          }
           SharedTransitionLayout {
               CompositionLocalProvider(
                   LocalSharedTransitionScope provides this
@@ -427,7 +430,7 @@ sources:
                       CompositionLocalProvider(LocalNavAnimatedVisibilityScope provides this) {
                           // Now we can access the scopes in any nested composables as follows:
                           val sharedTransitionScope = LocalSharedTransitionScope.current
-                              ?: throw IllegalStateException("No SharedElementScope found")
+                              ?: throw
   - id: live-compose-guide-animation-shared-elements-unique-keys-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/shared-elements#unique-keys
@@ -981,7 +984,9 @@ val LocalSharedTransitionScope = compositionLocalOf<SharedTransitionScope?> { nu
 @Composable
 private fun SharedElementScope_CompositionLocal() {
     // An example of how to use composition locals to pass around the shared transition scope, far down your UI tree.
-    // ...
+    var state by remember {
+        mutableStateOf(false)
+    }
     SharedTransitionLayout {
         CompositionLocalProvider(
             LocalSharedTransitionScope provides this
@@ -991,16 +996,17 @@ private fun SharedElementScope_CompositionLocal() {
                 CompositionLocalProvider(LocalNavAnimatedVisibilityScope provides this) {
                     // Now we can access the scopes in any nested composables as follows:
                     val sharedTransitionScope = LocalSharedTransitionScope.current
-                        ?: throw IllegalStateException("No SharedElementScope found")
+                        ?: throw
 
 Sources: [live-compose-guide-animation-shared-elements-understand-scopes-source](https://developer.android.com/develop/ui/compose/animation/shared-elements#understand-scopes)
 
 ## Understand scopes
 
-val animatedVisibilityScope = LocalNavAnimatedVisibilityScope.current
+IllegalStateException("No SharedElementScope found")
+                    val animatedVisibilityScope = LocalNavAnimatedVisibilityScope.current
                         ?: throw IllegalStateException("No AnimatedVisibility found")
+                    // ...
                 }
-                // ...
             }
         }
     }

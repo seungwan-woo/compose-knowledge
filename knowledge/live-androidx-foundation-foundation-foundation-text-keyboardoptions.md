@@ -447,6 +447,24 @@ sources:
               )
           }
       }
+  - id: live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-412-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt
+    startLine: 412
+    endLine: 420
+    sha256: ac36696ba9ea0d804f1b0045ead6f46fd61ce01444b84cfb40816c4732a52e15
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
+      
+      internal fun KeyboardType.isPassword(): Boolean =
+          this == KeyboardType.Password ||
+              this == KeyboardType.NumberPassword ||
+              this == KeyboardType.PasswordVisible ||
+              this == KeyboardType.DecimalPassword ||
+              this == KeyboardType.NumberPasswordSigned ||
+              this == KeyboardType.DecimalPasswordSigned
   - id: live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-62-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt
@@ -637,6 +655,15 @@ compose:
           version: null
       sourceIds:
         - live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-377-source
+      relatedIds: []
+    - id: live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-412
+      title: androidx.compose.foundation.text KeyboardOptions.kt source (lines 412–420)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.foundation:foundation
+          version: null
+      sourceIds:
+        - live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-412-source
       relatedIds: []
     - id: live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-62
       title: androidx.compose.foundation.text KeyboardOptions.kt source (lines 62–96)
@@ -1054,6 +1081,20 @@ Sources: [live-androidx-foundation-foundation-foundation-text-keyboardoptions-li
 }
 
 Sources: [live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-377-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt)
+
+## androidx.compose.foundation.text KeyboardOptions.kt source (lines 412–420)
+
+
+internal fun KeyboardType.isPassword(): Boolean =
+    this == KeyboardType.Password ||
+        this == KeyboardType.NumberPassword ||
+        this == KeyboardType.PasswordVisible ||
+        this == KeyboardType.DecimalPassword ||
+        this == KeyboardType.NumberPasswordSigned ||
+        this == KeyboardType.DecimalPasswordSigned
+
+
+Sources: [live-androidx-foundation-foundation-foundation-text-keyboardoptions-lines-412-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/text/KeyboardOptions.kt)
 
 ## androidx.compose.foundation.text KeyboardOptions.kt source (lines 62–96)
 

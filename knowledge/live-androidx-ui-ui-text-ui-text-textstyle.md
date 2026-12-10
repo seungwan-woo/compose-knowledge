@@ -51,41 +51,17 @@ sources:
       import androidx.compose.ui.text.style.LineHeightStyle
       import androidx.compose.ui.text.style.TextAlign
       import androidx.compose.ui.text.style.TextDecoration
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1010-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1008
-    endLine: 1042
-    sha256: b256149b4fe8fbff3213d345e9ae828d224168cd38e3d3078446f3645d1bf1cc
+    startLine: 1010
+    endLine: 1044
+    sha256: 560fb43e086d97f0731887fa2ca50475dcfde50d0076d4a06314a02646c2f7d6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                          letterSpacing = letterSpacing,
-                          baselineShift = baselineShift,
-                          textGeometricTransform = textGeometricTransform,
-                          localeList = localeList,
-                          background = background,
-                          textDecoration = textDecoration,
-                          shadow = shadow,
-                          platformStyle = platformStyle?.spanStyle,
-                      ),
-                  paragraphStyle =
-                      createParagraphStyle(
-                          textAlign = textAlign ?: TextAlign.Unspecified,
-                          textDirection = textDirection ?: TextDirection.Unspecified,
-                          lineHeight = lineHeight,
-                          textIndent = textIndent,
-                          platformStyle = platformStyle?.paragraphStyle,
-                          lineHeightStyle = lineHeightStyle,
-                          lineBreak = this.lineBreak,
-                          hyphens = this.hyphens,
-                          textMotion = this.textMotion,
-                      ),
-                  platformStyle = platformStyle,
-              )
-          }
-
+      
           @Deprecated(
               "TextStyle copy constructors that do not take new stable parameters " +
                   "like LineBreak, Hyphens, and TextMotion are deprecated. Please use the new stable " +
@@ -96,16 +72,6 @@ sources:
               color: Color = this.spanStyle.color,
               fontSize: TextUnit = this.spanStyle.fontSize,
               fontWeight: FontWeight? = this.spanStyle.fontWeight,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1043-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1043
-    endLine: 1077
-    sha256: 3eae6d49ff3c116792637c23213a8aa9cd64e59234dac58f18e338d7e6fbb2b9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               fontStyle: FontStyle? = this.spanStyle.fontStyle,
               fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
               fontFamily: FontFamily? = this.spanStyle.fontFamily,
@@ -130,6 +96,16 @@ sources:
                   spanStyle =
                       // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                       this.spanStyle.copy(
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1045-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1045
+    endLine: 1079
+    sha256: 56fea619fda7a55ea61488b0d2a791a070a4c8971c7d9274e19cee2e607aed07
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           color = color,
                           fontSize = fontSize,
                           fontWeight = fontWeight,
@@ -141,17 +117,40 @@ sources:
                           baselineShift = baselineShift,
                           textGeometricTransform = textGeometricTransform,
                           localeList = localeList,
+                          background = background,
+                          textDecoration = textDecoration,
+                          shadow = shadow,
+                          platformStyle = platformStyle?.spanStyle,
+                          drawStyle = this.drawStyle,
+                      ),
+                  paragraphStyle =
+                      createParagraphStyle(
+                          textAlign = textAlign ?: TextAlign.Unspecified,
+                          textDirection = textDirection ?: TextDirection.Unspecified,
+                          lineHeight = lineHeight,
+                          textIndent = textIndent,
+                          platformStyle = platformStyle?.paragraphStyle,
+                          lineHeightStyle = lineHeightStyle,
+                          lineBreak = lineBreak ?: LineBreak.Unspecified,
+                          hyphens = hyphens ?: Hyphens.Unspecified,
+                          textMotion = this.textMotion,
+                      ),
+                  platformStyle = platformStyle,
+              )
+          }
+
+          @Deprecated(
+              "copy constructors that take nullable TextAlign, " +
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 106
     endLine: 140
-    sha256: d85ce9533cbffe29a057189365ef2bdfc9ec2427ee9302ac4fd850988cff384a
+    sha256: 41d837f258a083cd4653ac8218a558e8b1d35076be6457f7a91274e9040b1a5b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              shadow: Shadow? = null,
               textAlign: TextAlign? = null,
               textDirection: TextDirection? = null,
               lineHeight: TextUnit = TextUnit.Unspecified,
@@ -186,40 +185,17 @@ sources:
                   hyphens = Hyphens.Unspecified,
                   textMotion = null,
               ),
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source
+              platformStyle = null,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1080-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1078
-    endLine: 1112
-    sha256: 8436b05587ed3dcc65da092804990886cc6028e83653b197983f5aee2056678d
+    startLine: 1080
+    endLine: 1114
+    sha256: 97e1df3bfa2529b32fb75b05d6b1454c592315ece4b07f270be7bfff55a4cadd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                          background = background,
-                          textDecoration = textDecoration,
-                          shadow = shadow,
-                          platformStyle = platformStyle?.spanStyle,
-                          drawStyle = this.drawStyle,
-                      ),
-                  paragraphStyle =
-                      createParagraphStyle(
-                          textAlign = textAlign ?: TextAlign.Unspecified,
-                          textDirection = textDirection ?: TextDirection.Unspecified,
-                          lineHeight = lineHeight,
-                          textIndent = textIndent,
-                          platformStyle = platformStyle?.paragraphStyle,
-                          lineHeightStyle = lineHeightStyle,
-                          lineBreak = lineBreak ?: LineBreak.Unspecified,
-                          hyphens = hyphens ?: Hyphens.Unspecified,
-                          textMotion = this.textMotion,
-                      ),
-                  platformStyle = platformStyle,
-              )
-          }
-
-          @Deprecated(
-              "copy constructors that take nullable TextAlign, " +
                   "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
                   "where these parameters are non-nullable. Null value has been replaced by a special " +
                   "Unspecified object for performance reason.",
@@ -231,16 +207,6 @@ sources:
               fontWeight: FontWeight? = this.spanStyle.fontWeight,
               fontStyle: FontStyle? = this.spanStyle.fontStyle,
               fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1113
-    endLine: 1147
-    sha256: 7591590582e36409e0cfdc286b0694eb5b7b9ca70cf494183ea5879827a96d4e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               fontFamily: FontFamily? = this.spanStyle.fontFamily,
               fontFeatureSettings: String? = this.spanStyle.fontFeatureSettings,
               letterSpacing: TextUnit = this.spanStyle.letterSpacing,
@@ -265,6 +231,16 @@ sources:
                   spanStyle =
                       // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                       this.spanStyle.copy(
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1115-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1115
+    endLine: 1149
+    sha256: 0d48edf64c8d4c8112d5e015468292a025b9c6039c334d6f91545b0141a15339
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           color = color,
                           fontSize = fontSize,
                           fontWeight = fontWeight,
@@ -276,16 +252,6 @@ sources:
                           baselineShift = baselineShift,
                           textGeometricTransform = textGeometricTransform,
                           localeList = localeList,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1148
-    endLine: 1182
-    sha256: aef259755c446641d8dbbb331129abd78858135cd148def095530874505cbdbf
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           background = background,
                           textDecoration = textDecoration,
                           shadow = shadow,
@@ -310,6 +276,16 @@ sources:
 
           public fun copy(
               color: Color = this.spanStyle.color,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1150-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1150
+    endLine: 1184
+    sha256: 938f62625fe41d740720d82396a697f1c95d73f969e5b8c7643377d4af04d53a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               fontSize: TextUnit = this.spanStyle.fontSize,
               fontWeight: FontWeight? = this.spanStyle.fontWeight,
               fontStyle: FontStyle? = this.spanStyle.fontStyle,
@@ -321,16 +297,6 @@ sources:
               textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
               localeList: LocaleList? = this.spanStyle.localeList,
               background: Color = this.spanStyle.background,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1183
-    endLine: 1217
-    sha256: 50c7540006ad56a3f046f68a6fea08f2a0e656a44bed3e1cbe4bb998897cd7ba
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               textDecoration: TextDecoration? = this.spanStyle.textDecoration,
               shadow: Shadow? = this.spanStyle.shadow,
               drawStyle: DrawStyle? = this.spanStyle.drawStyle,
@@ -355,6 +321,16 @@ sources:
                           fontSynthesis = fontSynthesis,
                           fontFamily = fontFamily,
                           fontFeatureSettings = fontFeatureSettings,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1185-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1185
+    endLine: 1219
+    sha256: e362225058ff00b3b87ab1afbccff592e3704fd6e0e3253c9b5291c88fec9bb9
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           letterSpacing = letterSpacing,
                           baselineShift = baselineShift,
                           textGeometricTransform = textGeometricTransform,
@@ -366,16 +342,6 @@ sources:
                           drawStyle = drawStyle,
                       ),
                   paragraphStyle =
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1218
-    endLine: 1252
-    sha256: df3b10f2b38c0807ae3cd4c2ae9627b3d411c366815feb30ade946c87737f07a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       createParagraphStyle(
                           textAlign = textAlign,
                           textDirection = textDirection,
@@ -400,6 +366,16 @@ sources:
           )
           public fun copy(
               brush: Brush?,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1220-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1220
+    endLine: 1254
+    sha256: 5f3d0fcaa3acd434ef64474ffe59181e628f0cf17d52c272ff4d630af061cadf
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               alpha: Float = this.spanStyle.alpha,
               fontSize: TextUnit = this.spanStyle.fontSize,
               fontWeight: FontWeight? = this.spanStyle.fontWeight,
@@ -411,16 +387,6 @@ sources:
               baselineShift: BaselineShift? = this.spanStyle.baselineShift,
               textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
               localeList: LocaleList? = this.spanStyle.localeList,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1253
-    endLine: 1287
-    sha256: c3bc3747315216d6304651f8b52cf0a9516cc9d5e85a7d9b734b1a0995ada42f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               background: Color = this.spanStyle.background,
               textDecoration: TextDecoration? = this.spanStyle.textDecoration,
               shadow: Shadow? = this.spanStyle.shadow,
@@ -445,6 +411,16 @@ sources:
                           fontStyle = fontStyle,
                           fontSynthesis = fontSynthesis,
                           fontFamily = fontFamily,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1255-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1255
+    endLine: 1289
+    sha256: d5d53d1e83c2480f80ff6e59464263d4974dbef8caceb5a3362573554e2c96c3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           fontFeatureSettings = fontFeatureSettings,
                           letterSpacing = letterSpacing,
                           baselineShift = baselineShift,
@@ -456,16 +432,6 @@ sources:
                           platformStyle = platformStyle?.spanStyle,
                           drawStyle = drawStyle,
                       ),
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1288
-    endLine: 1322
-    sha256: 729afffea4eabc8e0d996915615ea31ada1e9c9f4049fc5987d0366a926eb7e1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   paragraphStyle =
                       createParagraphStyle(
                           textAlign = textAlign ?: TextAlign.Unspecified,
@@ -490,6 +456,16 @@ sources:
               fontStyle: FontStyle? = this.spanStyle.fontStyle,
               fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
               fontFamily: FontFamily? = this.spanStyle.fontFamily,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1290-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1290
+    endLine: 1324
+    sha256: 3973a8f295c8ebae52871de6894b5f9ae07b98a3fa5bebf3ba1a8e3fcdc2a639
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               fontFeatureSettings: String? = this.spanStyle.fontFeatureSettings,
               letterSpacing: TextUnit = this.spanStyle.letterSpacing,
               baselineShift: BaselineShift? = this.spanStyle.baselineShift,
@@ -501,16 +477,6 @@ sources:
               drawStyle: DrawStyle? = this.spanStyle.drawStyle,
               textAlign: TextAlign = this.paragraphStyle.textAlign,
               textDirection: TextDirection = this.paragraphStyle.textDirection,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1323
-    endLine: 1357
-    sha256: 2cdb511239e9647884d273fc35c7d3af39c0d5e05f08d049f606bb91d6eb225a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               lineHeight: TextUnit = this.paragraphStyle.lineHeight,
               textIndent: TextIndent? = this.paragraphStyle.textIndent,
               platformStyle: PlatformTextStyle? = this.platformStyle,
@@ -535,6 +501,16 @@ sources:
                           textGeometricTransform = textGeometricTransform,
                           localeList = localeList,
                           background = background,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1325-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1325
+    endLine: 1359
+    sha256: e6968a4dee688b06f674924a652141c60f80ec3184f76c62ae25cccad7401f97
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           textDecoration = textDecoration,
                           shadow = shadow,
                           platformStyle = platformStyle?.spanStyle,
@@ -546,16 +522,6 @@ sources:
                           textDirection = textDirection,
                           lineHeight = lineHeight,
                           textIndent = textIndent,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1358
-    endLine: 1392
-    sha256: 68a21ab7d416339d37f751e4bfae3c88d86b47fa6c8b7a58febcc59c6d0c25b3
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           platformStyle = platformStyle?.paragraphStyle,
                           lineHeightStyle = lineHeightStyle,
                           lineBreak = lineBreak,
@@ -580,7 +546,17 @@ sources:
            */
           public val alpha: Float
               get() = this.spanStyle.alpha
-
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1360-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1360
+    endLine: 1394
+    sha256: 362fcbb1c9f1f5c5984ea4e5fa478ef895634883031c4e5b29d4427de277f353
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+      
           /**
            * The size of glyphs to use when painting the text. This may be [TextUnit.Unspecified] for
            * inheriting from another [TextStyle].
@@ -591,17 +567,7 @@ sources:
           /** The typeface thickness to use when painting the text (e.g., bold). */
           public val fontWeight: FontWeight?
               get() = this.spanStyle.fontWeight
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1393-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1393
-    endLine: 1427
-    sha256: 14849d73fd693a223def8cd32417f4905efa8856681b9c41511a5e7f0b964b9e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
           /** The typeface variant to use when drawing the letters (e.g., italic). */
           public val fontStyle: FontStyle?
               get() = this.spanStyle.fontStyle
@@ -624,7 +590,16 @@ sources:
            */
           public val fontFeatureSettings: String?
               get() = this.spanStyle.fontFeatureSettings
-
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1395-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1395
+    endLine: 1429
+    sha256: 6a4f6096bf9a33db27c56617f0662e75d9ae5d6380c7099d80716924424700bf
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           /** The amount of space to add between each letter. */
           public val letterSpacing: TextUnit
               get() = this.spanStyle.letterSpacing
@@ -636,17 +611,40 @@ sources:
           /** The geometric transformation applied the text. */
           public val textGeometricTransform: TextGeometricTransform?
               get() = this.spanStyle.textGeometricTransform
+
+          /** The locale list used to select region-specific glyphs. */
+          public val localeList: LocaleList?
+              get() = this.spanStyle.localeList
+
+          /** The background color for the text. */
+          public val background: Color
+              get() = this.spanStyle.background
+
+          /** The decorations to paint on the text (e.g., an underline). */
+          public val textDecoration: TextDecoration?
+              get() = this.spanStyle.textDecoration
+
+          /** The shadow effect applied on the text. */
+          public val shadow: Shadow?
+              get() = this.spanStyle.shadow
+
+          /** Drawing style of text, whether fill in the text while drawing or stroke around the edges. */
+          public val drawStyle: DrawStyle?
+              get() = this.spanStyle.drawStyle
+
+          /** The alignment of the text within the lines of the paragraph. */
+          public val textAlign: TextAlign
+              get() = this.paragraphStyle.textAlign
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 141
     endLine: 175
-    sha256: 3f2bf582c960771b758c4bce8bcb92f894fd7e4f25edd171a0184d946d892d1e
+    sha256: 6f940642235aa8f37d3d26b75473ef555b5b75c5933a5585c6e25cceade6aa79
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              platformStyle = null,
           )
 
           @Deprecated(
@@ -681,41 +679,18 @@ sources:
                   color = color,
                   fontSize = fontSize,
                   fontWeight = fontWeight,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source
+                  fontStyle = fontStyle,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1430-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1428
-    endLine: 1462
-    sha256: ed59ab53530357bb92d9de7a6a75069fc38a9d10ddd9de5cbe489f3c1f6c5b89
+    startLine: 1430
+    endLine: 1464
+    sha256: 474bd3ec903e47906b0b4c4b5a5abe0dc7433ac533504a7d44134e10fb86a324
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
       
-          /** The locale list used to select region-specific glyphs. */
-          public val localeList: LocaleList?
-              get() = this.spanStyle.localeList
-
-          /** The background color for the text. */
-          public val background: Color
-              get() = this.spanStyle.background
-
-          /** The decorations to paint on the text (e.g., an underline). */
-          public val textDecoration: TextDecoration?
-              get() = this.spanStyle.textDecoration
-
-          /** The shadow effect applied on the text. */
-          public val shadow: Shadow?
-              get() = this.spanStyle.shadow
-
-          /** Drawing style of text, whether fill in the text while drawing or stroke around the edges. */
-          public val drawStyle: DrawStyle?
-              get() = this.spanStyle.drawStyle
-
-          /** The alignment of the text within the lines of the paragraph. */
-          public val textAlign: TextAlign
-              get() = this.paragraphStyle.textAlign
-
           @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
           @get:JvmName("getTextAlign-buA522U") // b/320819734
           @Suppress("unused", "RedundantNullableReturnType", "PropertyName")
@@ -726,16 +701,6 @@ sources:
            * The algorithm to be used to resolve the final text and paragraph direction: Left To Right or
            * Right To Left. If no value is provided the system will use the [LayoutDirection] as the
            * primary signal.
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1463
-    endLine: 1497
-    sha256: aacd401fedf6e36747d66e75def48d6d6e12305a7c402be4f16454933377e8b7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            */
           public val textDirection: TextDirection
               get() = this.paragraphStyle.textDirection
@@ -760,6 +725,16 @@ sources:
            *
            * The configuration is applied only when a [lineHeight] is defined.
            *
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1465
+    endLine: 1499
+    sha256: bf8ea34ad4c703a3a60e65ad35632a0b2e4e5ad7b6f6a78783bcc15380588e25
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * When null, [LineHeightStyle.Default] is used.
            */
           public val lineHeightStyle: LineHeightStyle?
@@ -771,16 +746,6 @@ sources:
 
           @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
           @get:JvmName("getHyphens-EaSxIns") // b/320819734
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1498-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1498
-    endLine: 1532
-    sha256: f55fd064dd11df6c7d260b33728b6d16389a418c56d1dc34aac469a3f08f9d05
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           @Suppress("unused", "RedundantNullableReturnType", "PropertyName")
           public val deprecated_boxing_hyphens: Hyphens?
               get() = this.hyphens
@@ -805,8 +770,17 @@ sources:
 
               if (spanStyle != other.spanStyle) return false
               if (paragraphStyle != other.paragraphStyle) return false
-              if (!PackedTextStylesLatch.isEnabled && platformStyle != other.platformStyle) return false
-
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1500
+    endLine: 1534
+    sha256: 832fa783118b1984e4e333480fabbd6f3270ab35f7ff806723a07bb8f837713c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+      
               return true
           }
 
@@ -816,16 +790,6 @@ sources:
            *
            * The attributes that do not require a layout change are color, textDecoration and shadow.
            *
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1533-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1533
-    endLine: 1567
-    sha256: 5c47d639e4dc880043e29580e112d963e8b6b27c60d836d7f4e5dc50c8f077d0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * Majority of attributes change text layout, and examples are line height, font properties,
            * font size, locale etc.
            *
@@ -846,36 +810,28 @@ sources:
           override fun hashCode(): Int {
               var result = spanStyle.hashCode()
               result = 31 * result + paragraphStyle.hashCode()
-              // When PackedTextStylesLatch is enabled, platformStyle is strictly derived from
-              // spanStyle.platformStyle and paragraphStyle.platformStyle, which are already folded
-              // into spanStyle and paragraphStyle packed hashes.
-              if (!PackedTextStylesLatch.isEnabled) {
-                  result = 31 * result + (platformStyle?.hashCode() ?: 0)
-              }
+              // platformStyle is strictly derived from spanStyle.platformStyle and
+              // paragraphStyle.platformStyle, which are already folded into their packed hashes.
               return result
           }
-
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1535
+    endLine: 1569
+    sha256: 4b6fad7992e4a9806738687d8b820b9f2a0884e60fd17468bc429b37c9821a52
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           internal fun hashCodeLayoutAffectingAttributes(): Int {
               var result = spanStyle.hashCodeLayoutAffectingAttributes()
               result = 31 * result + paragraphStyle.hashCode()
-              // When PackedTextStylesLatch is enabled, platformStyle is strictly a function of
-              // (spanStyle.platformStyle, paragraphStyle.platformStyle), which are already hashed via
+              // platformStyle is strictly a function of (spanStyle.platformStyle,
+              // paragraphStyle.platformStyle), which are already hashed via
               // SpanStyle.LAYOUT_BITS (HAS_PLATFORM_STYLE) and ParagraphStyle.bits (PLATFORM_STYLE_MASK).
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1568-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1568
-    endLine: 1602
-    sha256: 29fbfbc10872514d1ef2a2123fc596ca02b9835fac600d890f117e46e3da7bfb
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               // Any future PlatformTextStyle-only field added to TextStyle must also update
               // hasSameLayoutAffectingAttributes and hashCodeLayoutAffectingAttributes.
-              if (!PackedTextStylesLatch.isEnabled) {
-                  result = 31 * result + (platformStyle?.hashCode() ?: 0)
-              }
               return result
           }
 
@@ -903,19 +859,19 @@ sources:
                   "lineHeight=$lineHeight, " +
                   "textIndent=$textIndent, " +
                   "platformStyle=$platformStyle, " +
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1570
+    endLine: 1604
+    sha256: b104137f87367ded16edff31aceea6a717241a3c0cf0127b1f3a8cd3e228d58e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   "lineHeightStyle=$lineHeightStyle, " +
                   "lineBreak=$lineBreak, " +
                   "hyphens=$hyphens, " +
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1603-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1603
-    endLine: 1637
-    sha256: f032a157c47dfc06ad83d42c9edc4e145ec473fe0697ffe4fff8742d6e930264
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   "textMotion=$textMotion" +
                   ")"
           }
@@ -941,9 +897,6 @@ sources:
       public fun lerp(start: TextStyle, stop: TextStyle, fraction: Float): TextStyle {
           val lerpedSpan = lerp(start.toSpanStyle(), stop.toSpanStyle(), fraction)
           val lerpedPara = lerp(start.toParagraphStyle(), stop.toParagraphStyle(), fraction)
-          if (!PackedTextStylesLatch.isEnabled) {
-              return TextStyle(spanStyle = lerpedSpan, paragraphStyle = lerpedPara)
-          }
           return TextStyle(
               spanStyle = lerpedSpan,
               paragraphStyle = lerpedPara,
@@ -951,14 +904,14 @@ sources:
                   selectOrCreatePlatformStyle(
                       spanStyle = lerpedSpan,
                       paragraphStyle = lerpedPara,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1638-source
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1638
-    endLine: 1672
-    sha256: 6c7709821adedaed1a8f67317f1764bac0d5fca1e2c1e059326e9462bf2e23ef
+    startLine: 1605
+    endLine: 1639
+    sha256: 35c9092ab471a2ee5bc6a3c5a412d84d35b7128b5d98c2b2e0a05b10a5cf8edd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                       primaryCandidate = if (fraction < 0.5f) start.platformStyle else stop.platformStyle,
@@ -994,25 +947,18 @@ sources:
        * @return resolved text style.
        */
       public fun resolveDefaults(style: TextStyle, direction: LayoutDirection): TextStyle {
-          if (!PackedTextStylesLatch.isEnabled) {
-              return TextStyle(
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1673-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1673
-    endLine: 1707
-    sha256: 98ad787606afec290fd940412cbdb8744f6a20004a8758bd4e5752ba70fafb7c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  spanStyle = resolveSpanStyleDefaults(style.spanStyle),
-                  paragraphStyle = resolveParagraphStyleDefaults(style.paragraphStyle, direction),
-                  platformStyle = style.platformStyle,
-              )
-          }
           if (style === TextStyle.Default) {
               return if (direction == LayoutDirection.Ltr) {
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1640
+    endLine: 1674
+    sha256: 2de5d9c95d389c56c393677a4ac458bb8bf9e7bcf1951b0612b29fdcfa22e6bb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   ResolvedDefaultTextStyles.Ltr
               } else {
                   ResolvedDefaultTextStyles.Rtl
@@ -1041,16 +987,6 @@ sources:
               spanStyle = resolvedSpan,
               paragraphStyle = resolvedPara,
               platformStyle = style.platformStyle,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1708-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1708
-    endLine: 1742
-    sha256: 42441c7cca621b2e0ed7af47f81049c26a4aceb66b41d87fe1dda8e56e6338ba
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           )
       }
 
@@ -1058,6 +994,16 @@ sources:
       internal fun resolveTextDirection(
           layoutDirection: LayoutDirection,
           textDirection: TextDirection,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1675
+    endLine: 1709
+    sha256: 3e57ec2f2a20061419807693df612578f8bab3de62c7d7a9bf7c6a9b0a51e073
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       ): TextDirection {
           // Each arm uses an inner if-else (single reference compare against LayoutDirection.Ltr) rather
           // than compound `when` conditions, which would emit extra branch targets and repeated loads.
@@ -1086,16 +1032,6 @@ sources:
       ): PlatformTextStyle? {
           if (primaryCandidate == null && secondaryCandidate == null) return null
           val spanPlatform = spanStyle.platformStyle
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1743-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 1743
-    endLine: 1766
-    sha256: 396c0f482a284af08f4d15197919478e19619507e86da63660b8e1050b347f4c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
           val paraPlatform = paragraphStyle.platformStyle
           if (spanPlatform == null && paraPlatform == null) return null
           return when {
@@ -1103,6 +1039,16 @@ sources:
                   spanPlatform == primaryCandidate.spanStyle &&
                   paraPlatform == primaryCandidate.paragraphStyle -> primaryCandidate
               secondaryCandidate != null &&
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 1710
+    endLine: 1726
+    sha256: 20b78b1d44f993b48de2e2249fc1bea5dba46202d867e1048762ec88c8c60f5e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
                   spanPlatform == secondaryCandidate.spanStyle &&
                   paraPlatform == secondaryCandidate.paragraphStyle -> secondaryCandidate
               else -> createPlatformTextStyleInternal(spanPlatform, paraPlatform)
@@ -1121,15 +1067,14 @@ sources:
       }
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 176
     endLine: 210
-    sha256: 85b8a53b34d218dadff985ac28e98f47c47495e8c531e984d892866d50988114
+    sha256: 4da5236d9cf2cceab2994b700350bba3e07b42cb9ae6e620a197c8083dd1aee8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                  fontStyle = fontStyle,
                   fontSynthesis = fontSynthesis,
                   fontFamily = fontFamily,
                   fontFeatureSettings = fontFeatureSettings,
@@ -1164,17 +1109,17 @@ sources:
            * @param color The text color.
            * @param fontSize The size of glyphs to use when painting the text. This may be
            *   [TextUnit.Unspecified] for inheriting from another [TextStyle].
+           * @param fontWeight The typeface thickness to use when painting the text (e.g., bold).
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 211
-    endLine: 237
-    sha256: ce94f5eea4f14d767af50df6e844560a756b806daf8180569ed97be453c220ad
+    endLine: 239
+    sha256: 8b85a75fcf8635f0497d76d239d500f69f61c4378c3f9844872135985b138926
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-           * @param fontWeight The typeface thickness to use when painting the text (e.g., bold).
            * @param fontStyle The typeface variant to use when drawing the letters (e.g., italic).
            * @param fontSynthesis Whether to synthesize font weight and/or style when the requested weight
            *   or style cannot be found in the provided font family.
@@ -1201,19 +1146,19 @@ sources:
            *   and bottom of last line. The configuration is applied only when a [lineHeight] is defined.
            *   When null, [LineHeightStyle.Default] is used.
            * @param lineBreak The line breaking configuration for the text.
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-238-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 238
-    endLine: 272
-    sha256: c232b7ec5e01d8080412daa3b16af2f3d4740e21d1249ad0fe312a407b019b24
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * @param hyphens The configuration of hyphenation.
            */
           @Deprecated(
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-240-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 240
+    endLine: 274
+    sha256: c41c6ae96ae4210b7ada9b351150e5020d4ba0d7f359cd6f039e7bfdadda3988
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               "TextStyle constructors that do not take new stable parameters " +
                   "like TextMotion are deprecated. Please use the new stable " +
                   "constructor.",
@@ -1246,19 +1191,19 @@ sources:
               createSpanStyle(
                   color = color,
                   fontSize = fontSize,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-273-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 273
-    endLine: 307
-    sha256: cb1dedfab48aa00b56b46af9e6391f362a3801e7d50cfb65ea3f6e61a965b7c4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   fontWeight = fontWeight,
                   fontStyle = fontStyle,
                   fontSynthesis = fontSynthesis,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-275-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 275
+    endLine: 309
+    sha256: 733a6cabc53adbb0e86045afbca67bc9c9b8f135ad471b88ede79d14373b12a5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   fontFamily = fontFamily,
                   fontFeatureSettings = fontFeatureSettings,
                   letterSpacing = letterSpacing,
@@ -1291,19 +1236,19 @@ sources:
               level = DeprecationLevel.HIDDEN,
           )
           public constructor(
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-308-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 308
-    endLine: 342
-    sha256: 71e9441e73d3298d511b3466d254f44f016b49a8e7f428a2765b971cc3ac2743
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               color: Color = Color.Unspecified,
               fontSize: TextUnit = TextUnit.Unspecified,
               fontWeight: FontWeight? = null,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-310-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 310
+    endLine: 344
+    sha256: 0d2f5ebbcfe2d46006aa5c56d647c824b4911e082c759021f1282b9e64cda967
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               fontStyle: FontStyle? = null,
               fontSynthesis: FontSynthesis? = null,
               fontFamily: FontFamily? = null,
@@ -1336,19 +1281,19 @@ sources:
                   fontFeatureSettings = fontFeatureSettings,
                   letterSpacing = letterSpacing,
                   baselineShift = baselineShift,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-343-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 343
-    endLine: 377
-    sha256: 3d0dbd988e328dc9f90f74328807afdb0dffdd6a97f26ed33b721924fb2bee42
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   textGeometricTransform = textGeometricTransform,
                   localeList = localeList,
                   background = background,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-345-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 345
+    endLine: 379
+    sha256: 42a856f2723ad4c70ec8db8fd35fae1ab285bdd4cf4be17a9324d932f4f2771c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   textDecoration = textDecoration,
                   shadow = shadow,
                   platformStyle = platformStyle?.spanStyle,
@@ -1381,14 +1326,17 @@ sources:
            *   is missing in [fontFamily]
            * @param fontFamily font family for rendering
            * @param fontFeatureSettings advanced font features in CSS format (e.g., "smcp" for small caps)
+           * @param letterSpacing amount of space (in SP or EM) to add between letters. If
+           *   [TextUnit.Unspecified], inherits from parent.
+           * @param baselineShift vertical shift amount from the baseline (e.g., for superscript or
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 36
     endLine: 70
-    sha256: 03fa864329beeac00adbf56dbe29b8b88a9fcd5d66eaca5a6e6ff5f232c67d9c
+    sha256: 01f79209164b0ac0ae0cb6a42d928b8a4175a0e7e27ea8ee21611615aa8b2537
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.ui.text.style.TextDirection
@@ -1422,23 +1370,20 @@ sources:
           public val platformStyle: PlatformTextStyle? =
               if (
                   platformStyle != null &&
-                      PackedTextStylesLatch.isEnabled &&
                       platformStyle.spanStyle == null &&
                       platformStyle.paragraphStyle == null
               ) {
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-378-source
+                  null
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-380-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 378
-    endLine: 412
-    sha256: 4e5925de9fddca96f5f5def499282da8aac455551fef4b39817af58fca70cd42
+    startLine: 380
+    endLine: 414
+    sha256: c9d816b614523bdd77bfe940fd17944ee14789685d952886780263fcf240e336
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-           * @param letterSpacing amount of space (in SP or EM) to add between letters. If
-           *   [TextUnit.Unspecified], inherits from parent.
-           * @param baselineShift vertical shift amount from the baseline (e.g., for superscript or
            *   subscript)
            * @param textGeometricTransform geometric transformation to apply
            * @param localeList locale list for region-specific glyphs
@@ -1471,19 +1416,19 @@ sources:
               localeList: LocaleList? = null,
               background: Color = Color.Unspecified,
               textDecoration: TextDecoration? = null,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-413-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 413
-    endLine: 447
-    sha256: 2025212639e96db349a9d2549026217b2262407883cf6b64d3724bfeba067d95
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               shadow: Shadow? = null,
               drawStyle: DrawStyle? = null,
               textAlign: TextAlign = TextAlign.Unspecified,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-415-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 415
+    endLine: 449
+    sha256: a43c6b67cbb435fe677ce72c798ac15462c958f4b7cf2cbe65f03758b42eaa05
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textDirection: TextDirection = TextDirection.Unspecified,
               lineHeight: TextUnit = TextUnit.Unspecified,
               textIndent: TextIndent? = null,
@@ -1516,19 +1461,19 @@ sources:
                   textDirection = textDirection,
                   lineHeight = lineHeight,
                   textIndent = textIndent,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-448-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 448
-    endLine: 482
-    sha256: 349f76b72869075f38dcf19d55d2996760440c8981d90c460a2ca046189d35d6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   platformStyle = platformStyle?.paragraphStyle,
                   lineHeightStyle = lineHeightStyle,
                   lineBreak = lineBreak,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-450-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 450
+    endLine: 484
+    sha256: 74e433ba4d00b7eeaaaad7fd3e9952373dfa94e8800be1911d958a21f73143f1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   hyphens = hyphens,
                   textMotion = textMotion,
               ),
@@ -1561,19 +1506,19 @@ sources:
            * @param drawStyle drawing style (fill or stroke)
            * @param textAlign alignment of the text within the lines of the paragraph.
            * @param textDirection [TextDirection] direction resolution algorithm, defaults to
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-483-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 483
-    endLine: 517
-    sha256: 57ca5f70a45bcf4a2618863f7235c5d347c790d30cd9aac5451801621558e246
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            *   [LayoutDirection] signal
            * @param lineHeight line height
            * @param textIndent paragraph indentation
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-485-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 485
+    endLine: 519
+    sha256: 439396109b9ae168ecfcd18012a79f874615c4b43bdbcfad4b3f1a2ac1737a6c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * @param platformStyle platform-specific parameters
            * @param lineHeightStyle line height distribution configuration
            * @param lineBreak line breaking rules
@@ -1606,19 +1551,19 @@ sources:
               lineBreak: LineBreak = LineBreak.Unspecified,
               hyphens: Hyphens = Hyphens.Unspecified,
               textMotion: TextMotion? = null,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-518-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 518
-    endLine: 552
-    sha256: 46a97559ab3f18ac699e0f1ce6edc96e79fbbcbf15554b2ff7b086928065e1b7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           ) : this(
               createSpanStyle(
                   brush = brush,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-520-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 520
+    endLine: 554
+    sha256: 39ba1287590128a55621ff207fdedc5f86f1af2edd5dcca042c7f097bce8abef
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   alpha = alpha,
                   fontSize = fontSize,
                   fontWeight = fontWeight,
@@ -1651,19 +1596,19 @@ sources:
           )
 
           @Deprecated(
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-553-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 553
-    endLine: 587
-    sha256: ab1e2b644dcc88c9f948fb10c618ac7cdaccc2fc7d008816771e57fd84012658
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               "TextStyle constructors that take nullable TextAlign, " +
                   "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
                   "where these parameters are non-nullable. Null value has been replaced by a special " +
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-555-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 555
+    endLine: 589
+    sha256: fdeb888634e1af256f96e0d230604e4a07a3d1ee6a5f47f651239e2b414688db
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   "Unspecified object for performance reason.",
               level = DeprecationLevel.HIDDEN,
           )
@@ -1696,19 +1641,19 @@ sources:
           ) : this(
               createSpanStyle(
                   brush = brush,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 588
-    endLine: 622
-    sha256: 84c7e7e957730e1fcec9d07375efd7c9ee2d1af95f35d495e51b8f7332d52fcd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
                   alpha = alpha,
                   fontSize = fontSize,
                   fontWeight = fontWeight,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-590-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 590
+    endLine: 624
+    sha256: e01c010e5c234902e910c689f791371d6e03351c263880520b640ff30d242dd6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   fontStyle = fontStyle,
                   fontSynthesis = fontSynthesis,
                   fontFamily = fontFamily,
@@ -1740,19 +1685,20 @@ sources:
           @Stable public fun toSpanStyle(): SpanStyle = spanStyle
 
           @Stable public fun toParagraphStyle(): ParagraphStyle = paragraphStyle
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 623
-    endLine: 657
-    sha256: 6cccceb0f17014560b27b873136dd9e88a0ab90705e36ce481329427aff0d1f6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
           /**
            * Merges this style with [other].
            *
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-625-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 625
+    endLine: 659
+    sha256: cfce90750d9d0b9f0dcbda64af4f1add0b89eeecab0c70e2007133f320bd19b7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * Properties of [other] take precedence when they are not unspecified (e.g.
            * [Color.Unspecified]). Returns this if [other] is null or [TextStyle.Default].
            *
@@ -1760,7 +1706,6 @@ sources:
            */
           @Stable
           public fun merge(other: TextStyle? = null): TextStyle {
-              if (!PackedTextStylesLatch.isEnabled) return mergeLegacy(other)
               if (other == null || other === Default || other === this) return this
               if (this === Default) return other
               val mergedSpan = spanStyle.merge(other.spanStyle)
@@ -1774,27 +1719,9 @@ sources:
               )
           }
 
-          private fun mergeLegacy(other: TextStyle?): TextStyle {
-              if (other == null || other == Default) return this
-              return TextStyle(
-                  spanStyle = toSpanStyle().merge(other.toSpanStyle()),
-                  paragraphStyle = toParagraphStyle().merge(other.toParagraphStyle()),
-              )
-          }
-
           private fun mergePlatformStyle(
               mergedSpan: SpanStyle,
               mergedPara: ParagraphStyle,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 658
-    endLine: 692
-    sha256: ad5b436c560a2f8864e4afebaa6abd69b1af0be2297ab654ed5dc9733a6da102
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               otherPlatform: PlatformTextStyle?,
           ): PlatformTextStyle? =
               selectOrCreatePlatformStyle(
@@ -1807,6 +1734,16 @@ sources:
           /**
            * Merges this style with individual styling parameters.
            *
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-660-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 660
+    endLine: 694
+    sha256: b6813d9de164f250ea8338b590f6b3643f218471f4107f0d410fab8b30ff7515
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * Similar to [merge] but avoids allocation if parameters are default.
            *
            * Always use this method over the [merge] (taking [TextStyle]) overload when you do not already
@@ -1830,16 +1767,6 @@ sources:
               fontFamily: FontFamily? = null,
               fontFeatureSettings: String? = null,
               letterSpacing: TextUnit = TextUnit.Unspecified,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-693-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 693
-    endLine: 727
-    sha256: 85172cb30e3e3d716ac3804e9f68a6c2d104443b34d0d7e25638b34c95704fe7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               baselineShift: BaselineShift? = null,
               textGeometricTransform: TextGeometricTransform? = null,
               localeList: LocaleList? = null,
@@ -1852,6 +1779,16 @@ sources:
               lineHeight: TextUnit = TextUnit.Unspecified,
               textIndent: TextIndent? = null,
               lineHeightStyle: LineHeightStyle? = null,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-695-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 695
+    endLine: 729
+    sha256: 95fadeb33fbbd8db07b29b6ab9761cb9c90f1c003a65f158fdaf93c6a5c67688
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               lineBreak: LineBreak = LineBreak.Unspecified,
               hyphens: Hyphens = Hyphens.Unspecified,
               platformStyle: PlatformTextStyle? = null,
@@ -1875,17 +1812,28 @@ sources:
                       background = background,
                       textDecoration = textDecoration,
                       shadow = shadow,
+                      platformStyle = platformStyle?.spanStyle,
+                      drawStyle = drawStyle,
+                  )
+              val mergedParagraphStyle: ParagraphStyle =
+                  paragraphStyle.fastMerge(
+                      textAlign = textAlign,
+                      textDirection = textDirection,
+                      lineHeight = lineHeight,
+                      textIndent = textIndent,
+                      platformStyle = platformStyle?.paragraphStyle,
+                      lineHeightStyle = lineHeightStyle,
+                      lineBreak = lineBreak,
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 71
     endLine: 105
-    sha256: d24458198cdddaae39fe7ab33d8015e16abc8e286b95fcf41cd393cedd590a55
+    sha256: fbca9390a37a2d62b567564433280b8a5dac5a270fddcd936325842aacc164ce
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                  null
               } else {
                   platformStyle
               }
@@ -1920,36 +1868,22 @@ sources:
               localeList: LocaleList? = null,
               background: Color = Color.Unspecified,
               textDecoration: TextDecoration? = null,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source
+              shadow: Shadow? = null,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-730-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 728
-    endLine: 762
-    sha256: 96c2ce2a7324bb28508248035561ce415ef3a3e8f36ad9c0ed28be94203a7b1f
+    startLine: 730
+    endLine: 764
+    sha256: f759132243843a5a7d76b30b81aaf3921d2aadda6e9aba1e22862f63f3f5cada
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                      platformStyle = platformStyle?.spanStyle,
-                      drawStyle = drawStyle,
-                  )
-              val mergedParagraphStyle: ParagraphStyle =
-                  paragraphStyle.fastMerge(
-                      textAlign = textAlign,
-                      textDirection = textDirection,
-                      lineHeight = lineHeight,
-                      textIndent = textIndent,
-                      platformStyle = platformStyle?.paragraphStyle,
-                      lineHeightStyle = lineHeightStyle,
-                      lineBreak = lineBreak,
                       hyphens = hyphens,
                       textMotion = textMotion,
                   )
               if (spanStyle === mergedSpanStyle && paragraphStyle === mergedParagraphStyle) {
                   return this
-              }
-              if (!PackedTextStylesLatch.isEnabled) {
-                  return TextStyle(mergedSpanStyle, mergedParagraphStyle)
               }
               return TextStyle(
                   spanStyle = mergedSpanStyle,
@@ -1965,16 +1899,6 @@ sources:
                   "where these parameters are non-nullable. Null value has been replaced by a special " +
                   "Unspecified object for performance reason.",
               level = DeprecationLevel.HIDDEN,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 763
-    endLine: 797
-    sha256: f02fb93418801591dd6b67f986aa783b3b69eface1cb5758dfff862a6e831821
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           )
           @Stable
           public fun merge(
@@ -1990,6 +1914,16 @@ sources:
               textGeometricTransform: TextGeometricTransform? = null,
               localeList: LocaleList? = null,
               background: Color = Color.Unspecified,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-765-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 765
+    endLine: 799
+    sha256: 127f54806b859eb6ae8dd159bfe8ce7cb849de006dab0dc48bce5af23f0a9cb6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textDecoration: TextDecoration? = null,
               shadow: Shadow? = null,
               drawStyle: DrawStyle? = null,
@@ -2010,16 +1944,6 @@ sources:
                       alpha = Float.NaN,
                       fontSize = fontSize,
                       fontWeight = fontWeight,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 798
-    endLine: 832
-    sha256: 82ad5b485a7c51b133a4a22c6ca527bff443a48db11dc211b77fa442e3c2b4e0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       fontStyle = fontStyle,
                       fontSynthesis = fontSynthesis,
                       fontFamily = fontFamily,
@@ -2035,6 +1959,16 @@ sources:
                       drawStyle = drawStyle,
                   )
               val mergedParagraphStyle: ParagraphStyle =
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-800-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 800
+    endLine: 834
+    sha256: ab4640ea461419f1a7376772716fb2fe6a64b17c7c074b40c5fc0176830a684a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   paragraphStyle.fastMerge(
                       textAlign = textAlign ?: TextAlign.Unspecified,
                       textDirection = textDirection ?: TextDirection.Unspecified,
@@ -2049,22 +1983,9 @@ sources:
               if (spanStyle === mergedSpanStyle && paragraphStyle === mergedParagraphStyle) {
                   return this
               }
-              if (!PackedTextStylesLatch.isEnabled) {
-                  return TextStyle(mergedSpanStyle, mergedParagraphStyle)
-              }
               return TextStyle(
                   spanStyle = mergedSpanStyle,
                   paragraphStyle = mergedParagraphStyle,
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 833
-    endLine: 867
-    sha256: a7cd4ca978143c5801740887a99c29165407cd69bb6ede6f5b410a6101b9ca8a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
                   platformStyle =
                       mergePlatformStyle(mergedSpanStyle, mergedParagraphStyle, platformStyle),
               )
@@ -2077,15 +1998,22 @@ sources:
            */
           @Stable
           public fun merge(other: SpanStyle): TextStyle {
-              if (!PackedTextStylesLatch.isEnabled) {
-                  return TextStyle(spanStyle = spanStyle.merge(other), paragraphStyle = paragraphStyle)
-              }
               val mergedSpan = spanStyle.merge(other)
               if (mergedSpan === spanStyle) return this
               val mergedPlatform =
                   if (
                       other.platformStyle == null || mergedSpan.platformStyle == spanStyle.platformStyle
                   ) {
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-835-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 835
+    endLine: 869
+    sha256: ed376b06c54281f544fd2c7bad68d7488e1e20cf1354fc6ccbf6f857a5bda7e8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       this.platformStyle
                   } else {
                       createPlatformTextStyleInternal(
@@ -2099,16 +2027,7 @@ sources:
                   platformStyle = mergedPlatform,
               )
           }
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 868
-    endLine: 902
-    sha256: 15bf759b8ee929ac95eb4bd7bdb32918a55e634450f8e7e26d9deb6ccc8b6e67
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
           /**
            * Returns a new text style that is a combination of this style and the given [other] style.
            *
@@ -2116,9 +2035,6 @@ sources:
            */
           @Stable
           public fun merge(other: ParagraphStyle): TextStyle {
-              if (!PackedTextStylesLatch.isEnabled) {
-                  return TextStyle(spanStyle = spanStyle, paragraphStyle = paragraphStyle.merge(other))
-              }
               val mergedPara = paragraphStyle.merge(other)
               if (mergedPara === paragraphStyle) return this
               val mergedPlatform =
@@ -2133,6 +2049,16 @@ sources:
                           mergedPara.platformStyle,
                       )
                   }
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-870-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 870
+    endLine: 904
+    sha256: 7805b195e9d1b2b48278f772ce65b742bc0aaf0c4a18561a74d84771830f8f77
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               return TextStyle(
                   spanStyle = spanStyle,
                   paragraphStyle = mergedPara,
@@ -2144,16 +2070,6 @@ sources:
           @Stable public operator fun plus(other: TextStyle): TextStyle = this.merge(other)
 
           /** Plus operator overload that applies a [merge]. */
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 903
-    endLine: 937
-    sha256: 0151703080fb4c96327ae8b8ee82e8e430e968dcd833781b99e1b9e4ca63bd59
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           @Stable public operator fun plus(other: ParagraphStyle): TextStyle = this.merge(other)
 
           /** Plus operator overload that applies a [merge]. */
@@ -2178,6 +2094,16 @@ sources:
               textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
               localeList: LocaleList? = this.spanStyle.localeList,
               background: Color = this.spanStyle.background,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-905-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 905
+    endLine: 939
+    sha256: 6f204eaea7920f28c664b9a8b48e0842d499c230759cdaadfb9c08f4b161ada9
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               textDecoration: TextDecoration? = this.spanStyle.textDecoration,
               shadow: Shadow? = this.spanStyle.shadow,
               textAlign: TextAlign? = this.paragraphStyle.textAlign,
@@ -2189,16 +2115,6 @@ sources:
                   spanStyle =
                       // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                       this.spanStyle.copy(
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 938
-    endLine: 972
-    sha256: 68fe29c1562f0420883755e7a5a9e50ed9449d488b45cdb5bff9a6929d77e963
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           color = color,
                           fontSize = fontSize,
                           fontWeight = fontWeight,
@@ -2223,6 +2139,16 @@ sources:
                           platformStyle = this.paragraphStyle.platformStyle,
                           lineHeightStyle = this.lineHeightStyle,
                           lineBreak = this.lineBreak,
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-940-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 940
+    endLine: 974
+    sha256: 1b07ef5ea58b9606dbd2dfc423d43e5c7f95a48ef6977fea5b0f6d357e137795
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           hyphens = this.hyphens,
                           textMotion = this.textMotion,
                       ),
@@ -2234,16 +2160,6 @@ sources:
               "TextStyle copy constructors that do not take new stable parameters " +
                   "like LineHeightStyle, LineBreak, Hyphens are deprecated. Please use the new stable " +
                   "copy constructor.",
-  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-973-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 9f2d8dbb1abcac474493625d39046a7d76e2fb22
-    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    startLine: 973
-    endLine: 1007
-    sha256: 92c9b3b8b02b3a2b4807d2672d28a0907c91fe6b83e1e2915078960e2e8a0a78
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               level = DeprecationLevel.HIDDEN,
           )
           public fun copy(
@@ -2268,6 +2184,16 @@ sources:
               platformStyle: PlatformTextStyle? = this.platformStyle,
               lineHeightStyle: LineHeightStyle? = this.paragraphStyle.lineHeightStyle,
           ): TextStyle {
+  - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-975-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    startLine: 975
+    endLine: 1009
+    sha256: 58eb2c4abe20a7f4c616562622c7798abe376a402fa94b193fed4441632bc155
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               return TextStyle(
                   spanStyle =
                       // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
@@ -2279,6 +2205,30 @@ sources:
                           fontSynthesis = fontSynthesis,
                           fontFamily = fontFamily,
                           fontFeatureSettings = fontFeatureSettings,
+                          letterSpacing = letterSpacing,
+                          baselineShift = baselineShift,
+                          textGeometricTransform = textGeometricTransform,
+                          localeList = localeList,
+                          background = background,
+                          textDecoration = textDecoration,
+                          shadow = shadow,
+                          platformStyle = platformStyle?.spanStyle,
+                      ),
+                  paragraphStyle =
+                      createParagraphStyle(
+                          textAlign = textAlign ?: TextAlign.Unspecified,
+                          textDirection = textDirection ?: TextDirection.Unspecified,
+                          lineHeight = lineHeight,
+                          textIndent = textIndent,
+                          platformStyle = platformStyle?.paragraphStyle,
+                          lineHeightStyle = lineHeightStyle,
+                          lineBreak = this.lineBreak,
+                          hyphens = this.hyphens,
+                          textMotion = this.textMotion,
+                      ),
+                  platformStyle = platformStyle,
+              )
+          }
 compose:
   id: live-androidx-ui-ui-text-ui-text-textstyle
   artifact: androidx.compose.ui:ui-text
@@ -2293,25 +2243,24 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-1-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1008
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1008–1042)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1010
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1010–1044)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1010-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1043
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1043–1077)
-      aliases:
-        - androidx.compose.ui.text.TextStyle
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1045
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1045–1079)
+      aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1043-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1045-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-106
       title: androidx.compose.ui.text TextStyle.kt source (lines 106–140)
@@ -2322,100 +2271,100 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1078
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1078–1112)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1113
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1113–1147)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1080
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1080–1114)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1080-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1148
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1148–1182)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1115
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1115–1149)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1115-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1183
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1183–1217)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1150
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1150–1184)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1150-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1218
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1218–1252)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1185
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1185–1219)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1185-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1253
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1253–1287)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1220
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1220–1254)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1220-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1288
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1288–1322)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1255
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1255–1289)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1255-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1323
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1323–1357)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1290
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1290–1324)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1290-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1358
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1358–1392)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1325
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1325–1359)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1325-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1360
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1360–1394)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1360-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1393
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1393–1427)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1395
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1395–1429)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1393-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1395-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-141
       title: androidx.compose.ui.text TextStyle.kt source (lines 141–175)
@@ -2427,56 +2376,47 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1428
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1428–1462)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1430
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1430–1464)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1430-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1463
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1463–1497)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1498
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1498–1532)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1465
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1465–1499)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1498-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1533
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1533–1567)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1500
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1500–1534)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1533-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1568
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1568–1602)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1535
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1535–1569)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1568-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1603
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1603–1637)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1570
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1570–1604)
       aliases:
         - androidx.compose.ui.text.TextStyle
         - androidx.compose.ui.text.lerp
@@ -2484,10 +2424,10 @@ compose:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1603-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1638
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1638–1672)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1605
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1605–1639)
       aliases:
         - androidx.compose.ui.text.TextStyle
         - androidx.compose.ui.text.resolveDefaults
@@ -2495,35 +2435,35 @@ compose:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1638-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1673
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1673–1707)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1640
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1640–1674)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1673-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1708
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1708–1742)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1675
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1675–1709)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1708-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1743
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1743–1766)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1710
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1710–1726)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1743-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-176
       title: androidx.compose.ui.text TextStyle.kt source (lines 176–210)
@@ -2536,7 +2476,7 @@ compose:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-211
-      title: androidx.compose.ui.text TextStyle.kt source (lines 211–237)
+      title: androidx.compose.ui.text TextStyle.kt source (lines 211–239)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
@@ -2545,43 +2485,43 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-238
-      title: androidx.compose.ui.text TextStyle.kt source (lines 238–272)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-240
+      title: androidx.compose.ui.text TextStyle.kt source (lines 240–274)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-238-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-240-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-273
-      title: androidx.compose.ui.text TextStyle.kt source (lines 273–307)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-275
+      title: androidx.compose.ui.text TextStyle.kt source (lines 275–309)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-273-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-275-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-308
-      title: androidx.compose.ui.text TextStyle.kt source (lines 308–342)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-310
+      title: androidx.compose.ui.text TextStyle.kt source (lines 310–344)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-308-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-310-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-343
-      title: androidx.compose.ui.text TextStyle.kt source (lines 343–377)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-345
+      title: androidx.compose.ui.text TextStyle.kt source (lines 345–379)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-343-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-345-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-36
       title: androidx.compose.ui.text TextStyle.kt source (lines 36–70)
@@ -2593,99 +2533,99 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-378
-      title: androidx.compose.ui.text TextStyle.kt source (lines 378–412)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-380
+      title: androidx.compose.ui.text TextStyle.kt source (lines 380–414)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-378-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-380-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-413
-      title: androidx.compose.ui.text TextStyle.kt source (lines 413–447)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-415
+      title: androidx.compose.ui.text TextStyle.kt source (lines 415–449)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-413-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-415-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-448
-      title: androidx.compose.ui.text TextStyle.kt source (lines 448–482)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-450
+      title: androidx.compose.ui.text TextStyle.kt source (lines 450–484)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-448-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-450-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-483
-      title: androidx.compose.ui.text TextStyle.kt source (lines 483–517)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-485
+      title: androidx.compose.ui.text TextStyle.kt source (lines 485–519)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-483-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-485-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-518
-      title: androidx.compose.ui.text TextStyle.kt source (lines 518–552)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui-text
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-518-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-553
-      title: androidx.compose.ui.text TextStyle.kt source (lines 553–587)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-520
+      title: androidx.compose.ui.text TextStyle.kt source (lines 520–554)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-553-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-520-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-588
-      title: androidx.compose.ui.text TextStyle.kt source (lines 588–622)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-555
+      title: androidx.compose.ui.text TextStyle.kt source (lines 555–589)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-555-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-623
-      title: androidx.compose.ui.text TextStyle.kt source (lines 623–657)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-590
+      title: androidx.compose.ui.text TextStyle.kt source (lines 590–624)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.ui:ui-text
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-590-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-625
+      title: androidx.compose.ui.text TextStyle.kt source (lines 625–659)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-625-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-658
-      title: androidx.compose.ui.text TextStyle.kt source (lines 658–692)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-660
+      title: androidx.compose.ui.text TextStyle.kt source (lines 660–694)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-660-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-693
-      title: androidx.compose.ui.text TextStyle.kt source (lines 693–727)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-695
+      title: androidx.compose.ui.text TextStyle.kt source (lines 695–729)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-693-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-695-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-71
       title: androidx.compose.ui.text TextStyle.kt source (lines 71–105)
@@ -2697,85 +2637,85 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-728
-      title: androidx.compose.ui.text TextStyle.kt source (lines 728–762)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-730
+      title: androidx.compose.ui.text TextStyle.kt source (lines 730–764)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-730-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-763
-      title: androidx.compose.ui.text TextStyle.kt source (lines 763–797)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-765
+      title: androidx.compose.ui.text TextStyle.kt source (lines 765–799)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-765-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-798
-      title: androidx.compose.ui.text TextStyle.kt source (lines 798–832)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-800
+      title: androidx.compose.ui.text TextStyle.kt source (lines 800–834)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-800-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-833
-      title: androidx.compose.ui.text TextStyle.kt source (lines 833–867)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-835
+      title: androidx.compose.ui.text TextStyle.kt source (lines 835–869)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-835-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-868
-      title: androidx.compose.ui.text TextStyle.kt source (lines 868–902)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-870
+      title: androidx.compose.ui.text TextStyle.kt source (lines 870–904)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-870-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-903
-      title: androidx.compose.ui.text TextStyle.kt source (lines 903–937)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-905
+      title: androidx.compose.ui.text TextStyle.kt source (lines 905–939)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-905-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-938
-      title: androidx.compose.ui.text TextStyle.kt source (lines 938–972)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-940
+      title: androidx.compose.ui.text TextStyle.kt source (lines 940–974)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-940-source
       relatedIds: []
-    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-973
-      title: androidx.compose.ui.text TextStyle.kt source (lines 973–1007)
+    - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-975
+      title: androidx.compose.ui.text TextStyle.kt source (lines 975–1009)
       aliases:
         - androidx.compose.ui.text.TextStyle
       requires:
         - artifact: androidx.compose.ui:ui-text
           version: null
       sourceIds:
-        - live-androidx-ui-ui-text-ui-text-textstyle-lines-973-source
+        - live-androidx-ui-ui-text-ui-text-textstyle-lines-975-source
       relatedIds: []
 ---
 
@@ -2823,32 +2763,8 @@ import androidx.compose.ui.text.style.TextDecoration
 
 Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 1008–1042)
+## androidx.compose.ui.text TextStyle.kt source (lines 1010–1044)
 
-                    letterSpacing = letterSpacing,
-                    baselineShift = baselineShift,
-                    textGeometricTransform = textGeometricTransform,
-                    localeList = localeList,
-                    background = background,
-                    textDecoration = textDecoration,
-                    shadow = shadow,
-                    platformStyle = platformStyle?.spanStyle,
-                ),
-            paragraphStyle =
-                createParagraphStyle(
-                    textAlign = textAlign ?: TextAlign.Unspecified,
-                    textDirection = textDirection ?: TextDirection.Unspecified,
-                    lineHeight = lineHeight,
-                    textIndent = textIndent,
-                    platformStyle = platformStyle?.paragraphStyle,
-                    lineHeightStyle = lineHeightStyle,
-                    lineBreak = this.lineBreak,
-                    hyphens = this.hyphens,
-                    textMotion = this.textMotion,
-                ),
-            platformStyle = platformStyle,
-        )
-    }
 
     @Deprecated(
         "TextStyle copy constructors that do not take new stable parameters " +
@@ -2860,11 +2776,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1-source](https://and
         color: Color = this.spanStyle.color,
         fontSize: TextUnit = this.spanStyle.fontSize,
         fontWeight: FontWeight? = this.spanStyle.fontWeight,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1043–1077)
-
         fontStyle: FontStyle? = this.spanStyle.fontStyle,
         fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
         fontFamily: FontFamily? = this.spanStyle.fontFamily,
@@ -2889,6 +2800,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source](https://
             spanStyle =
                 // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                 this.spanStyle.copy(
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1010-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1045–1079)
+
                     color = color,
                     fontSize = fontSize,
                     fontWeight = fontWeight,
@@ -2900,12 +2816,35 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1008-source](https://
                     baselineShift = baselineShift,
                     textGeometricTransform = textGeometricTransform,
                     localeList = localeList,
+                    background = background,
+                    textDecoration = textDecoration,
+                    shadow = shadow,
+                    platformStyle = platformStyle?.spanStyle,
+                    drawStyle = this.drawStyle,
+                ),
+            paragraphStyle =
+                createParagraphStyle(
+                    textAlign = textAlign ?: TextAlign.Unspecified,
+                    textDirection = textDirection ?: TextDirection.Unspecified,
+                    lineHeight = lineHeight,
+                    textIndent = textIndent,
+                    platformStyle = platformStyle?.paragraphStyle,
+                    lineHeightStyle = lineHeightStyle,
+                    lineBreak = lineBreak ?: LineBreak.Unspecified,
+                    hyphens = hyphens ?: Hyphens.Unspecified,
+                    textMotion = this.textMotion,
+                ),
+            platformStyle = platformStyle,
+        )
+    }
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1043-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+    @Deprecated(
+        "copy constructors that take nullable TextAlign, " +
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1045-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 106–140)
 
-        shadow: Shadow? = null,
         textAlign: TextAlign? = null,
         textDirection: TextDirection? = null,
         lineHeight: TextUnit = TextUnit.Unspecified,
@@ -2940,35 +2879,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1043-source](https://
             hyphens = Hyphens.Unspecified,
             textMotion = null,
         ),
+        platformStyle = null,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 1078–1112)
+## androidx.compose.ui.text TextStyle.kt source (lines 1080–1114)
 
-                    background = background,
-                    textDecoration = textDecoration,
-                    shadow = shadow,
-                    platformStyle = platformStyle?.spanStyle,
-                    drawStyle = this.drawStyle,
-                ),
-            paragraphStyle =
-                createParagraphStyle(
-                    textAlign = textAlign ?: TextAlign.Unspecified,
-                    textDirection = textDirection ?: TextDirection.Unspecified,
-                    lineHeight = lineHeight,
-                    textIndent = textIndent,
-                    platformStyle = platformStyle?.paragraphStyle,
-                    lineHeightStyle = lineHeightStyle,
-                    lineBreak = lineBreak ?: LineBreak.Unspecified,
-                    hyphens = hyphens ?: Hyphens.Unspecified,
-                    textMotion = this.textMotion,
-                ),
-            platformStyle = platformStyle,
-        )
-    }
-
-    @Deprecated(
-        "copy constructors that take nullable TextAlign, " +
             "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
             "where these parameters are non-nullable. Null value has been replaced by a special " +
             "Unspecified object for performance reason.",
@@ -2980,11 +2896,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-106-source](https://a
         fontWeight: FontWeight? = this.spanStyle.fontWeight,
         fontStyle: FontStyle? = this.spanStyle.fontStyle,
         fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1113–1147)
-
         fontFamily: FontFamily? = this.spanStyle.fontFamily,
         fontFeatureSettings: String? = this.spanStyle.fontFeatureSettings,
         letterSpacing: TextUnit = this.spanStyle.letterSpacing,
@@ -3009,6 +2920,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source](https://
             spanStyle =
                 // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                 this.spanStyle.copy(
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1080-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1115–1149)
+
                     color = color,
                     fontSize = fontSize,
                     fontWeight = fontWeight,
@@ -3020,11 +2936,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1078-source](https://
                     baselineShift = baselineShift,
                     textGeometricTransform = textGeometricTransform,
                     localeList = localeList,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1148–1182)
-
                     background = background,
                     textDecoration = textDecoration,
                     shadow = shadow,
@@ -3049,6 +2960,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source](https://
 
     public fun copy(
         color: Color = this.spanStyle.color,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1115-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1150–1184)
+
         fontSize: TextUnit = this.spanStyle.fontSize,
         fontWeight: FontWeight? = this.spanStyle.fontWeight,
         fontStyle: FontStyle? = this.spanStyle.fontStyle,
@@ -3060,11 +2976,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1113-source](https://
         textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
         localeList: LocaleList? = this.spanStyle.localeList,
         background: Color = this.spanStyle.background,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1183–1217)
-
         textDecoration: TextDecoration? = this.spanStyle.textDecoration,
         shadow: Shadow? = this.spanStyle.shadow,
         drawStyle: DrawStyle? = this.spanStyle.drawStyle,
@@ -3089,6 +3000,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source](https://
                     fontSynthesis = fontSynthesis,
                     fontFamily = fontFamily,
                     fontFeatureSettings = fontFeatureSettings,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1150-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1185–1219)
+
                     letterSpacing = letterSpacing,
                     baselineShift = baselineShift,
                     textGeometricTransform = textGeometricTransform,
@@ -3100,11 +3016,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1148-source](https://
                     drawStyle = drawStyle,
                 ),
             paragraphStyle =
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1218–1252)
-
                 createParagraphStyle(
                     textAlign = textAlign,
                     textDirection = textDirection,
@@ -3129,6 +3040,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source](https://
     )
     public fun copy(
         brush: Brush?,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1185-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1220–1254)
+
         alpha: Float = this.spanStyle.alpha,
         fontSize: TextUnit = this.spanStyle.fontSize,
         fontWeight: FontWeight? = this.spanStyle.fontWeight,
@@ -3140,11 +3056,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1183-source](https://
         baselineShift: BaselineShift? = this.spanStyle.baselineShift,
         textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
         localeList: LocaleList? = this.spanStyle.localeList,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1253–1287)
-
         background: Color = this.spanStyle.background,
         textDecoration: TextDecoration? = this.spanStyle.textDecoration,
         shadow: Shadow? = this.spanStyle.shadow,
@@ -3169,6 +3080,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source](https://
                     fontStyle = fontStyle,
                     fontSynthesis = fontSynthesis,
                     fontFamily = fontFamily,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1220-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1255–1289)
+
                     fontFeatureSettings = fontFeatureSettings,
                     letterSpacing = letterSpacing,
                     baselineShift = baselineShift,
@@ -3180,11 +3096,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1218-source](https://
                     platformStyle = platformStyle?.spanStyle,
                     drawStyle = drawStyle,
                 ),
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1288–1322)
-
             paragraphStyle =
                 createParagraphStyle(
                     textAlign = textAlign ?: TextAlign.Unspecified,
@@ -3209,6 +3120,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source](https://
         fontStyle: FontStyle? = this.spanStyle.fontStyle,
         fontSynthesis: FontSynthesis? = this.spanStyle.fontSynthesis,
         fontFamily: FontFamily? = this.spanStyle.fontFamily,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1255-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1290–1324)
+
         fontFeatureSettings: String? = this.spanStyle.fontFeatureSettings,
         letterSpacing: TextUnit = this.spanStyle.letterSpacing,
         baselineShift: BaselineShift? = this.spanStyle.baselineShift,
@@ -3220,11 +3136,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1253-source](https://
         drawStyle: DrawStyle? = this.spanStyle.drawStyle,
         textAlign: TextAlign = this.paragraphStyle.textAlign,
         textDirection: TextDirection = this.paragraphStyle.textDirection,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1323–1357)
-
         lineHeight: TextUnit = this.paragraphStyle.lineHeight,
         textIndent: TextIndent? = this.paragraphStyle.textIndent,
         platformStyle: PlatformTextStyle? = this.platformStyle,
@@ -3249,6 +3160,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source](https://
                     textGeometricTransform = textGeometricTransform,
                     localeList = localeList,
                     background = background,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1290-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1325–1359)
+
                     textDecoration = textDecoration,
                     shadow = shadow,
                     platformStyle = platformStyle?.spanStyle,
@@ -3260,11 +3176,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1288-source](https://
                     textDirection = textDirection,
                     lineHeight = lineHeight,
                     textIndent = textIndent,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1358–1392)
-
                     platformStyle = platformStyle?.paragraphStyle,
                     lineHeightStyle = lineHeightStyle,
                     lineBreak = lineBreak,
@@ -3290,6 +3201,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source](https://
     public val alpha: Float
         get() = this.spanStyle.alpha
 
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1325-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1360–1394)
+
+
     /**
      * The size of glyphs to use when painting the text. This may be [TextUnit.Unspecified] for
      * inheriting from another [TextStyle].
@@ -3300,11 +3216,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1323-source](https://
     /** The typeface thickness to use when painting the text (e.g., bold). */
     public val fontWeight: FontWeight?
         get() = this.spanStyle.fontWeight
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1393–1427)
-
 
     /** The typeface variant to use when drawing the letters (e.g., italic). */
     public val fontStyle: FontStyle?
@@ -3329,6 +3240,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source](https://
     public val fontFeatureSettings: String?
         get() = this.spanStyle.fontFeatureSettings
 
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1360-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1395–1429)
+
     /** The amount of space to add between each letter. */
     public val letterSpacing: TextUnit
         get() = this.spanStyle.letterSpacing
@@ -3341,11 +3257,34 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1358-source](https://
     public val textGeometricTransform: TextGeometricTransform?
         get() = this.spanStyle.textGeometricTransform
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1393-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+    /** The locale list used to select region-specific glyphs. */
+    public val localeList: LocaleList?
+        get() = this.spanStyle.localeList
+
+    /** The background color for the text. */
+    public val background: Color
+        get() = this.spanStyle.background
+
+    /** The decorations to paint on the text (e.g., an underline). */
+    public val textDecoration: TextDecoration?
+        get() = this.spanStyle.textDecoration
+
+    /** The shadow effect applied on the text. */
+    public val shadow: Shadow?
+        get() = this.spanStyle.shadow
+
+    /** Drawing style of text, whether fill in the text while drawing or stroke around the edges. */
+    public val drawStyle: DrawStyle?
+        get() = this.spanStyle.drawStyle
+
+    /** The alignment of the text within the lines of the paragraph. */
+    public val textAlign: TextAlign
+        get() = this.paragraphStyle.textAlign
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1395-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 141–175)
 
-        platformStyle = null,
     )
 
     @Deprecated(
@@ -3380,35 +3319,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1393-source](https://
             color = color,
             fontSize = fontSize,
             fontWeight = fontWeight,
+            fontStyle = fontStyle,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 1428–1462)
+## androidx.compose.ui.text TextStyle.kt source (lines 1430–1464)
 
-
-    /** The locale list used to select region-specific glyphs. */
-    public val localeList: LocaleList?
-        get() = this.spanStyle.localeList
-
-    /** The background color for the text. */
-    public val background: Color
-        get() = this.spanStyle.background
-
-    /** The decorations to paint on the text (e.g., an underline). */
-    public val textDecoration: TextDecoration?
-        get() = this.spanStyle.textDecoration
-
-    /** The shadow effect applied on the text. */
-    public val shadow: Shadow?
-        get() = this.spanStyle.shadow
-
-    /** Drawing style of text, whether fill in the text while drawing or stroke around the edges. */
-    public val drawStyle: DrawStyle?
-        get() = this.spanStyle.drawStyle
-
-    /** The alignment of the text within the lines of the paragraph. */
-    public val textAlign: TextAlign
-        get() = this.paragraphStyle.textAlign
 
     @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
     @get:JvmName("getTextAlign-buA522U") // b/320819734
@@ -3420,11 +3336,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-141-source](https://a
      * The algorithm to be used to resolve the final text and paragraph direction: Left To Right or
      * Right To Left. If no value is provided the system will use the [LayoutDirection] as the
      * primary signal.
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1463–1497)
-
      */
     public val textDirection: TextDirection
         get() = this.paragraphStyle.textDirection
@@ -3449,6 +3360,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source](https://
      *
      * The configuration is applied only when a [lineHeight] is defined.
      *
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1430-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1465–1499)
+
      * When null, [LineHeightStyle.Default] is used.
      */
     public val lineHeightStyle: LineHeightStyle?
@@ -3460,11 +3376,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1428-source](https://
 
     @Deprecated("Kept for backwards compatibility.", level = DeprecationLevel.WARNING)
     @get:JvmName("getHyphens-EaSxIns") // b/320819734
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1498–1532)
-
     @Suppress("unused", "RedundantNullableReturnType", "PropertyName")
     public val deprecated_boxing_hyphens: Hyphens?
         get() = this.hyphens
@@ -3489,7 +3400,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source](https://
 
         if (spanStyle != other.spanStyle) return false
         if (paragraphStyle != other.paragraphStyle) return false
-        if (!PackedTextStylesLatch.isEnabled && platformStyle != other.platformStyle) return false
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1500–1534)
+
 
         return true
     }
@@ -3500,11 +3415,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1463-source](https://
      *
      * The attributes that do not require a layout change are color, textDecoration and shadow.
      *
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1498-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1533–1567)
-
      * Majority of attributes change text layout, and examples are line height, font properties,
      * font size, locale etc.
      *
@@ -3525,31 +3435,24 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1498-source](https://
     override fun hashCode(): Int {
         var result = spanStyle.hashCode()
         result = 31 * result + paragraphStyle.hashCode()
-        // When PackedTextStylesLatch is enabled, platformStyle is strictly derived from
-        // spanStyle.platformStyle and paragraphStyle.platformStyle, which are already folded
-        // into spanStyle and paragraphStyle packed hashes.
-        if (!PackedTextStylesLatch.isEnabled) {
-            result = 31 * result + (platformStyle?.hashCode() ?: 0)
-        }
+        // platformStyle is strictly derived from spanStyle.platformStyle and
+        // paragraphStyle.platformStyle, which are already folded into their packed hashes.
         return result
     }
+
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1535–1569)
 
     internal fun hashCodeLayoutAffectingAttributes(): Int {
         var result = spanStyle.hashCodeLayoutAffectingAttributes()
         result = 31 * result + paragraphStyle.hashCode()
-        // When PackedTextStylesLatch is enabled, platformStyle is strictly a function of
-        // (spanStyle.platformStyle, paragraphStyle.platformStyle), which are already hashed via
+        // platformStyle is strictly a function of (spanStyle.platformStyle,
+        // paragraphStyle.platformStyle), which are already hashed via
         // SpanStyle.LAYOUT_BITS (HAS_PLATFORM_STYLE) and ParagraphStyle.bits (PLATFORM_STYLE_MASK).
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1533-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1568–1602)
-
         // Any future PlatformTextStyle-only field added to TextStyle must also update
         // hasSameLayoutAffectingAttributes and hashCodeLayoutAffectingAttributes.
-        if (!PackedTextStylesLatch.isEnabled) {
-            result = 31 * result + (platformStyle?.hashCode() ?: 0)
-        }
         return result
     }
 
@@ -3577,14 +3480,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1533-source](https://
             "lineHeight=$lineHeight, " +
             "textIndent=$textIndent, " +
             "platformStyle=$platformStyle, " +
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1570–1604)
+
             "lineHeightStyle=$lineHeightStyle, " +
             "lineBreak=$lineBreak, " +
             "hyphens=$hyphens, " +
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1568-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1603–1637)
-
             "textMotion=$textMotion" +
             ")"
     }
@@ -3610,9 +3513,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1568-source](https://
 public fun lerp(start: TextStyle, stop: TextStyle, fraction: Float): TextStyle {
     val lerpedSpan = lerp(start.toSpanStyle(), stop.toSpanStyle(), fraction)
     val lerpedPara = lerp(start.toParagraphStyle(), stop.toParagraphStyle(), fraction)
-    if (!PackedTextStylesLatch.isEnabled) {
-        return TextStyle(spanStyle = lerpedSpan, paragraphStyle = lerpedPara)
-    }
     return TextStyle(
         spanStyle = lerpedSpan,
         paragraphStyle = lerpedPara,
@@ -3621,9 +3521,9 @@ public fun lerp(start: TextStyle, stop: TextStyle, fraction: Float): TextStyle {
                 spanStyle = lerpedSpan,
                 paragraphStyle = lerpedPara,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1603-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 1638–1672)
+## androidx.compose.ui.text TextStyle.kt source (lines 1605–1639)
 
                 primaryCandidate = if (fraction < 0.5f) start.platformStyle else stop.platformStyle,
                 secondaryCandidate =
@@ -3658,20 +3558,13 @@ private object ResolvedDefaultTextStyles {
  * @return resolved text style.
  */
 public fun resolveDefaults(style: TextStyle, direction: LayoutDirection): TextStyle {
-    if (!PackedTextStylesLatch.isEnabled) {
-        return TextStyle(
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1638-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1673–1707)
-
-            spanStyle = resolveSpanStyleDefaults(style.spanStyle),
-            paragraphStyle = resolveParagraphStyleDefaults(style.paragraphStyle, direction),
-            platformStyle = style.platformStyle,
-        )
-    }
     if (style === TextStyle.Default) {
         return if (direction == LayoutDirection.Ltr) {
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1640–1674)
+
             ResolvedDefaultTextStyles.Ltr
         } else {
             ResolvedDefaultTextStyles.Rtl
@@ -3700,11 +3593,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1638-source](https://
         spanStyle = resolvedSpan,
         paragraphStyle = resolvedPara,
         platformStyle = style.platformStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1673-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1708–1742)
-
     )
 }
 
@@ -3712,6 +3600,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1673-source](https://
 internal fun resolveTextDirection(
     layoutDirection: LayoutDirection,
     textDirection: TextDirection,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1675–1709)
+
 ): TextDirection {
     // Each arm uses an inner if-else (single reference compare against LayoutDirection.Ltr) rather
     // than compound `when` conditions, which would emit extra branch targets and repeated loads.
@@ -3740,11 +3633,6 @@ private fun selectOrCreatePlatformStyle(
 ): PlatformTextStyle? {
     if (primaryCandidate == null && secondaryCandidate == null) return null
     val spanPlatform = spanStyle.platformStyle
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1708-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1743–1766)
-
     val paraPlatform = paragraphStyle.platformStyle
     if (spanPlatform == null && paraPlatform == null) return null
     return when {
@@ -3752,6 +3640,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1708-source](https://
             spanPlatform == primaryCandidate.spanStyle &&
             paraPlatform == primaryCandidate.paragraphStyle -> primaryCandidate
         secondaryCandidate != null &&
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1710–1726)
+
             spanPlatform == secondaryCandidate.spanStyle &&
             paraPlatform == secondaryCandidate.paragraphStyle -> secondaryCandidate
         else -> createPlatformTextStyleInternal(spanPlatform, paraPlatform)
@@ -3770,11 +3663,10 @@ private fun createPlatformTextStyleInternal(
 }
 
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1743-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 176–210)
 
-            fontStyle = fontStyle,
             fontSynthesis = fontSynthesis,
             fontFamily = fontFamily,
             fontFeatureSettings = fontFeatureSettings,
@@ -3809,12 +3701,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1743-source](https://
      * @param color The text color.
      * @param fontSize The size of glyphs to use when painting the text. This may be
      *   [TextUnit.Unspecified] for inheriting from another [TextStyle].
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 211–237)
-
      * @param fontWeight The typeface thickness to use when painting the text (e.g., bold).
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 211–239)
+
      * @param fontStyle The typeface variant to use when drawing the letters (e.g., italic).
      * @param fontSynthesis Whether to synthesize font weight and/or style when the requested weight
      *   or style cannot be found in the provided font family.
@@ -3841,14 +3733,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-176-source](https://a
      *   and bottom of last line. The configuration is applied only when a [lineHeight] is defined.
      *   When null, [LineHeightStyle.Default] is used.
      * @param lineBreak The line breaking configuration for the text.
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 238–272)
-
      * @param hyphens The configuration of hyphenation.
      */
     @Deprecated(
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 240–274)
+
         "TextStyle constructors that do not take new stable parameters " +
             "like TextMotion are deprecated. Please use the new stable " +
             "constructor.",
@@ -3881,14 +3773,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-211-source](https://a
         createSpanStyle(
             color = color,
             fontSize = fontSize,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-238-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 273–307)
-
             fontWeight = fontWeight,
             fontStyle = fontStyle,
             fontSynthesis = fontSynthesis,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-240-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 275–309)
+
             fontFamily = fontFamily,
             fontFeatureSettings = fontFeatureSettings,
             letterSpacing = letterSpacing,
@@ -3921,14 +3813,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-238-source](https://a
         level = DeprecationLevel.HIDDEN,
     )
     public constructor(
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-273-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 308–342)
-
         color: Color = Color.Unspecified,
         fontSize: TextUnit = TextUnit.Unspecified,
         fontWeight: FontWeight? = null,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-275-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 310–344)
+
         fontStyle: FontStyle? = null,
         fontSynthesis: FontSynthesis? = null,
         fontFamily: FontFamily? = null,
@@ -3961,14 +3853,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-273-source](https://a
             fontFeatureSettings = fontFeatureSettings,
             letterSpacing = letterSpacing,
             baselineShift = baselineShift,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-308-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 343–377)
-
             textGeometricTransform = textGeometricTransform,
             localeList = localeList,
             background = background,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-310-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 345–379)
+
             textDecoration = textDecoration,
             shadow = shadow,
             platformStyle = platformStyle?.spanStyle,
@@ -4001,8 +3893,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-308-source](https://a
      *   is missing in [fontFamily]
      * @param fontFamily font family for rendering
      * @param fontFeatureSettings advanced font features in CSS format (e.g., "smcp" for small caps)
+     * @param letterSpacing amount of space (in SP or EM) to add between letters. If
+     *   [TextUnit.Unspecified], inherits from parent.
+     * @param baselineShift vertical shift amount from the baseline (e.g., for superscript or
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-343-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-345-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 36–70)
 
@@ -4037,18 +3932,15 @@ internal constructor(
     public val platformStyle: PlatformTextStyle? =
         if (
             platformStyle != null &&
-                PackedTextStylesLatch.isEnabled &&
                 platformStyle.spanStyle == null &&
                 platformStyle.paragraphStyle == null
         ) {
+            null
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 378–412)
+## androidx.compose.ui.text TextStyle.kt source (lines 380–414)
 
-     * @param letterSpacing amount of space (in SP or EM) to add between letters. If
-     *   [TextUnit.Unspecified], inherits from parent.
-     * @param baselineShift vertical shift amount from the baseline (e.g., for superscript or
      *   subscript)
      * @param textGeometricTransform geometric transformation to apply
      * @param localeList locale list for region-specific glyphs
@@ -4081,14 +3973,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-36-source](https://an
         localeList: LocaleList? = null,
         background: Color = Color.Unspecified,
         textDecoration: TextDecoration? = null,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-378-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 413–447)
-
         shadow: Shadow? = null,
         drawStyle: DrawStyle? = null,
         textAlign: TextAlign = TextAlign.Unspecified,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-380-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 415–449)
+
         textDirection: TextDirection = TextDirection.Unspecified,
         lineHeight: TextUnit = TextUnit.Unspecified,
         textIndent: TextIndent? = null,
@@ -4121,14 +4013,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-378-source](https://a
             textDirection = textDirection,
             lineHeight = lineHeight,
             textIndent = textIndent,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-413-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 448–482)
-
             platformStyle = platformStyle?.paragraphStyle,
             lineHeightStyle = lineHeightStyle,
             lineBreak = lineBreak,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-415-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 450–484)
+
             hyphens = hyphens,
             textMotion = textMotion,
         ),
@@ -4161,14 +4053,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-413-source](https://a
      * @param drawStyle drawing style (fill or stroke)
      * @param textAlign alignment of the text within the lines of the paragraph.
      * @param textDirection [TextDirection] direction resolution algorithm, defaults to
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-448-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 483–517)
-
      *   [LayoutDirection] signal
      * @param lineHeight line height
      * @param textIndent paragraph indentation
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-450-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 485–519)
+
      * @param platformStyle platform-specific parameters
      * @param lineHeightStyle line height distribution configuration
      * @param lineBreak line breaking rules
@@ -4201,14 +4093,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-448-source](https://a
         lineBreak: LineBreak = LineBreak.Unspecified,
         hyphens: Hyphens = Hyphens.Unspecified,
         textMotion: TextMotion? = null,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-483-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 518–552)
-
     ) : this(
         createSpanStyle(
             brush = brush,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-485-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 520–554)
+
             alpha = alpha,
             fontSize = fontSize,
             fontWeight = fontWeight,
@@ -4241,14 +4133,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-483-source](https://a
     )
 
     @Deprecated(
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-518-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 553–587)
-
         "TextStyle constructors that take nullable TextAlign, " +
             "TextDirection, LineBreak, and Hyphens are deprecated. Please use a new constructor " +
             "where these parameters are non-nullable. Null value has been replaced by a special " +
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-520-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 555–589)
+
             "Unspecified object for performance reason.",
         level = DeprecationLevel.HIDDEN,
     )
@@ -4281,14 +4173,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-518-source](https://a
     ) : this(
         createSpanStyle(
             brush = brush,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-553-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 588–622)
-
             alpha = alpha,
             fontSize = fontSize,
             fontWeight = fontWeight,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-555-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 590–624)
+
             fontStyle = fontStyle,
             fontSynthesis = fontSynthesis,
             fontFamily = fontFamily,
@@ -4321,14 +4213,14 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-553-source](https://a
 
     @Stable public fun toParagraphStyle(): ParagraphStyle = paragraphStyle
 
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 623–657)
-
     /**
      * Merges this style with [other].
      *
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-590-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 625–659)
+
      * Properties of [other] take precedence when they are not unspecified (e.g.
      * [Color.Unspecified]). Returns this if [other] is null or [TextStyle.Default].
      *
@@ -4336,7 +4228,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source](https://a
      */
     @Stable
     public fun merge(other: TextStyle? = null): TextStyle {
-        if (!PackedTextStylesLatch.isEnabled) return mergeLegacy(other)
         if (other == null || other === Default || other === this) return this
         if (this === Default) return other
         val mergedSpan = spanStyle.merge(other.spanStyle)
@@ -4350,22 +4241,9 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-588-source](https://a
         )
     }
 
-    private fun mergeLegacy(other: TextStyle?): TextStyle {
-        if (other == null || other == Default) return this
-        return TextStyle(
-            spanStyle = toSpanStyle().merge(other.toSpanStyle()),
-            paragraphStyle = toParagraphStyle().merge(other.toParagraphStyle()),
-        )
-    }
-
     private fun mergePlatformStyle(
         mergedSpan: SpanStyle,
         mergedPara: ParagraphStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 658–692)
-
         otherPlatform: PlatformTextStyle?,
     ): PlatformTextStyle? =
         selectOrCreatePlatformStyle(
@@ -4378,6 +4256,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source](https://a
     /**
      * Merges this style with individual styling parameters.
      *
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-625-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 660–694)
+
      * Similar to [merge] but avoids allocation if parameters are default.
      *
      * Always use this method over the [merge] (taking [TextStyle]) overload when you do not already
@@ -4401,11 +4284,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-623-source](https://a
         fontFamily: FontFamily? = null,
         fontFeatureSettings: String? = null,
         letterSpacing: TextUnit = TextUnit.Unspecified,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 693–727)
-
         baselineShift: BaselineShift? = null,
         textGeometricTransform: TextGeometricTransform? = null,
         localeList: LocaleList? = null,
@@ -4418,6 +4296,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source](https://a
         lineHeight: TextUnit = TextUnit.Unspecified,
         textIndent: TextIndent? = null,
         lineHeightStyle: LineHeightStyle? = null,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-660-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 695–729)
+
         lineBreak: LineBreak = LineBreak.Unspecified,
         hyphens: Hyphens = Hyphens.Unspecified,
         platformStyle: PlatformTextStyle? = null,
@@ -4441,12 +4324,23 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-658-source](https://a
                 background = background,
                 textDecoration = textDecoration,
                 shadow = shadow,
+                platformStyle = platformStyle?.spanStyle,
+                drawStyle = drawStyle,
+            )
+        val mergedParagraphStyle: ParagraphStyle =
+            paragraphStyle.fastMerge(
+                textAlign = textAlign,
+                textDirection = textDirection,
+                lineHeight = lineHeight,
+                textIndent = textIndent,
+                platformStyle = platformStyle?.paragraphStyle,
+                lineHeightStyle = lineHeightStyle,
+                lineBreak = lineBreak,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-693-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-695-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 71–105)
 
-            null
         } else {
             platformStyle
         }
@@ -4481,31 +4375,17 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-693-source](https://a
         localeList: LocaleList? = null,
         background: Color = Color.Unspecified,
         textDecoration: TextDecoration? = null,
+        shadow: Shadow? = null,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
-## androidx.compose.ui.text TextStyle.kt source (lines 728–762)
+## androidx.compose.ui.text TextStyle.kt source (lines 730–764)
 
-                platformStyle = platformStyle?.spanStyle,
-                drawStyle = drawStyle,
-            )
-        val mergedParagraphStyle: ParagraphStyle =
-            paragraphStyle.fastMerge(
-                textAlign = textAlign,
-                textDirection = textDirection,
-                lineHeight = lineHeight,
-                textIndent = textIndent,
-                platformStyle = platformStyle?.paragraphStyle,
-                lineHeightStyle = lineHeightStyle,
-                lineBreak = lineBreak,
                 hyphens = hyphens,
                 textMotion = textMotion,
             )
         if (spanStyle === mergedSpanStyle && paragraphStyle === mergedParagraphStyle) {
             return this
-        }
-        if (!PackedTextStylesLatch.isEnabled) {
-            return TextStyle(mergedSpanStyle, mergedParagraphStyle)
         }
         return TextStyle(
             spanStyle = mergedSpanStyle,
@@ -4521,11 +4401,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-71-source](https://an
             "where these parameters are non-nullable. Null value has been replaced by a special " +
             "Unspecified object for performance reason.",
         level = DeprecationLevel.HIDDEN,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 763–797)
-
     )
     @Stable
     public fun merge(
@@ -4541,6 +4416,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source](https://a
         textGeometricTransform: TextGeometricTransform? = null,
         localeList: LocaleList? = null,
         background: Color = Color.Unspecified,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-730-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 765–799)
+
         textDecoration: TextDecoration? = null,
         shadow: Shadow? = null,
         drawStyle: DrawStyle? = null,
@@ -4561,11 +4441,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-728-source](https://a
                 alpha = Float.NaN,
                 fontSize = fontSize,
                 fontWeight = fontWeight,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 798–832)
-
                 fontStyle = fontStyle,
                 fontSynthesis = fontSynthesis,
                 fontFamily = fontFamily,
@@ -4581,6 +4456,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source](https://a
                 drawStyle = drawStyle,
             )
         val mergedParagraphStyle: ParagraphStyle =
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-765-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 800–834)
+
             paragraphStyle.fastMerge(
                 textAlign = textAlign ?: TextAlign.Unspecified,
                 textDirection = textDirection ?: TextDirection.Unspecified,
@@ -4595,17 +4475,9 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-763-source](https://a
         if (spanStyle === mergedSpanStyle && paragraphStyle === mergedParagraphStyle) {
             return this
         }
-        if (!PackedTextStylesLatch.isEnabled) {
-            return TextStyle(mergedSpanStyle, mergedParagraphStyle)
-        }
         return TextStyle(
             spanStyle = mergedSpanStyle,
             paragraphStyle = mergedParagraphStyle,
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 833–867)
-
             platformStyle =
                 mergePlatformStyle(mergedSpanStyle, mergedParagraphStyle, platformStyle),
         )
@@ -4618,15 +4490,17 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source](https://a
      */
     @Stable
     public fun merge(other: SpanStyle): TextStyle {
-        if (!PackedTextStylesLatch.isEnabled) {
-            return TextStyle(spanStyle = spanStyle.merge(other), paragraphStyle = paragraphStyle)
-        }
         val mergedSpan = spanStyle.merge(other)
         if (mergedSpan === spanStyle) return this
         val mergedPlatform =
             if (
                 other.platformStyle == null || mergedSpan.platformStyle == spanStyle.platformStyle
             ) {
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-800-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 835–869)
+
                 this.platformStyle
             } else {
                 createPlatformTextStyleInternal(
@@ -4641,11 +4515,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-798-source](https://a
         )
     }
 
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 868–902)
-
     /**
      * Returns a new text style that is a combination of this style and the given [other] style.
      *
@@ -4653,9 +4522,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source](https://a
      */
     @Stable
     public fun merge(other: ParagraphStyle): TextStyle {
-        if (!PackedTextStylesLatch.isEnabled) {
-            return TextStyle(spanStyle = spanStyle, paragraphStyle = paragraphStyle.merge(other))
-        }
         val mergedPara = paragraphStyle.merge(other)
         if (mergedPara === paragraphStyle) return this
         val mergedPlatform =
@@ -4670,6 +4536,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source](https://a
                     mergedPara.platformStyle,
                 )
             }
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-835-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 870–904)
+
         return TextStyle(
             spanStyle = spanStyle,
             paragraphStyle = mergedPara,
@@ -4681,11 +4552,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-833-source](https://a
     @Stable public operator fun plus(other: TextStyle): TextStyle = this.merge(other)
 
     /** Plus operator overload that applies a [merge]. */
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 903–937)
-
     @Stable public operator fun plus(other: ParagraphStyle): TextStyle = this.merge(other)
 
     /** Plus operator overload that applies a [merge]. */
@@ -4710,6 +4576,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source](https://a
         textGeometricTransform: TextGeometricTransform? = this.spanStyle.textGeometricTransform,
         localeList: LocaleList? = this.spanStyle.localeList,
         background: Color = this.spanStyle.background,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-870-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 905–939)
+
         textDecoration: TextDecoration? = this.spanStyle.textDecoration,
         shadow: Shadow? = this.spanStyle.shadow,
         textAlign: TextAlign? = this.paragraphStyle.textAlign,
@@ -4721,11 +4592,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-868-source](https://a
             spanStyle =
                 // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
                 this.spanStyle.copy(
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 938–972)
-
                     color = color,
                     fontSize = fontSize,
                     fontWeight = fontWeight,
@@ -4750,6 +4616,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source](https://a
                     platformStyle = this.paragraphStyle.platformStyle,
                     lineHeightStyle = this.lineHeightStyle,
                     lineBreak = this.lineBreak,
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-905-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 940–974)
+
                     hyphens = this.hyphens,
                     textMotion = this.textMotion,
                 ),
@@ -4761,11 +4632,6 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-903-source](https://a
         "TextStyle copy constructors that do not take new stable parameters " +
             "like LineHeightStyle, LineBreak, Hyphens are deprecated. Please use the new stable " +
             "copy constructor.",
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 973–1007)
-
         level = DeprecationLevel.HIDDEN,
     )
     public fun copy(
@@ -4790,6 +4656,11 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source](https://a
         platformStyle: PlatformTextStyle? = this.platformStyle,
         lineHeightStyle: LineHeightStyle? = this.paragraphStyle.lineHeightStyle,
     ): TextStyle {
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-940-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 975–1009)
+
         return TextStyle(
             spanStyle =
                 // SpanStyle.copy preserves existing brush when color == this.spanStyle.color.
@@ -4801,5 +4672,29 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-938-source](https://a
                     fontSynthesis = fontSynthesis,
                     fontFamily = fontFamily,
                     fontFeatureSettings = fontFeatureSettings,
+                    letterSpacing = letterSpacing,
+                    baselineShift = baselineShift,
+                    textGeometricTransform = textGeometricTransform,
+                    localeList = localeList,
+                    background = background,
+                    textDecoration = textDecoration,
+                    shadow = shadow,
+                    platformStyle = platformStyle?.spanStyle,
+                ),
+            paragraphStyle =
+                createParagraphStyle(
+                    textAlign = textAlign ?: TextAlign.Unspecified,
+                    textDirection = textDirection ?: TextDirection.Unspecified,
+                    lineHeight = lineHeight,
+                    textIndent = textIndent,
+                    platformStyle = platformStyle?.paragraphStyle,
+                    lineHeightStyle = lineHeightStyle,
+                    lineBreak = this.lineBreak,
+                    hyphens = this.hyphens,
+                    textMotion = this.textMotion,
+                ),
+            platformStyle = platformStyle,
+        )
+    }
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-973-source](https://android.googlesource.com/platform/frameworks/support/+/9f2d8dbb1abcac474493625d39046a7d76e2fb22/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-975-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)

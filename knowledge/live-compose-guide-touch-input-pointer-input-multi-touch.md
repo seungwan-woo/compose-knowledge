@@ -9,8 +9,8 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-multi-touch-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/multi-touch#main-content
-    revision: web:compose-guide-touch-input-pointer-input-multi-touch:content@sha256:135355fab6c346847a3a817f712a3826f9abf65178c95a4e5ab70d8cd53ac462
-    sha256: 6d9cfb6f3dc97045fd3eab22d5ef9e7b1531e6b742a1a75cb34de217a989e612
+    revision: web:compose-guide-touch-input-pointer-input-multi-touch:content@sha256:bd5b50bf5ae65068cf46fdbf66b6b518a9337e38aa7d74391213d647a01e8d1c
+    sha256: 2a90c067f69a1e4080cf3d87cb2772e166ebc1bfb6adcde62bc825bb588eff3a
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To detect multitouch gestures used for panning, zooming and rotating, you can use the transformable modifier. This modifier does not transform elements by itself, it only detects the gestures.
@@ -28,8 +28,10 @@ sources:
           }
           Box(
               Modifier
-                  // apply other transformations like rotation and zoom
-                  // on the pizza slice emoji
+                  // add transformable to listen to multitouch transformation events
+                  // before applying graphicsLayer transformations
+                  .transformable(state = state)
+                  // apply transformations like scale, rotation, and translation
                   .graphicsLayer(
                       scaleX = scale,
                       scaleY = scale,
@@ -37,9 +39,6 @@ sources:
                       translationX = offset.x,
                       translationY = offset.y
                   )
-                  // add transformable to listen to multitouch transformation events
-                  // after offset
-                  .transformable(state = state)
                   .background(Color.Blue)
                   .fillMaxSize()
           )
@@ -105,8 +104,10 @@ private fun TransformableSample() {
     }
     Box(
         Modifier
-            // apply other transformations like rotation and zoom
-            // on the pizza slice emoji
+            // add transformable to listen to multitouch transformation events
+            // before applying graphicsLayer transformations
+            .transformable(state = state)
+            // apply transformations like scale, rotation, and translation
             .graphicsLayer(
                 scaleX = scale,
                 scaleY = scale,
@@ -114,9 +115,6 @@ private fun TransformableSample() {
                 translationX = offset.x,
                 translationY = offset.y
             )
-            // add transformable to listen to multitouch transformation events
-            // after offset
-            .transformable(state = state)
             .background(Color.Blue)
             .fillMaxSize()
     )

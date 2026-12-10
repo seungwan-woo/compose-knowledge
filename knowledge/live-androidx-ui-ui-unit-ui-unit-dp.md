@@ -53,17 +53,14 @@ sources:
       import kotlin.math.max
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 106
     endLine: 140
-    sha256: 4fde2366e121e1f7127df45a9362ea264df6dc091a2948bc6c6fd06067f7c897
+    sha256: 9b21ffbcbc46175049c1a95ac46094db69a66a478fbb81790b43474f7b527b0a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  get() = Dp(0f)
-
-              /** Infinite dp dimension. */
+    excerpt: |2
               @Stable
               public val Infinity: Dp
                   get() = Dp(Float.POSITIVE_INFINITY)
@@ -96,19 +93,18 @@ sources:
 
       /** Create a [Dp] using an [Int]: val left = 10 val x = left.dp // -- or -- val y = 10.dp */
       @Stable
+      public inline val Int.dp: Dp
+          get() = Dp(this.toFloat())
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 141
     endLine: 175
-    sha256: 8572bcd2ea2aa46888e2b028cdcbcfa18d00b7bdd49aba4a634cd90dc0edfdf1
+    sha256: dd612acbd27bc97cb8f3e4fdfccbc00a1b224a44caa2dc93be87f77e039994b3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
-      public inline val Int.dp: Dp
-          get() = Dp(this.toFloat())
-
       /** Create a [Dp] using a [Double]: val left = 10.0 val x = left.dp // -- or -- val y = 10.0.dp */
       @Stable
       public inline val Double.dp: Dp
@@ -141,20 +137,20 @@ sources:
        * @return this value if it's in the range, or [minimumValue] if this value is less than
        *   [minimumValue], or [maximumValue] if this value is greater than [maximumValue].
        */
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-176-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 176
-    endLine: 210
-    sha256: c22d7380a7f0698b400a176cb1d099831afa84d48248de9ed623d9b63c282f51
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       @Stable
       public inline fun Dp.coerceIn(minimumValue: Dp, maximumValue: Dp): Dp =
           Dp(value.coerceIn(minimumValue.value, maximumValue.value))
-
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-176-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 176
+    endLine: 210
+    sha256: 2f8b98daddc43237f9e246b6f4950d0e65be9d219f08c04e8759838dc3709632
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /**
        * Ensures that this value is not less than the specified [minimumValue].
        *
@@ -186,19 +182,19 @@ sources:
        * interpolation has not started, returning [start] (or something equivalent to [start]), 1.0
        * meaning that the interpolation has finished, returning [stop] (or something equivalent to
        * [stop]), and values in between meaning that the interpolation is at the relevant point on the
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 211
-    endLine: 245
-    sha256: 1b4ec634660b1d5e65312b0acb02a75274a1550b826fa60afcdf4430160139d5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * timeline between [start] and [stop]. The interpolation can be extrapolated beyond 0.0 and 1.0, so
        * negative values and values greater than 1.0 are valid.
        */
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 211
+    endLine: 245
+    sha256: 6f76f93c005424a3053318cf24590f6910fecd0a43e4cc24240eebf62b403c4e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
       @Stable
       public fun lerp(start: Dp, stop: Dp, fraction: Float): Dp {
           // +0f to normalize -0f
@@ -231,19 +227,18 @@ sources:
       public value class DpOffset(public val packedValue: Long) {
           /** The horizontal aspect of the offset in [Dp] */
           @Stable
+          public val x: Dp
+              get() = unpackFloat1(packedValue).dp
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 246
     endLine: 280
-    sha256: 28341b7d49c06377dbfdd3d04dd00b6d01f8a46ead3871bc031b1266f08d455c
+    sha256: 69f6321c0bb8e7a232d8d47d46887f7e48637d2c99b1c8160761cdecc716a8be
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-          public val x: Dp
-              get() = unpackFloat1(packedValue).dp
-
+    excerpt: |2-
           /** The vertical aspect of the offset in [Dp] */
           @Stable
           public val y: Dp
@@ -275,19 +270,20 @@ sources:
               /** A [DpOffset] with 0 DP [x] and 0 DP [y] values. */
               public val Zero: DpOffset
                   get() = DpOffset(0x0L)
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-281-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 281
-    endLine: 315
-    sha256: d1453dd9e585ddc85e7dc3f784ff8693e776296d1444881ef01cfb568a36e0cd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
               /**
                * Represents an offset whose [x] and [y] are unspecified. This is usually a replacement for
                * `null` when a primitive value is desired. Access to [x] or [y] on an unspecified offset
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-281-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 281
+    endLine: 315
+    sha256: 504cdef3c27c8c6a011c3da80447e5cedc7ff828233eede93c954e74ccb54ea0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                * is not allowed.
                */
               public val Unspecified: DpOffset
@@ -320,19 +316,19 @@ sources:
        * meaning that the interpolation has finished, returning [stop] (or something equivalent to
        * [stop]), and values in between meaning that the interpolation is at the relevant point on the
        * timeline between [start] and [stop]. The interpolation can be extrapolated beyond 0.0 and 1.0, so
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 316
-    endLine: 350
-    sha256: 4c74f04aa9ccca4030434d2f331a4551d371f54d6b669209477d88b52f041b71
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * negative values and values greater than 1.0 are valid.
        */
       @Stable
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 316
+    endLine: 350
+    sha256: ada8ceca6fedd286d0bb2d4c4b0d37b67e09e1f8df1aabedf4eca1bcc468930c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       public fun lerp(start: DpOffset, stop: DpOffset, fraction: Float): DpOffset =
           DpOffset(
               packFloats(lerp(start.x, stop.x, fraction).value, lerp(start.y, stop.y, fraction).value)
@@ -365,19 +361,19 @@ sources:
           /** Subtract a [DpSize] from another one. */
           @Stable
           public operator fun minus(other: DpSize): DpSize =
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-351-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 351
-    endLine: 385
-    sha256: b659da3c0a88bf73bc4d8a30b18d84ea3c0b17b80efeaf5c8740b299bf1d825d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               DpSize(packFloats((width - other.width).value, (height - other.height).value))
 
           /** Add a [DpSize] to another one. */
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-351-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 351
+    endLine: 385
+    sha256: 713c4aca803f53bf63e548c6c3e13ddf25b5a61f6f8ffa0a0ccbebeb67f7b7dd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           @Stable
           public operator fun plus(other: DpSize): DpSize =
               DpSize(packFloats((width + other.width).value, (height + other.height).value))
@@ -409,16 +405,20 @@ sources:
               } else {
                   "DpSize.Unspecified"
               }
+
+          public companion object {
+              /** A [DpSize] with 0 DP [width] and 0 DP [height] values. */
+              public val Zero: DpSize
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 36
     endLine: 70
-    sha256: 87e4bcd881aa7de09b636ba870dd1f04f90ad063a5394a520f1abf180ab1d28a
+    sha256: fc52c83370356557f48231d2ed6de6e20b9e36b33c0ca3cc3a0506f4fc76a841
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |
       import kotlin.math.min
 
       /**
@@ -432,17 +432,14 @@ sources:
        * Drawing and Layout are done in pixels. To retrieve the pixel size of a Dp, use [Density.toPx]:
        *
        * @sample androidx.compose.ui.unit.samples.ToPxSample
+       * @constructor Constructs a new [Dp] value. Use [Float.dp] instead to avoid problems with comparing
+       *   `-0.0.dp` and `0.dp`. While the floating point values are treated the same, if the value passed
+       *   to the constructor is `-0f`, the [Dp] value will not be considered equal to `0.dp`. When
+       *   `-0f.dp` is used, the value will be constructed in a way that avoids the problem.
        */
       @Immutable
       @JvmInline
-      public value class Dp
-      /**
-       * Constructs a new [Dp] value. Use [Float.dp] instead to avoid problems with comparing `-0.0.dp`
-       * and `0.dp`. While the floating point values are treated the same, if the value passed to the
-       * constructor is `-0f`, the [Dp] value will not be considered equal to `0.dp`. When `-0f.dp` is
-       * used, the value will be constructed in a way that avoids the problem.
-       */
-      public constructor(public val value: Float) : Comparable<Dp> {
+      public value class Dp(public val value: Float) : Comparable<Dp> {
           /** Add two [Dp]s together. */
           @Stable public inline operator fun plus(other: Dp): Dp = Dp((this.value + other.value) + 0f)
 
@@ -454,19 +451,18 @@ sources:
           @Stable public inline operator fun unaryMinus(): Dp = Dp(-value + 0f)
 
           /** Divide a Dp by a scalar. */
+          // +0f to normalize -0f
+          @Stable public inline operator fun div(other: Float): Dp = Dp((value / other) + 0f)
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 386
     endLine: 420
-    sha256: 284916f10d64de3b5269d08d3ebb6b51b432d2502a438a350daf818c1e8b9817
+    sha256: c6d9f85b91db96165adbebbee3460611fc3acf9f7409889e5d1004664f0d72df
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          public companion object {
-              /** A [DpSize] with 0 DP [width] and 0 DP [height] values. */
-              public val Zero: DpSize
                   get() = DpSize(0x0L)
 
               /**
@@ -499,20 +495,20 @@ sources:
       /** Returns the [DpOffset] of the center of the rect from the point of [0, 0] with this [DpSize]. */
       @Stable
       public val DpSize.center: DpOffset
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 421
-    endLine: 455
-    sha256: e9d6cd7f66d436f72814c2f7fc14449c0c7c2c42958b6d513f2b479479944e6f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           get() = DpOffset(packFloats((width / 2f).value, (height / 2f).value))
 
       @Stable public inline operator fun Int.times(size: DpSize): DpSize = size * this
-
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 421
+    endLine: 455
+    sha256: 6318c697db618db19b94db8f0b02096e64d5607cf2b62ec98a033ae0f8d2e2df
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       @Stable public inline operator fun Float.times(size: DpSize): DpSize = size * this
 
       /**
@@ -544,20 +540,20 @@ sources:
       ) {
           /** Constructs a [DpRect] from the top-left [origin] and the width and height in [size]. */
           public constructor(
-  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    startLine: 456
-    endLine: 477
-    sha256: c4cca0737554f3a3f1d994e56a9e325cb8137e429ba1a9896b19a32045118484
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               origin: DpOffset,
               size: DpSize,
           ) : this(origin.x, origin.y, origin.x + size.width, origin.y + size.height)
-
+  - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    startLine: 456
+    endLine: 474
+    sha256: d93630bb9c354492f3fd577c1b02c5c477d835703c10120bc5d353aa1348a29d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+      
           public companion object
       }
 
@@ -577,17 +573,14 @@ sources:
           get() = DpSize(width, height)
   - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
+    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt
     startLine: 71
     endLine: 105
-    sha256: cb6c9d324d79551b05da4f989e319b653b08e6426cd930d4d273871531396496
+    sha256: ce143d59ec492a6e4b84ac02b12bd5f50cfce8adce3fa103cbbde6e50447c5a6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          // +0f to normalize -0f
-          @Stable public inline operator fun div(other: Float): Dp = Dp((value / other) + 0f)
-
           // +0f to normalize -0f
           @Stable public inline operator fun div(other: Int): Dp = Dp((value / other) + 0f)
 
@@ -620,6 +613,9 @@ sources:
                */
               @Stable
               public val Hairline: Dp
+                  get() = Dp(0f)
+
+              /** Infinite dp dimension. */
 compose:
   id: live-androidx-ui-ui-unit-ui-unit-dp
   artifact: androidx.compose.ui:ui-unit
@@ -656,6 +652,7 @@ compose:
         - androidx.compose.ui.unit.times
         - androidx.compose.ui.unit.min
         - androidx.compose.ui.unit.max
+        - androidx.compose.ui.unit.coerceIn
       requires:
         - artifact: androidx.compose.ui:ui-unit
           version: null
@@ -666,7 +663,6 @@ compose:
       title: androidx.compose.ui.unit Dp.kt source (lines 176–210)
       aliases:
         - androidx.compose.ui.unit.Dp
-        - androidx.compose.ui.unit.coerceIn
         - androidx.compose.ui.unit.coerceAtLeast
         - androidx.compose.ui.unit.coerceAtMost
         - androidx.compose.ui.unit.isFinite
@@ -680,6 +676,7 @@ compose:
       title: androidx.compose.ui.unit Dp.kt source (lines 211–245)
       aliases:
         - androidx.compose.ui.unit.Dp
+        - androidx.compose.ui.unit.dp
         - androidx.compose.ui.unit.lerp
         - androidx.compose.ui.unit.DpOffset
       requires:
@@ -763,6 +760,7 @@ compose:
         - androidx.compose.ui.unit.isSpecified
         - androidx.compose.ui.unit.isUnspecified
         - androidx.compose.ui.unit.takeOrElse
+        - androidx.compose.ui.unit.times
         - androidx.compose.ui.unit.DpOffset
         - androidx.compose.ui.unit.DpSize
         - androidx.compose.ui.unit.center
@@ -794,10 +792,9 @@ compose:
         - live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source
       relatedIds: []
     - id: live-androidx-ui-ui-unit-ui-unit-dp-lines-456
-      title: androidx.compose.ui.unit Dp.kt source (lines 456–477)
+      title: androidx.compose.ui.unit Dp.kt source (lines 456–474)
       aliases:
         - androidx.compose.ui.unit.Dp
-        - androidx.compose.ui.unit.DpOffset
         - androidx.compose.ui.unit.DpSize
         - androidx.compose.ui.unit.DpRect
         - androidx.compose.ui.unit.width
@@ -870,9 +867,6 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-1-source](https://android.go
 
 ## androidx.compose.ui.unit Dp.kt source (lines 106–140)
 
-            get() = Dp(0f)
-
-        /** Infinite dp dimension. */
         @Stable
         public val Infinity: Dp
             get() = Dp(Float.POSITIVE_INFINITY)
@@ -905,13 +899,13 @@ public inline fun Dp.takeOrElse(block: () -> Dp): Dp = if (isSpecified) this els
 
 /** Create a [Dp] using an [Int]: val left = 10 val x = left.dp // -- or -- val y = 10.dp */
 @Stable
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 141–175)
-
 public inline val Int.dp: Dp
     get() = Dp(this.toFloat())
+
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 141–175)
 
 /** Create a [Dp] using a [Double]: val left = 10.0 val x = left.dp // -- or -- val y = 10.0.dp */
 @Stable
@@ -945,14 +939,14 @@ public inline operator fun Double.times(other: Dp): Dp = Dp((this.toFloat() * ot
  * @return this value if it's in the range, or [minimumValue] if this value is less than
  *   [minimumValue], or [maximumValue] if this value is greater than [maximumValue].
  */
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 176–210)
-
 @Stable
 public inline fun Dp.coerceIn(minimumValue: Dp, maximumValue: Dp): Dp =
     Dp(value.coerceIn(minimumValue.value, maximumValue.value))
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 176–210)
+
 
 /**
  * Ensures that this value is not less than the specified [minimumValue].
@@ -985,14 +979,14 @@ public inline val Dp.isFinite: Boolean
  * interpolation has not started, returning [start] (or something equivalent to [start]), 1.0
  * meaning that the interpolation has finished, returning [stop] (or something equivalent to
  * [stop]), and values in between meaning that the interpolation is at the relevant point on the
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 211–245)
-
  * timeline between [start] and [stop]. The interpolation can be extrapolated beyond 0.0 and 1.0, so
  * negative values and values greater than 1.0 are valid.
  */
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 211–245)
+
 @Stable
 public fun lerp(start: Dp, stop: Dp, fraction: Float): Dp {
     // +0f to normalize -0f
@@ -1025,13 +1019,13 @@ public fun lerp(start: Dp, stop: Dp, fraction: Float): Dp {
 public value class DpOffset(public val packedValue: Long) {
     /** The horizontal aspect of the offset in [Dp] */
     @Stable
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 246–280)
-
     public val x: Dp
         get() = unpackFloat1(packedValue).dp
+
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 246–280)
 
     /** The vertical aspect of the offset in [Dp] */
     @Stable
@@ -1065,14 +1059,14 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-211-source](https://android.
         public val Zero: DpOffset
             get() = DpOffset(0x0L)
 
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 281–315)
-
         /**
          * Represents an offset whose [x] and [y] are unspecified. This is usually a replacement for
          * `null` when a primitive value is desired. Access to [x] or [y] on an unspecified offset
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 281–315)
+
          * is not allowed.
          */
         public val Unspecified: DpOffset
@@ -1105,14 +1099,14 @@ public inline fun DpOffset.takeOrElse(block: () -> DpOffset): DpOffset =
  * meaning that the interpolation has finished, returning [stop] (or something equivalent to
  * [stop]), and values in between meaning that the interpolation is at the relevant point on the
  * timeline between [start] and [stop]. The interpolation can be extrapolated beyond 0.0 and 1.0, so
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 316–350)
-
  * negative values and values greater than 1.0 are valid.
  */
 @Stable
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 316–350)
+
 public fun lerp(start: DpOffset, stop: DpOffset, fraction: Float): DpOffset =
     DpOffset(
         packFloats(lerp(start.x, stop.x, fraction).value, lerp(start.y, stop.y, fraction).value)
@@ -1145,14 +1139,14 @@ public value class DpSize internal constructor(@PublishedApi internal val packed
     /** Subtract a [DpSize] from another one. */
     @Stable
     public operator fun minus(other: DpSize): DpSize =
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 351–385)
-
         DpSize(packFloats((width - other.width).value, (height - other.height).value))
 
     /** Add a [DpSize] to another one. */
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 351–385)
+
     @Stable
     public operator fun plus(other: DpSize): DpSize =
         DpSize(packFloats((width + other.width).value, (height + other.height).value))
@@ -1185,8 +1179,11 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-316-source](https://android.
             "DpSize.Unspecified"
         }
 
+    public companion object {
+        /** A [DpSize] with 0 DP [width] and 0 DP [height] values. */
+        public val Zero: DpSize
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
 
 ## androidx.compose.ui.unit Dp.kt source (lines 36–70)
 
@@ -1203,17 +1200,14 @@ import kotlin.math.min
  * Drawing and Layout are done in pixels. To retrieve the pixel size of a Dp, use [Density.toPx]:
  *
  * @sample androidx.compose.ui.unit.samples.ToPxSample
+ * @constructor Constructs a new [Dp] value. Use [Float.dp] instead to avoid problems with comparing
+ *   `-0.0.dp` and `0.dp`. While the floating point values are treated the same, if the value passed
+ *   to the constructor is `-0f`, the [Dp] value will not be considered equal to `0.dp`. When
+ *   `-0f.dp` is used, the value will be constructed in a way that avoids the problem.
  */
 @Immutable
 @JvmInline
-public value class Dp
-/**
- * Constructs a new [Dp] value. Use [Float.dp] instead to avoid problems with comparing `-0.0.dp`
- * and `0.dp`. While the floating point values are treated the same, if the value passed to the
- * constructor is `-0f`, the [Dp] value will not be considered equal to `0.dp`. When `-0f.dp` is
- * used, the value will be constructed in a way that avoids the problem.
- */
-public constructor(public val value: Float) : Comparable<Dp> {
+public value class Dp(public val value: Float) : Comparable<Dp> {
     /** Add two [Dp]s together. */
     @Stable public inline operator fun plus(other: Dp): Dp = Dp((this.value + other.value) + 0f)
 
@@ -1225,14 +1219,14 @@ public constructor(public val value: Float) : Comparable<Dp> {
     @Stable public inline operator fun unaryMinus(): Dp = Dp(-value + 0f)
 
     /** Divide a Dp by a scalar. */
+    // +0f to normalize -0f
+    @Stable public inline operator fun div(other: Float): Dp = Dp((value / other) + 0f)
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
 
 ## androidx.compose.ui.unit Dp.kt source (lines 386–420)
 
-    public companion object {
-        /** A [DpSize] with 0 DP [width] and 0 DP [height] values. */
-        public val Zero: DpSize
             get() = DpSize(0x0L)
 
         /**
@@ -1265,14 +1259,14 @@ public inline fun DpSize.takeOrElse(block: () -> DpSize): DpSize =
 /** Returns the [DpOffset] of the center of the rect from the point of [0, 0] with this [DpSize]. */
 @Stable
 public val DpSize.center: DpOffset
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 421–455)
-
     get() = DpOffset(packFloats((width / 2f).value, (height / 2f).value))
 
 @Stable public inline operator fun Int.times(size: DpSize): DpSize = size * this
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 421–455)
+
 
 @Stable public inline operator fun Float.times(size: DpSize): DpSize = size * this
 
@@ -1305,14 +1299,14 @@ public data class DpRect(
 ) {
     /** Constructs a [DpRect] from the top-left [origin] and the width and height in [size]. */
     public constructor(
-
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
-
-## androidx.compose.ui.unit Dp.kt source (lines 456–477)
-
         origin: DpOffset,
         size: DpSize,
     ) : this(origin.x, origin.y, origin.x + size.width, origin.y + size.height)
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+
+## androidx.compose.ui.unit Dp.kt source (lines 456–474)
+
 
     public companion object
 }
@@ -1333,12 +1327,9 @@ public inline val DpRect.size: DpSize
     get() = DpSize(width, height)
 
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
 
 ## androidx.compose.ui.unit Dp.kt source (lines 71–105)
-
-    // +0f to normalize -0f
-    @Stable public inline operator fun div(other: Float): Dp = Dp((value / other) + 0f)
 
     // +0f to normalize -0f
     @Stable public inline operator fun div(other: Int): Dp = Dp((value / other) + 0f)
@@ -1372,5 +1363,8 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-456-source](https://android.
          */
         @Stable
         public val Hairline: Dp
+            get() = Dp(0f)
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)
+        /** Infinite dp dimension. */
+
+Sources: [live-androidx-ui-ui-unit-ui-unit-dp-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/Dp.kt)

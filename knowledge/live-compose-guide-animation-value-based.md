@@ -240,8 +240,8 @@ sources:
   - id: live-compose-guide-animation-value-based-targetbasedanimation-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/value-based#targetbasedanimation
-    revision: web:compose-guide-animation-value-based:content@sha256:710a628250ab278df97358f99cedf98db2fefad109909956223f98c3591c4591
-    sha256: 6cc6cfd75db95867c854e6ec0dc006290b2f5977a281d25588c84a2663c809e3
+    revision: web:compose-guide-animation-value-based:content@sha256:a6f35a710245d4911da15f6995b50987f7bd5cc676b61641c08f5baa9d39ea3d
+    sha256: 11558c7ba7aebf2f3b05860a9d06d53f340319cbfab983ec114b85157c9a7a7d
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Other APIs cover most use cases, but using TargetBasedAnimation directly lets you control the animation's play time. In the following example, you manually control the TargetBasedAnimation's play time based on the frame time provided by withFrameNanos.
@@ -254,16 +254,23 @@ sources:
               targetValue = 1000f
           )
       }
-      var playTime by remember { mutableLongStateOf(0L) }
+      var animationValue by remember { mutableFloatStateOf(anim.initialValue) }
 
       LaunchedEffect(anim) {
           val startTime = withFrameNanos { it }
 
           do {
-              playTime = withFrameNanos { it } - startTime
-              val animationValue = anim.getValueFromNanos(playTime)
+              val playTime = withFrameNanos { it } - startTime
+              animationValue = anim.getValueFromNanos(playTime)
           } while (someCustomCondition())
-      }AnimationSnippets.kt
+      }
+
+      Box(
+          Modifier
+              .size(100.dp)
+              .graphicsLayer { translationX = animationValue }
+              .background(Color.Blue)
+      )AnimationSnippets.kt
   - id: live-compose-guide-animation-value-based-updatetransition-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/animation/value-based#updateTransition
@@ -800,16 +807,23 @@ val anim = remember {
         targetValue = 1000f
     )
 }
-var playTime by remember { mutableLongStateOf(0L) }
+var animationValue by remember { mutableFloatStateOf(anim.initialValue) }
 
 LaunchedEffect(anim) {
     val startTime = withFrameNanos { it }
 
     do {
-        playTime = withFrameNanos { it } - startTime
-        val animationValue = anim.getValueFromNanos(playTime)
+        val playTime = withFrameNanos { it } - startTime
+        animationValue = anim.getValueFromNanos(playTime)
     } while (someCustomCondition())
-}AnimationSnippets.kt
+}
+
+Box(
+    Modifier
+        .size(100.dp)
+        .graphicsLayer { translationX = animationValue }
+        .background(Color.Blue)
+)AnimationSnippets.kt
 
 Sources: [live-compose-guide-animation-value-based-targetbasedanimation-source](https://developer.android.com/develop/ui/compose/animation/value-based#targetbasedanimation)
 
