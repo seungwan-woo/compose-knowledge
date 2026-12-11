@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "561bf89fee454bc61e2c92267780e192785cc224de956c5b0f539f58c3c2dfe2",
+    "ATTRIBUTION.md": "b385d7d78fb6e1728b0b6ee3c60479055b0b82f1c234fee3a8f92c26bdae59b9",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "99594e18903524f0d986adc8b6a26124ad8db8d60b7d62105c10a1c371a3a53a",
+    "index/sections.json": "1e19c2d9b124a99d3e44be9804e9c6706d9996800033c376c546a06cc7875108",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -279,7 +279,7 @@
     "knowledge/tip-20261208.md": "1d918165e8b8ebc64f13810db5709211c5958b0dc0ee36a7a2587ff14ab7e2f5",
     "knowledge/tip-20261209.md": "743cff0e2c782750740ea0f34c853798ed61fde77b26a60cab8d47a22665d583",
     "knowledge/tip-20261210.md": "ab4f291c7cbc3c3686dc979c9891955e2eadcda8fc2a38c2a4cd89f89ac78bd7",
-    "knowledge/tip-20261211.md": "25466e5387e735087fd9a96bd28b5dfc345501175609d4a7d60193482596a280"
+    "knowledge/tip-20261211.md": "62f31627db16c6aa59280015d302d4ad1898dcc3a717d6e73da13cdb27fdc744"
   },
   "inputRevisions": [
     "058aec35cb127974f0335c47b6a85b2e75390d72",
@@ -300,6 +300,7 @@
     "601f27cca03041eb8af7099fad8f20e3a0e13e9d",
     "6d3d3efba39a4e340e05ed835a6012ff019c3dce",
     "6f4799754e37e218e4651d9753dcba4a3cfab61e",
+    "73e15c69764a48a6e5befe5e778255280814628a",
     "75856eb147ebe0f9b37f5aa3ae3023d023fd54ce",
     "7de187e988b71fd9873f023b55a7a6bddfd8b779",
     "8378af71e04008ef116d6c0000d5e5417d4f480d",
