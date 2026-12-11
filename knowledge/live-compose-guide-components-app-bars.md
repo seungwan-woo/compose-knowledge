@@ -39,8 +39,8 @@ sources:
   - id: live-compose-guide-components-app-bars-bottom-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/app-bars#bottom
-    revision: web:compose-guide-components-app-bars:content@sha256:2e3e2187fb8e63bbb58cbef9fb95b73dd29e9e9e524c8de81e8dfabf374c5323
-    sha256: 4fa7d0f8f4141b52a5127ace0dca4fb7955e061e8aa03d34d9348f3f1bdd6088
+    revision: web:compose-guide-components-app-bars:content@sha256:7615fb921abd88dbf61e8f550350da0d35dff8736338fe6609fe1067bcf5325f
+    sha256: fa80db6895f618aa70d782dad2f285b3296c0dd32b88b042ef347e217da2b845
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       }
@@ -56,7 +56,7 @@ sources:
 
       This implementation appears as follows:
 
-      Figure 10.
+      Figure 7.
 
       An example implementation of a bottom app bar.
   - id: live-compose-guide-components-app-bars-bottom-source
@@ -218,8 +218,8 @@ sources:
   - id: live-compose-guide-components-app-bars-enter-always-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/app-bars#enter-always
-    revision: web:compose-guide-components-app-bars:content@sha256:2e3e2187fb8e63bbb58cbef9fb95b73dd29e9e9e524c8de81e8dfabf374c5323
-    sha256: ba0156c0d5640f91a32c6ff37a41db9ac5586e86d6264608f26d1e0025b437b3
+    revision: web:compose-guide-components-app-bars:content@sha256:7615fb921abd88dbf61e8f550350da0d35dff8736338fe6609fe1067bcf5325f
+    sha256: e3865d30cb6290d1858ab52fdb893ac8e5e364adac2a4cb9e38447580de2ded2
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       When the user scrolls down through the content (pulling the content up), the app bar collapses immediately. When the user scrolls back up (pulling the content down), the app bar expands immediately, regardless of where the user is in the scrollable content list.
@@ -258,10 +258,6 @@ sources:
           )
       }AppBar.kt
 
-      The following video shows the result of the preceding snippet:
-
-      Figure 7.
-
       A top app bar with enter-always scroll behavior that collapses as the user scrolls down and expands as the user scrolls up.
   - id: live-compose-guide-components-app-bars-examples-source
     kind: guide
@@ -273,11 +269,11 @@ sources:
   - id: live-compose-guide-components-app-bars-exit-until-collapsed-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/app-bars#exit-until-collapsed
-    revision: web:compose-guide-components-app-bars:content@sha256:2e3e2187fb8e63bbb58cbef9fb95b73dd29e9e9e524c8de81e8dfabf374c5323
-    sha256: 86ac915094e00e697a848cc1955996ad191383c274c3dd5ba61f0d2456ffcf76
+    revision: web:compose-guide-components-app-bars:content@sha256:7615fb921abd88dbf61e8f550350da0d35dff8736338fe6609fe1067bcf5325f
+    sha256: 299410e9ae673c9bdc54850c917845e54ca3e5218315ea004f754d0a0926ae2e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      exit-until-collapsed scroll behavior:
+      behavior:
 
       @OptIn(ExperimentalMaterial3Api::class)
       @Composable
@@ -312,16 +308,12 @@ sources:
           )
       }AppBar.kt
 
-      The following video shows the result of the preceding snippet:
-
-      Figure 9.
-
       A large, center-aligned top app bar that collapses as the user scrolls down.
   - id: live-compose-guide-components-app-bars-exit-until-collapsed-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/app-bars#exit-until-collapsed
-    revision: web:compose-guide-components-app-bars:content@sha256:2e3e2187fb8e63bbb58cbef9fb95b73dd29e9e9e524c8de81e8dfabf374c5323
-    sha256: a7ce37ae72cf0eda76b7fdc9df9f60fac379f465bf526ab31783927051e99471
+    revision: web:compose-guide-components-app-bars:content@sha256:7615fb921abd88dbf61e8f550350da0d35dff8736338fe6609fe1067bcf5325f
+    sha256: 897fed2ea99ae8fe9d57f94f54b2bbe610343272e96a0c00f0d4279f06060286
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       When the user scrolls down through the content (pulling the content up), medium and large flexible app bars collapse until only the collapsed app bar remains visible. When the user scrolls back up (pulling the content down), the app bar remains collapsed until the user reaches the top of the content, at which point the app bar expands back to its full height, centered with its subtitle.
@@ -363,15 +355,11 @@ sources:
           )
       }AppBar.kt
 
-      The following video shows the result of the preceding snippet:
-
-      Figure 8.
-
       A medium-sized, center-aligned top app bar that collapses as the user scrolls down.
 
       Large flexible
 
-      The following snippet demonstrates how to implement a large flexible top app bar with
+      The following snippet demonstrates how to implement a large flexible top app bar with exit-until-collapsed scroll
   - id: live-compose-guide-components-app-bars-large-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/app-bars#large
@@ -919,7 +907,7 @@ Sources: [live-compose-guide-components-app-bars-bottom-source](https://develope
 
 This implementation appears as follows:
 
-Figure 10.
+Figure 7.
 
 An example implementation of a bottom app bar.
 
@@ -1066,10 +1054,6 @@ fun EnterAlwaysTopAppBar() {
     )
 }AppBar.kt
 
-The following video shows the result of the preceding snippet:
-
-Figure 7.
-
 A top app bar with enter-always scroll behavior that collapses as the user scrolls down and expands as the user scrolls up.
 
 Sources: [live-compose-guide-components-app-bars-enter-always-source](https://developer.android.com/develop/ui/compose/components/app-bars#enter-always)
@@ -1121,21 +1105,17 @@ fun ExitUntilCollapsedCenterAlignedMediumFlexibleTopAppBar() {
     )
 }AppBar.kt
 
-The following video shows the result of the preceding snippet:
-
-Figure 8.
-
 A medium-sized, center-aligned top app bar that collapses as the user scrolls down.
 
 Large flexible
 
-The following snippet demonstrates how to implement a large flexible top app bar with
+The following snippet demonstrates how to implement a large flexible top app bar with exit-until-collapsed scroll
 
 Sources: [live-compose-guide-components-app-bars-exit-until-collapsed-source](https://developer.android.com/develop/ui/compose/components/app-bars#exit-until-collapsed)
 
 ## Exit until collapsed
 
-exit-until-collapsed scroll behavior:
+behavior:
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -1169,10 +1149,6 @@ fun ExitUntilCollapsedCenterAlignedLargeFlexibleTopAppBar() {
         },
     )
 }AppBar.kt
-
-The following video shows the result of the preceding snippet:
-
-Figure 9.
 
 A large, center-aligned top app bar that collapses as the user scrolls down.
 

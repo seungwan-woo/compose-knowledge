@@ -53,14 +53,15 @@ sources:
       import androidx.compose.material3.tokens.ProgressIndicatorTokens
   - id: live-androidx-material3-material3-material3-progressindicator-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 1016
     endLine: 1050
-    sha256: 33501b392dea92e6d94966b2c8c50d960f5b8109561095a77f135742b521e1cf
+    sha256: 9837bc8366abcf493fa9383d5284f691b49406f9b41d8f66671c42f4e087f2ce
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |-
+      /** An animation spec for indeterminate linear progress indicator second line tail position. */
       internal val linearIndeterminateSecondLineTailAnimationSpec
           get() =
               infiniteRepeatable(
@@ -97,14 +98,15 @@ sources:
       internal const val LinearAnimationDuration = 1750
   - id: live-androidx-material3-material3-material3-progressindicator-lines-1051-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 1051
-    endLine: 1077
-    sha256: d46caa84f3ebdfbedbe5e863f6f2fb9744ea294f1916acea20fa09c9858164fa
+    endLine: 1078
+    sha256: eb53d4e9b151596f2913d61034647b5171e5e31bb5665503b524dfd33e12573c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |
+      
       // Duration of the head and tail animations for both lines
       internal const val FirstLineHeadDuration = 1000
       internal const val FirstLineTailDuration = 1000
@@ -133,15 +135,14 @@ sources:
       internal const val CircularGlobalRotationDegreesTarget = 1080f
   - id: live-androidx-material3-material3-material3-progressindicator-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 106
     endLine: 140
-    sha256: b0352f78ff4ef9c79f8aabdafed4282f5849d581b409336cee0183baf6880826
+    sha256: 64b2da2dd886070bdae83eaed200a0e134012f358b4a1628691e09cd6e8b4481
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              trackColor,
               strokeCap,
               gapSize = ProgressIndicatorDefaults.LinearIndicatorTrackGapSize,
           )
@@ -176,17 +177,17 @@ sources:
       @Composable
       public fun LinearProgressIndicator(
           progress: () -> Float,
+          modifier: Modifier = Modifier,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 141
     endLine: 175
-    sha256: 3f3088eb8f432b8805eeae9bb9a006e978801d64aa5001e972a08381853fca37
+    sha256: ec86933449a046d499bd221478245bf2943fc56c1f2b72bf03d1e5f664eaa40d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-          modifier: Modifier = Modifier,
+    excerpt: |2-
           color: Color = ProgressIndicatorDefaults.linearColor,
           trackColor: Color = ProgressIndicatorDefaults.linearTrackColor,
           strokeCap: StrokeCap = ProgressIndicatorDefaults.LinearStrokeCap,
@@ -220,17 +221,18 @@ sources:
                   }
               val gapSizeFraction = adjustedGapSize / size.width.toDp()
               val currentCoercedProgress = coercedProgress()
+
+              // track
   - id: live-androidx-material3-material3-material3-progressindicator-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 176
     endLine: 210
-    sha256: 234d7c4a6223e859c384e2d1ee75c40b148e0c8aa8a8fc89f92476b121864341
+    sha256: f7ef8da0bdbe2a20292d15b05b052eda0e7e7bfc833ad014393bb90b28b443fa
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              // track
               val trackStartFraction =
                   currentCoercedProgress + min(currentCoercedProgress, gapSizeFraction)
               if (trackStartFraction <= 1f) {
@@ -265,17 +267,17 @@ sources:
                   "LegacyIndeterminateLinearProgressIndicatorSample` on how to restore the previous behavior",
           replaceWith =
               ReplaceWith("LinearProgressIndicator(modifier, color, trackColor, strokeCap, gapSize)"),
+          level = DeprecationLevel.HIDDEN,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 211
     endLine: 245
-    sha256: 4a4776d9d8eefa2ed005ab4f75c38a1c61b99594ec761d8f5feb6adf75825d7e
+    sha256: 1be2863aea6ab43408dd618d70578b9a934e217f0402c8e75ea507826e029f13
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          level = DeprecationLevel.HIDDEN,
+    excerpt: |-
       )
       @Composable
       public fun LinearProgressIndicator(
@@ -310,17 +312,17 @@ sources:
        * @param strokeCap stroke cap to use for the ends of this progress indicator
        * @param gapSize size of the gap between the progress indicator and the track
        */
+      @Composable
   - id: live-androidx-material3-material3-material3-progressindicator-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 246
     endLine: 280
-    sha256: 9cf979a62856d5e49331cec4418487a6cb8f6592127388e85bc9150a862e0bfa
+    sha256: fac8204c3929f0105682fab876d03cd37111c8696a9d1744c9e93eee369e1c34
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
-      @Composable
       public fun LinearProgressIndicator(
           modifier: Modifier = Modifier,
           color: Color = ProgressIndicatorDefaults.linearColor,
@@ -355,17 +357,17 @@ sources:
               )
           Canvas(
               modifier
+                  .then(IncreaseVerticalSemanticsBounds)
   - id: live-androidx-material3-material3-material3-progressindicator-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 281
     endLine: 315
-    sha256: 6966aabe537785241cc3c9b6acc64d5127be6369cde7a0f62afd9a720821a7fd
+    sha256: 203282fe156c991fa6384b72a3714478d6c9b5e6bc6e8dd2d76862d55eeec1de
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                  .then(IncreaseVerticalSemanticsBounds)
                   .progressSemantics()
                   .size(LinearIndicatorWidth, LinearIndicatorHeight)
           ) {
@@ -400,18 +402,18 @@ sources:
                   val start = if (secondLineHead.value > 0) secondLineHead.value + gapSizeFraction else 0f
                   val end = if (firstLineTail.value < 1f) firstLineTail.value - gapSizeFraction else 1f
                   drawLinearIndicator(start, end, trackColor, strokeWidth, strokeCap)
+              }
   - id: live-androidx-material3-material3-material3-progressindicator-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 316
     endLine: 350
-    sha256: e946d84660493240d8808d52866da6609064a0e8e84e0ae14d62d23a76c4f650
+    sha256: b4dd5781d182b40f615cd00149601d9e6d5beaab5e06b641673fa7d86daa9531
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              }
-
+      
               // Line 2
               if (secondLineHead.value - secondLineTail.value > 0) {
                   drawLinearIndicator(
@@ -445,17 +447,17 @@ sources:
               ),
       )
       @Composable
+      public fun LinearProgressIndicator(
   - id: live-androidx-material3-material3-material3-progressindicator-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 351
     endLine: 385
-    sha256: 23ca3cd5ad93300b0ff57d8a5bd93998d658cd1b25d835aa418f8031ebf26b5b
+    sha256: b1979adb730200fe7280902e05cf8dab5160acc6126d064258184e55024327aa
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      public fun LinearProgressIndicator(
+    excerpt: |2-
           progress: Float,
           modifier: Modifier = Modifier,
           color: Color = ProgressIndicatorDefaults.linearColor,
@@ -490,14 +492,15 @@ sources:
       @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
       @Composable
       public fun LinearProgressIndicator(
+          modifier: Modifier = Modifier,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 36
     endLine: 70
-    sha256: 2d3dadbec922d5628097da72ed4477bb651cbdedb1a874c63c770810d95983c4
+    sha256: bf932ddc5a58976445a21b4a5740a728a7d772831acae63ee9cabec328c5a702
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.runtime.Composable
@@ -508,7 +511,6 @@ sources:
       import androidx.compose.ui.graphics.StrokeCap
       import androidx.compose.ui.graphics.drawscope.DrawScope
       import androidx.compose.ui.graphics.drawscope.Stroke
-      import androidx.compose.ui.graphics.drawscope.rotate
       import androidx.compose.ui.graphics.drawscope.scale
       import androidx.compose.ui.platform.LocalDensity
       import androidx.compose.ui.semantics.ProgressBarRangeInfo
@@ -535,17 +537,17 @@ sources:
        *
        * By default there is no animation between [progress] values. You can use
        * [ProgressIndicatorDefaults.ProgressAnimationSpec] as the default recommended
+       * [androidx.compose.animation.core.AnimationSpec] when animating progress, such as in the following
   - id: live-androidx-material3-material3-material3-progressindicator-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 386
     endLine: 420
-    sha256: ea442d428eac96eee218652deb1c999c072ff116d9b77f1b667016200a66c55c
+    sha256: 6dee26e3c57212192df84e44514ddcd9e1f49115cf7661cd66cfefeccfe51e5b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          modifier: Modifier = Modifier,
           color: Color = ProgressIndicatorDefaults.linearColor,
           trackColor: Color = ProgressIndicatorDefaults.linearTrackColor,
       ): Unit =
@@ -580,18 +582,18 @@ sources:
               // need to adjust barStart and barEnd for the stroke caps
               val strokeCapOffset = strokeWidth / 2
               val adjustedBarStart = barStart.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
+              val adjustedBarEnd = barEnd.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
   - id: live-androidx-material3-material3-material3-progressindicator-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 421
     endLine: 455
-    sha256: 56c28c017fdb4bc0e418da5833ade3ed2965fbbb9d4cd367fce5aded1937dfbc
+    sha256: 7b8a7e96f6865b150f996c852d62c60191b552d2217a8dd51d902839a5f10b09
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              val adjustedBarEnd = barEnd.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
-
+      
               if (abs(endFraction - startFraction) > 0) {
                   // Progress line
                   drawLine(
@@ -625,17 +627,17 @@ sources:
        * @param modifier the [Modifier] to be applied to this progress indicator
        * @param color color of this progress indicator
        * @param strokeWidth stroke width of this progress indicator
+       * @param trackColor color of the track behind the indicator, visible when the progress has not
   - id: live-androidx-material3-material3-material3-progressindicator-lines-456-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 456
     endLine: 490
-    sha256: a5ac7e6132eaeaecdcaee2c9c695199387264f455034a9fd923b4d2409cc9614
+    sha256: ade62e88291ff8249b852e45eaf990762b45e587355387b3019b67a368a3c832
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-       * @param trackColor color of the track behind the indicator, visible when the progress has not
+    excerpt: |2-
        *   reached the area of the overall indicator yet
        * @param strokeCap stroke cap to use for the ends of this progress indicator
        */
@@ -669,17 +671,18 @@ sources:
               gapSize = ProgressIndicatorDefaults.CircularIndicatorTrackGapSize,
           )
       }
+
+      /**
   - id: live-androidx-material3-material3-material3-progressindicator-lines-491-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 491
     endLine: 525
-    sha256: 72bdd6a3dd7e5c1581a39752ebba288b14fed7ff5468afc5e6801bbd66a0e64b
+    sha256: ef037e45270b4d0cd4e0afb6e713f3f18b0702dcc5b18474e19abe529c83a54b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      /**
+    excerpt: |2-
        * [Material Design determinate circular progress
        * indicator](https://m3.material.io/components/progress-indicators/overview)
        *
@@ -714,17 +717,17 @@ sources:
           strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
           gapSize: Dp = ProgressIndicatorDefaults.CircularIndicatorTrackGapSize,
       ) {
+          val coercedProgress = { progress().fastCoerceIn(0f, 1f) }
   - id: live-androidx-material3-material3-material3-progressindicator-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 526
     endLine: 560
-    sha256: 21dbbada3b490cae4c39763a1694e27c4cc75e0097258016aadaa94515e45b06
+    sha256: 951cb268a85d0726e3b09f4ba979297a76cc9e9044aa03a7d0ef1c425c13cdd3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          val coercedProgress = { progress().fastCoerceIn(0f, 1f) }
           val stroke = with(LocalDensity.current) { Stroke(width = strokeWidth.toPx(), cap = strokeCap) }
           Canvas(
               modifier
@@ -759,17 +762,17 @@ sources:
       /**
        * [Material Design determinate circular progress
        * indicator](https://m3.material.io/components/progress-indicators/overview)
+       *
   - id: live-androidx-material3-material3-material3-progressindicator-lines-561-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 561
     endLine: 595
-    sha256: e56546686a0b5a01217d924b3539a3dca723d46b70fabc64a737a93323e2eabd
+    sha256: b2d7604b6b7be51a40a154c13cac79e70aa24a3aec53e608fc1504fb78b5776e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       *
        * Progress indicators express an unspecified wait time or display the duration of a process.
        *
        * ![Circular progress indicator
@@ -804,17 +807,17 @@ sources:
               modifier = modifier,
               color = color,
               strokeWidth = strokeWidth,
+              trackColor = trackColor,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-596-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 596
     endLine: 630
-    sha256: e1691bb885d31b02ea4591c9eadcaed49402139aef4d3aab48820939afc0485c
+    sha256: e269766d54b83f76b9d5c041e97f262c2a878ec3edebcdca4dca6a3b1cf62a44
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              trackColor = trackColor,
               strokeCap = strokeCap,
               gapSize = ProgressIndicatorDefaults.CircularIndicatorTrackGapSize,
           )
@@ -849,17 +852,17 @@ sources:
           val stroke = with(LocalDensity.current) { Stroke(width = strokeWidth.toPx(), cap = strokeCap) }
 
           val infiniteTransition = rememberInfiniteTransition()
+          // A global rotation that does a 360 degrees rotation in 6 seconds.
   - id: live-androidx-material3-material3-material3-progressindicator-lines-631-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 631
     endLine: 665
-    sha256: 07cc05a0922c94b45454bb9187ad594f462d0fa560b7dc006a3249f6a1a4d368
+    sha256: 1a8c24d9557d73b31257651518c7c5d8db382d0d0d5cc05db5c98f42b701c456
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-          // A global rotation that does a 360 degrees rotation in 6 seconds.
+    excerpt: |2-
           val globalRotation =
               infiniteTransition.animateFloat(
                   initialValue = 0f,
@@ -893,25 +896,28 @@ sources:
                       gapSize + strokeWidth
                   }
               val gapSizeSweep = (adjustedGapSize.value / (PI * size.width.toDp().value).toFloat()) * 360f
+              // Apply rotation via startAngle instead of Canvas/DrawScope.rotate(...) so the arcs stay
+              // axis-aligned in canvas coordinates. Wrapping in rotate(...) introduces a non-identity
   - id: live-androidx-material3-material3-material3-progressindicator-lines-666-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 666
     endLine: 700
-    sha256: 499b4b94adbb60b3f3aa00e4f36f321fa14c0d041992452e4a9541cacf2bc5b5
+    sha256: 6fde84e9be248d0d536cef788b1854d141bddb57e42d2d7550b11e89e6f4913b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              rotate(globalRotation.value + additionalRotation.value) {
-                  drawCircularIndicator(
-                      sweep + min(sweep, gapSizeSweep),
-                      360f - sweep - min(sweep, gapSizeSweep) * 2,
-                      trackColor,
-                      stroke,
-                  )
-                  drawDeterminateCircularIndicator(startAngle = 0f, sweep, color, stroke)
-              }
+              // matrix on frame 2+, which triggers an extra Skia shader/pipeline compilation on cold
+              // startup.
+              val rotation = globalRotation.value + additionalRotation.value
+              drawCircularIndicator(
+                  rotation + sweep + min(sweep, gapSizeSweep),
+                  360f - sweep - min(sweep, gapSizeSweep) * 2,
+                  trackColor,
+                  stroke,
+              )
+              drawDeterminateCircularIndicator(startAngle = rotation, sweep, color, stroke)
           }
       }
 
@@ -937,17 +943,17 @@ sources:
           color: Color = ProgressIndicatorDefaults.circularColor,
           strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
           trackColor: Color = ProgressIndicatorDefaults.circularTrackColor,
-          strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-701-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 701
     endLine: 735
-    sha256: 9acea2e3e5d0852c8bd514b2dd9b6d013b91944d420b860b25f4124bbfc8d7fb
+    sha256: bfbf0f85279164bdf294e474b7a5e28d83a33abe34c528e522dbdc403aa674ee
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
       ): Unit =
           CircularProgressIndicator(
               progress = { progress },
@@ -982,18 +988,16 @@ sources:
       public fun CircularProgressIndicator(
           modifier: Modifier = Modifier,
           color: Color = ProgressIndicatorDefaults.circularColor,
-          strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 71
     endLine: 105
-    sha256: 28a2a7f08c823cd4ceaff6888802a67a782c4cf76601f465d4a286c524f41b9d
+    sha256: 2120c451adec405193d2a0b76ac7a382eb7265b8e5b85cb5185510b4e8b14a40
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * [androidx.compose.animation.core.AnimationSpec] when animating progress, such as in the following
        * example:
        *
        * @sample androidx.compose.material3.samples.LinearProgressIndicatorSample
@@ -1028,16 +1032,18 @@ sources:
               progress,
               modifier,
               color,
+              trackColor,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 736
     endLine: 770
-    sha256: e6876a5bc572e0579cf245722c2aecba760010279098bb9ada56b0fedee9c984
+    sha256: 438de000452e4288c85d19caf2baea17e092ba418491562befa5d0d236f40f22
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
       ): Unit =
           CircularProgressIndicator(
               modifier,
@@ -1072,17 +1078,17 @@ sources:
           drawCircularIndicator(0f, 360f, color, stroke)
 
       private fun DrawScope.drawDeterminateCircularIndicator(
-          startAngle: Float,
   - id: live-androidx-material3-material3-material3-progressindicator-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 771
     endLine: 805
-    sha256: 26a329ee8859e8ab10ef3b7e6a401b3c06a7f60f5c0e213de2ea21f2c051e947
+    sha256: 594355dca5b90f89cabad3d8c62757a79d6bb321c4396a6aae0c10b59696d58f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          startAngle: Float,
           sweep: Float,
           color: Color,
           stroke: Stroke,
@@ -1117,17 +1123,17 @@ sources:
       }
 
       /**
-       * Contains the default values used for [LinearProgressIndicator] and [CircularProgressIndicator].
   - id: live-androidx-material3-material3-material3-progressindicator-lines-806-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 806
     endLine: 840
-    sha256: aefc62e3889f8fb8a7bbd634ef3f7047aac3d3ac8e6431c771cf577ca1c59325
+    sha256: 2c26572aabda4231a69764a9c2312df463f430ea69f3f81f9a223c220a29c59f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+       * Contains the default values used for [LinearProgressIndicator] and [CircularProgressIndicator].
        */
       public object ProgressIndicatorDefaults {
           /** Default color for a linear progress indicator. */
@@ -1161,18 +1167,17 @@ sources:
 
           /** Default stroke width for a circular progress indicator. */
           public val CircularStrokeWidth: Dp = CircularProgressIndicatorTokens.TrackThickness
-
-          /** Default stroke cap for a linear progress indicator. */
   - id: live-androidx-material3-material3-material3-progressindicator-lines-841-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 841
     endLine: 875
-    sha256: d07e34d786b68d3d45bbe7190b7466e350572a45214333ec3718f48ce167efaf
+    sha256: 446228d38476096ccb1bb4287beac91211c4890e323d8d0e5f35edb658fe8b90
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          /** Default stroke cap for a linear progress indicator. */
           public val LinearStrokeCap: StrokeCap = StrokeCap.Round
 
           /** Default stroke cap for a determinate circular progress indicator. */
@@ -1207,17 +1212,17 @@ sources:
            * Draws the stop indicator at the end of the track.
            *
            * @param drawScope the [DrawScope]
-           * @param stopSize size of this stop indicator, it cannot be bigger than the track's height
   - id: live-androidx-material3-material3-material3-progressindicator-lines-876-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 876
     endLine: 910
-    sha256: f2e71e07cdb33b87b0b1477bf1e041c35e8a5d90954746556e90371911063c5b
+    sha256: 97d54ff1a53d0b33f82c1a831203e71e29dbe7fb1e2772d1cfe9b87476b5cca9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+           * @param stopSize size of this stop indicator, it cannot be bigger than the track's height
            * @param color color of this stop indicator
            * @param strokeCap stroke cap to use for the ends of this stop indicator
            */
@@ -1254,14 +1259,15 @@ sources:
               }
   - id: live-androidx-material3-material3-material3-progressindicator-lines-911-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 911
     endLine: 945
-    sha256: 1d7ded72df2895df89c66bbefc54ebac19de7b497bf70be835e0708404c73d48
+    sha256: d79dcbb1c1c20a7552dc33aff5e2c4159e48dd34f917dae258ad2404f8715edc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
               with(drawScope) {
                   val adjustedStopSize =
                       min(stopSize.toPx(), size.height) // Stop can't be bigger than track
@@ -1296,17 +1302,17 @@ sources:
               infiniteRepeatable(
                   animation =
                       keyframes {
-                          durationMillis = CircularAnimationProgressDuration // 6000ms
   - id: live-androidx-material3-material3-material3-progressindicator-lines-946-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 946
     endLine: 980
-    sha256: f686b8baefbbb862f4ab03f585dc2b2da1b6686665716172b99df2df875a412e
+    sha256: 7180406d7e13c6ac1dd932e79cfd0798f556d2cb570c7658ffb84c4ce3bf0512
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                          durationMillis = CircularAnimationProgressDuration // 6000ms
                           90f at
                               CircularAnimationAdditionalRotationDuration using
                               MotionTokens.EasingEmphasizedDecelerateCubicBezier // 300ms
@@ -1341,17 +1347,17 @@ sources:
               )
 
       /** An animation spec for indeterminate linear progress indicator first line head position. */
-      internal val linearIndeterminateFirstLineHeadAnimationSpec
   - id: live-androidx-material3-material3-material3-progressindicator-lines-981-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
+    revision: 7ab99dc77acff2cca1a3f402761942f4ef02536e
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt
     startLine: 981
     endLine: 1015
-    sha256: 9c721fce0d1eff7a3622914cb775d542d05dde8f9e44c577bcd325a75d5bdc32
+    sha256: 827ebc3a112f630f9224e710d4b187742ed23079ea46014f9edcbb57cf9ee6f7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |
+      internal val linearIndeterminateFirstLineHeadAnimationSpec
           get() =
               infiniteRepeatable(
                   animation =
@@ -1385,8 +1391,6 @@ sources:
                           1f at SecondLineHeadDuration + SecondLineHeadDelay
                       }
               )
-
-      /** An animation spec for indeterminate linear progress indicator second line tail position. */
 compose:
   id: live-androidx-material3-material3-material3-progressindicator
   artifact: androidx.compose.material3:material3
@@ -1413,7 +1417,7 @@ compose:
         - live-androidx-material3-material3-material3-progressindicator-lines-1016-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-progressindicator-lines-1051
-      title: androidx.compose.material3 ProgressIndicator.kt source (lines 1051–1077)
+      title: androidx.compose.material3 ProgressIndicator.kt source (lines 1051–1078)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1643,9 +1647,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-progressindicator-lines-771
       title: androidx.compose.material3 ProgressIndicator.kt source (lines 771–805)
-      aliases:
-        - androidx.compose.material3.LinearProgressIndicator
-        - androidx.compose.material3.CircularProgressIndicator
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1655,6 +1657,8 @@ compose:
     - id: live-androidx-material3-material3-material3-progressindicator-lines-806
       title: androidx.compose.material3 ProgressIndicator.kt source (lines 806–840)
       aliases:
+        - androidx.compose.material3.LinearProgressIndicator
+        - androidx.compose.material3.CircularProgressIndicator
         - androidx.compose.material3.ProgressIndicatorDefaults
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1755,6 +1759,7 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-1-
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 1016–1050)
 
+/** An animation spec for indeterminate linear progress indicator second line tail position. */
 internal val linearIndeterminateSecondLineTailAnimationSpec
     get() =
         infiniteRepeatable(
@@ -1790,10 +1795,10 @@ internal val CircularIndicatorDiameter
 // Total duration for one linear cycle
 internal const val LinearAnimationDuration = 1750
 
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+## androidx.compose.material3 ProgressIndicator.kt source (lines 1051–1078)
 
-## androidx.compose.material3 ProgressIndicator.kt source (lines 1051–1077)
 
 // Duration of the head and tail animations for both lines
 internal const val FirstLineHeadDuration = 1000
@@ -1823,11 +1828,10 @@ internal const val CircularAdditionalRotationDegreesTarget = 360f
 internal const val CircularGlobalRotationDegreesTarget = 1080f
 
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 106–140)
 
-        trackColor,
         strokeCap,
         gapSize = ProgressIndicatorDefaults.LinearIndicatorTrackGapSize,
     )
@@ -1862,12 +1866,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-10
 @Composable
 public fun LinearProgressIndicator(
     progress: () -> Float,
+    modifier: Modifier = Modifier,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 141–175)
 
-    modifier: Modifier = Modifier,
     color: Color = ProgressIndicatorDefaults.linearColor,
     trackColor: Color = ProgressIndicatorDefaults.linearTrackColor,
     strokeCap: StrokeCap = ProgressIndicatorDefaults.LinearStrokeCap,
@@ -1902,12 +1906,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-10
         val gapSizeFraction = adjustedGapSize / size.width.toDp()
         val currentCoercedProgress = coercedProgress()
 
+        // track
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 176–210)
 
-        // track
         val trackStartFraction =
             currentCoercedProgress + min(currentCoercedProgress, gapSizeFraction)
         if (trackStartFraction <= 1f) {
@@ -1942,12 +1946,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-14
             "LegacyIndeterminateLinearProgressIndicatorSample` on how to restore the previous behavior",
     replaceWith =
         ReplaceWith("LinearProgressIndicator(modifier, color, trackColor, strokeCap, gapSize)"),
+    level = DeprecationLevel.HIDDEN,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 211–245)
 
-    level = DeprecationLevel.HIDDEN,
 )
 @Composable
 public fun LinearProgressIndicator(
@@ -1982,12 +1986,12 @@ public fun LinearProgressIndicator(
  * @param strokeCap stroke cap to use for the ends of this progress indicator
  * @param gapSize size of the gap between the progress indicator and the track
  */
+@Composable
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 246–280)
 
-@Composable
 public fun LinearProgressIndicator(
     modifier: Modifier = Modifier,
     color: Color = ProgressIndicatorDefaults.linearColor,
@@ -2022,12 +2026,12 @@ public fun LinearProgressIndicator(
         )
     Canvas(
         modifier
+            .then(IncreaseVerticalSemanticsBounds)
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 281–315)
 
-            .then(IncreaseVerticalSemanticsBounds)
             .progressSemantics()
             .size(LinearIndicatorWidth, LinearIndicatorHeight)
     ) {
@@ -2062,12 +2066,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-24
             val start = if (secondLineHead.value > 0) secondLineHead.value + gapSizeFraction else 0f
             val end = if (firstLineTail.value < 1f) firstLineTail.value - gapSizeFraction else 1f
             drawLinearIndicator(start, end, trackColor, strokeWidth, strokeCap)
+        }
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 316–350)
 
-        }
 
         // Line 2
         if (secondLineHead.value - secondLineTail.value > 0) {
@@ -2102,12 +2106,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-28
         ),
 )
 @Composable
+public fun LinearProgressIndicator(
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 351–385)
 
-public fun LinearProgressIndicator(
     progress: Float,
     modifier: Modifier = Modifier,
     color: Color = ProgressIndicatorDefaults.linearColor,
@@ -2142,8 +2146,9 @@ public fun LinearProgressIndicator(
 @Deprecated("Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
 @Composable
 public fun LinearProgressIndicator(
+    modifier: Modifier = Modifier,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 36–70)
 
@@ -2155,7 +2160,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
-import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.ProgressBarRangeInfo
@@ -2182,12 +2186,12 @@ import kotlin.math.min
  *
  * By default there is no animation between [progress] values. You can use
  * [ProgressIndicatorDefaults.ProgressAnimationSpec] as the default recommended
+ * [androidx.compose.animation.core.AnimationSpec] when animating progress, such as in the following
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 386–420)
 
-    modifier: Modifier = Modifier,
     color: Color = ProgressIndicatorDefaults.linearColor,
     trackColor: Color = ProgressIndicatorDefaults.linearTrackColor,
 ): Unit =
@@ -2222,12 +2226,12 @@ private fun DrawScope.drawLinearIndicator(
         // need to adjust barStart and barEnd for the stroke caps
         val strokeCapOffset = strokeWidth / 2
         val adjustedBarStart = barStart.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
+        val adjustedBarEnd = barEnd.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 421–455)
 
-        val adjustedBarEnd = barEnd.fastCoerceIn(strokeCapOffset, width - strokeCapOffset)
 
         if (abs(endFraction - startFraction) > 0) {
             // Progress line
@@ -2262,12 +2266,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-38
  * @param modifier the [Modifier] to be applied to this progress indicator
  * @param color color of this progress indicator
  * @param strokeWidth stroke width of this progress indicator
+ * @param trackColor color of the track behind the indicator, visible when the progress has not
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 456–490)
 
- * @param trackColor color of the track behind the indicator, visible when the progress has not
  *   reached the area of the overall indicator yet
  * @param strokeCap stroke cap to use for the ends of this progress indicator
  */
@@ -2302,12 +2306,12 @@ public fun CircularProgressIndicator(
     )
 }
 
+/**
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 491–525)
 
-/**
  * [Material Design determinate circular progress
  * indicator](https://m3.material.io/components/progress-indicators/overview)
  *
@@ -2342,12 +2346,12 @@ public fun CircularProgressIndicator(
     strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
     gapSize: Dp = ProgressIndicatorDefaults.CircularIndicatorTrackGapSize,
 ) {
+    val coercedProgress = { progress().fastCoerceIn(0f, 1f) }
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 526–560)
 
-    val coercedProgress = { progress().fastCoerceIn(0f, 1f) }
     val stroke = with(LocalDensity.current) { Stroke(width = strokeWidth.toPx(), cap = strokeCap) }
     Canvas(
         modifier
@@ -2382,12 +2386,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-49
 /**
  * [Material Design determinate circular progress
  * indicator](https://m3.material.io/components/progress-indicators/overview)
+ *
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 561–595)
 
- *
  * Progress indicators express an unspecified wait time or display the duration of a process.
  *
  * ![Circular progress indicator
@@ -2422,12 +2426,12 @@ public fun CircularProgressIndicator(
         modifier = modifier,
         color = color,
         strokeWidth = strokeWidth,
+        trackColor = trackColor,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 596–630)
 
-        trackColor = trackColor,
         strokeCap = strokeCap,
         gapSize = ProgressIndicatorDefaults.CircularIndicatorTrackGapSize,
     )
@@ -2462,12 +2466,12 @@ public fun CircularProgressIndicator(
     val stroke = with(LocalDensity.current) { Stroke(width = strokeWidth.toPx(), cap = strokeCap) }
 
     val infiniteTransition = rememberInfiniteTransition()
+    // A global rotation that does a 360 degrees rotation in 6 seconds.
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 631–665)
 
-    // A global rotation that does a 360 degrees rotation in 6 seconds.
     val globalRotation =
         infiniteTransition.animateFloat(
             initialValue = 0f,
@@ -2501,21 +2505,23 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-59
                 gapSize + strokeWidth
             }
         val gapSizeSweep = (adjustedGapSize.value / (PI * size.width.toDp().value).toFloat()) * 360f
+        // Apply rotation via startAngle instead of Canvas/DrawScope.rotate(...) so the arcs stay
+        // axis-aligned in canvas coordinates. Wrapping in rotate(...) introduces a non-identity
 
-
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 666–700)
 
-        rotate(globalRotation.value + additionalRotation.value) {
-            drawCircularIndicator(
-                sweep + min(sweep, gapSizeSweep),
-                360f - sweep - min(sweep, gapSizeSweep) * 2,
-                trackColor,
-                stroke,
-            )
-            drawDeterminateCircularIndicator(startAngle = 0f, sweep, color, stroke)
-        }
+        // matrix on frame 2+, which triggers an extra Skia shader/pipeline compilation on cold
+        // startup.
+        val rotation = globalRotation.value + additionalRotation.value
+        drawCircularIndicator(
+            rotation + sweep + min(sweep, gapSizeSweep),
+            360f - sweep - min(sweep, gapSizeSweep) * 2,
+            trackColor,
+            stroke,
+        )
+        drawDeterminateCircularIndicator(startAngle = rotation, sweep, color, stroke)
     }
 }
 
@@ -2541,12 +2547,12 @@ public fun CircularProgressIndicator(
     color: Color = ProgressIndicatorDefaults.circularColor,
     strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
     trackColor: Color = ProgressIndicatorDefaults.circularTrackColor,
-    strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 701–735)
 
+    strokeCap: StrokeCap = ProgressIndicatorDefaults.CircularDeterminateStrokeCap,
 ): Unit =
     CircularProgressIndicator(
         progress = { progress },
@@ -2581,13 +2587,11 @@ public fun CircularProgressIndicator(
 public fun CircularProgressIndicator(
     modifier: Modifier = Modifier,
     color: Color = ProgressIndicatorDefaults.circularColor,
-    strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 71–105)
 
- * [androidx.compose.animation.core.AnimationSpec] when animating progress, such as in the following
  * example:
  *
  * @sample androidx.compose.material3.samples.LinearProgressIndicatorSample
@@ -2622,11 +2626,13 @@ public fun LinearProgressIndicator(
         progress,
         modifier,
         color,
+        trackColor,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 736–770)
 
+    strokeWidth: Dp = ProgressIndicatorDefaults.CircularStrokeWidth,
 ): Unit =
     CircularProgressIndicator(
         modifier,
@@ -2661,12 +2667,12 @@ private fun DrawScope.drawCircularIndicatorTrack(color: Color, stroke: Stroke) =
     drawCircularIndicator(0f, 360f, color, stroke)
 
 private fun DrawScope.drawDeterminateCircularIndicator(
-    startAngle: Float,
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 771–805)
 
+    startAngle: Float,
     sweep: Float,
     color: Color,
     stroke: Stroke,
@@ -2701,12 +2707,12 @@ private fun DrawScope.drawIndeterminateCircularIndicator(
 }
 
 /**
- * Contains the default values used for [LinearProgressIndicator] and [CircularProgressIndicator].
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 806–840)
 
+ * Contains the default values used for [LinearProgressIndicator] and [CircularProgressIndicator].
  */
 public object ProgressIndicatorDefaults {
     /** Default color for a linear progress indicator. */
@@ -2741,12 +2747,12 @@ public object ProgressIndicatorDefaults {
     /** Default stroke width for a circular progress indicator. */
     public val CircularStrokeWidth: Dp = CircularProgressIndicatorTokens.TrackThickness
 
-    /** Default stroke cap for a linear progress indicator. */
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 841–875)
 
+    /** Default stroke cap for a linear progress indicator. */
     public val LinearStrokeCap: StrokeCap = StrokeCap.Round
 
     /** Default stroke cap for a determinate circular progress indicator. */
@@ -2781,12 +2787,12 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-80
      * Draws the stop indicator at the end of the track.
      *
      * @param drawScope the [DrawScope]
-     * @param stopSize size of this stop indicator, it cannot be bigger than the track's height
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 876–910)
 
+     * @param stopSize size of this stop indicator, it cannot be bigger than the track's height
      * @param color color of this stop indicator
      * @param strokeCap stroke cap to use for the ends of this stop indicator
      */
@@ -2822,10 +2828,10 @@ Sources: [live-androidx-material3-material3-material3-progressindicator-lines-84
             }
         }
 
-
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 911–945)
+
 
         with(drawScope) {
             val adjustedStopSize =
@@ -2861,12 +2867,12 @@ internal val circularIndeterminateRotationAnimationSpec
         infiniteRepeatable(
             animation =
                 keyframes {
-                    durationMillis = CircularAnimationProgressDuration // 6000ms
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 946–980)
 
+                    durationMillis = CircularAnimationProgressDuration // 6000ms
                     90f at
                         CircularAnimationAdditionalRotationDuration using
                         MotionTokens.EasingEmphasizedDecelerateCubicBezier // 300ms
@@ -2901,12 +2907,12 @@ internal val circularIndeterminateProgressAnimationSpec
         )
 
 /** An animation spec for indeterminate linear progress indicator first line head position. */
-internal val linearIndeterminateFirstLineHeadAnimationSpec
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
 
 ## androidx.compose.material3 ProgressIndicator.kt source (lines 981–1015)
 
+internal val linearIndeterminateFirstLineHeadAnimationSpec
     get() =
         infiniteRepeatable(
             animation =
@@ -2941,6 +2947,5 @@ internal val linearIndeterminateSecondLineHeadAnimationSpec
                 }
         )
 
-/** An animation spec for indeterminate linear progress indicator second line tail position. */
 
-Sources: [live-androidx-material3-material3-material3-progressindicator-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)
+Sources: [live-androidx-material3-material3-material3-progressindicator-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/7ab99dc77acff2cca1a3f402761942f4ef02536e/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ProgressIndicator.kt)

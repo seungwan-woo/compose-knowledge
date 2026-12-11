@@ -59,8 +59,8 @@ sources:
   - id: live-compose-guide-components-progress-determinate-indicators-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/progress#determinate-indicators
-    revision: web:compose-guide-components-progress:content@sha256:d8cfd0eb5a481eb90eaf01ae1bfea9a098cfbd48985dd1a0d9755c3ce983412b
-    sha256: 4bb0d601b0f3ccf3d38fe218cba679530a69845da2a6521ac9afa6365e6043a4
+    revision: web:compose-guide-components-progress:content@sha256:a45e10a546c602adf630f91a6c7ac891fa4330665dcb43bdc32bde4f1cec1917
+    sha256: 7f76b4c1bc2179fa12cce8af782348d550cc3ffd172d16e3c1ad2773db5a867f
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       currentProgress by remember { mutableFloatStateOf(0f) }
@@ -100,17 +100,7 @@ sources:
           }
       }ProgressIndicator.kt
 
-      When loading is partially complete, the linear indicator in the preceding example appears as follows:
-
-      Figure 4.
-
       A linear determinate progress indicator.
-
-      Likewise, the circular indicator appears as follows:
-
-      Figure 5.
-
-      A circular determinate progress indicator.
   - id: live-compose-guide-components-progress-determinate-indicators-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/progress#determinate-indicators
@@ -218,8 +208,8 @@ sources:
   - id: live-compose-guide-components-progress-indeterminate-indicators-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/progress#indeterminate-indicators
-    revision: web:compose-guide-components-progress:content@sha256:d8cfd0eb5a481eb90eaf01ae1bfea9a098cfbd48985dd1a0d9755c3ce983412b
-    sha256: 68ebf9d75b3245a989e188dfef656aeb639af63e5b9daba7e9cd848c1ff6b3f8
+    revision: web:compose-guide-components-progress:content@sha256:a45e10a546c602adf630f91a6c7ac891fa4330665dcb43bdc32bde4f1cec1917
+    sha256: 2f98c0a88afff2739520f5e1a8a664553034fe72b0a9a6e907ee96963e40cd2e
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       An indeterminate indicator does not reflect how close to completion an operation is. Rather, it uses motion to indicate to the user that processing is ongoing, though without specifying any degree of completion.
@@ -257,17 +247,7 @@ sources:
           }
       }ProgressIndicator.kt
 
-      The following is an example of this implementation when the indicator is active:
-
-      Figure 6.
-
       A circular indeterminate progress indicator.
-
-      The following is an example of the same implementation, but with LinearProgressIndicator instead of CircularProgressIndicator:
-
-      Figure 7.
-
-      A linear indeterminate progress indicator.
   - id: live-compose-guide-components-progress-indeterminate-linear-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/components/progress#indeterminate-linear
@@ -613,17 +593,7 @@ suspend fun loadProgress(updateProgress: (Float) -> Unit) {
     }
 }ProgressIndicator.kt
 
-When loading is partially complete, the linear indicator in the preceding example appears as follows:
-
-Figure 4.
-
 A linear determinate progress indicator.
-
-Likewise, the circular indicator appears as follows:
-
-Figure 5.
-
-A circular determinate progress indicator.
 
 Sources: [live-compose-guide-components-progress-determinate-indicators-2-source](https://developer.android.com/develop/ui/compose/components/progress#determinate-indicators)
 
@@ -704,17 +674,7 @@ fun IndeterminateCircularIndicator() {
     }
 }ProgressIndicator.kt
 
-The following is an example of this implementation when the indicator is active:
-
-Figure 6.
-
 A circular indeterminate progress indicator.
-
-The following is an example of the same implementation, but with LinearProgressIndicator instead of CircularProgressIndicator:
-
-Figure 7.
-
-A linear indeterminate progress indicator.
 
 Sources: [live-compose-guide-components-progress-indeterminate-indicators-source](https://developer.android.com/develop/ui/compose/components/progress#indeterminate-indicators)
 
