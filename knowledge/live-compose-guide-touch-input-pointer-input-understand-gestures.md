@@ -53,8 +53,8 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-understand-gestures-add-specific-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures#add-specific
-    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:1552875e2d6e089ff7b812d2722de7e1616239abf9d6d98dea6f8540f21b042a
-    sha256: a3370252f660500c2a0bd4480e797879972afb47f141b9f087c1e88957bfdac0
+    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:3133b414931b6799fb4e29be376caaa86a9a4baf9bebc564647de61efca813f1
+    sha256: 4d9c78cd7d9057221b768ed93e25afc1309a52bd63d2f4a2163f92453e447791
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       You can apply gesture modifiers to any arbitrary composable to make the composable listen to gestures. For example, you can let a generic Box handle tap gestures by making it clickable, or let a Column handle vertical scroll by applying verticalScroll.
@@ -65,7 +65,7 @@ sources:
 
       Handle scrolling with the horizontalScroll, verticalScroll, and more generic scrollable modifiers.
 
-      Handle dragging with the draggable and swipeable modifier.
+      Handle dragging with the draggable, draggable2D, and anchoredDraggable modifiers.
 
       Handle multi-touch gestures such as panning, rotating, and zooming, with the transformable modifier.
 
@@ -80,11 +80,11 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-understand-gestures-component-support-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures#component-support
-    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:1552875e2d6e089ff7b812d2722de7e1616239abf9d6d98dea6f8540f21b042a
-    sha256: d30f485741f257732e27764e7fe079cd26e78bb6141fe47285c8418682001281
+    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:3133b414931b6799fb4e29be376caaa86a9a4baf9bebc564647de61efca813f1
+    sha256: 5dec73837eedfdb29b6ebee1a9aa27283d65e71948d3c70642a530304a7c5eb6
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      Many out-of-the-box components in Compose include some sort of internal gesture handling. For example, a LazyColumn responds to drag gestures by scrolling its content, a Button shows a ripple when you press down on it, and the SwipeToDismiss component contains swiping logic to dismiss an element. This type of gesture handling works automatically.
+      Many out-of-the-box components in Compose include some sort of internal gesture handling. For example, a LazyColumn responds to drag gestures by scrolling its content, a Button shows a ripple when you press down on it, and the SwipeToDismissBox component contains swiping logic to dismiss an element. This type of gesture handling works automatically.
 
       Next to internal gesture handling, many components also require the caller to handle the gesture. For example, a Button automatically detects taps and triggers a click event. You pass an onClick lambda to the Button to react to the gesture. Similarly, you add an onValueChange lambda to a Slider to react to the user dragging the slider handle.
 
@@ -113,11 +113,11 @@ sources:
   - id: live-compose-guide-touch-input-pointer-input-understand-gestures-detect-full-gestures-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/pointer-input/understand-gestures#detect_full_gestures
-    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:1552875e2d6e089ff7b812d2722de7e1616239abf9d6d98dea6f8540f21b042a
-    sha256: 0b3ca0b309001c57c1ffdc4974fcd30c25e878eccc8c4703718cbfa444faf630
+    revision: web:compose-guide-touch-input-pointer-input-understand-gestures:content@sha256:3133b414931b6799fb4e29be376caaa86a9a4baf9bebc564647de61efca813f1
+    sha256: 47b5d1faaaf90f339e52f453455f6746aa44ff25442c1c98330e4876e491cf96
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      Instead of handling the raw pointer events, you can listen for specific gestures to occur and respond appropriately. The AwaitPointerEventScope provides methods for listening for:
+      Instead of handling the raw pointer events, you can listen for specific gestures to occur and respond appropriately. The PointerInputScope provides methods for listening for:
 
       Press, tap, double tap, and long-press: detectTapGestures
 
@@ -572,7 +572,7 @@ Handle taps and presses with the clickable, combinedClickable, selectable , togg
 
 Handle scrolling with the horizontalScroll, verticalScroll, and more generic scrollable modifiers.
 
-Handle dragging with the draggable and swipeable modifier.
+Handle dragging with the draggable, draggable2D, and anchoredDraggable modifiers.
 
 Handle multi-touch gestures such as panning, rotating, and zooming, with the transformable modifier.
 
@@ -588,7 +588,7 @@ Sources: [live-compose-guide-touch-input-pointer-input-understand-gestures-apply
 
 ## Component support
 
-Many out-of-the-box components in Compose include some sort of internal gesture handling. For example, a LazyColumn responds to drag gestures by scrolling its content, a Button shows a ripple when you press down on it, and the SwipeToDismiss component contains swiping logic to dismiss an element. This type of gesture handling works automatically.
+Many out-of-the-box components in Compose include some sort of internal gesture handling. For example, a LazyColumn responds to drag gestures by scrolling its content, a Button shows a ripple when you press down on it, and the SwipeToDismissBox component contains swiping logic to dismiss an element. This type of gesture handling works automatically.
 
 Next to internal gesture handling, many components also require the caller to handle the gesture. For example, a Button automatically detects taps and triggers a click event. You pass an onClick lambda to the Button to react to the gesture. Similarly, you add an onValueChange lambda to a Slider to react to the user dragging the slider handle.
 
@@ -617,7 +617,7 @@ Sources: [live-compose-guide-touch-input-pointer-input-understand-gestures-defin
 
 ## Detect full gestures
 
-Instead of handling the raw pointer events, you can listen for specific gestures to occur and respond appropriately. The AwaitPointerEventScope provides methods for listening for:
+Instead of handling the raw pointer events, you can listen for specific gestures to occur and respond appropriately. The PointerInputScope provides methods for listening for:
 
 Press, tap, double tap, and long-press: detectTapGestures
 

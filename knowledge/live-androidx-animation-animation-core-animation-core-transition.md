@@ -53,14 +53,15 @@ sources:
       import androidx.compose.runtime.mutableStateListOf
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 1016
     endLine: 1050
-    sha256: 969de9e31285231b7a3a1bc252f8d3e41651afc5230e6e8cbd4dacb08eed7b19
+    sha256: e340fcf725b03402f6ad0a076ae0ee888c029b5b214cdafddd6033bb64c8bbcd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  transition.onDisposed()
               }
           }
           return transition
@@ -95,17 +96,17 @@ sources:
           transitionState: MutableTransitionState<T>,
           label: String? = null,
       ): Transition<T> {
-          val state: TransitionState<T> = transitionState
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-1051-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 1051
     endLine: 1085
-    sha256: 5b391e4f737ccf255bd301bd2a0c231799e5511fc8c092181d678ecc7d036b33
+    sha256: d7d1866f796cd9ce7f79e352214de0087130c61d393293dbe6b165a2acb7d498
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          val state: TransitionState<T> = transitionState
           return rememberTransition(state, label)
       }
 
@@ -121,11 +122,6 @@ sources:
        * values).
        *
        * @sample androidx.compose.animation.core.samples.GestureAnimationSample
-       * @param transitionState The [TransitionState] that holds the [currentState] and [targetState] of
-       *   this [Transition].
-       * @param parentTransition The parent [Transition] if this is a child transition created via
-       *   [createChildTransition], or `null` if this is a root [Transition].
-       * @param label An optional label for differentiating different transitions in Android Studio.
        * @see rememberTransition
        * @see Transition.animateFloat
        * @see Transition.animateValue
@@ -134,23 +130,28 @@ sources:
       // TODO: Support creating Transition outside of composition and support imperative use of Transition
       @Stable
       public sealed class Transition<S>
-      protected constructor(
-          private val transitionState: TransitionState<S>,
+      private constructor(
+          private val transitionState: TransitionState<S>?,
+          private val _currentState: MutableState<S>?,
           @Suppress("BanRestrictTo")
           @get:RestrictTo(RestrictTo.Scope.LIBRARY)
           public val parentTransition: Transition<*>?,
           label: String? = null,
       ) {
+          /**
+           * Creates a [Transition] that delegates its current state to a caller-provided
+           * [TransitionState].
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 106
     endLine: 140
-    sha256: 7cdc47a6fec707459011d71fbafc7e25b66095371c1ae84e719c43c0178cf6bf
+    sha256: 6e1bc57619389a95ff4efb7e44c449a3379979a1129bf5549c2f7816f57dc03a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * manually-controlled state (e.g., during a predictive back gesture) before proceeding to its final
        * target.
        *
        * While in the deferred phase (initiated by [defer]), the transition holds the new target as a
@@ -185,15 +186,58 @@ sources:
            * the automatic transition is eventually started via [animateTo].
            *
            * If [defer] is called while an animation is already in progress (i.e., [currentState] !=
-           * [targetState]), the animation will continue toward its current [targetState] while
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 1086
     endLine: 1120
-    sha256: 338a0a154116444e7f38c24e1f480f34c026e41cec85931192401bb9fa4c1483
+    sha256: 46386331a7e1d97afef6e01a70b61dafbcab3104e906f177f25e5e18aca8bacd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+           *
+           * @param transitionState The [TransitionState] that holds the [currentState] and [targetState]
+           *   of this [Transition].
+           * @param parentTransition The parent [Transition] if this is a child transition created via
+           *   [createChildTransition], or `null` if this is a root [Transition].
+           * @param label An optional label for differentiating different transitions in Android Studio.
+           */
+          protected constructor(
+              transitionState: TransitionState<S>,
+              parentTransition: Transition<*>?,
+              label: String? = null,
+          ) : this(transitionState, null, parentTransition, label)
+
+          /**
+           * Creates a [Transition] that owns its current state directly instead of delegating to a
+           * [TransitionState].
+           *
+           * Used when no caller-provided [TransitionState] is passed (e.g. [updateTransition] and
+           * [createChildTransition]). Wrapping [initialState] in a [MutableTransitionState] instead would
+           * initialize two [MutableState]s from [initialState] ([MutableTransitionState.currentState] and
+           * [MutableTransitionState.targetState]); because [Transition] tracks its own [targetState],
+           * nothing would ever update [MutableTransitionState.targetState], keeping [initialState]
+           * reachable for as long as the [Transition] is alive (b/573722095).
+           *
+           * @param initialState The initial [currentState] of this [Transition].
+           * @param parentTransition The parent [Transition] if this is a child transition created via
+           *   [createChildTransition], or `null` if this is a root [Transition].
+           * @param label An optional label for differentiating different transitions in Android Studio.
+           */
+          protected constructor(
+              initialState: S,
+              parentTransition: Transition<*>?,
+              label: String? = null,
+          ) : this(null, mutableStateOf(initialState), parentTransition, label)
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1121-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1121
+    endLine: 1155
+    sha256: 6f3e00a1a3e034d77cad4dda69e495408eea203f3e5a89537712e8192f43fc0e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           private val _rawLabel: String? = label
@@ -216,13 +260,31 @@ sources:
            * [targetState]. [currentState] is backed by a [MutableState].
            */
           public val currentState: S
-              get() = transitionState.currentState
+              get() = if (transitionState != null) transitionState.currentState else _currentState!!.value
+
+          private fun setCurrentState(value: S) {
+              if (transitionState != null) {
+                  transitionState.currentState = value
+              } else {
+                  _currentState!!.value = value
+              }
+          }
 
           /**
            * Target state of the transition. This will be read by all child animations to determine their
            * most up-to-date target values.
            */
           public var targetState: S by mutableStateOf(currentState)
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1156-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1156
+    endLine: 1190
+    sha256: 0f4b2f092d5bc5ab4a5afc366081c6e77fd58e6138acf89f7c170f34200b4724
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               internal set
 
           /**
@@ -231,17 +293,7 @@ sources:
            */
           public var pendingTargetState: S? by mutableStateOf(null)
               private set
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1121-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1121
-    endLine: 1155
-    sha256: 9615bdff1e1a172345bb4bb949a39f812c737c267550bbe48e8c588754c01db0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
           @PublishedApi
           internal fun updatePendingTarget(value: S?) {
               val previousPending = pendingTargetState
@@ -256,7 +308,7 @@ sources:
                   // from the deferred phase and seamlessly animates them back to the original state.
                   // If no transformations were made during the deferred phase, it will immediately
                   // settle.
-                  transitionState.currentState = previousPending
+                  setCurrentState(previousPending)
                   if (!isRunning) {
                       updateChildrenNeeded = true
                   }
@@ -265,8 +317,56 @@ sources:
           }
 
           /**
-           * [segment] contains the initial state and the target state of the currently on-going
+           * `segment` contains the initial state and the target state of the currently on-going
            * transition.
+           *
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1191-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1191
+    endLine: 1217
+    sha256: cba32113e570ea2efb873cc2104328c85fb8fdbafda776c83c39b8931bb45c12
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+           * Once the transition has finished, [Segment.initialState] of the current `segment` is updated
+           * in place to its [Segment.targetState], so that the previous state is no longer retained. As a
+           * result, the [Segment] instance returned by `segment` may change its [Segment.initialState]
+           * (and therefore its `equals` and `hashCode`) after the transition finishes. This update:
+           * - is not a snapshot state change. It does not cause recomposition, and is not observed by
+           *   snapshot-based observers (e.g. [derivedStateOf] or
+           *   [snapshotFlow][androidx.compose.runtime.snapshotFlow]). Code that reads `segment` in
+           *   composition will be recomposed when a new transition starts, but not when a transition
+           *   finishes, so it may only observe the update when it recomposes for another reason. Code
+           *   that reads `segment` outside of composition (e.g. during layout) observes the update
+           *   immediately.
+           * - affects animation specs evaluated after the transition has finished. If the target value of
+           *   an animation (e.g. one created with [Transition.animateFloat]) changes after the transition
+           *   has finished, e.g. because `targetValueByState` reads other state, the `transitionSpec` is
+           *   evaluated against the updated segment, where [Segment.initialState] equals
+           *   [Segment.targetState], rather than against the segment of the finished transition. As a
+           *   result, specs that check [Segment.isTransitioningTo] or [Segment.initialState] fall through
+           *   to their default branch for such target value changes. This matches the segment of a
+           *   [Transition] that hasn't run any transition yet.
+           *
+           * For example, once a transition from `false` to `true` has finished, both the initial and
+           * target states of the segment are `true`: `false isTransitioningTo true` returns `false`, and
+           * checks such as `initialState == false` no longer match. If the target value of the following
+           * animation changes after the transition has finished, it uses [spring] rather than [tween]:
+           * ```
+           * transitionSpec = { if (false isTransitioningTo true) tween(500) else spring() }
+           * ```
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1218-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1218
+    endLine: 1252
+    sha256: bf7fa55affcc3a93630c096f44ed7db517acbb92bd92822eb9aad28ed0b321ed
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            */
           public var segment: Segment<S> by mutableStateOf(SegmentImpl(currentState, currentState))
               private set
@@ -276,17 +376,7 @@ sources:
               get() = startTimeNanos != AnimationConstants.UnspecifiedTime
 
           private var _playTimeNanos by mutableLongStateOf(0L)
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1156-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1156
-    endLine: 1190
-    sha256: 4c4f014277f24d22c6787335fac9777d99060a2008e0fe93ed8ef7984383e4dd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
           /**
            * Play time in nano-seconds. [playTimeNanos] is always non-negative. It starts from 0L at the
            * beginning of the transition and increment until all child animations have finished.
@@ -312,6 +402,16 @@ sources:
           private var updateChildrenNeeded: Boolean by mutableStateOf(false)
 
           private val _animations = mutableStateListOf<TransitionAnimationState<*, *>>()
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1253-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1253
+    endLine: 1287
+    sha256: 8a193b81bbc65db478d97bf41a61aa92df93a5b122d040e4ad139028d166ffbf
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           private val _transitions = mutableStateListOf<Transition<*>>()
 
           /** List of child transitions in a [Transition]. */
@@ -321,17 +421,7 @@ sources:
           /** List of [TransitionAnimationState]s that are in a [Transition]. */
           public val animations: List<TransitionAnimationState<*, *>>
               get() = _animations
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1191-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1191
-    endLine: 1225
-    sha256: cf362e4df093860f629a9f9fb647c3b15c2c27514b572f6614d00cd1eb222353
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
           // Seeking related
           @Suppress("BanRestrictTo")
           @get:RestrictTo(RestrictTo.Scope.LIBRARY)
@@ -357,6 +447,16 @@ sources:
 
           /**
            * Total duration of the [Transition], accounting for all the animations and child transitions
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1288-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1288
+    endLine: 1322
+    sha256: 2435accd476aec11c18c435eeb83e6e4214a0faca508a73b8c9dc5676258d219
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * defined on the [Transition].
            *
            * Note: The total duration is subject to change as more animations/child transitions get added
@@ -366,16 +466,6 @@ sources:
           public val totalDurationNanos: Long by derivedStateOf { calculateTotalDurationNanos() }
 
           private fun calculateTotalDurationNanos(): Long {
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1226-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1226
-    endLine: 1260
-    sha256: 84ae9c4fb6548fb6abc8ddd5b3103d1a174249e306fa2d85aff9a1f7b0d2e132
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               var maxDurationNanos = 0L
               _animations.toList().fastForEach {
                   maxDurationNanos = max(maxDurationNanos, it.durationNanos)
@@ -402,24 +492,25 @@ sources:
               playTimeNanos = scaledPlayTimeNanos
               onFrame(scaledPlayTimeNanos, durationScale <= 0f || durationScale.isNaN())
           }
-
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1323-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1323
+    endLine: 1357
+    sha256: 7541f95e27a62440f1088aa032b44efcfdcdb56f6738b762fc27969686c92aa4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           internal fun onFrame(scaledPlayTimeNanos: Long, scaleToEnd: Boolean) {
               if (startTimeNanos == AnimationConstants.UnspecifiedTime) {
                   onTransitionStart(scaledPlayTimeNanos)
-              } else if (!transitionState.isRunning) {
+              } else if (transitionState?.isRunning == false) {
                   transitionState.isRunning = true
               }
               updateChildrenNeeded = false
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1261-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1261
-    endLine: 1295
-    sha256: 1e8b7624ac3324bb884e29cf61f1d20268ece2b57791b8e1a0b0b34c4652a821
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
               var allFinished = true
               // Pulse new playtime
               _animations.toList().fastForEach {
@@ -445,29 +536,29 @@ sources:
           }
 
           init {
-              transitionState.transitionConfigured(this)
+              transitionState?.transitionConfigured(this)
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1358-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1358
+    endLine: 1392
+    sha256: f9e1c82f8d568dfe42f8e7e6f04cf133066f538073ed89ea9690ed552eb20f8a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           // onTransitionStart and onTransitionEnd are symmetric. Both are called from onFrame
           internal fun onTransitionStart(frameTimeNanos: Long) {
               startTimeNanos = frameTimeNanos
-              transitionState.isRunning = true
+              transitionState?.isRunning = true
           }
 
           // Called when the Transition is being disposed to clean up any state
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1296-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1296
-    endLine: 1330
-    sha256: cb36bd1ad8e7f6bd0ef6a4681721246a653443368667e337bcc392ac48f78e6a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           internal fun onDisposed() {
               onTransitionEnd()
-              transitionState.transitionRemoved()
+              transitionState?.transitionRemoved()
           }
 
           // onTransitionStart and onTransitionEnd are symmetric. Both are called from onFrame
@@ -475,13 +566,32 @@ sources:
           internal fun onTransitionEnd() {
               startTimeNanos = AnimationConstants.UnspecifiedTime
               if (
-                  transitionState is MutableTransitionState || transitionState is DeferredTransitionState
+                  transitionState == null ||
+                      transitionState is MutableTransitionState ||
+                      transitionState is DeferredTransitionState
               ) {
-                  transitionState.currentState = targetState
+                  setCurrentState(targetState)
               }
               playTimeNanos = 0
-              transitionState.isRunning = false
+              transitionState?.isRunning = false
+              // Once the transition has settled, the segment no longer needs to reference the initial
+              // state. Keeping the previous state in the segment would retain it (and anything it
+              // references) for as long as this Transition is alive (b/573722095). The existing segment
+              // is updated in place rather than replaced, so that readers of `segment` (e.g.
+              // animateValue's transitionSpec) are not invalidated by a transition that has already
+              // finished.
+              (segment as? SegmentImpl)?.let { if (currentState == it.targetState) it.settle() }
               _transitions.toList().fastForEach { it.onTransitionEnd() }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1393-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1393
+    endLine: 1427
+    sha256: 54045c05ddf1677224bc5b933248594611f334311a31c31844e06bf4cb8ecde9
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           /**
@@ -500,16 +610,6 @@ sources:
            */
           @Suppress("BanRestrictTo")
           @RestrictTo(RestrictTo.Scope.LIBRARY_GROUP_PREFIX)
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1331-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1331
-    endLine: 1365
-    sha256: 8310f002a4efe982e4d1effb8d23b1f0234d370bdd88c2e76c19e7380ece202b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           @OptIn(InternalAnimationApi::class)
           @JvmName("seek")
           public fun setPlaytimeAfterInitialAndTargetStateEstablished(
@@ -519,132 +619,25 @@ sources:
           ) {
               // Reset running state
               startTimeNanos = AnimationConstants.UnspecifiedTime
-              transitionState.isRunning = false
+              transitionState?.isRunning = false
               if (!isSeeking || this.currentState != initialState || this.targetState != targetState) {
                   // Reset all child animations
                   if (
                       currentState != initialState &&
-                          (transitionState is MutableTransitionState ||
+                          (transitionState == null ||
+                              transitionState is MutableTransitionState ||
                               transitionState is DeferredTransitionState)
-                  ) {
-                      transitionState.currentState = initialState
-                  }
-                  this.targetState = targetState
-                  isSeeking = true
-                  segment = SegmentImpl(initialState, targetState)
-              }
-
-              _transitions.toList().fastForEach {
-                  @Suppress("UNCHECKED_CAST")
-                  (it as Transition<Any>).let {
-                      if (it.isSeeking) {
-                          it.setPlaytimeAfterInitialAndTargetStateEstablished(
-                              it.currentState,
-                              it.targetState,
-                              playTimeNanos,
-                          )
-                      }
-                  }
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1366-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1366
-    endLine: 1400
-    sha256: a0f56bf69194a47885b38c24127cf9b2d940b2ada0949112237e78b62aa4c61f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              }
-
-              _animations.toList().fastForEach { it.seekTo(playTimeNanos) }
-              lastSeekedTimeNanos = playTimeNanos
-          }
-
-          internal fun addTransition(transition: Transition<*>) = _transitions.add(transition)
-
-          internal fun removeTransition(transition: Transition<*>) = _transitions.remove(transition)
-
-          internal fun addAnimation(animation: TransitionAnimationState<*, *>) =
-              _animations.add(animation)
-
-          internal fun removeAnimation(animation: TransitionAnimationState<*, *>) {
-              _animations.remove(animation)
-          }
-
-          // This target state should only be used to modify "mutableState"s, as it could potentially
-          // roll back. The
-          internal fun updateTarget(targetState: S) {
-              // This is needed because child animations rely on this target state and the state pair to
-              // update their animation specs
-              val currentTargetState = this.targetState
-              if (currentTargetState != targetState) {
-                  // Starting state should be the "next" state when waypoints are impl'ed
-                  segment = SegmentImpl(currentTargetState, targetState)
-                  transitionState.currentState = currentTargetState
-                  this.targetState = targetState
-                  if (!isRunning) {
-                      updateChildrenNeeded = true
-                  }
-
-                  // If target state is changed, reset all the animations to be re-created in the
-                  // next frame w/ their new target value. Child animations target values are updated in
-                  // the side effect that may not have happened when this function in invoked.
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1401-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1401
-    endLine: 1435
-    sha256: 256480db94cd1fe426187f8d2f472f3748223aa7e3b83c58966ef797422f77f6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  // Copying to a list to avoid ConcurrentModificationException since resetAnimation()
-                  // can modify the animations list. This operation is trivial with SnapshotStateList.
-                  @Suppress("ListIterator") val animations = animations.toList()
-                  animations.fastForEach { it.resetAnimation() }
-              }
-          }
-
-          // This should only be called if PlayTime comes from clock directly, instead of from a parent
-          // Transition.
-          @Suppress("ComposableNaming")
-          @Composable
-          internal fun animateTo(targetState: S) {
-              if (!isSeeking) {
-                  updateTarget(targetState)
-                  // target != currentState adds the effect into the tree in the same frame as
-                  // target change.
-                  val runFrameLoop by
-                      remember(this) {
-                          derivedStateOf {
-                              this.targetState != currentState || isRunning || updateChildrenNeeded
-                          }
-                      }
-                  if (runFrameLoop) {
-                      // We're using a composition-obtained scope + DisposableEffect here to give us
-                      // control over coroutine dispatching
-                      val coroutineScope = rememberCoroutineScope()
-                      DisposableEffect(coroutineScope, this) {
-                          // Launch the coroutine undispatched so the block is executed in the current
-                          // frame. This is important as this initializes the state.
-                          coroutineScope.launch(start = CoroutineStart.UNDISPATCHED) {
-                              val durationScale = coroutineContext.durationScale
-                              while (isActive) {
-                                  withFrameNanos {
-                                      // This check is very important, as isSeeking may be changed
-                                      // off-band between the last check in composition and this callback
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 141
     endLine: 175
-    sha256: ba32e2270f1e494a3aaf9984335951374fd856b08bcd9d4c34348f620f8548ac
+    sha256: f583a58070f8c2835c4d06685e587a13f3d98dd228028711f2f10e272491f432
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+           * [targetState]), the animation will continue toward its current [targetState] while
            * [pendingTargetState] is set. This allows components to respond to the pending state early,
            * potentially concurrently with the ongoing animation.
            *
@@ -679,17 +672,125 @@ sources:
       }
 
       /**
-       * A [Transition] that supports a deferred phase, created via [rememberDeferredTransition].
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1436-source
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1428-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1436
-    endLine: 1470
-    sha256: 563ea6c5a5194f9869aebf9363243e81ae811960a19654ddc0c7878f3574243e
+    startLine: 1428
+    endLine: 1462
+    sha256: db0647397330061e107f3660169799caebce9490613a49b6ae124d6b3a175e8b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  ) {
+                      setCurrentState(initialState)
+                  }
+                  this.targetState = targetState
+                  isSeeking = true
+                  segment = SegmentImpl(initialState, targetState)
+              }
+
+              _transitions.toList().fastForEach {
+                  @Suppress("UNCHECKED_CAST")
+                  (it as Transition<Any>).let {
+                      if (it.isSeeking) {
+                          it.setPlaytimeAfterInitialAndTargetStateEstablished(
+                              it.currentState,
+                              it.targetState,
+                              playTimeNanos,
+                          )
+                      }
+                  }
+              }
+
+              _animations.toList().fastForEach { it.seekTo(playTimeNanos) }
+              lastSeekedTimeNanos = playTimeNanos
+          }
+
+          internal fun addTransition(transition: Transition<*>) = _transitions.add(transition)
+
+          internal fun removeTransition(transition: Transition<*>) = _transitions.remove(transition)
+
+          internal fun addAnimation(animation: TransitionAnimationState<*, *>) =
+              _animations.add(animation)
+
+          internal fun removeAnimation(animation: TransitionAnimationState<*, *>) {
+              _animations.remove(animation)
+          }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1463-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1463
+    endLine: 1497
+    sha256: 63c32b194404197c29c3eedf496e81d14255f82617de6b754b6440c3335362ee
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
+          // This target state should only be used to modify "mutableState"s, as it could potentially
+          // roll back. The
+          internal fun updateTarget(targetState: S) {
+              // This is needed because child animations rely on this target state and the state pair to
+              // update their animation specs
+              val currentTargetState = this.targetState
+              if (currentTargetState != targetState) {
+                  // Starting state should be the "next" state when waypoints are impl'ed
+                  segment = SegmentImpl(currentTargetState, targetState)
+                  setCurrentState(currentTargetState)
+                  this.targetState = targetState
+                  if (!isRunning) {
+                      updateChildrenNeeded = true
+                  }
+
+                  // If target state is changed, reset all the animations to be re-created in the
+                  // next frame w/ their new target value. Child animations target values are updated in
+                  // the side effect that may not have happened when this function in invoked.
+                  // Copying to a list to avoid ConcurrentModificationException since resetAnimation()
+                  // can modify the animations list. This operation is trivial with SnapshotStateList.
+                  @Suppress("ListIterator") val animations = animations.toList()
+                  animations.fastForEach { it.resetAnimation() }
+              }
+          }
+
+          // This should only be called if PlayTime comes from clock directly, instead of from a parent
+          // Transition.
+          @Suppress("ComposableNaming")
+          @Composable
+          internal fun animateTo(targetState: S) {
+              if (!isSeeking) {
+                  updateTarget(targetState)
+                  // target != currentState adds the effect into the tree in the same frame as
+                  // target change.
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1498-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1498
+    endLine: 1532
+    sha256: 28da6db830557dee5c85553a942648362556422b7a7e79ddd442d7122c778929
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  val runFrameLoop by
+                      remember(this) {
+                          derivedStateOf {
+                              this.targetState != currentState || isRunning || updateChildrenNeeded
+                          }
+                      }
+                  if (runFrameLoop) {
+                      // We're using a composition-obtained scope + DisposableEffect here to give us
+                      // control over coroutine dispatching
+                      val coroutineScope = rememberCoroutineScope()
+                      DisposableEffect(coroutineScope, this) {
+                          // Launch the coroutine undispatched so the block is executed in the current
+                          // frame. This is important as this initializes the state.
+                          coroutineScope.launch(start = CoroutineStart.UNDISPATCHED) {
+                              val durationScale = coroutineContext.durationScale
+                              while (isActive) {
+                                  withFrameNanos {
+                                      // This check is very important, as isSeeking may be changed
+                                      // off-band between the last check in composition and this callback
                                       // which happens in the animation callback the next frame.
                                       if (!isSeeking) {
                                           onFrame(it / AnimationDebugDurationScale, durationScale)
@@ -706,6 +807,16 @@ sources:
           /**
            * Used by [SeekableTransitionState] to seek the current transition animation to
            * [playTimeNanos].
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1533-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1533
+    endLine: 1567
+    sha256: 18deaa97b1da1147911e98fd8fa7d225eedea6b132154bfe9332176d7a6ecd23
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            */
           internal fun seekAnimations(playTimeNanos: Long) {
               if (startTimeNanos == AnimationConstants.UnspecifiedTime) {
@@ -725,16 +836,6 @@ sources:
 
           /**
            * Changes the existing animations to be initial value animations. An existing animation was
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1471-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1471
-    endLine: 1505
-    sha256: 72e7ff4d011df76ac6c062f8f6e3540f004beec2f5d38d821207953a822cec42
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * interrupted, so the current animation is used only for the initial values. The current
            * animation is then changed to an unchanging animation that is only moved by the initial value.
            */
@@ -751,6 +852,16 @@ sources:
            */
           internal fun resetAnimationFraction(fraction: Float) {
               _animations.toList().fastForEach { it.resetAnimationValue(fraction) }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1568-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1568
+    endLine: 1602
+    sha256: 827003bd0a0fe9d7f2294ade6a72d646416da24b0b34ed040bc49b0e543e1bf3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               _transitions.toList().fastForEach { it.resetAnimationFraction(fraction) }
           }
 
@@ -770,17 +881,7 @@ sources:
               _animations.toList().fastForEach { it.updateInitialValue() }
               _transitions.toList().fastForEach { it.updateInitialValues() }
           }
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1506-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1506
-    endLine: 1540
-    sha256: dc22d97d8a1b33f831ef097fa4bccb74fe38fda1719da0338b6514e37321771a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
           override fun toString(): String {
               return animations.fastFold("Transition animation values: ") { acc, anim -> "$acc$anim, " }
           }
@@ -796,6 +897,16 @@ sources:
                       it.seekTo(lastSeekedTimeNanos)
                   }
                   // TODO: Is update duration the only thing that needs to be done during seeking to
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1603-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1603
+    endLine: 1637
+    sha256: c8fd40c99e391603e3267d6e5d9ae850150350a0d4347ab87f5c4e657acb2d89
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   //  accommodate update children?
                   updateChildrenNeeded = false
               }
@@ -815,16 +926,6 @@ sources:
           ) : State<T> {
 
               // Changed during composition, may rollback
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1541-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1541
-    endLine: 1575
-    sha256: 3f7327a845118edaf7f53da4978b814bd02038e019e8c9d7e4387d360315ffe5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               private var targetValue: T by mutableStateOf(initialValue)
 
               private val defaultSpring = spring<T>()
@@ -841,6 +942,16 @@ sources:
                * animating from [currentState] to [targetState] are captured in [animation].
                */
               public var animation: TargetBasedAnimation<T, V> by
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1638-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1638
+    endLine: 1672
+    sha256: 3c462feeb747da17430a914f3cce712ac67ed58ffab56c3aa64371cbf8fb3e27
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
                   mutableStateOf(
                       TargetBasedAnimation(
                           animationSpec,
@@ -860,16 +971,6 @@ sources:
 
               /**
                * When the target state has changed, but the target value remains the same, the initial
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1576-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1576
-    endLine: 1610
-    sha256: babfff9c1fad6ee4cc00ec8f90d3c68344111e829fbd70e78bb6014f94326e65
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                * value animation completely controls the animated value. When this flag is `true`, the
                * [animation] can be ignored and only the [initialValueState] is needed to determine the
                * value. When this is `false`, if there is an [initialValueState], it is used only for
@@ -885,7 +986,16 @@ sources:
               internal var durationNanos by mutableLongStateOf(animation.durationNanos)
 
               private var isSeeking = false
-
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1673-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1673
+    endLine: 1707
+    sha256: ce6512399aecfe6c6d5c9e6e3cf2a8af39116c4eb6d7e9f64ff56470f05657af
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               internal fun onPlayTimeChanged(playTimeNanos: Long, scaleToEnd: Boolean) {
                   val playTime = if (scaleToEnd) animation.durationNanos else playTimeNanos
                   value = animation.getValueFromNanos(playTime)
@@ -905,16 +1015,6 @@ sources:
                       // the target value remained the same. The initial value animation has the target
                       // value, so only the initial value animation is changing the value.
                       value = animation.targetValue
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1611-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1611
-    endLine: 1645
-    sha256: 1217c00d6fd7a165009b8e7d037e4d9bbc3623884c05988775ecadf1884d649c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   } else {
                       // TODO: unlikely but need to double check that animation returns the correct values
                       // when play time is way past their durations.
@@ -931,6 +1031,16 @@ sources:
                */
               internal fun updateInitialValue() {
                   val animState = initialValueState ?: return
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1708-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1708
+    endLine: 1742
+    sha256: 8a451fe138445c03b63262609ec38323500598f8e1d3e0ea7bce1df6fd439c5a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   val animation = initialValueAnimation ?: return
 
                   val initialPlayTimeNanos =
@@ -950,16 +1060,6 @@ sources:
                       value = initialValue
                   } else {
                       seekTo(playTimeNanos)
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1646-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1646
-    endLine: 1680
-    sha256: 35309a355729250b08ef75ee6b817fee2b7ad994c555b90609ce7b9287d5561f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   }
                   if (initialPlayTimeNanos >= animState.durationNanos) {
                       initialValueState = null
@@ -976,6 +1076,16 @@ sources:
                       defaultVisibilityThresholdFor(typeConverter)?.let {
                           val vector = typeConverter.convertToVector(initialValue)
                           for (id in 0 until vector.size) {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1743-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1743
+    endLine: 1777
+    sha256: 4998072604c0a926d8c2a852534eca2c7bcc70dbb627eaafcfbce614fd07eb9e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                               vector[id] = it
                           }
                           typeConverter.convertFromVector(vector)
@@ -995,16 +1105,6 @@ sources:
                               initialValue,
                               velocityVector.newInstance(), // 0 velocity
                           )
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1681-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1681
-    endLine: 1715
-    sha256: b6f1f7e517a40c5ecc357a7c5e3d15cee70c6ae7e80a9dd3ebbe5e6a0a08cabe
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       useOnlyInitialValue = true
                       durationNanos = animation.durationNanos
                       return
@@ -1021,125 +1121,17 @@ sources:
                           }
                       } else {
                           currentSpec
-                      }
-                  val spec =
-                      if (playTimeNanos <= 0L) {
-                          specWithoutDelay
-                      } else {
-                          delayed(specWithoutDelay, playTimeNanos)
-                      }
-                  animation =
-                      TargetBasedAnimation(spec, typeConverter, initialValue, targetValue, velocityVector)
-                  durationNanos = animation.durationNanos
-                  useOnlyInitialValue = false
-                  onChildAnimationUpdated()
-              }
-
-              internal fun resetAnimation() {
-                  resetSnapValue = ResetNoSnap
-              }
-
-              /**
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1716-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1716
-    endLine: 1750
-    sha256: f15fd18e176a265703a47851ac51a5f022ff08c05f51f42cf7707bd43a8001de
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-               * Forces the value to the given fraction or reset value. If [fraction] is
-               * [ResetAnimationSnapCurrent] or [ResetAnimationSnapTarget], the animated values are
-               * directly moved to the start or end of the animation.
-               */
-              internal fun resetAnimationValue(fraction: Float) {
-                  if (fraction == ResetAnimationSnapCurrent || fraction == ResetAnimationSnapTarget) {
-                      val initAnim = initialValueAnimation
-                      if (initAnim != null) {
-                          animation.mutableInitialValue = initAnim.targetValue
-                          initialValueState = null
-                          initialValueAnimation = null
-                      }
-
-                      val animationValue =
-                          if (fraction == ResetAnimationSnapCurrent) {
-                              animation.initialValue
-                          } else {
-                              animation.targetValue
-                          }
-                      animation.mutableInitialValue = animationValue
-                      animation.mutableTargetValue = animationValue
-                      value = animationValue
-                      durationNanos = animation.durationNanos
-                  } else {
-                      resetSnapValue = fraction
-                  }
-              }
-
-              internal fun setInitialValueAnimation(
-                  animationState: SeekableTransitionState.SeekingAnimationState
-              ) {
-                  if (animation.targetValue != animation.initialValue) {
-                      // Continue the animation from the current position to the target
-                      initialValueAnimation = animation
-                      initialValueState = animationState
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1751-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1751
-    endLine: 1785
-    sha256: d3ca0b4e3e3f5d180613f686110f8da821156d41d09452cf4cc2cdfd1df3a7ba
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  }
-                  animation =
-                      TargetBasedAnimation(
-                          interruptionSpec,
-                          typeConverter,
-                          value,
-                          value,
-                          velocityVector.newInstance(), // 0 velocity
-                      )
-                  durationNanos = animation.durationNanos
-                  useOnlyInitialValue = true
-              }
-
-              internal fun clearInitialAnimation() {
-                  initialValueAnimation = null
-                  initialValueState = null
-                  useOnlyInitialValue = false
-              }
-
-              override fun toString(): String {
-                  return "current value: $value, target: $targetValue, spec: $animationSpec"
-              }
-
-              // This gets called *during* composition
-              @OptIn(InternalAnimationApi::class)
-              internal fun updateTargetValue(
-                  targetValue: T,
-                  animationSpec: FiniteAnimationSpec<T>,
-                  forcedInitialValue: T? = null,
-                  forcedInitialVelocity: V? = null,
-              ) {
-                  if (useOnlyInitialValue && targetValue == initialValueAnimation?.targetValue) {
-                      return // we're already animating to the target value through the initial value
-                  }
-                  if (
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 176
     endLine: 210
-    sha256: b2d4ed0e1d6d8fa4d014f8e12a3084c782691fa843d75fb71ef275e94596ac49
+    sha256: cb64d5ad30bba3c49f5288d7a354ff08d47e058b0fb99fa627dd9ae5aa327c86
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * A [Transition] that supports a deferred phase, created via [rememberDeferredTransition].
        *
        * [DeferredTransition] extends the standard [Transition] to allow manual manipulation of
        * transformation properties before the automatic transition begins. This is particularly useful for
@@ -1174,17 +1166,125 @@ sources:
           label: String? = null,
       ): DeferredTransition<T> {
           return rememberTransition(transitionState as TransitionState<T>, label) as DeferredTransition<T>
-      }
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1786-source
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1778-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1786
-    endLine: 1820
-    sha256: 33a5b6396926d9fbfc6e163069264f8a8279cf15e2a3c3d269d3cc0e019aa07b
+    startLine: 1778
+    endLine: 1812
+    sha256: 11ccaa2a1fcbd13b1b4d7b12b9b19b6f2f4d37695cb684dd14cc0f04d96dda2a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      }
+                  val spec =
+                      if (playTimeNanos <= 0L) {
+                          specWithoutDelay
+                      } else {
+                          delayed(specWithoutDelay, playTimeNanos)
+                      }
+                  animation =
+                      TargetBasedAnimation(spec, typeConverter, initialValue, targetValue, velocityVector)
+                  durationNanos = animation.durationNanos
+                  useOnlyInitialValue = false
+                  onChildAnimationUpdated()
+              }
+
+              internal fun resetAnimation() {
+                  resetSnapValue = ResetNoSnap
+              }
+
+              /**
+               * Forces the value to the given fraction or reset value. If [fraction] is
+               * [ResetAnimationSnapCurrent] or [ResetAnimationSnapTarget], the animated values are
+               * directly moved to the start or end of the animation.
+               */
+              internal fun resetAnimationValue(fraction: Float) {
+                  if (fraction == ResetAnimationSnapCurrent || fraction == ResetAnimationSnapTarget) {
+                      val initAnim = initialValueAnimation
+                      if (initAnim != null) {
+                          animation.mutableInitialValue = initAnim.targetValue
+                          initialValueState = null
+                          initialValueAnimation = null
+                      }
+
+                      val animationValue =
+                          if (fraction == ResetAnimationSnapCurrent) {
+                              animation.initialValue
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1813-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1813
+    endLine: 1847
+    sha256: beb87c8bb3d081faa258fe1f1f1e7aa7dea2f1357b370c37cfae0a6d108af621
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                          } else {
+                              animation.targetValue
+                          }
+                      animation.mutableInitialValue = animationValue
+                      animation.mutableTargetValue = animationValue
+                      value = animationValue
+                      durationNanos = animation.durationNanos
+                  } else {
+                      resetSnapValue = fraction
+                  }
+              }
+
+              internal fun setInitialValueAnimation(
+                  animationState: SeekableTransitionState.SeekingAnimationState
+              ) {
+                  if (animation.targetValue != animation.initialValue) {
+                      // Continue the animation from the current position to the target
+                      initialValueAnimation = animation
+                      initialValueState = animationState
+                  }
+                  animation =
+                      TargetBasedAnimation(
+                          interruptionSpec,
+                          typeConverter,
+                          value,
+                          value,
+                          velocityVector.newInstance(), // 0 velocity
+                      )
+                  durationNanos = animation.durationNanos
+                  useOnlyInitialValue = true
+              }
+
+              internal fun clearInitialAnimation() {
+                  initialValueAnimation = null
+                  initialValueState = null
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1848-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1848
+    endLine: 1882
+    sha256: fdab27a9d09639f05e69c417174150ebbf0dde55785d999cc9297ccac519e5de
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  useOnlyInitialValue = false
+              }
+
+              override fun toString(): String {
+                  return "current value: $value, target: $targetValue, spec: $animationSpec"
+              }
+
+              // This gets called *during* composition
+              @OptIn(InternalAnimationApi::class)
+              internal fun updateTargetValue(
+                  targetValue: T,
+                  animationSpec: FiniteAnimationSpec<T>,
+                  forcedInitialValue: T? = null,
+                  forcedInitialVelocity: V? = null,
+              ) {
+                  if (useOnlyInitialValue && targetValue == initialValueAnimation?.targetValue) {
+                      return // we're already animating to the target value through the initial value
+                  }
+                  if (
                       this.targetValue == targetValue &&
                           resetSnapValue == NoReset &&
                           (forcedInitialValue == null || forcedInitialValue == animation.initialValue)
@@ -1201,6 +1301,16 @@ sources:
                       if (forcedInitialVelocity != null) {
                           velocityVector = forcedInitialVelocity
                       }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1883-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1883
+    endLine: 1917
+    sha256: d79e55b4bee5d1f1b45371bbc7db3a5f4880bce49d5108a9c209afa66ba53d83
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   }
                   updateAnimation(initialValue, isInterrupted = !isFinished && forcedInitialValue == null)
                   isFinished = resetSnapValue == ResetAnimationSnap
@@ -1220,16 +1330,6 @@ sources:
                   initialValue: T,
                   targetValue: T,
                   animationSpec: FiniteAnimationSpec<T>,
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1821-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1821
-    endLine: 1855
-    sha256: 052ad5d3088bc07e7177a52de8b8dd7e3874d67f6ea48ab91b2e7917738eac23
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               ) {
                   this.targetValue = targetValue
                   this.animationSpec = animationSpec
@@ -1240,8 +1340,32 @@ sources:
               }
           }
 
-          private class SegmentImpl<S>(override val initialState: S, override val targetState: S) :
-              Segment<S> {
+          private class SegmentImpl<S>(initialState: S, override val targetState: S) : Segment<S> {
+              // settle() updates this in place, outside of the snapshot system, so it is volatile to make
+              // the update visible to readers on other threads. A reader that hasn't observed the update
+              // yet sees the previous initial state, i.e. the segment before it was settled.
+              @Volatile
+              override var initialState: S = initialState
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1918-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1918
+    endLine: 1952
+    sha256: 4c0e03c722f285dae2b3e7c14d807a8e7499627b3f3cdbcafaeb2c40a13d6ec4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                  private set
+
+              /**
+               * Drops the reference to the initial state once the transition has reached [targetState],
+               * so that the previous state can be garbage collected (b/573722095).
+               */
+              fun settle() {
+                  initialState = targetState
+              }
+
               override fun equals(other: Any?): Boolean {
                   return other is Segment<*> &&
                       initialState == other.initialState &&
@@ -1265,20 +1389,25 @@ sources:
 
               /** Target state of a Transition Segment. This is the state that transition will end on. */
               public val targetState: S
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1856-source
+
+              /**
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1953-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1856
-    endLine: 1890
-    sha256: e4eb29e0463b53d80032ffe2e88725971921ed5487d99f07f1f099861a4875de
+    startLine: 1953
+    endLine: 1987
+    sha256: edcccce93b36fae02b737828d8943d741d9111e0d093f76b5d2230899bbd6385
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
-              /**
                * Returns whether the provided state matches the [initialState] && the provided
                * [targetState] matches [Segment.targetState].
+               *
+               * Note that once a [Transition] has finished, the [initialState] of its
+               * [Transition.segment] is updated to its [Segment.targetState]. As a result, for animation
+               * specs evaluated after the transition has finished, this returns `false` unless both
+               * states are the segment's [Segment.targetState]. See [Transition.segment].
                */
               public infix fun S.isTransitioningTo(targetState: S): Boolean {
                   return this == initialState && targetState == this@Segment.targetState
@@ -1307,19 +1436,19 @@ sources:
                   var transitionSpec: Segment<S>.() -> FiniteAnimationSpec<T>,
                   var targetValueByState: (state: S) -> T,
               ) : State<T> {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1988-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 1988
+    endLine: 2022
+    sha256: b823190a6b11ab0a5362f5171d16ae132804e65c075319a9bc367113e3ab0267
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   fun updateAnimationStates(
                       segment: Segment<S>,
                       forcedInitialValue: T? = null,
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1891-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1891
-    endLine: 1925
-    sha256: d3480553821b1b1c3c4885b87de6b189991d47b3dc1fdad3cce47cf35edc1c72
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       forcedInitialVelocity: V? = null,
                   ) {
                       val targetValue = targetValueByState(segment.targetState)
@@ -1352,19 +1481,19 @@ sources:
                * [DeferredAnimation] allows the animation setup to be deferred until a later time after
                * composition. [animate] can be used to set up a [DeferredAnimation]. Like other Transition
                * animations such as [Transition.animateFloat], [DeferredAnimation] also expects
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2023-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2023
+    endLine: 2057
+    sha256: 4b473a66d9b853e91b63c65ab5db4f84555a9a368ee4b9a5cef1fddac6dc662b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                * [transitionSpec] and [targetValueByState] for the mapping from target state to animation
                * spec and target value, respectively.
                */
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1926-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1926
-    endLine: 1960
-    sha256: acd9b1dc217ff05745432919a6a3857b068f9dcc48977efecf7f782c6c948858
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               public fun animate(
                   transitionSpec: Segment<S>.() -> FiniteAnimationSpec<T>,
                   targetValueByState: (state: S) -> T,
@@ -1397,19 +1526,19 @@ sources:
                       data
                           ?: DeferredAnimationData(
                                   TransitionAnimationState(
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2058-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2058
+    endLine: 2092
+    sha256: 9ffb312d46cb3cddcd1479407b3980ef76ef3b9c240f5a6f10bb8f29a6b189a2
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                       targetValueByState(currentState),
                                       typeConverter.createZeroVectorFrom(
                                           targetValueByState(currentState)
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1961-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1961
-    endLine: 1995
-    sha256: 57b3eb8fe5daf3e2717462d088f65bff354c649005c75791a5bcee4db890f59c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                                       ),
                                       typeConverter,
                                       label,
@@ -1442,199 +1571,63 @@ sources:
           }
 
           internal fun removeAnimation(deferredAnimation: DeferredAnimation<*, *>) {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2093-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2093
+    endLine: 2127
+    sha256: 0edbf06252d25eb846d43c5201b1541a7ff24f968bc5c385c50c0dc3bc5d2445
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               deferredAnimation.data?.animation?.let { removeAnimation(it) }
           }
       }
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-1996-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 1996
-    endLine: 2030
-    sha256: 5a5d17f8086f72c1b880420fa1a802975be11d55106cd157955401130c3a9e22
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
-      
+
       @PublishedApi
-      internal class TransitionInstance<S>(
-          transitionState: TransitionState<S>,
-          parentTransition: Transition<*>?,
-          label: String? = null,
-      ) : Transition<S>(transitionState, parentTransition, label) {
+      internal class TransitionInstance<S> : Transition<S> {
+          constructor(
+              transitionState: TransitionState<S>,
+              parentTransition: Transition<*>?,
+              label: String? = null,
+          ) : super(transitionState, parentTransition, label)
 
           @PublishedApi
           internal constructor(
               transitionState: TransitionState<S>,
               label: String? = null,
-          ) : this(transitionState, null, label)
+          ) : super(transitionState, null, label)
 
           internal constructor(
               initialState: S,
-              label: String?,
-          ) : this(MutableTransitionState(initialState), null, label)
+              parentTransition: Transition<*>? = null,
+              label: String? = null,
+          ) : super(initialState, parentTransition, label)
 
           @PublishedApi
           internal constructor(
               transitionState: MutableTransitionState<S>,
               label: String? = null,
-          ) : this(transitionState as TransitionState<S>, null, label)
+          ) : super(transitionState as TransitionState<S>, null, label)
       }
 
       // When a TransitionAnimation doesn't need to be reset
       private const val NoReset = -1f
 
       // When the animation needs to be changed because of a target update
-      private const val ResetNoSnap = -2f
-
-      // When the animation should be reset to have the same start and end value
-      private const val ResetAnimationSnap = -3f
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2031-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2031
-    endLine: 2065
-    sha256: 742c3e0919d2cb6eb5db34ab445aa00214bf05ed84144904d381e7e7f89a164f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      // Snap to the current state and set the initial and target values to the same thing
-      private const val ResetAnimationSnapCurrent = -4f
-
-      // Snap to the target state and set the initial and target values to the same thing
-      private const val ResetAnimationSnapTarget = -5f
-
-      /**
-       * This creates a [Transition.DeferredAnimation], which will not animate until it is set up using
-       * [Transition.DeferredAnimation.animate]. Once the animation is set up, it will animate from the
-       * [currentState][Transition.currentState] to [targetState][Transition.targetState]. If the
-       * [Transition] has already arrived at its target state at the time when the animation added, there
-       * will be no animation.
-       *
-       * @param typeConverter A converter to convert any value of type [T] from/to an [AnimationVector]
-       * @param label A label for differentiating this animation from others in android studio.
-       */
-      @Suppress("BanRestrictTo")
-      @RestrictTo(RestrictTo.Scope.LIBRARY)
-      @Composable
-      public fun <S, T, V : AnimationVector> Transition<S>.createDeferredAnimation(
-          typeConverter: TwoWayConverter<T, V>,
-          label: String = "DeferredAnimation",
-      ): Transition<S>.DeferredAnimation<T, V> {
-          val lazyAnim = remember(this) { DeferredAnimation(typeConverter, label) }
-          DisposableEffect(lazyAnim) { onDispose { removeAnimation(lazyAnim) } }
-          if (isSeeking) {
-              lazyAnim.setupSeeking()
-          }
-          return lazyAnim
-      }
-
-      /**
-       * [createChildTransition] creates a child Transition based on the mapping between parent state to
-       * child state provided in [transformToChildState]. This serves the following purposes:
-       * 1) Hoist the child transition state into parent transition. Therefore the parent Transition will
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2066-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2066
-    endLine: 2100
-    sha256: aad2334e59ac2623dc0602179b0df30f241e6de8b485f70abfeb45aa6152820d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       *    be aware of whether there's any on-going animation due to the same target state change. This
-       *    will further allow sequential animation to be set up when all animations have finished.
-       * 2) Separation of concerns. The child transition can respresent a much more simplified state
-       *    transition when, for example, mapping from an enum parent state to a Boolean visible state for
-       *    passing further down the compose tree. The child composables hence can be designed around
-       *    handling a more simple and a more relevant state change.
-       *
-       * [label] is used to differentiate from other animations in the same transition in Android Studio.
-       *
-       * @sample androidx.compose.animation.core.samples.CreateChildTransitionSample
-       */
-      @Composable
-      public inline fun <S, T> Transition<S>.createChildTransition(
-          label: String = "ChildTransition",
-          transformToChildState: @Composable (parentState: S) -> T,
-      ): Transition<T> {
-          val initialParentState = remember(this) { this.currentState }
-          val initialState = transformToChildState(if (isSeeking) currentState else initialParentState)
-          val targetState = transformToChildState(this.targetState)
-          val childTransition = createChildTransitionInternal(initialState, targetState, label)
-          if (!isSeeking) {
-              val pendingTargetState = pendingTargetState?.let { transformToChildState(it) }
-              childTransition.updatePendingTarget(pendingTargetState)
-          }
-          return childTransition
-      }
-
-      @PublishedApi
-      @Composable
-      internal fun <S, T> Transition<S>.createChildTransitionInternal(
-          initialState: T,
-          targetState: T,
-          childLabel: String,
-      ): Transition<T> {
-          val transition =
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2101-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2101
-    endLine: 2135
-    sha256: 2406e2b1c7f3e6dd1f3a770d2daad90884e91d4bd9c961d0aded0524ee6cc0c0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              remember(this) {
-                  TransitionInstance(MutableTransitionState(initialState), this, childLabel)
-              }
-
-          DisposableEffect(transition) {
-              addTransition(transition)
-              onDispose { removeTransition(transition) }
-          }
-
-          if (isSeeking) {
-              transition.setPlaytimeAfterInitialAndTargetStateEstablished(
-                  initialState,
-                  targetState,
-                  this.lastSeekedTimeNanos,
-              )
-          } else {
-              transition.updateTarget(targetState)
-              transition.isSeeking = false
-          }
-          return transition
-      }
-
-      /**
-       * Creates an animation of type [T] as a part of the given [Transition]. This means the states of
-       * this animation will be managed by the [Transition]. [typeConverter] will be used to convert
-       * between type [T] and [AnimationVector] so that the animation system knows how to animate it.
-       *
-       * [targetValueByState] is used as a mapping from a target state to the target value of this
-       * animation. [Transition] will be using this mapping to determine what value to target this
-       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 211
     endLine: 245
-    sha256: a3b6194b6a8ed62386d497d3502e0b1eb2fd0d84f5612bb35e2e57c743dc605f
+    sha256: 0144368fd09f66d2ab9599156fe2238819712ca9ac35f851da830f3ec348598e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
-      
+      }
+
       internal const val AnimationDebugDurationScale = 1
 
       /**
@@ -1668,17 +1661,161 @@ sources:
        * This is used to prevent exhaustive `when` from limiting the use of [TransitionState] to only
        * [MutableState] and [SeekableTransitionState]. The developer must always have an `else`. It is
        * unlikely to be a concern, but this will alleviate any worries about expanding the subclasses of
-       * [TransitionState].
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2136-source
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2128-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2136
-    endLine: 2170
-    sha256: afe934731cd4de092669058b99f6f6f1ba8bded9e4906620cc7acc59cbb6ec6e
+    startLine: 2128
+    endLine: 2162
+    sha256: bf3160797a768fe2cdf2023010c7a7fe913b3b4ca3ffc6a455661f03a7f9eeee
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      private const val ResetNoSnap = -2f
+
+      // When the animation should be reset to have the same start and end value
+      private const val ResetAnimationSnap = -3f
+
+      // Snap to the current state and set the initial and target values to the same thing
+      private const val ResetAnimationSnapCurrent = -4f
+
+      // Snap to the target state and set the initial and target values to the same thing
+      private const val ResetAnimationSnapTarget = -5f
+
+      /**
+       * This creates a [Transition.DeferredAnimation], which will not animate until it is set up using
+       * [Transition.DeferredAnimation.animate]. Once the animation is set up, it will animate from the
+       * [currentState][Transition.currentState] to [targetState][Transition.targetState]. If the
+       * [Transition] has already arrived at its target state at the time when the animation added, there
+       * will be no animation.
+       *
+       * @param typeConverter A converter to convert any value of type [T] from/to an [AnimationVector]
+       * @param label A label for differentiating this animation from others in android studio.
+       */
+      @Suppress("BanRestrictTo")
+      @RestrictTo(RestrictTo.Scope.LIBRARY)
+      @Composable
+      public fun <S, T, V : AnimationVector> Transition<S>.createDeferredAnimation(
+          typeConverter: TwoWayConverter<T, V>,
+          label: String = "DeferredAnimation",
+      ): Transition<S>.DeferredAnimation<T, V> {
+          val lazyAnim = remember(this) { DeferredAnimation(typeConverter, label) }
+          DisposableEffect(lazyAnim) { onDispose { removeAnimation(lazyAnim) } }
+          if (isSeeking) {
+              lazyAnim.setupSeeking()
+          }
+          return lazyAnim
+      }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2163-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2163
+    endLine: 2197
+    sha256: 0adaeff5180313993d3244f0f653622b453f338e19b5ff5efe9c099352a0c5a8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
+      /**
+       * [createChildTransition] creates a child Transition based on the mapping between parent state to
+       * child state provided in [transformToChildState]. This serves the following purposes:
+       * 1) Hoist the child transition state into parent transition. Therefore the parent Transition will
+       *    be aware of whether there's any on-going animation due to the same target state change. This
+       *    will further allow sequential animation to be set up when all animations have finished.
+       * 2) Separation of concerns. The child transition can respresent a much more simplified state
+       *    transition when, for example, mapping from an enum parent state to a Boolean visible state for
+       *    passing further down the compose tree. The child composables hence can be designed around
+       *    handling a more simple and a more relevant state change.
+       *
+       * [label] is used to differentiate from other animations in the same transition in Android Studio.
+       *
+       * @sample androidx.compose.animation.core.samples.CreateChildTransitionSample
+       */
+      @Composable
+      public inline fun <S, T> Transition<S>.createChildTransition(
+          label: String = "ChildTransition",
+          transformToChildState: @Composable (parentState: S) -> T,
+      ): Transition<T> {
+          // The initial state is only used to create the child transition (and while seeking), so read
+          // the parent's current state directly instead of remembering it. Remembering it would keep the
+          // parent state from the time the child was created reachable for as long as the child is in the
+          // composition, e.g. AnimatedContent retaining its previous target state (b/573722095). Outside
+          // of seeking, the read is not observed, so that the parent's current state changing doesn't
+          // recompose the caller.
+          val initialState =
+              transformToChildState(
+                  if (isSeeking) currentState else Snapshot.withoutReadObservation { currentState }
+              )
+          val targetState = transformToChildState(this.targetState)
+          val childTransition = createChildTransitionInternal(initialState, targetState, label)
+          if (!isSeeking) {
+              val pendingTargetState = pendingTargetState?.let { transformToChildState(it) }
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2198-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2198
+    endLine: 2232
+    sha256: b35f7165202a91d0d972ab8a2bb7fff940889534abacdfd801deeaff880c4ba4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              childTransition.updatePendingTarget(pendingTargetState)
+          }
+          return childTransition
+      }
+
+      @PublishedApi
+      @Composable
+      internal fun <S, T> Transition<S>.createChildTransitionInternal(
+          initialState: T,
+          targetState: T,
+          childLabel: String,
+      ): Transition<T> {
+          val transition = remember(this) { TransitionInstance(initialState, this, childLabel) }
+
+          DisposableEffect(transition) {
+              addTransition(transition)
+              onDispose { removeTransition(transition) }
+          }
+
+          if (isSeeking) {
+              transition.setPlaytimeAfterInitialAndTargetStateEstablished(
+                  initialState,
+                  targetState,
+                  this.lastSeekedTimeNanos,
+              )
+          } else {
+              transition.updateTarget(targetState)
+              transition.isSeeking = false
+          }
+          return transition
+      }
+
+      /**
+       * Creates an animation of type [T] as a part of the given [Transition]. This means the states of
+       * this animation will be managed by the [Transition]. [typeConverter] will be used to convert
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2233-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2233
+    endLine: 2267
+    sha256: 0d6b4f64f93513169325034b8ab4604ac4547ac04002b0efb06fedec60476b3f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * between type [T] and [AnimationVector] so that the animation system knows how to animate it.
+       *
+       * [targetValueByState] is used as a mapping from a target state to the target value of this
+       * animation. [Transition] will be using this mapping to determine what value to target this
+       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
        * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
        * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
        * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
@@ -1702,28 +1839,28 @@ sources:
           targetValueByState: @Composable (state: S) -> T,
       ): State<T> {
 
+          // The initial state is only used to initialize the animation (and while seeking), so read the
+          // current state directly instead of remembering it. Remembering it would keep the state from
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2268-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2268
+    endLine: 2302
+    sha256: 69303968f72453a8c3c2949d31cb3082e08a1f9564d88a2f9324ce00c9fefcea
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          // the time the animation was created reachable for as long as the animation is in the
+          // composition, e.g. Crossfade retaining its previous target state (b/573722095). Outside of
+          // seeking, the read is not observed, so that currentState changing doesn't recompose the
+          // caller.
           val initialState =
-              if (!isSeeking) {
-                  // For non-seeking use cases, we can avoid reading currentState frequently by querying
-                  // it only once when initializing TransitionAnimation.
-                  remember(this) { Snapshot.withoutReadObservation { currentState } }
-              } else {
-                  currentState
-              }
+              if (isSeeking) currentState else Snapshot.withoutReadObservation { currentState }
           val initialValue = targetValueByState(initialState)
 
           // `targetState` is changed in composition in rememberTransition before consumed here. Due to
           // b/393642162, this consumption will cause a 2nd recomposition, meaning this read will cause
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2171-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2171
-    endLine: 2205
-    sha256: 63c7443c484998bdc058e9571a869a2584bc49f3a612a89e82938a4df0aebc61
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           // recomposition for both the first and second frame of the animation. As a temporary
           // workaround, `derivedStateOf` is added here to avoid recomposing when the state value is the
           // same.
@@ -1749,6 +1886,16 @@ sources:
                   // Tracked at b/392921611. Until this is fixed, we need to explicitly disable state
                   // observation in remember.
                   Snapshot.withoutReadObservation {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2303-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2303
+    endLine: 2337
+    sha256: b84d57a49381c167761318898ba9d075da33b8f12ce9eef81a55f6189fb25461
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       // Initialize the animation state to initialState value, so if it's added during a
                       // transition run, it'll participate in the animation.
                       // This is preferred because it's easy to opt out - Simply adding new animation once
@@ -1759,16 +1906,6 @@ sources:
                           typeConverter,
                           label,
                       )
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2206-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2206
-    endLine: 2240
-    sha256: 506ade265a9b4e3426f142b2bebb1ec0c34431a56bea1d41eb225165bb6682fe
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   }
               }
           UpdateInitialAndTargetValues(transitionAnimation, initialValue, targetValue, animationSpec)
@@ -1794,6 +1931,16 @@ sources:
               // In the case of seeking, we also need to update initial value as needed
               transitionAnimation.updateInitialAndTargetValue(initialValue, targetValue, animationSpec)
           } else {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2338-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2338
+    endLine: 2372
+    sha256: b0652129537c8aad426ef0b0ab4792eb3aca7a99cd24dd18b79e552560eccb39
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               transitionAnimation.updateTargetValue(targetValue, animationSpec)
           }
       }
@@ -1804,16 +1951,6 @@ sources:
        * animation will be managed by the [Transition].
        *
        * [targetValueByState] is used as a mapping from a target state to the target value of this
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2241-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2241
-    endLine: 2275
-    sha256: 8d2283df2b50b008425d1441021c2c010f5e924b9e1a800d07e1b14c87b268bb
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
        * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
@@ -1839,6 +1976,16 @@ sources:
       @Composable
       public inline fun <S> Transition<S>.animateFloat(
           noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Float> = {
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2373-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2373
+    endLine: 2407
+    sha256: c22e83035fd0d2d19d113fb1249541c8a9e8d6b90f7fc33d2a0d0d9fc531c6fd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               spring()
           },
           label: String = "FloatAnimation",
@@ -1849,16 +1996,6 @@ sources:
        * Creates a [Dp] animation as a part of the given [Transition]. This means the states of this
        * animation will be managed by the [Transition].
        *
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2276-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2276
-    endLine: 2309
-    sha256: aea3938be7983cf9d4939c1638f9d522c9322da17b00b5bd3b329ddc02af2fec
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
@@ -1884,7 +2021,17 @@ sources:
           label: String = "DpAnimation",
           targetValueByState: @Composable (state: S) -> Dp,
       ): State<Dp> = animateValue(Dp.VectorConverter, transitionSpec, label, targetValueByState)
-
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2408-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2408
+    endLine: 2442
+    sha256: b8a834677dfbf439e579717003dbccc60162c89fdab356632c8703baaac1953e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /**
        * Creates an [Offset] animation as a part of the given [Transition]. This means the states of this
        * animation will be managed by the [Transition].
@@ -1893,16 +2040,6 @@ sources:
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
        * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2310-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2310
-    endLine: 2344
-    sha256: 84c7a1776af8e1cebe3d4dce3192268e449e31c6926ce7001a4459f5dfc5734d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
        * [Transition] will start running again to ensure this animation reaches its new target smoothly.
        *
@@ -1929,6 +2066,16 @@ sources:
        * Creates a [Size] animation as a part of the given [Transition]. This means the states of this
        * animation will be managed by the [Transition].
        *
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2443-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2443
+    endLine: 2476
+    sha256: d85b870b9d50beb4d8f7bb46048ee306325d6c79959e6b7b2fde17c3246dac82
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
@@ -1938,16 +2085,6 @@ sources:
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
        * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2345-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2345
-    endLine: 2379
-    sha256: b5204b03d36b27cd8c6c156e178034f0121793f219acd2a4176df912a144177f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
        * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
        * destinations.
@@ -1973,161 +2110,17 @@ sources:
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
        * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
-       *
-       * [label] is used to differentiate from other animations in the same transition in Android Studio.
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2380-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2380
-    endLine: 2414
-    sha256: 14652f7c045938112f6a3077cc4ee9a65d470454f10034e7f8d5a3f7780c9f6c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       *
-       * @return A [State] object, the value of which is updated by animation
-       */
-      @Composable
-      public inline fun <S> Transition<S>.animateIntOffset(
-          noinline transitionSpec:
-              @Composable
-              Transition.Segment<S>.() -> FiniteAnimationSpec<IntOffset> =
-              {
-                  spring(visibilityThreshold = IntOffset(1, 1))
-              },
-          label: String = "IntOffsetAnimation",
-          targetValueByState: @Composable (state: S) -> IntOffset,
-      ): State<IntOffset> =
-          animateValue(IntOffset.VectorConverter, transitionSpec, label, targetValueByState)
-
-      /**
-       * Creates a [Int] animation as a part of the given [Transition]. This means the states of this
-       * animation will be managed by the [Transition].
-       *
-       * [targetValueByState] is used as a mapping from a target state to the target value of this
-       * animation. [Transition] will be using this mapping to determine what value to target this
-       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
-       *
-       * [label] is used to differentiate from other animations in the same transition in Android Studio.
-       *
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2415-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2415
-    endLine: 2449
-    sha256: f7b993f45e985abe1086da3cf967a6764b8d3c58efae31a62cef6d89652a26f0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-       * @return A [State] object, the value of which is updated by animation
-       */
-      @Composable
-      public inline fun <S> Transition<S>.animateInt(
-          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Int> = {
-              spring(visibilityThreshold = 1)
-          },
-          label: String = "IntAnimation",
-          targetValueByState: @Composable (state: S) -> Int,
-      ): State<Int> = animateValue(Int.VectorConverter, transitionSpec, label, targetValueByState)
-
-      /**
-       * Creates a [IntSize] animation as a part of the given [Transition]. This means the states of this
-       * animation will be managed by the [Transition].
-       *
-       * [targetValueByState] is used as a mapping from a target state to the target value of this
-       * animation. [Transition] will be using this mapping to determine what value to target this
-       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
-       *
-       * [label] is used to differentiate from other animations in the same transition in Android Studio.
-       *
-       * @return A [State] object, the value of which is updated by animation
-       */
-      @Composable
-      public inline fun <S> Transition<S>.animateIntSize(
-          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2450-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2450
-    endLine: 2484
-    sha256: 372f0124a191e5bd37a694bfc3d7a466ba2a731aafea7ba8c9aac8576ac21104
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              {
-                  spring(visibilityThreshold = IntSize(1, 1))
-              },
-          label: String = "IntSizeAnimation",
-          targetValueByState: @Composable (state: S) -> IntSize,
-      ): State<IntSize> = animateValue(IntSize.VectorConverter, transitionSpec, label, targetValueByState)
-
-      /**
-       * Creates a [Rect] animation as a part of the given [Transition]. This means the states of this
-       * animation will be managed by the [Transition].
-       *
-       * [targetValueByState] is used as a mapping from a target state to the target value of this
-       * animation. [Transition] will be using this mapping to determine what value to target this
-       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
-       *
-       * [label] is used to differentiate from other animations in the same transition in Android Studio.
-       *
-       * @return A [State] object, the value of which is updated by animation
-       */
-      @Composable
-      public inline fun <S> Transition<S>.animateRect(
-          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
-              spring(visibilityThreshold = Rect.VisibilityThreshold)
-          },
-          label: String = "RectAnimation",
-          targetValueByState: @Composable (state: S) -> Rect,
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 246
     endLine: 280
-    sha256: d81c4cd395ea6081014ba55db8ce60ae8ba4f1fb3ca607f5d3caac02dcf350f8
+    sha256: 57a86e0dc9547523cf590a19414c7eebec99f5b247040fddabf674101244ccfd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * [TransitionState].
        */
       private class PreventExhaustiveWhenTransitionState : TransitionState<Any?>() {
           override var currentState: Any?
@@ -2162,29 +2155,174 @@ sources:
            * the transition arrives at a new state.
            */
           override var currentState: S by mutableStateOf(initialState)
-              internal set
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2485-source
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2477-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2485
-    endLine: 2486
-    sha256: e15e1b9a2d06019106cc7a1d0fbf522a4bcd365c1a644f2788182966a2f6eff0
+    startLine: 2477
+    endLine: 2511
+    sha256: b6e348a576eb957e89f5abe3b549118f18f5fd1a525c90ec2b31b55a0c2b41bb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |2-
+       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+       * destinations.
+       *
+       * [label] is used to differentiate from other animations in the same transition in Android Studio.
+       *
+       * @return A [State] object, the value of which is updated by animation
+       */
+      @Composable
+      public inline fun <S> Transition<S>.animateIntOffset(
+          noinline transitionSpec:
+              @Composable
+              Transition.Segment<S>.() -> FiniteAnimationSpec<IntOffset> =
+              {
+                  spring(visibilityThreshold = IntOffset(1, 1))
+              },
+          label: String = "IntOffsetAnimation",
+          targetValueByState: @Composable (state: S) -> IntOffset,
+      ): State<IntOffset> =
+          animateValue(IntOffset.VectorConverter, transitionSpec, label, targetValueByState)
+
+      /**
+       * Creates a [Int] animation as a part of the given [Transition]. This means the states of this
+       * animation will be managed by the [Transition].
+       *
+       * [targetValueByState] is used as a mapping from a target state to the target value of this
+       * animation. [Transition] will be using this mapping to determine what value to target this
+       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2512-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2512
+    endLine: 2546
+    sha256: a814b60221fd72c0d82c566462fc37c0fa2703de800115a0818b5dcb30700718
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+       * destinations.
+       *
+       * [label] is used to differentiate from other animations in the same transition in Android Studio.
+       *
+       * @return A [State] object, the value of which is updated by animation
+       */
+      @Composable
+      public inline fun <S> Transition<S>.animateInt(
+          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Int> = {
+              spring(visibilityThreshold = 1)
+          },
+          label: String = "IntAnimation",
+          targetValueByState: @Composable (state: S) -> Int,
+      ): State<Int> = animateValue(Int.VectorConverter, transitionSpec, label, targetValueByState)
+
+      /**
+       * Creates a [IntSize] animation as a part of the given [Transition]. This means the states of this
+       * animation will be managed by the [Transition].
+       *
+       * [targetValueByState] is used as a mapping from a target state to the target value of this
+       * animation. [Transition] will be using this mapping to determine what value to target this
+       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2547-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2547
+    endLine: 2581
+    sha256: 69b280eb892f1af43c0c8543fb5be8fe71879ba3c0567f1babdccf9e243102c4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+       * destinations.
+       *
+       * [label] is used to differentiate from other animations in the same transition in Android Studio.
+       *
+       * @return A [State] object, the value of which is updated by animation
+       */
+      @Composable
+      public inline fun <S> Transition<S>.animateIntSize(
+          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
+              {
+                  spring(visibilityThreshold = IntSize(1, 1))
+              },
+          label: String = "IntSizeAnimation",
+          targetValueByState: @Composable (state: S) -> IntSize,
+      ): State<IntSize> = animateValue(IntSize.VectorConverter, transitionSpec, label, targetValueByState)
+
+      /**
+       * Creates a [Rect] animation as a part of the given [Transition]. This means the states of this
+       * animation will be managed by the [Transition].
+       *
+       * [targetValueByState] is used as a mapping from a target state to the target value of this
+       * animation. [Transition] will be using this mapping to determine what value to target this
+       * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+       * destinations.
+       *
+       * [label] is used to differentiate from other animations in the same transition in Android Studio.
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2582-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2582
+    endLine: 2593
+    sha256: bff01cfdf7ecef684b4fb9d774e65b8715567cd6b51ee72ab8a2c92f668dd2d3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+       *
+       * @return A [State] object, the value of which is updated by animation
+       */
+      @Composable
+      public inline fun <S> Transition<S>.animateRect(
+          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
+              spring(visibilityThreshold = Rect.VisibilityThreshold)
+          },
+          label: String = "RectAnimation",
+          targetValueByState: @Composable (state: S) -> Rect,
       ): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 281
     endLine: 315
-    sha256: 32b254f3a1b5132f1858da9ddd8e528d25410b9518f97acbb3f709c7df1a0928
+    sha256: 295cce4b0406244906960d4692b474023bd77f8930f0a494d994845bdd77a68b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-      
+    excerpt: |2-
+              internal set
+
           /**
            * Target state of the transition. [targetState] is initialized to the initialState that the
            * [MutableTransitionState] is constructed with.
@@ -2220,14 +2358,15 @@ sources:
       }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 316
     endLine: 350
-    sha256: 642914c3bcebf2f980d1dc9385c0ad9a0730850feb3de71fedaf57d0fc27dfd0
+    sha256: 5df48c19e98b9ea9b85d40a8b4c289d3abb3549b7ed1e8aa8aac3abe2909e8e4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |-
+      
       /**
        * A [TransitionState] that can manipulate the progress of the [Transition] by seeking with [seekTo]
        * or animating with [animateTo].
@@ -2264,14 +2403,15 @@ sources:
           }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 351
     endLine: 385
-    sha256: 14cd7917f43c76802c0adbd3baa08325f2b4ca1739cdbbf2ac3cb61928b83783
+    sha256: 2119a9cfa2636f70f0192e743c5bd86d648c0c885d2c7f591ea2cc7a88bc1bd4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
           internal var snapshotStateObserver: SnapshotStateObserver? = null
               set(value) {
                   if (field != value) {
@@ -2306,15 +2446,14 @@ sources:
           private val mutatorMutex = MutatorMutex()
 
           /**
-           * When the animation is running, this contains the most recent frame time. When the animation
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 36
     endLine: 70
-    sha256: bb2fe5cefa6c2255bf0400190a644ccfcdd1173f6d98244d8fe50622831fdb6b
+    sha256: 059ce93317e7d29ea206b967df38ad990ff7a6a7f54c368b8007448f9de895a3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.runtime.mutableStateOf
@@ -2333,6 +2472,7 @@ sources:
       import androidx.compose.ui.util.fastAny
       import androidx.compose.ui.util.fastFold
       import androidx.compose.ui.util.fastForEach
+      import kotlin.concurrent.Volatile
       import kotlin.coroutines.coroutineContext
       import kotlin.coroutines.resume
       import kotlin.jvm.JvmName
@@ -2351,17 +2491,17 @@ sources:
       /**
        * This sets up a [Transition], and updates it with the target provided by [targetState]. When
        * [targetState] changes, [Transition] will run all of its child animations towards their target
-       * values specified for the new [targetState]. Child animations can be dynamically added using
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 386
     endLine: 420
-    sha256: 429777245a3849d48a0f99edae5f71b392deda34f8d7f40cb4128b4aa31317ce
+    sha256: 61608057dafb43bd1ea468b681fdd661723db520b6f3b7a9dee143982b08883e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+           * When the animation is running, this contains the most recent frame time. When the animation
            * has stopped, this is [AnimationConstants.UnspecifiedTime].
            */
           private var lastFrameTimeNanos: Long = AnimationConstants.UnspecifiedTime
@@ -2395,18 +2535,17 @@ sources:
            * laying out the new target state does not advance the animation by multiple frames at once.
            */
           private var isFirstFrameAfterTargetStateComposition: Boolean = false
-
-          /** Lambda instance used for animating a single frame within [withFrameNanos]. */
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 421
     endLine: 455
-    sha256: a3212c127ec1d8c8691f0db24c09c8dd096f1496f3d1b4e5907b51fb67201416
+    sha256: 25ed1e34cddbf1771df6353ad66adb18dcec292a30f47ae7b2e4fd1c9590d9ba
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          /** Lambda instance used for animating a single frame within [withFrameNanos]. */
           private val animateOneFrameLambda: (Long) -> Unit = { frameTimeNanos ->
               val rawDelta =
                   if (lastFrameTimeNanos == AnimationConstants.UnspecifiedTime) {
@@ -2441,17 +2580,17 @@ sources:
               val currentAnimation = currentAnimation
               if (currentAnimation != null) {
                   currentAnimation.durationNanos = totalDurationNanos
-                  recalculateAnimationValue(currentAnimation, deltaPlayTimeNanos)
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-456-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 456
     endLine: 490
-    sha256: a424ebb25177b32580e9b2e213e0f05749451f86d57706312fb12c144ab4bb5b
+    sha256: 7dc9feb5526d9eae59cd8b4080780c960fafa1e655cd9044396756408de01912
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  recalculateAnimationValue(currentAnimation, deltaPlayTimeNanos)
                   fraction = currentAnimation.value
                   if (currentAnimation.value == 1f) {
                       this@SeekableTransitionState.currentAnimation = null // all done!
@@ -2486,17 +2625,17 @@ sources:
                   return
               }
               val durationScale = coroutineContext.durationScale
-              if (durationScale <= 0f || durationScale.isNaN()) {
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-491-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 491
     endLine: 525
-    sha256: c6bf7aab3ae0a3cc1b1cfbf6474c9a93b48bff322f3042643985ad0d10f699b8
+    sha256: 20dd1723a7c455e081867a30a345eecd613e19cc51598c7c93d5a6ff8ce90e6d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              if (durationScale <= 0f || durationScale.isNaN()) {
                   endAllAnimations()
                   lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
                   isFirstFrameAfterTargetStateComposition = false
@@ -2531,17 +2670,17 @@ sources:
               val durationScale = coroutineContext.durationScale
               if (durationScale <= 0f || durationScale.isNaN()) {
                   endAllAnimations()
-              } else {
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 526
     endLine: 560
-    sha256: e68b237234acf92d229805df10651897daaf488352c3a07e403edcf1175730bf
+    sha256: 83a2ca3f3e5b97349a01a1cf0e6658ad0ce69ab798b40ec236dff98003782e10
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              } else {
                   this@SeekableTransitionState.durationScale = durationScale
                   if (lastFrameTimeNanos == AnimationConstants.UnspecifiedTime) {
                       withFrameNanos(firstFrameLambda)
@@ -2576,17 +2715,17 @@ sources:
                                   Target1,
                                   animation.initialVelocity ?: ZeroVelocity,
                               )[0]
-                      } else {
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-561-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 561
     endLine: 595
-    sha256: eb1dc9aee2118a7d848e1562ea19064670e3d050aac34beb8f27ae70d0116c5b
+    sha256: d2690d58c258476770e55d2346ef994a090e59b367db19b02a9a3af35b0ea34b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      } else {
                           lerp(animation.start[0], 1f, playTimeNanos.toFloat() / durationNanos)
                       }
                   animation.value = if (newValue.isNaN()) 1f else newValue.coerceIn(0f, 1f)
@@ -2621,17 +2760,17 @@ sources:
                   val fraction =
                       when (targetState) {
                           currentState -> ResetAnimationSnapCurrent
-                          this@SeekableTransitionState.targetState -> ResetAnimationSnapTarget
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-596-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 596
     endLine: 630
-    sha256: 2153865c07ada6b7dcc80475409e6a5c1197007aed5a6cf1684b17798f6886a9
+    sha256: 7ae237c3f5e349f833ce4edba2d6b160fcca63ec7ebe990f2bed4817e0dbe51c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                          this@SeekableTransitionState.targetState -> ResetAnimationSnapTarget
                           else -> ResetAnimationSnap
                       }
                   transition.updateTarget(targetState)
@@ -2666,17 +2805,17 @@ sources:
            */
           public suspend fun seekTo(
               @FloatRange(from = 0.0, to = 1.0) fraction: Float,
-              targetState: S = this.targetState,
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-631-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 631
     endLine: 665
-    sha256: 9bfcf2a2c8b84ec7ada28c43dd5e270f5b274e057146f58ae6c20c8a90da67dc
+    sha256: 1e7a73ff866d965ebbcdaf620da72286c8d0e7d13f1212921b387ec6884f5ce2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              targetState: S = this.targetState,
           ) {
               requirePrecondition(fraction in 0f..1f) {
                   "Expecting fraction between 0 and 1. Got $fraction"
@@ -2711,18 +2850,18 @@ sources:
                       seekToFraction()
                   }
               }
-          }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-666-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 666
     endLine: 700
-    sha256: ac5a41bea306e1b48aabdf197fc1edecbb5c7a392aabf507a76a4e58df936f62
+    sha256: 125bd7678ec8623d40adbd41d5648c507e85081016c3a9f6b8ec2ace85d10b7f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
+          }
+
           /** Wait for composition to set up the target values */
           private suspend fun waitForCompositionAfterTargetStateChange() {
               val expectedState = targetState
@@ -2756,17 +2895,17 @@ sources:
                   compositionContinuationMutex.unlock()
               }
               if (state != expectedState) {
-                  lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-701-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 75856eb147ebe0f9b37f5aa3ae3023d023fd54ce
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 701
     endLine: 735
-    sha256: 97754d80aba52c9ac6b093ec4009283dacef2be6409a4c5a091d9eacb56092c2
+    sha256: 42070482e31f8ab8ed29acdf509d008c21b86ff9e6a5f91ad093de4557c991ac
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
                   throw CancellationException("targetState while waiting for composition")
               }
           }
@@ -2801,17 +2940,17 @@ sources:
            * If the current `targetState` is the same as [targetState] then the current transition
            * animation is continued. If a previous transition was interrupted, [currentState] is changed
            * to the former `targetState` and the start values are animated toward the former
-           * `targetState`.
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 71
     endLine: 105
-    sha256: 772478cf3f8b65000ca74b3764063ccbeed143db802f2b11c6a2d244ba3dce0d
+    sha256: aef890c4a9006ace56193a4f4caf5b6ac76fd2ae6304ffed20a783974a42be05
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * values specified for the new [targetState]. Child animations can be dynamically added using
        * [Transition.animateFloat], [animateColor][ androidx.compose.animation.animateColor],
        * [Transition.animateValue], etc.
        *
@@ -2846,17 +2985,17 @@ sources:
        * A [TransitionState] that supports a deferred phase before the automatic transition begins.
        *
        * This state is designed for scenarios where a transition should be held in an intermediate,
-       * manually-controlled state (e.g., during a predictive back gesture) before proceeding to its final
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 736
     endLine: 770
-    sha256: 7807b93c364cb97f0f17001171765a8c4c9a9a4e59d9fbb3022db626501aa8e2
+    sha256: 1aacba0585166cffa7b92be0aa33343758b66064c445abf244fd8f43bae91c2a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+           * `targetState`.
            *
            * Upon completion of the animation, [currentState] will be changed to [targetState].
            *
@@ -2891,17 +3030,17 @@ sources:
                           waitForCompositionAfterTargetStateChange()
                           if (!wasRunning) {
                               isFirstFrameAfterTargetStateComposition = true
-                          }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 771
     endLine: 805
-    sha256: ed3b23595baf5e3d639e667e10257e3c70ce07bd0f5e5361348cddbf956631a9
+    sha256: ef88711f632eb37329b5fb27e2441e7b7c63d6a79ffc3adc7faa8f1bcd196105
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                          }
                       }
                       if (currentState != targetState) {
                           if (fraction < 1f) {
@@ -2936,17 +3075,17 @@ sources:
                                           oldVelocity = ZeroVelocity
                                       } else {
                                           oldVelocity = AnimationVector1D(1f / oldDuration)
-                                      }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-806-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 806
     endLine: 840
-    sha256: e4c83501f2a18ca745b3e3eb1627ebf03a8468d3191bba363d2231c6e4b739c8
+    sha256: 37ca550505a107204fc44a278a895f0630a90d89a93d2044d26dfc475d5c0c1d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                      }
                                   }
                                   val newAnimation = runningAnimation ?: SeekingAnimationState()
                                   newAnimation.animationSpec = newSpec
@@ -2981,18 +3120,18 @@ sources:
                       "Previous instance: ${this.transition}, new instance: $transition"
               }
               this.transition = transition
-          }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-841-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 841
     endLine: 875
-    sha256: c3340785bea7227ec7c8123ea47ad0ed425649f413e1a751beb64393302d4b50
+    sha256: a27cd9e8f3113bad23cdf2bb21effcbb51f0430d7773340b07f194b5598be6a7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
+          }
+
           override fun transitionRemoved() {
               this.transition = null
               snapshotStateObserver?.clear(this)
@@ -3026,17 +3165,17 @@ sources:
                       // for the animation to change the value. The fraction may not be the best way
                       // to advance a regular animation.
                       seekToFraction()
-                  }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-876-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 876
     endLine: 910
-    sha256: d74a05e0c16cc1e690e4f859f04c6cad56f83a119b642ee5b2b7033fc8e27c23
+    sha256: d35f93cc551e390b0333a673e7d64687c1096c9dd58eb64ac04fdc64118f994d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+                  }
               }
           }
 
@@ -3070,18 +3209,17 @@ sources:
 
               // The initial velocity of the animation
               var initialVelocity: AnimationVector1D? = null
-
-              // The total duration of the transition's animations. This is the totalDurationNanos
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-911-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 911
     endLine: 945
-    sha256: f03a186a707e0ca19bfbd2ff76b69418c85e4216692f4c2c8130b13ba7d982a1
+    sha256: b3dae6f0e79bb2c3bb4cb5e2d28ace002284b048d582bcf214e53c538e858e80
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              // The total duration of the transition's animations. This is the totalDurationNanos
               // at the time that this was created for initial value animations. Note that this can
               // be different from the animationSpec's duration.
               var durationNanos: Long = 0L
@@ -3116,17 +3254,17 @@ sources:
        * Creates a [Transition] and puts it in the [currentState][TransitionState.currentState] of the
        * provided [transitionState]. If the [TransitionState.targetState] changes, the [Transition] will
        * change where it will animate to.
-       *
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-946-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 946
     endLine: 980
-    sha256: 4d32ba8f073d6d1ef190f1b3196a45c82fd402b3a8a1ac0fe9ab5a3b90fca016
+    sha256: fca12596c21201056a838e64f923df0b0e5c4ecfc93bfb4ae19254884a1ebaa9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * __Remember__: The provided [transitionState] needs to be [remember]ed.
        *
        * Compared to [updateTransition] that takes a targetState, this function supports a different
@@ -3161,17 +3299,17 @@ sources:
                       }
                   }
               }
-          if (transitionState is SeekableTransitionState) {
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-981-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 981
     endLine: 1015
-    sha256: a31390aaced45953b6bb264fabd2965ef79b7a637986d420d8b8e806a2d607f7
+    sha256: 23b34272013fbb08667b01ba85d3af75ba4b59244b81ef3814d0296c9f6ce6bf
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          if (transitionState is SeekableTransitionState) {
               val coroutineScope = rememberCoroutineScope()
               DisposableEffect(coroutineScope) {
                   val thread = getCurrentThread()
@@ -3206,7 +3344,6 @@ sources:
               onDispose {
                   // Clean up on the way out, to ensure the observers are not stuck in an in-between
                   // state.
-                  transition.onDisposed()
 compose:
   id: live-androidx-animation-animation-core-animation-core-transition
   artifact: androidx.compose.animation:animation-core
@@ -3225,7 +3362,6 @@ compose:
       title: androidx.compose.animation.core Transition.kt source (lines 1016–1050)
       aliases:
         - androidx.compose.animation.core.updateTransition
-        - androidx.compose.animation.core.TransitionState
         - androidx.compose.animation.core.MutableTransitionState
         - androidx.compose.animation.core.rememberTransition
         - androidx.compose.animation.core.Transition
@@ -3241,7 +3377,6 @@ compose:
         - androidx.compose.animation.core.TransitionState
         - androidx.compose.animation.core.rememberTransition
         - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.createChildTransition
         - androidx.compose.animation.core.animateValue
         - androidx.compose.animation.core.animateFloat
       requires:
@@ -3263,7 +3398,12 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-1086
       title: androidx.compose.animation.core Transition.kt source (lines 1086–1120)
-      aliases: []
+      aliases:
+        - androidx.compose.animation.core.updateTransition
+        - androidx.compose.animation.core.TransitionState
+        - androidx.compose.animation.core.MutableTransitionState
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.createChildTransition
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -3281,8 +3421,7 @@ compose:
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-1156
       title: androidx.compose.animation.core Transition.kt source (lines 1156–1190)
-      aliases:
-        - androidx.compose.animation.core.Transition
+      aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -3290,7 +3429,27 @@ compose:
         - live-androidx-animation-animation-core-animation-core-transition-lines-1156-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-1191
-      title: androidx.compose.animation.core Transition.kt source (lines 1191–1225)
+      title: androidx.compose.animation.core Transition.kt source (lines 1191–1217)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateFloat
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1191-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1218
+      title: androidx.compose.animation.core Transition.kt source (lines 1218–1252)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1218-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1253
+      title: androidx.compose.animation.core Transition.kt source (lines 1253–1287)
       aliases:
         - androidx.compose.animation.core.SeekableTransitionState
         - androidx.compose.animation.core.Transition
@@ -3298,29 +3457,42 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1191-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1253-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1226
-      title: androidx.compose.animation.core Transition.kt source (lines 1226–1260)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1288
+      title: androidx.compose.animation.core Transition.kt source (lines 1288–1322)
+      aliases:
+        - androidx.compose.animation.core.Transition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1288-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1323
+      title: androidx.compose.animation.core Transition.kt source (lines 1323–1357)
       aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1226-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1323-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1261
-      title: androidx.compose.animation.core Transition.kt source (lines 1261–1295)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1358
+      title: androidx.compose.animation.core Transition.kt source (lines 1358–1392)
       aliases:
+        - androidx.compose.animation.core.DeferredTransitionState
+        - androidx.compose.animation.core.MutableTransitionState
         - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1261-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1358-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1296
-      title: androidx.compose.animation.core Transition.kt source (lines 1296–1330)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1393
+      title: androidx.compose.animation.core Transition.kt source (lines 1393–1427)
       aliases:
         - androidx.compose.animation.core.DeferredTransitionState
         - androidx.compose.animation.core.MutableTransitionState
@@ -3329,44 +3501,11 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1296-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1331
-      title: androidx.compose.animation.core Transition.kt source (lines 1331–1365)
-      aliases:
-        - androidx.compose.animation.core.DeferredTransitionState
-        - androidx.compose.animation.core.MutableTransitionState
-        - androidx.compose.animation.core.Transition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1331-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1366
-      title: androidx.compose.animation.core Transition.kt source (lines 1366–1400)
-      aliases:
-        - androidx.compose.animation.core.Transition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1366-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1401
-      title: androidx.compose.animation.core Transition.kt source (lines 1401–1435)
-      aliases:
-        - androidx.compose.animation.core.Transition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1401-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1393-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-141
       title: androidx.compose.animation.core Transition.kt source (lines 141–175)
       aliases:
-        - androidx.compose.animation.core.rememberDeferredTransition
         - androidx.compose.animation.core.Transition
       requires:
         - artifact: androidx.compose.animation:animation-core
@@ -3374,28 +3513,58 @@ compose:
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-141-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1436
-      title: androidx.compose.animation.core Transition.kt source (lines 1436–1470)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1428
+      title: androidx.compose.animation.core Transition.kt source (lines 1428–1462)
+      aliases:
+        - androidx.compose.animation.core.Transition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1428-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1463
+      title: androidx.compose.animation.core Transition.kt source (lines 1463–1497)
+      aliases:
+        - androidx.compose.animation.core.Transition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1463-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1498
+      title: androidx.compose.animation.core Transition.kt source (lines 1498–1532)
       aliases:
         - androidx.compose.animation.core.SeekableTransitionState
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1436-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1498-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1471
-      title: androidx.compose.animation.core Transition.kt source (lines 1471–1505)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1533
+      title: androidx.compose.animation.core Transition.kt source (lines 1533–1567)
       aliases:
         - androidx.compose.animation.core.SeekableTransitionState
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1471-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1533-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1506
-      title: androidx.compose.animation.core Transition.kt source (lines 1506–1540)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1568
+      title: androidx.compose.animation.core Transition.kt source (lines 1568–1602)
+      aliases:
+        - androidx.compose.animation.core.Transition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1568-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1603
+      title: androidx.compose.animation.core Transition.kt source (lines 1603–1637)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateFloat
@@ -3404,74 +3573,45 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1506-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1603-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1541
-      title: androidx.compose.animation.core Transition.kt source (lines 1541–1575)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1638
+      title: androidx.compose.animation.core Transition.kt source (lines 1638–1672)
       aliases:
         - androidx.compose.animation.core.SeekableTransitionState
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1541-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1638-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1576
-      title: androidx.compose.animation.core Transition.kt source (lines 1576–1610)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1673
+      title: androidx.compose.animation.core Transition.kt source (lines 1673–1707)
       aliases:
         - androidx.compose.animation.core.SeekableTransitionState
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1576-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1673-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1611
-      title: androidx.compose.animation.core Transition.kt source (lines 1611–1645)
-      aliases:
-        - androidx.compose.animation.core.SeekableTransitionState
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1611-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1646
-      title: androidx.compose.animation.core Transition.kt source (lines 1646–1680)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1708
+      title: androidx.compose.animation.core Transition.kt source (lines 1708–1742)
       aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1646-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1708-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1681
-      title: androidx.compose.animation.core Transition.kt source (lines 1681–1715)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1743
+      title: androidx.compose.animation.core Transition.kt source (lines 1743–1777)
       aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1681-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1716
-      title: androidx.compose.animation.core Transition.kt source (lines 1716–1750)
-      aliases:
-        - androidx.compose.animation.core.SeekableTransitionState
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1716-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1751
-      title: androidx.compose.animation.core Transition.kt source (lines 1751–1785)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1751-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1743-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-176
       title: androidx.compose.animation.core Transition.kt source (lines 176–210)
@@ -3488,27 +3628,55 @@ compose:
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-176-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1786
-      title: androidx.compose.animation.core Transition.kt source (lines 1786–1820)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1778
+      title: androidx.compose.animation.core Transition.kt source (lines 1778–1812)
       aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1786-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1778-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1821
-      title: androidx.compose.animation.core Transition.kt source (lines 1821–1855)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1813
+      title: androidx.compose.animation.core Transition.kt source (lines 1813–1847)
+      aliases:
+        - androidx.compose.animation.core.SeekableTransitionState
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1813-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1848
+      title: androidx.compose.animation.core Transition.kt source (lines 1848–1882)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1848-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1883
+      title: androidx.compose.animation.core Transition.kt source (lines 1883–1917)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1883-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1918
+      title: androidx.compose.animation.core Transition.kt source (lines 1918–1952)
       aliases:
         - androidx.compose.animation.core.Transition
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1821-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1918-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1856
-      title: androidx.compose.animation.core Transition.kt source (lines 1856–1890)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1953
+      title: androidx.compose.animation.core Transition.kt source (lines 1953–1987)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.createDeferredAnimation
@@ -3516,10 +3684,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1856-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1953-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1891
-      title: androidx.compose.animation.core Transition.kt source (lines 1891–1925)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1988
+      title: androidx.compose.animation.core Transition.kt source (lines 1988–2022)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateFloat
@@ -3527,10 +3695,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1891-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-1988-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1926
-      title: androidx.compose.animation.core Transition.kt source (lines 1926–1960)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2023
+      title: androidx.compose.animation.core Transition.kt source (lines 2023–2057)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateFloat
@@ -3538,19 +3706,19 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1926-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2023-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1961
-      title: androidx.compose.animation.core Transition.kt source (lines 1961–1995)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2058
+      title: androidx.compose.animation.core Transition.kt source (lines 2058–2092)
       aliases: []
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1961-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2058-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-1996
-      title: androidx.compose.animation.core Transition.kt source (lines 1996–2030)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2093
+      title: androidx.compose.animation.core Transition.kt source (lines 2093–2127)
       aliases:
         - androidx.compose.animation.core.TransitionState
         - androidx.compose.animation.core.MutableTransitionState
@@ -3559,41 +3727,7 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-1996-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2031
-      title: androidx.compose.animation.core Transition.kt source (lines 2031–2065)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.createDeferredAnimation
-        - androidx.compose.animation.core.createChildTransition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2031-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2066
-      title: androidx.compose.animation.core Transition.kt source (lines 2066–2100)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.createChildTransition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2066-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2101
-      title: androidx.compose.animation.core Transition.kt source (lines 2101–2135)
-      aliases:
-        - androidx.compose.animation.core.MutableTransitionState
-        - androidx.compose.animation.core.Transition
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2101-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2093-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-211
       title: androidx.compose.animation.core Transition.kt source (lines 211–245)
@@ -3609,8 +3743,40 @@ compose:
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-211-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2136
-      title: androidx.compose.animation.core Transition.kt source (lines 2136–2170)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2128
+      title: androidx.compose.animation.core Transition.kt source (lines 2128–2162)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.createDeferredAnimation
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2128-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2163
+      title: androidx.compose.animation.core Transition.kt source (lines 2163–2197)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.createChildTransition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2163-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2198
+      title: androidx.compose.animation.core Transition.kt source (lines 2198–2232)
+      aliases:
+        - androidx.compose.animation.core.Transition
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2198-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2233
+      title: androidx.compose.animation.core Transition.kt source (lines 2233–2267)
       aliases:
         - androidx.compose.animation.core.updateTransition
         - androidx.compose.animation.core.rememberTransition
@@ -3621,20 +3787,21 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2136-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2233-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2171
-      title: androidx.compose.animation.core Transition.kt source (lines 2171–2205)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2268
+      title: androidx.compose.animation.core Transition.kt source (lines 2268–2302)
       aliases:
+        - androidx.compose.animation.core.rememberTransition
         - androidx.compose.animation.core.Transition
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2171-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2268-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2206
-      title: androidx.compose.animation.core Transition.kt source (lines 2206–2240)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2303
+      title: androidx.compose.animation.core Transition.kt source (lines 2303–2337)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3642,10 +3809,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2206-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2303-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2241
-      title: androidx.compose.animation.core Transition.kt source (lines 2241–2275)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2338
+      title: androidx.compose.animation.core Transition.kt source (lines 2338–2372)
       aliases:
         - androidx.compose.animation.core.updateTransition
         - androidx.compose.animation.core.rememberTransition
@@ -3656,10 +3823,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2241-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2338-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2276
-      title: androidx.compose.animation.core Transition.kt source (lines 2276–2309)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2373
+      title: androidx.compose.animation.core Transition.kt source (lines 2373–2407)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3668,10 +3835,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2276-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2373-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2310
-      title: androidx.compose.animation.core Transition.kt source (lines 2310–2344)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2408
+      title: androidx.compose.animation.core Transition.kt source (lines 2408–2442)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3680,10 +3847,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2310-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2408-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2345
-      title: androidx.compose.animation.core Transition.kt source (lines 2345–2379)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2443
+      title: androidx.compose.animation.core Transition.kt source (lines 2443–2476)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3692,44 +3859,7 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2345-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2380
-      title: androidx.compose.animation.core Transition.kt source (lines 2380–2414)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.animateValue
-        - androidx.compose.animation.core.animateIntOffset
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2380-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2415
-      title: androidx.compose.animation.core Transition.kt source (lines 2415–2449)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.animateValue
-        - androidx.compose.animation.core.animateInt
-        - androidx.compose.animation.core.animateIntSize
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2415-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2450
-      title: androidx.compose.animation.core Transition.kt source (lines 2450–2484)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.animateValue
-        - androidx.compose.animation.core.animateRect
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2450-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2443-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-246
       title: androidx.compose.animation.core Transition.kt source (lines 246–280)
@@ -3744,15 +3874,53 @@ compose:
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-246-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2485
-      title: androidx.compose.animation.core Transition.kt source (lines 2485–2486)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2477
+      title: androidx.compose.animation.core Transition.kt source (lines 2477–2511)
       aliases:
+        - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
+        - androidx.compose.animation.core.animateIntOffset
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2485-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2477-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2512
+      title: androidx.compose.animation.core Transition.kt source (lines 2512–2546)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
+        - androidx.compose.animation.core.animateInt
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2512-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2547
+      title: androidx.compose.animation.core Transition.kt source (lines 2547–2581)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
+        - androidx.compose.animation.core.animateIntSize
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2547-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2582
+      title: androidx.compose.animation.core Transition.kt source (lines 2582–2593)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
+        - androidx.compose.animation.core.animateRect
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2582-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-281
       title: androidx.compose.animation.core Transition.kt source (lines 281–315)
@@ -3975,7 +4143,6 @@ compose:
         - androidx.compose.animation.core.DeferredTransition
         - androidx.compose.animation.core.TransitionState
         - androidx.compose.animation.core.MutableTransitionState
-        - androidx.compose.animation.core.SeekableTransitionState
         - androidx.compose.animation.core.rememberTransition
         - androidx.compose.animation.core.Transition
       requires:
@@ -3988,6 +4155,7 @@ compose:
       title: androidx.compose.animation.core Transition.kt source (lines 981–1015)
       aliases:
         - androidx.compose.animation.core.DeferredTransitionState
+        - androidx.compose.animation.core.SeekableTransitionState
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
@@ -4042,6 +4210,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
 ## androidx.compose.animation.core Transition.kt source (lines 1016–1050)
 
+            transition.onDisposed()
         }
     }
     return transition
@@ -4076,12 +4245,12 @@ public fun <T> updateTransition(
     transitionState: MutableTransitionState<T>,
     label: String? = null,
 ): Transition<T> {
-    val state: TransitionState<T> = transitionState
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 1051–1085)
 
+    val state: TransitionState<T> = transitionState
     return rememberTransition(state, label)
 }
 
@@ -4097,11 +4266,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
  * values).
  *
  * @sample androidx.compose.animation.core.samples.GestureAnimationSample
- * @param transitionState The [TransitionState] that holds the [currentState] and [targetState] of
- *   this [Transition].
- * @param parentTransition The parent [Transition] if this is a child transition created via
- *   [createChildTransition], or `null` if this is a root [Transition].
- * @param label An optional label for differentiating different transitions in Android Studio.
  * @see rememberTransition
  * @see Transition.animateFloat
  * @see Transition.animateValue
@@ -4110,18 +4274,23 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 // TODO: Support creating Transition outside of composition and support imperative use of Transition
 @Stable
 public sealed class Transition<S>
-protected constructor(
-    private val transitionState: TransitionState<S>,
+private constructor(
+    private val transitionState: TransitionState<S>?,
+    private val _currentState: MutableState<S>?,
     @Suppress("BanRestrictTo")
     @get:RestrictTo(RestrictTo.Scope.LIBRARY)
     public val parentTransition: Transition<*>?,
     label: String? = null,
 ) {
+    /**
+     * Creates a [Transition] that delegates its current state to a caller-provided
+     * [TransitionState].
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 106–140)
 
+ * manually-controlled state (e.g., during a predictive back gesture) before proceeding to its final
  * target.
  *
  * While in the deferred phase (initiated by [defer]), the transition holds the new target as a
@@ -4156,11 +4325,50 @@ public class DeferredTransitionState<S>(initialState: S) : TransitionState<S>() 
      * the automatic transition is eventually started via [animateTo].
      *
      * If [defer] is called while an animation is already in progress (i.e., [currentState] !=
-     * [targetState]), the animation will continue toward its current [targetState] while
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 1086–1120)
+
+     *
+     * @param transitionState The [TransitionState] that holds the [currentState] and [targetState]
+     *   of this [Transition].
+     * @param parentTransition The parent [Transition] if this is a child transition created via
+     *   [createChildTransition], or `null` if this is a root [Transition].
+     * @param label An optional label for differentiating different transitions in Android Studio.
+     */
+    protected constructor(
+        transitionState: TransitionState<S>,
+        parentTransition: Transition<*>?,
+        label: String? = null,
+    ) : this(transitionState, null, parentTransition, label)
+
+    /**
+     * Creates a [Transition] that owns its current state directly instead of delegating to a
+     * [TransitionState].
+     *
+     * Used when no caller-provided [TransitionState] is passed (e.g. [updateTransition] and
+     * [createChildTransition]). Wrapping [initialState] in a [MutableTransitionState] instead would
+     * initialize two [MutableState]s from [initialState] ([MutableTransitionState.currentState] and
+     * [MutableTransitionState.targetState]); because [Transition] tracks its own [targetState],
+     * nothing would ever update [MutableTransitionState.targetState], keeping [initialState]
+     * reachable for as long as the [Transition] is alive (b/573722095).
+     *
+     * @param initialState The initial [currentState] of this [Transition].
+     * @param parentTransition The parent [Transition] if this is a child transition created via
+     *   [createChildTransition], or `null` if this is a root [Transition].
+     * @param label An optional label for differentiating different transitions in Android Studio.
+     */
+    protected constructor(
+        initialState: S,
+        parentTransition: Transition<*>?,
+        label: String? = null,
+    ) : this(null, mutableStateOf(initialState), parentTransition, label)
+
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1121–1155)
 
     private val _rawLabel: String? = label
 
@@ -4182,13 +4390,26 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      * [targetState]. [currentState] is backed by a [MutableState].
      */
     public val currentState: S
-        get() = transitionState.currentState
+        get() = if (transitionState != null) transitionState.currentState else _currentState!!.value
+
+    private fun setCurrentState(value: S) {
+        if (transitionState != null) {
+            transitionState.currentState = value
+        } else {
+            _currentState!!.value = value
+        }
+    }
 
     /**
      * Target state of the transition. This will be read by all child animations to determine their
      * most up-to-date target values.
      */
     public var targetState: S by mutableStateOf(currentState)
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1156–1190)
+
         internal set
 
     /**
@@ -4197,11 +4418,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      */
     public var pendingTargetState: S? by mutableStateOf(null)
         private set
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1121–1155)
-
 
     @PublishedApi
     internal fun updatePendingTarget(value: S?) {
@@ -4217,7 +4433,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             // from the deferred phase and seamlessly animates them back to the original state.
             // If no transformations were made during the deferred phase, it will immediately
             // settle.
-            transitionState.currentState = previousPending
+            setCurrentState(previousPending)
             if (!isRunning) {
                 updateChildrenNeeded = true
             }
@@ -4226,8 +4442,46 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     }
 
     /**
-     * [segment] contains the initial state and the target state of the currently on-going
+     * `segment` contains the initial state and the target state of the currently on-going
      * transition.
+     *
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1191–1217)
+
+     * Once the transition has finished, [Segment.initialState] of the current `segment` is updated
+     * in place to its [Segment.targetState], so that the previous state is no longer retained. As a
+     * result, the [Segment] instance returned by `segment` may change its [Segment.initialState]
+     * (and therefore its `equals` and `hashCode`) after the transition finishes. This update:
+     * - is not a snapshot state change. It does not cause recomposition, and is not observed by
+     *   snapshot-based observers (e.g. [derivedStateOf] or
+     *   [snapshotFlow][androidx.compose.runtime.snapshotFlow]). Code that reads `segment` in
+     *   composition will be recomposed when a new transition starts, but not when a transition
+     *   finishes, so it may only observe the update when it recomposes for another reason. Code
+     *   that reads `segment` outside of composition (e.g. during layout) observes the update
+     *   immediately.
+     * - affects animation specs evaluated after the transition has finished. If the target value of
+     *   an animation (e.g. one created with [Transition.animateFloat]) changes after the transition
+     *   has finished, e.g. because `targetValueByState` reads other state, the `transitionSpec` is
+     *   evaluated against the updated segment, where [Segment.initialState] equals
+     *   [Segment.targetState], rather than against the segment of the finished transition. As a
+     *   result, specs that check [Segment.isTransitioningTo] or [Segment.initialState] fall through
+     *   to their default branch for such target value changes. This matches the segment of a
+     *   [Transition] that hasn't run any transition yet.
+     *
+     * For example, once a transition from `false` to `true` has finished, both the initial and
+     * target states of the segment are `true`: `false isTransitioningTo true` returns `false`, and
+     * checks such as `initialState == false` no longer match. If the target value of the following
+     * animation changes after the transition has finished, it uses [spring] rather than [tween]:
+     * ```
+     * transitionSpec = { if (false isTransitioningTo true) tween(500) else spring() }
+     * ```
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1218–1252)
+
      */
     public var segment: Segment<S> by mutableStateOf(SegmentImpl(currentState, currentState))
         private set
@@ -4237,11 +4491,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         get() = startTimeNanos != AnimationConstants.UnspecifiedTime
 
     private var _playTimeNanos by mutableLongStateOf(0L)
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1156–1190)
-
 
     /**
      * Play time in nano-seconds. [playTimeNanos] is always non-negative. It starts from 0L at the
@@ -4268,6 +4517,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     private var updateChildrenNeeded: Boolean by mutableStateOf(false)
 
     private val _animations = mutableStateListOf<TransitionAnimationState<*, *>>()
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1218-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1253–1287)
+
     private val _transitions = mutableStateListOf<Transition<*>>()
 
     /** List of child transitions in a [Transition]. */
@@ -4277,11 +4531,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     /** List of [TransitionAnimationState]s that are in a [Transition]. */
     public val animations: List<TransitionAnimationState<*, *>>
         get() = _animations
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1191–1225)
-
 
     // Seeking related
     @Suppress("BanRestrictTo")
@@ -4308,6 +4557,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
     /**
      * Total duration of the [Transition], accounting for all the animations and child transitions
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1253-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1288–1322)
+
      * defined on the [Transition].
      *
      * Note: The total duration is subject to change as more animations/child transitions get added
@@ -4317,11 +4571,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     public val totalDurationNanos: Long by derivedStateOf { calculateTotalDurationNanos() }
 
     private fun calculateTotalDurationNanos(): Long {
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1226–1260)
-
         var maxDurationNanos = 0L
         _animations.toList().fastForEach {
             maxDurationNanos = max(maxDurationNanos, it.durationNanos)
@@ -4349,18 +4598,18 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         onFrame(scaledPlayTimeNanos, durationScale <= 0f || durationScale.isNaN())
     }
 
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1288-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1323–1357)
+
+
     internal fun onFrame(scaledPlayTimeNanos: Long, scaleToEnd: Boolean) {
         if (startTimeNanos == AnimationConstants.UnspecifiedTime) {
             onTransitionStart(scaledPlayTimeNanos)
-        } else if (!transitionState.isRunning) {
+        } else if (transitionState?.isRunning == false) {
             transitionState.isRunning = true
         }
         updateChildrenNeeded = false
-
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1226-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1261–1295)
 
         var allFinished = true
         // Pulse new playtime
@@ -4387,24 +4636,24 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     }
 
     init {
-        transitionState.transitionConfigured(this)
+        transitionState?.transitionConfigured(this)
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1323-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1358–1392)
+
     }
 
     // onTransitionStart and onTransitionEnd are symmetric. Both are called from onFrame
     internal fun onTransitionStart(frameTimeNanos: Long) {
         startTimeNanos = frameTimeNanos
-        transitionState.isRunning = true
+        transitionState?.isRunning = true
     }
 
     // Called when the Transition is being disposed to clean up any state
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1261-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1296–1330)
-
     internal fun onDisposed() {
         onTransitionEnd()
-        transitionState.transitionRemoved()
+        transitionState?.transitionRemoved()
     }
 
     // onTransitionStart and onTransitionEnd are symmetric. Both are called from onFrame
@@ -4412,13 +4661,27 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     internal fun onTransitionEnd() {
         startTimeNanos = AnimationConstants.UnspecifiedTime
         if (
-            transitionState is MutableTransitionState || transitionState is DeferredTransitionState
+            transitionState == null ||
+                transitionState is MutableTransitionState ||
+                transitionState is DeferredTransitionState
         ) {
-            transitionState.currentState = targetState
+            setCurrentState(targetState)
         }
         playTimeNanos = 0
-        transitionState.isRunning = false
+        transitionState?.isRunning = false
+        // Once the transition has settled, the segment no longer needs to reference the initial
+        // state. Keeping the previous state in the segment would retain it (and anything it
+        // references) for as long as this Transition is alive (b/573722095). The existing segment
+        // is updated in place rather than replaced, so that readers of `segment` (e.g.
+        // animateValue's transitionSpec) are not invalidated by a transition that has already
+        // finished.
+        (segment as? SegmentImpl)?.let { if (currentState == it.targetState) it.settle() }
         _transitions.toList().fastForEach { it.onTransitionEnd() }
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1358-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1393–1427)
+
     }
 
     /**
@@ -4437,11 +4700,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      */
     @Suppress("BanRestrictTo")
     @RestrictTo(RestrictTo.Scope.LIBRARY_GROUP_PREFIX)
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1296-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1331–1365)
-
     @OptIn(InternalAnimationApi::class)
     @JvmName("seek")
     public fun setPlaytimeAfterInitialAndTargetStateEstablished(
@@ -4451,117 +4709,20 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     ) {
         // Reset running state
         startTimeNanos = AnimationConstants.UnspecifiedTime
-        transitionState.isRunning = false
+        transitionState?.isRunning = false
         if (!isSeeking || this.currentState != initialState || this.targetState != targetState) {
             // Reset all child animations
             if (
                 currentState != initialState &&
-                    (transitionState is MutableTransitionState ||
+                    (transitionState == null ||
+                        transitionState is MutableTransitionState ||
                         transitionState is DeferredTransitionState)
-            ) {
-                transitionState.currentState = initialState
-            }
-            this.targetState = targetState
-            isSeeking = true
-            segment = SegmentImpl(initialState, targetState)
-        }
 
-        _transitions.toList().fastForEach {
-            @Suppress("UNCHECKED_CAST")
-            (it as Transition<Any>).let {
-                if (it.isSeeking) {
-                    it.setPlaytimeAfterInitialAndTargetStateEstablished(
-                        it.currentState,
-                        it.targetState,
-                        playTimeNanos,
-                    )
-                }
-            }
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1331-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1366–1400)
-
-        }
-
-        _animations.toList().fastForEach { it.seekTo(playTimeNanos) }
-        lastSeekedTimeNanos = playTimeNanos
-    }
-
-    internal fun addTransition(transition: Transition<*>) = _transitions.add(transition)
-
-    internal fun removeTransition(transition: Transition<*>) = _transitions.remove(transition)
-
-    internal fun addAnimation(animation: TransitionAnimationState<*, *>) =
-        _animations.add(animation)
-
-    internal fun removeAnimation(animation: TransitionAnimationState<*, *>) {
-        _animations.remove(animation)
-    }
-
-    // This target state should only be used to modify "mutableState"s, as it could potentially
-    // roll back. The
-    internal fun updateTarget(targetState: S) {
-        // This is needed because child animations rely on this target state and the state pair to
-        // update their animation specs
-        val currentTargetState = this.targetState
-        if (currentTargetState != targetState) {
-            // Starting state should be the "next" state when waypoints are impl'ed
-            segment = SegmentImpl(currentTargetState, targetState)
-            transitionState.currentState = currentTargetState
-            this.targetState = targetState
-            if (!isRunning) {
-                updateChildrenNeeded = true
-            }
-
-            // If target state is changed, reset all the animations to be re-created in the
-            // next frame w/ their new target value. Child animations target values are updated in
-            // the side effect that may not have happened when this function in invoked.
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1401–1435)
-
-            // Copying to a list to avoid ConcurrentModificationException since resetAnimation()
-            // can modify the animations list. This operation is trivial with SnapshotStateList.
-            @Suppress("ListIterator") val animations = animations.toList()
-            animations.fastForEach { it.resetAnimation() }
-        }
-    }
-
-    // This should only be called if PlayTime comes from clock directly, instead of from a parent
-    // Transition.
-    @Suppress("ComposableNaming")
-    @Composable
-    internal fun animateTo(targetState: S) {
-        if (!isSeeking) {
-            updateTarget(targetState)
-            // target != currentState adds the effect into the tree in the same frame as
-            // target change.
-            val runFrameLoop by
-                remember(this) {
-                    derivedStateOf {
-                        this.targetState != currentState || isRunning || updateChildrenNeeded
-                    }
-                }
-            if (runFrameLoop) {
-                // We're using a composition-obtained scope + DisposableEffect here to give us
-                // control over coroutine dispatching
-                val coroutineScope = rememberCoroutineScope()
-                DisposableEffect(coroutineScope, this) {
-                    // Launch the coroutine undispatched so the block is executed in the current
-                    // frame. This is important as this initializes the state.
-                    coroutineScope.launch(start = CoroutineStart.UNDISPATCHED) {
-                        val durationScale = coroutineContext.durationScale
-                        while (isActive) {
-                            withFrameNanos {
-                                // This check is very important, as isSeeking may be changed
-                                // off-band between the last check in composition and this callback
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1393-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 141–175)
 
+     * [targetState]), the animation will continue toward its current [targetState] while
      * [pendingTargetState] is set. This allows components to respond to the pending state early,
      * potentially concurrently with the ongoing animation.
      *
@@ -4596,12 +4757,110 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 }
 
 /**
- * A [Transition] that supports a deferred phase, created via [rememberDeferredTransition].
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
-## androidx.compose.animation.core Transition.kt source (lines 1436–1470)
+## androidx.compose.animation.core Transition.kt source (lines 1428–1462)
 
+            ) {
+                setCurrentState(initialState)
+            }
+            this.targetState = targetState
+            isSeeking = true
+            segment = SegmentImpl(initialState, targetState)
+        }
+
+        _transitions.toList().fastForEach {
+            @Suppress("UNCHECKED_CAST")
+            (it as Transition<Any>).let {
+                if (it.isSeeking) {
+                    it.setPlaytimeAfterInitialAndTargetStateEstablished(
+                        it.currentState,
+                        it.targetState,
+                        playTimeNanos,
+                    )
+                }
+            }
+        }
+
+        _animations.toList().fastForEach { it.seekTo(playTimeNanos) }
+        lastSeekedTimeNanos = playTimeNanos
+    }
+
+    internal fun addTransition(transition: Transition<*>) = _transitions.add(transition)
+
+    internal fun removeTransition(transition: Transition<*>) = _transitions.remove(transition)
+
+    internal fun addAnimation(animation: TransitionAnimationState<*, *>) =
+        _animations.add(animation)
+
+    internal fun removeAnimation(animation: TransitionAnimationState<*, *>) {
+        _animations.remove(animation)
+    }
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1428-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1463–1497)
+
+
+    // This target state should only be used to modify "mutableState"s, as it could potentially
+    // roll back. The
+    internal fun updateTarget(targetState: S) {
+        // This is needed because child animations rely on this target state and the state pair to
+        // update their animation specs
+        val currentTargetState = this.targetState
+        if (currentTargetState != targetState) {
+            // Starting state should be the "next" state when waypoints are impl'ed
+            segment = SegmentImpl(currentTargetState, targetState)
+            setCurrentState(currentTargetState)
+            this.targetState = targetState
+            if (!isRunning) {
+                updateChildrenNeeded = true
+            }
+
+            // If target state is changed, reset all the animations to be re-created in the
+            // next frame w/ their new target value. Child animations target values are updated in
+            // the side effect that may not have happened when this function in invoked.
+            // Copying to a list to avoid ConcurrentModificationException since resetAnimation()
+            // can modify the animations list. This operation is trivial with SnapshotStateList.
+            @Suppress("ListIterator") val animations = animations.toList()
+            animations.fastForEach { it.resetAnimation() }
+        }
+    }
+
+    // This should only be called if PlayTime comes from clock directly, instead of from a parent
+    // Transition.
+    @Suppress("ComposableNaming")
+    @Composable
+    internal fun animateTo(targetState: S) {
+        if (!isSeeking) {
+            updateTarget(targetState)
+            // target != currentState adds the effect into the tree in the same frame as
+            // target change.
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1463-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1498–1532)
+
+            val runFrameLoop by
+                remember(this) {
+                    derivedStateOf {
+                        this.targetState != currentState || isRunning || updateChildrenNeeded
+                    }
+                }
+            if (runFrameLoop) {
+                // We're using a composition-obtained scope + DisposableEffect here to give us
+                // control over coroutine dispatching
+                val coroutineScope = rememberCoroutineScope()
+                DisposableEffect(coroutineScope, this) {
+                    // Launch the coroutine undispatched so the block is executed in the current
+                    // frame. This is important as this initializes the state.
+                    coroutineScope.launch(start = CoroutineStart.UNDISPATCHED) {
+                        val durationScale = coroutineContext.durationScale
+                        while (isActive) {
+                            withFrameNanos {
+                                // This check is very important, as isSeeking may be changed
+                                // off-band between the last check in composition and this callback
                                 // which happens in the animation callback the next frame.
                                 if (!isSeeking) {
                                     onFrame(it / AnimationDebugDurationScale, durationScale)
@@ -4618,6 +4877,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     /**
      * Used by [SeekableTransitionState] to seek the current transition animation to
      * [playTimeNanos].
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1498-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1533–1567)
+
      */
     internal fun seekAnimations(playTimeNanos: Long) {
         if (startTimeNanos == AnimationConstants.UnspecifiedTime) {
@@ -4637,11 +4901,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
     /**
      * Changes the existing animations to be initial value animations. An existing animation was
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1471–1505)
-
      * interrupted, so the current animation is used only for the initial values. The current
      * animation is then changed to an unchanging animation that is only moved by the initial value.
      */
@@ -4658,6 +4917,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      */
     internal fun resetAnimationFraction(fraction: Float) {
         _animations.toList().fastForEach { it.resetAnimationValue(fraction) }
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1533-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1568–1602)
+
         _transitions.toList().fastForEach { it.resetAnimationFraction(fraction) }
     }
 
@@ -4678,11 +4942,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         _transitions.toList().fastForEach { it.updateInitialValues() }
     }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1506–1540)
-
-
     override fun toString(): String {
         return animations.fastFold("Transition animation values: ") { acc, anim -> "$acc$anim, " }
     }
@@ -4698,6 +4957,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 it.seekTo(lastSeekedTimeNanos)
             }
             // TODO: Is update duration the only thing that needs to be done during seeking to
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1568-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1603–1637)
+
             //  accommodate update children?
             updateChildrenNeeded = false
         }
@@ -4717,11 +4981,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     ) : State<T> {
 
         // Changed during composition, may rollback
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1541–1575)
-
         private var targetValue: T by mutableStateOf(initialValue)
 
         private val defaultSpring = spring<T>()
@@ -4738,6 +4997,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
          * animating from [currentState] to [targetState] are captured in [animation].
          */
         public var animation: TargetBasedAnimation<T, V> by
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1603-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1638–1672)
+
             mutableStateOf(
                 TargetBasedAnimation(
                     animationSpec,
@@ -4757,11 +5021,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
         /**
          * When the target state has changed, but the target value remains the same, the initial
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1576–1610)
-
          * value animation completely controls the animated value. When this flag is `true`, the
          * [animation] can be ignored and only the [initialValueState] is needed to determine the
          * value. When this is `false`, if there is an [initialValueState], it is used only for
@@ -4777,6 +5036,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         internal var durationNanos by mutableLongStateOf(animation.durationNanos)
 
         private var isSeeking = false
+
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1638-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1673–1707)
 
         internal fun onPlayTimeChanged(playTimeNanos: Long, scaleToEnd: Boolean) {
             val playTime = if (scaleToEnd) animation.durationNanos else playTimeNanos
@@ -4797,11 +5061,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 // the target value remained the same. The initial value animation has the target
                 // value, so only the initial value animation is changing the value.
                 value = animation.targetValue
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1611–1645)
-
             } else {
                 // TODO: unlikely but need to double check that animation returns the correct values
                 // when play time is way past their durations.
@@ -4818,6 +5077,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
          */
         internal fun updateInitialValue() {
             val animState = initialValueState ?: return
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1673-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1708–1742)
+
             val animation = initialValueAnimation ?: return
 
             val initialPlayTimeNanos =
@@ -4837,11 +5101,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 value = initialValue
             } else {
                 seekTo(playTimeNanos)
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1646–1680)
-
             }
             if (initialPlayTimeNanos >= animState.durationNanos) {
                 initialValueState = null
@@ -4858,6 +5117,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 defaultVisibilityThresholdFor(typeConverter)?.let {
                     val vector = typeConverter.convertToVector(initialValue)
                     for (id in 0 until vector.size) {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1708-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1743–1777)
+
                         vector[id] = it
                     }
                     typeConverter.convertFromVector(vector)
@@ -4877,11 +5141,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                         initialValue,
                         velocityVector.newInstance(), // 0 velocity
                     )
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1681–1715)
-
                 useOnlyInitialValue = true
                 durationNanos = animation.durationNanos
                 return
@@ -4898,110 +5157,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                     }
                 } else {
                     currentSpec
-                }
-            val spec =
-                if (playTimeNanos <= 0L) {
-                    specWithoutDelay
-                } else {
-                    delayed(specWithoutDelay, playTimeNanos)
-                }
-            animation =
-                TargetBasedAnimation(spec, typeConverter, initialValue, targetValue, velocityVector)
-            durationNanos = animation.durationNanos
-            useOnlyInitialValue = false
-            onChildAnimationUpdated()
-        }
 
-        internal fun resetAnimation() {
-            resetSnapValue = ResetNoSnap
-        }
-
-        /**
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1716–1750)
-
-         * Forces the value to the given fraction or reset value. If [fraction] is
-         * [ResetAnimationSnapCurrent] or [ResetAnimationSnapTarget], the animated values are
-         * directly moved to the start or end of the animation.
-         */
-        internal fun resetAnimationValue(fraction: Float) {
-            if (fraction == ResetAnimationSnapCurrent || fraction == ResetAnimationSnapTarget) {
-                val initAnim = initialValueAnimation
-                if (initAnim != null) {
-                    animation.mutableInitialValue = initAnim.targetValue
-                    initialValueState = null
-                    initialValueAnimation = null
-                }
-
-                val animationValue =
-                    if (fraction == ResetAnimationSnapCurrent) {
-                        animation.initialValue
-                    } else {
-                        animation.targetValue
-                    }
-                animation.mutableInitialValue = animationValue
-                animation.mutableTargetValue = animationValue
-                value = animationValue
-                durationNanos = animation.durationNanos
-            } else {
-                resetSnapValue = fraction
-            }
-        }
-
-        internal fun setInitialValueAnimation(
-            animationState: SeekableTransitionState.SeekingAnimationState
-        ) {
-            if (animation.targetValue != animation.initialValue) {
-                // Continue the animation from the current position to the target
-                initialValueAnimation = animation
-                initialValueState = animationState
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1751–1785)
-
-            }
-            animation =
-                TargetBasedAnimation(
-                    interruptionSpec,
-                    typeConverter,
-                    value,
-                    value,
-                    velocityVector.newInstance(), // 0 velocity
-                )
-            durationNanos = animation.durationNanos
-            useOnlyInitialValue = true
-        }
-
-        internal fun clearInitialAnimation() {
-            initialValueAnimation = null
-            initialValueState = null
-            useOnlyInitialValue = false
-        }
-
-        override fun toString(): String {
-            return "current value: $value, target: $targetValue, spec: $animationSpec"
-        }
-
-        // This gets called *during* composition
-        @OptIn(InternalAnimationApi::class)
-        internal fun updateTargetValue(
-            targetValue: T,
-            animationSpec: FiniteAnimationSpec<T>,
-            forcedInitialValue: T? = null,
-            forcedInitialVelocity: V? = null,
-        ) {
-            if (useOnlyInitialValue && targetValue == initialValueAnimation?.targetValue) {
-                return // we're already animating to the target value through the initial value
-            }
-            if (
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1743-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 176–210)
 
+ * A [Transition] that supports a deferred phase, created via [rememberDeferredTransition].
  *
  * [DeferredTransition] extends the standard [Transition] to allow manual manipulation of
  * transformation properties before the automatic transition begins. This is particularly useful for
@@ -5036,12 +5197,110 @@ public fun <T> rememberDeferredTransition(
     label: String? = null,
 ): DeferredTransition<T> {
     return rememberTransition(transitionState as TransitionState<T>, label) as DeferredTransition<T>
-}
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
-## androidx.compose.animation.core Transition.kt source (lines 1786–1820)
+## androidx.compose.animation.core Transition.kt source (lines 1778–1812)
 
+                }
+            val spec =
+                if (playTimeNanos <= 0L) {
+                    specWithoutDelay
+                } else {
+                    delayed(specWithoutDelay, playTimeNanos)
+                }
+            animation =
+                TargetBasedAnimation(spec, typeConverter, initialValue, targetValue, velocityVector)
+            durationNanos = animation.durationNanos
+            useOnlyInitialValue = false
+            onChildAnimationUpdated()
+        }
+
+        internal fun resetAnimation() {
+            resetSnapValue = ResetNoSnap
+        }
+
+        /**
+         * Forces the value to the given fraction or reset value. If [fraction] is
+         * [ResetAnimationSnapCurrent] or [ResetAnimationSnapTarget], the animated values are
+         * directly moved to the start or end of the animation.
+         */
+        internal fun resetAnimationValue(fraction: Float) {
+            if (fraction == ResetAnimationSnapCurrent || fraction == ResetAnimationSnapTarget) {
+                val initAnim = initialValueAnimation
+                if (initAnim != null) {
+                    animation.mutableInitialValue = initAnim.targetValue
+                    initialValueState = null
+                    initialValueAnimation = null
+                }
+
+                val animationValue =
+                    if (fraction == ResetAnimationSnapCurrent) {
+                        animation.initialValue
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1778-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1813–1847)
+
+                    } else {
+                        animation.targetValue
+                    }
+                animation.mutableInitialValue = animationValue
+                animation.mutableTargetValue = animationValue
+                value = animationValue
+                durationNanos = animation.durationNanos
+            } else {
+                resetSnapValue = fraction
+            }
+        }
+
+        internal fun setInitialValueAnimation(
+            animationState: SeekableTransitionState.SeekingAnimationState
+        ) {
+            if (animation.targetValue != animation.initialValue) {
+                // Continue the animation from the current position to the target
+                initialValueAnimation = animation
+                initialValueState = animationState
+            }
+            animation =
+                TargetBasedAnimation(
+                    interruptionSpec,
+                    typeConverter,
+                    value,
+                    value,
+                    velocityVector.newInstance(), // 0 velocity
+                )
+            durationNanos = animation.durationNanos
+            useOnlyInitialValue = true
+        }
+
+        internal fun clearInitialAnimation() {
+            initialValueAnimation = null
+            initialValueState = null
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1813-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1848–1882)
+
+            useOnlyInitialValue = false
+        }
+
+        override fun toString(): String {
+            return "current value: $value, target: $targetValue, spec: $animationSpec"
+        }
+
+        // This gets called *during* composition
+        @OptIn(InternalAnimationApi::class)
+        internal fun updateTargetValue(
+            targetValue: T,
+            animationSpec: FiniteAnimationSpec<T>,
+            forcedInitialValue: T? = null,
+            forcedInitialVelocity: V? = null,
+        ) {
+            if (useOnlyInitialValue && targetValue == initialValueAnimation?.targetValue) {
+                return // we're already animating to the target value through the initial value
+            }
+            if (
                 this.targetValue == targetValue &&
                     resetSnapValue == NoReset &&
                     (forcedInitialValue == null || forcedInitialValue == animation.initialValue)
@@ -5058,6 +5317,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 if (forcedInitialVelocity != null) {
                     velocityVector = forcedInitialVelocity
                 }
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1848-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1883–1917)
+
             }
             updateAnimation(initialValue, isInterrupted = !isFinished && forcedInitialValue == null)
             isFinished = resetSnapValue == ResetAnimationSnap
@@ -5077,11 +5341,6 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             initialValue: T,
             targetValue: T,
             animationSpec: FiniteAnimationSpec<T>,
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1821–1855)
-
         ) {
             this.targetValue = targetValue
             this.animationSpec = animationSpec
@@ -5092,8 +5351,27 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         }
     }
 
-    private class SegmentImpl<S>(override val initialState: S, override val targetState: S) :
-        Segment<S> {
+    private class SegmentImpl<S>(initialState: S, override val targetState: S) : Segment<S> {
+        // settle() updates this in place, outside of the snapshot system, so it is volatile to make
+        // the update visible to readers on other threads. A reader that hasn't observed the update
+        // yet sees the previous initial state, i.e. the segment before it was settled.
+        @Volatile
+        override var initialState: S = initialState
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1883-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1918–1952)
+
+            private set
+
+        /**
+         * Drops the reference to the initial state once the transition has reached [targetState],
+         * so that the previous state can be garbage collected (b/573722095).
+         */
+        fun settle() {
+            initialState = targetState
+        }
+
         override fun equals(other: Any?): Boolean {
             return other is Segment<*> &&
                 initialState == other.initialState &&
@@ -5118,14 +5396,19 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         /** Target state of a Transition Segment. This is the state that transition will end on. */
         public val targetState: S
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1856–1890)
-
-
         /**
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1918-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1953–1987)
+
          * Returns whether the provided state matches the [initialState] && the provided
          * [targetState] matches [Segment.targetState].
+         *
+         * Note that once a [Transition] has finished, the [initialState] of its
+         * [Transition.segment] is updated to its [Segment.targetState]. As a result, for animation
+         * specs evaluated after the transition has finished, this returns `false` unless both
+         * states are the segment's [Segment.targetState]. See [Transition.segment].
          */
         public infix fun S.isTransitioningTo(targetState: S): Boolean {
             return this == initialState && targetState == this@Segment.targetState
@@ -5154,14 +5437,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             var transitionSpec: Segment<S>.() -> FiniteAnimationSpec<T>,
             var targetValueByState: (state: S) -> T,
         ) : State<T> {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1953-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 1988–2022)
+
             fun updateAnimationStates(
                 segment: Segment<S>,
                 forcedInitialValue: T? = null,
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1891–1925)
-
                 forcedInitialVelocity: V? = null,
             ) {
                 val targetValue = targetValueByState(segment.targetState)
@@ -5194,14 +5477,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
          * [DeferredAnimation] allows the animation setup to be deferred until a later time after
          * composition. [animate] can be used to set up a [DeferredAnimation]. Like other Transition
          * animations such as [Transition.animateFloat], [DeferredAnimation] also expects
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1988-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2023–2057)
+
          * [transitionSpec] and [targetValueByState] for the mapping from target state to animation
          * spec and target value, respectively.
          */
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1926–1960)
-
         public fun animate(
             transitionSpec: Segment<S>.() -> FiniteAnimationSpec<T>,
             targetValueByState: (state: S) -> T,
@@ -5234,14 +5517,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 data
                     ?: DeferredAnimationData(
                             TransitionAnimationState(
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2023-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2058–2092)
+
                                 targetValueByState(currentState),
                                 typeConverter.createZeroVectorFrom(
                                     targetValueByState(currentState)
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1961–1995)
-
                                 ),
                                 typeConverter,
                                 label,
@@ -5274,174 +5557,52 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     }
 
     internal fun removeAnimation(deferredAnimation: DeferredAnimation<*, *>) {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2058-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2093–2127)
+
         deferredAnimation.data?.animation?.let { removeAnimation(it) }
     }
 }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 1996–2030)
-
-
 @PublishedApi
-internal class TransitionInstance<S>(
-    transitionState: TransitionState<S>,
-    parentTransition: Transition<*>?,
-    label: String? = null,
-) : Transition<S>(transitionState, parentTransition, label) {
+internal class TransitionInstance<S> : Transition<S> {
+    constructor(
+        transitionState: TransitionState<S>,
+        parentTransition: Transition<*>?,
+        label: String? = null,
+    ) : super(transitionState, parentTransition, label)
 
     @PublishedApi
     internal constructor(
         transitionState: TransitionState<S>,
         label: String? = null,
-    ) : this(transitionState, null, label)
+    ) : super(transitionState, null, label)
 
     internal constructor(
         initialState: S,
-        label: String?,
-    ) : this(MutableTransitionState(initialState), null, label)
+        parentTransition: Transition<*>? = null,
+        label: String? = null,
+    ) : super(initialState, parentTransition, label)
 
     @PublishedApi
     internal constructor(
         transitionState: MutableTransitionState<S>,
         label: String? = null,
-    ) : this(transitionState as TransitionState<S>, null, label)
+    ) : super(transitionState as TransitionState<S>, null, label)
 }
 
 // When a TransitionAnimation doesn't need to be reset
 private const val NoReset = -1f
 
 // When the animation needs to be changed because of a target update
-private const val ResetNoSnap = -2f
 
-// When the animation should be reset to have the same start and end value
-private const val ResetAnimationSnap = -3f
-
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1996-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2031–2065)
-
-// Snap to the current state and set the initial and target values to the same thing
-private const val ResetAnimationSnapCurrent = -4f
-
-// Snap to the target state and set the initial and target values to the same thing
-private const val ResetAnimationSnapTarget = -5f
-
-/**
- * This creates a [Transition.DeferredAnimation], which will not animate until it is set up using
- * [Transition.DeferredAnimation.animate]. Once the animation is set up, it will animate from the
- * [currentState][Transition.currentState] to [targetState][Transition.targetState]. If the
- * [Transition] has already arrived at its target state at the time when the animation added, there
- * will be no animation.
- *
- * @param typeConverter A converter to convert any value of type [T] from/to an [AnimationVector]
- * @param label A label for differentiating this animation from others in android studio.
- */
-@Suppress("BanRestrictTo")
-@RestrictTo(RestrictTo.Scope.LIBRARY)
-@Composable
-public fun <S, T, V : AnimationVector> Transition<S>.createDeferredAnimation(
-    typeConverter: TwoWayConverter<T, V>,
-    label: String = "DeferredAnimation",
-): Transition<S>.DeferredAnimation<T, V> {
-    val lazyAnim = remember(this) { DeferredAnimation(typeConverter, label) }
-    DisposableEffect(lazyAnim) { onDispose { removeAnimation(lazyAnim) } }
-    if (isSeeking) {
-        lazyAnim.setupSeeking()
-    }
-    return lazyAnim
-}
-
-/**
- * [createChildTransition] creates a child Transition based on the mapping between parent state to
- * child state provided in [transformToChildState]. This serves the following purposes:
- * 1) Hoist the child transition state into parent transition. Therefore the parent Transition will
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2031-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2066–2100)
-
- *    be aware of whether there's any on-going animation due to the same target state change. This
- *    will further allow sequential animation to be set up when all animations have finished.
- * 2) Separation of concerns. The child transition can respresent a much more simplified state
- *    transition when, for example, mapping from an enum parent state to a Boolean visible state for
- *    passing further down the compose tree. The child composables hence can be designed around
- *    handling a more simple and a more relevant state change.
- *
- * [label] is used to differentiate from other animations in the same transition in Android Studio.
- *
- * @sample androidx.compose.animation.core.samples.CreateChildTransitionSample
- */
-@Composable
-public inline fun <S, T> Transition<S>.createChildTransition(
-    label: String = "ChildTransition",
-    transformToChildState: @Composable (parentState: S) -> T,
-): Transition<T> {
-    val initialParentState = remember(this) { this.currentState }
-    val initialState = transformToChildState(if (isSeeking) currentState else initialParentState)
-    val targetState = transformToChildState(this.targetState)
-    val childTransition = createChildTransitionInternal(initialState, targetState, label)
-    if (!isSeeking) {
-        val pendingTargetState = pendingTargetState?.let { transformToChildState(it) }
-        childTransition.updatePendingTarget(pendingTargetState)
-    }
-    return childTransition
-}
-
-@PublishedApi
-@Composable
-internal fun <S, T> Transition<S>.createChildTransitionInternal(
-    initialState: T,
-    targetState: T,
-    childLabel: String,
-): Transition<T> {
-    val transition =
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2066-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2101–2135)
-
-        remember(this) {
-            TransitionInstance(MutableTransitionState(initialState), this, childLabel)
-        }
-
-    DisposableEffect(transition) {
-        addTransition(transition)
-        onDispose { removeTransition(transition) }
-    }
-
-    if (isSeeking) {
-        transition.setPlaytimeAfterInitialAndTargetStateEstablished(
-            initialState,
-            targetState,
-            this.lastSeekedTimeNanos,
-        )
-    } else {
-        transition.updateTarget(targetState)
-        transition.isSeeking = false
-    }
-    return transition
-}
-
-/**
- * Creates an animation of type [T] as a part of the given [Transition]. This means the states of
- * this animation will be managed by the [Transition]. [typeConverter] will be used to convert
- * between type [T] and [AnimationVector] so that the animation system knows how to animate it.
- *
- * [targetValueByState] is used as a mapping from a target state to the target value of this
- * animation. [Transition] will be using this mapping to determine what value to target this
- * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
- *
- * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2093-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 211–245)
 
+}
 
 internal const val AnimationDebugDurationScale = 1
 
@@ -5476,12 +5637,141 @@ public sealed class TransitionState<S> {
  * This is used to prevent exhaustive `when` from limiting the use of [TransitionState] to only
  * [MutableState] and [SeekableTransitionState]. The developer must always have an `else`. It is
  * unlikely to be a concern, but this will alleviate any worries about expanding the subclasses of
- * [TransitionState].
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
-## androidx.compose.animation.core Transition.kt source (lines 2136–2170)
+## androidx.compose.animation.core Transition.kt source (lines 2128–2162)
 
+private const val ResetNoSnap = -2f
+
+// When the animation should be reset to have the same start and end value
+private const val ResetAnimationSnap = -3f
+
+// Snap to the current state and set the initial and target values to the same thing
+private const val ResetAnimationSnapCurrent = -4f
+
+// Snap to the target state and set the initial and target values to the same thing
+private const val ResetAnimationSnapTarget = -5f
+
+/**
+ * This creates a [Transition.DeferredAnimation], which will not animate until it is set up using
+ * [Transition.DeferredAnimation.animate]. Once the animation is set up, it will animate from the
+ * [currentState][Transition.currentState] to [targetState][Transition.targetState]. If the
+ * [Transition] has already arrived at its target state at the time when the animation added, there
+ * will be no animation.
+ *
+ * @param typeConverter A converter to convert any value of type [T] from/to an [AnimationVector]
+ * @param label A label for differentiating this animation from others in android studio.
+ */
+@Suppress("BanRestrictTo")
+@RestrictTo(RestrictTo.Scope.LIBRARY)
+@Composable
+public fun <S, T, V : AnimationVector> Transition<S>.createDeferredAnimation(
+    typeConverter: TwoWayConverter<T, V>,
+    label: String = "DeferredAnimation",
+): Transition<S>.DeferredAnimation<T, V> {
+    val lazyAnim = remember(this) { DeferredAnimation(typeConverter, label) }
+    DisposableEffect(lazyAnim) { onDispose { removeAnimation(lazyAnim) } }
+    if (isSeeking) {
+        lazyAnim.setupSeeking()
+    }
+    return lazyAnim
+}
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2128-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2163–2197)
+
+
+/**
+ * [createChildTransition] creates a child Transition based on the mapping between parent state to
+ * child state provided in [transformToChildState]. This serves the following purposes:
+ * 1) Hoist the child transition state into parent transition. Therefore the parent Transition will
+ *    be aware of whether there's any on-going animation due to the same target state change. This
+ *    will further allow sequential animation to be set up when all animations have finished.
+ * 2) Separation of concerns. The child transition can respresent a much more simplified state
+ *    transition when, for example, mapping from an enum parent state to a Boolean visible state for
+ *    passing further down the compose tree. The child composables hence can be designed around
+ *    handling a more simple and a more relevant state change.
+ *
+ * [label] is used to differentiate from other animations in the same transition in Android Studio.
+ *
+ * @sample androidx.compose.animation.core.samples.CreateChildTransitionSample
+ */
+@Composable
+public inline fun <S, T> Transition<S>.createChildTransition(
+    label: String = "ChildTransition",
+    transformToChildState: @Composable (parentState: S) -> T,
+): Transition<T> {
+    // The initial state is only used to create the child transition (and while seeking), so read
+    // the parent's current state directly instead of remembering it. Remembering it would keep the
+    // parent state from the time the child was created reachable for as long as the child is in the
+    // composition, e.g. AnimatedContent retaining its previous target state (b/573722095). Outside
+    // of seeking, the read is not observed, so that the parent's current state changing doesn't
+    // recompose the caller.
+    val initialState =
+        transformToChildState(
+            if (isSeeking) currentState else Snapshot.withoutReadObservation { currentState }
+        )
+    val targetState = transformToChildState(this.targetState)
+    val childTransition = createChildTransitionInternal(initialState, targetState, label)
+    if (!isSeeking) {
+        val pendingTargetState = pendingTargetState?.let { transformToChildState(it) }
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2163-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2198–2232)
+
+        childTransition.updatePendingTarget(pendingTargetState)
+    }
+    return childTransition
+}
+
+@PublishedApi
+@Composable
+internal fun <S, T> Transition<S>.createChildTransitionInternal(
+    initialState: T,
+    targetState: T,
+    childLabel: String,
+): Transition<T> {
+    val transition = remember(this) { TransitionInstance(initialState, this, childLabel) }
+
+    DisposableEffect(transition) {
+        addTransition(transition)
+        onDispose { removeTransition(transition) }
+    }
+
+    if (isSeeking) {
+        transition.setPlaytimeAfterInitialAndTargetStateEstablished(
+            initialState,
+            targetState,
+            this.lastSeekedTimeNanos,
+        )
+    } else {
+        transition.updateTarget(targetState)
+        transition.isSeeking = false
+    }
+    return transition
+}
+
+/**
+ * Creates an animation of type [T] as a part of the given [Transition]. This means the states of
+ * this animation will be managed by the [Transition]. [typeConverter] will be used to convert
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2198-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2233–2267)
+
+ * between type [T] and [AnimationVector] so that the animation system knows how to animate it.
+ *
+ * [targetValueByState] is used as a mapping from a target state to the target value of this
+ * animation. [Transition] will be using this mapping to determine what value to target this
+ * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+ * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+ * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+ * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ *
+ * An optional [transitionSpec] can be provided to specify (potentially different) animation for
  * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
  * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
  * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
@@ -5505,23 +5795,23 @@ public inline fun <S, T, V : AnimationVector> Transition<S>.animateValue(
     targetValueByState: @Composable (state: S) -> T,
 ): State<T> {
 
+    // The initial state is only used to initialize the animation (and while seeking), so read the
+    // current state directly instead of remembering it. Remembering it would keep the state from
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2233-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2268–2302)
+
+    // the time the animation was created reachable for as long as the animation is in the
+    // composition, e.g. Crossfade retaining its previous target state (b/573722095). Outside of
+    // seeking, the read is not observed, so that currentState changing doesn't recompose the
+    // caller.
     val initialState =
-        if (!isSeeking) {
-            // For non-seeking use cases, we can avoid reading currentState frequently by querying
-            // it only once when initializing TransitionAnimation.
-            remember(this) { Snapshot.withoutReadObservation { currentState } }
-        } else {
-            currentState
-        }
+        if (isSeeking) currentState else Snapshot.withoutReadObservation { currentState }
     val initialValue = targetValueByState(initialState)
 
     // `targetState` is changed in composition in rememberTransition before consumed here. Due to
     // b/393642162, this consumption will cause a 2nd recomposition, meaning this read will cause
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2171–2205)
-
     // recomposition for both the first and second frame of the animation. As a temporary
     // workaround, `derivedStateOf` is added here to avoid recomposing when the state value is the
     // same.
@@ -5547,6 +5837,11 @@ internal fun <S, T, V : AnimationVector> Transition<S>.createTransitionAnimation
             // Tracked at b/392921611. Until this is fixed, we need to explicitly disable state
             // observation in remember.
             Snapshot.withoutReadObservation {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2268-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2303–2337)
+
                 // Initialize the animation state to initialState value, so if it's added during a
                 // transition run, it'll participate in the animation.
                 // This is preferred because it's easy to opt out - Simply adding new animation once
@@ -5557,11 +5852,6 @@ internal fun <S, T, V : AnimationVector> Transition<S>.createTransitionAnimation
                     typeConverter,
                     label,
                 )
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2206–2240)
-
             }
         }
     UpdateInitialAndTargetValues(transitionAnimation, initialValue, targetValue, animationSpec)
@@ -5587,6 +5877,11 @@ private fun <S, T, V : AnimationVector> Transition<S>.UpdateInitialAndTargetValu
         // In the case of seeking, we also need to update initial value as needed
         transitionAnimation.updateInitialAndTargetValue(initialValue, targetValue, animationSpec)
     } else {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2303-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2338–2372)
+
         transitionAnimation.updateTargetValue(targetValue, animationSpec)
     }
 }
@@ -5597,11 +5892,6 @@ private fun <S, T, V : AnimationVector> Transition<S>.UpdateInitialAndTargetValu
  * animation will be managed by the [Transition].
  *
  * [targetValueByState] is used as a mapping from a target state to the target value of this
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2241–2275)
-
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
  * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
@@ -5627,6 +5917,11 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 @Composable
 public inline fun <S> Transition<S>.animateFloat(
     noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Float> = {
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2338-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2373–2407)
+
         spring()
     },
     label: String = "FloatAnimation",
@@ -5637,11 +5932,6 @@ public inline fun <S> Transition<S>.animateFloat(
  * Creates a [Dp] animation as a part of the given [Transition]. This means the states of this
  * animation will be managed by the [Transition].
  *
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2276–2309)
-
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
@@ -5668,6 +5958,11 @@ public inline fun <S> Transition<S>.animateDp(
     targetValueByState: @Composable (state: S) -> Dp,
 ): State<Dp> = animateValue(Dp.VectorConverter, transitionSpec, label, targetValueByState)
 
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2373-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2408–2442)
+
+
 /**
  * Creates an [Offset] animation as a part of the given [Transition]. This means the states of this
  * animation will be managed by the [Transition].
@@ -5676,11 +5971,6 @@ public inline fun <S> Transition<S>.animateDp(
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
  * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2276-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2310–2344)
-
  * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
  * [Transition] will start running again to ensure this animation reaches its new target smoothly.
  *
@@ -5707,6 +5997,11 @@ public inline fun <S> Transition<S>.animateOffset(
  * Creates a [Size] animation as a part of the given [Transition]. This means the states of this
  * animation will be managed by the [Transition].
  *
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2408-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2443–2476)
+
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
@@ -5716,11 +6011,6 @@ public inline fun <S> Transition<S>.animateOffset(
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
  * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2310-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2345–2379)
-
  * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
  * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
  * destinations.
@@ -5746,141 +6036,12 @@ public inline fun <S> Transition<S>.animateSize(
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
  * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
- *
- * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
- *
- * [label] is used to differentiate from other animations in the same transition in Android Studio.
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2345-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2380–2414)
-
- *
- * @return A [State] object, the value of which is updated by animation
- */
-@Composable
-public inline fun <S> Transition<S>.animateIntOffset(
-    noinline transitionSpec:
-        @Composable
-        Transition.Segment<S>.() -> FiniteAnimationSpec<IntOffset> =
-        {
-            spring(visibilityThreshold = IntOffset(1, 1))
-        },
-    label: String = "IntOffsetAnimation",
-    targetValueByState: @Composable (state: S) -> IntOffset,
-): State<IntOffset> =
-    animateValue(IntOffset.VectorConverter, transitionSpec, label, targetValueByState)
-
-/**
- * Creates a [Int] animation as a part of the given [Transition]. This means the states of this
- * animation will be managed by the [Transition].
- *
- * [targetValueByState] is used as a mapping from a target state to the target value of this
- * animation. [Transition] will be using this mapping to determine what value to target this
- * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
- *
- * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
- *
- * [label] is used to differentiate from other animations in the same transition in Android Studio.
- *
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2380-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2415–2449)
-
- * @return A [State] object, the value of which is updated by animation
- */
-@Composable
-public inline fun <S> Transition<S>.animateInt(
-    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Int> = {
-        spring(visibilityThreshold = 1)
-    },
-    label: String = "IntAnimation",
-    targetValueByState: @Composable (state: S) -> Int,
-): State<Int> = animateValue(Int.VectorConverter, transitionSpec, label, targetValueByState)
-
-/**
- * Creates a [IntSize] animation as a part of the given [Transition]. This means the states of this
- * animation will be managed by the [Transition].
- *
- * [targetValueByState] is used as a mapping from a target state to the target value of this
- * animation. [Transition] will be using this mapping to determine what value to target this
- * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
- *
- * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
- *
- * [label] is used to differentiate from other animations in the same transition in Android Studio.
- *
- * @return A [State] object, the value of which is updated by animation
- */
-@Composable
-public inline fun <S> Transition<S>.animateIntSize(
-    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2415-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2450–2484)
-
-        {
-            spring(visibilityThreshold = IntSize(1, 1))
-        },
-    label: String = "IntSizeAnimation",
-    targetValueByState: @Composable (state: S) -> IntSize,
-): State<IntSize> = animateValue(IntSize.VectorConverter, transitionSpec, label, targetValueByState)
-
-/**
- * Creates a [Rect] animation as a part of the given [Transition]. This means the states of this
- * animation will be managed by the [Transition].
- *
- * [targetValueByState] is used as a mapping from a target state to the target value of this
- * animation. [Transition] will be using this mapping to determine what value to target this
- * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
- *
- * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
- *
- * [label] is used to differentiate from other animations in the same transition in Android Studio.
- *
- * @return A [State] object, the value of which is updated by animation
- */
-@Composable
-public inline fun <S> Transition<S>.animateRect(
-    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
-        spring(visibilityThreshold = Rect.VisibilityThreshold)
-    },
-    label: String = "RectAnimation",
-    targetValueByState: @Composable (state: S) -> Rect,
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2450-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2443-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 246–280)
 
+ * [TransitionState].
  */
 private class PreventExhaustiveWhenTransitionState : TransitionState<Any?>() {
     override var currentState: Any?
@@ -5915,19 +6076,149 @@ public class MutableTransitionState<S>(initialState: S) : TransitionState<S>() {
      * the transition arrives at a new state.
      */
     override var currentState: S by mutableStateOf(initialState)
-        internal set
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
-## androidx.compose.animation.core Transition.kt source (lines 2485–2486)
+## androidx.compose.animation.core Transition.kt source (lines 2477–2511)
 
+ * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+ * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ *
+ * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+ * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+ * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+ * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+ * destinations.
+ *
+ * [label] is used to differentiate from other animations in the same transition in Android Studio.
+ *
+ * @return A [State] object, the value of which is updated by animation
+ */
+@Composable
+public inline fun <S> Transition<S>.animateIntOffset(
+    noinline transitionSpec:
+        @Composable
+        Transition.Segment<S>.() -> FiniteAnimationSpec<IntOffset> =
+        {
+            spring(visibilityThreshold = IntOffset(1, 1))
+        },
+    label: String = "IntOffsetAnimation",
+    targetValueByState: @Composable (state: S) -> IntOffset,
+): State<IntOffset> =
+    animateValue(IntOffset.VectorConverter, transitionSpec, label, targetValueByState)
+
+/**
+ * Creates a [Int] animation as a part of the given [Transition]. This means the states of this
+ * animation will be managed by the [Transition].
+ *
+ * [targetValueByState] is used as a mapping from a target state to the target value of this
+ * animation. [Transition] will be using this mapping to determine what value to target this
+ * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+ * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+ * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2477-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2512–2546)
+
+ * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ *
+ * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+ * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+ * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+ * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+ * destinations.
+ *
+ * [label] is used to differentiate from other animations in the same transition in Android Studio.
+ *
+ * @return A [State] object, the value of which is updated by animation
+ */
+@Composable
+public inline fun <S> Transition<S>.animateInt(
+    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Int> = {
+        spring(visibilityThreshold = 1)
+    },
+    label: String = "IntAnimation",
+    targetValueByState: @Composable (state: S) -> Int,
+): State<Int> = animateValue(Int.VectorConverter, transitionSpec, label, targetValueByState)
+
+/**
+ * Creates a [IntSize] animation as a part of the given [Transition]. This means the states of this
+ * animation will be managed by the [Transition].
+ *
+ * [targetValueByState] is used as a mapping from a target state to the target value of this
+ * animation. [Transition] will be using this mapping to determine what value to target this
+ * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+ * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+ * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+ * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ *
+ * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+ * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+ * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2512-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2547–2581)
+
+ * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+ * destinations.
+ *
+ * [label] is used to differentiate from other animations in the same transition in Android Studio.
+ *
+ * @return A [State] object, the value of which is updated by animation
+ */
+@Composable
+public inline fun <S> Transition<S>.animateIntSize(
+    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
+        {
+            spring(visibilityThreshold = IntSize(1, 1))
+        },
+    label: String = "IntSizeAnimation",
+    targetValueByState: @Composable (state: S) -> IntSize,
+): State<IntSize> = animateValue(IntSize.VectorConverter, transitionSpec, label, targetValueByState)
+
+/**
+ * Creates a [Rect] animation as a part of the given [Transition]. This means the states of this
+ * animation will be managed by the [Transition].
+ *
+ * [targetValueByState] is used as a mapping from a target state to the target value of this
+ * animation. [Transition] will be using this mapping to determine what value to target this
+ * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
+ * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
+ * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
+ * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ *
+ * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+ * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
+ * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
+ * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
+ * destinations.
+ *
+ * [label] is used to differentiate from other animations in the same transition in Android Studio.
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2547-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2582–2593)
+
+ *
+ * @return A [State] object, the value of which is updated by animation
+ */
+@Composable
+public inline fun <S> Transition<S>.animateRect(
+    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
+        spring(visibilityThreshold = Rect.VisibilityThreshold)
+    },
+    label: String = "RectAnimation",
+    targetValueByState: @Composable (state: S) -> Rect,
 ): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
 
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2485-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2582-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 281–315)
 
+        internal set
 
     /**
      * Target state of the transition. [targetState] is initialized to the initialState that the
@@ -5963,10 +6254,10 @@ private val SeekableTransitionStateTotalDurationChanged: (SeekableTransitionStat
     it.onTotalDurationChanged()
 }
 
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 316–350)
+
 
 /**
  * A [TransitionState] that can manipulate the progress of the [Transition] by seeking with [seekTo]
@@ -6003,10 +6294,10 @@ public class SeekableTransitionState<S>(initialState: S) : TransitionState<S>() 
         totalDurationNanos = transition?.totalDurationNanos ?: 0L
     }
 
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 351–385)
+
 
     internal var snapshotStateObserver: SnapshotStateObserver? = null
         set(value) {
@@ -6042,9 +6333,8 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     private val mutatorMutex = MutatorMutex()
 
     /**
-     * When the animation is running, this contains the most recent frame time. When the animation
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 36–70)
 
@@ -6064,6 +6354,7 @@ import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.util.fastAny
 import androidx.compose.ui.util.fastFold
 import androidx.compose.ui.util.fastForEach
+import kotlin.concurrent.Volatile
 import kotlin.coroutines.coroutineContext
 import kotlin.coroutines.resume
 import kotlin.jvm.JvmName
@@ -6082,12 +6373,12 @@ import kotlinx.coroutines.sync.withLock
 /**
  * This sets up a [Transition], and updates it with the target provided by [targetState]. When
  * [targetState] changes, [Transition] will run all of its child animations towards their target
- * values specified for the new [targetState]. Child animations can be dynamically added using
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 386–420)
 
+     * When the animation is running, this contains the most recent frame time. When the animation
      * has stopped, this is [AnimationConstants.UnspecifiedTime].
      */
     private var lastFrameTimeNanos: Long = AnimationConstants.UnspecifiedTime
@@ -6122,12 +6413,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      */
     private var isFirstFrameAfterTargetStateComposition: Boolean = false
 
-    /** Lambda instance used for animating a single frame within [withFrameNanos]. */
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 421–455)
 
+    /** Lambda instance used for animating a single frame within [withFrameNanos]. */
     private val animateOneFrameLambda: (Long) -> Unit = { frameTimeNanos ->
         val rawDelta =
             if (lastFrameTimeNanos == AnimationConstants.UnspecifiedTime) {
@@ -6162,12 +6453,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         val currentAnimation = currentAnimation
         if (currentAnimation != null) {
             currentAnimation.durationNanos = totalDurationNanos
-            recalculateAnimationValue(currentAnimation, deltaPlayTimeNanos)
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 456–490)
 
+            recalculateAnimationValue(currentAnimation, deltaPlayTimeNanos)
             fraction = currentAnimation.value
             if (currentAnimation.value == 1f) {
                 this@SeekableTransitionState.currentAnimation = null // all done!
@@ -6202,12 +6493,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             return
         }
         val durationScale = coroutineContext.durationScale
-        if (durationScale <= 0f || durationScale.isNaN()) {
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 491–525)
 
+        if (durationScale <= 0f || durationScale.isNaN()) {
             endAllAnimations()
             lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
             isFirstFrameAfterTargetStateComposition = false
@@ -6242,12 +6533,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         val durationScale = coroutineContext.durationScale
         if (durationScale <= 0f || durationScale.isNaN()) {
             endAllAnimations()
-        } else {
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 526–560)
 
+        } else {
             this@SeekableTransitionState.durationScale = durationScale
             if (lastFrameTimeNanos == AnimationConstants.UnspecifiedTime) {
                 withFrameNanos(firstFrameLambda)
@@ -6282,12 +6573,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                             Target1,
                             animation.initialVelocity ?: ZeroVelocity,
                         )[0]
-                } else {
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 561–595)
 
+                } else {
                     lerp(animation.start[0], 1f, playTimeNanos.toFloat() / durationNanos)
                 }
             animation.value = if (newValue.isNaN()) 1f else newValue.coerceIn(0f, 1f)
@@ -6322,12 +6613,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             val fraction =
                 when (targetState) {
                     currentState -> ResetAnimationSnapCurrent
-                    this@SeekableTransitionState.targetState -> ResetAnimationSnapTarget
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 596–630)
 
+                    this@SeekableTransitionState.targetState -> ResetAnimationSnapTarget
                     else -> ResetAnimationSnap
                 }
             transition.updateTarget(targetState)
@@ -6362,12 +6653,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      */
     public suspend fun seekTo(
         @FloatRange(from = 0.0, to = 1.0) fraction: Float,
-        targetState: S = this.targetState,
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 631–665)
 
+        targetState: S = this.targetState,
     ) {
         requirePrecondition(fraction in 0f..1f) {
             "Expecting fraction between 0 and 1. Got $fraction"
@@ -6402,12 +6693,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 seekToFraction()
             }
         }
-    }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 666–700)
 
+    }
 
     /** Wait for composition to set up the target values */
     private suspend fun waitForCompositionAfterTargetStateChange() {
@@ -6442,12 +6733,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
             compositionContinuationMutex.unlock()
         }
         if (state != expectedState) {
-            lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 701–735)
 
+            lastFrameTimeNanos = AnimationConstants.UnspecifiedTime
             throw CancellationException("targetState while waiting for composition")
         }
     }
@@ -6482,12 +6773,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
      * If the current `targetState` is the same as [targetState] then the current transition
      * animation is continued. If a previous transition was interrupted, [currentState] is changed
      * to the former `targetState` and the start values are animated toward the former
-     * `targetState`.
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/75856eb147ebe0f9b37f5aa3ae3023d023fd54ce/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 71–105)
 
+ * values specified for the new [targetState]. Child animations can be dynamically added using
  * [Transition.animateFloat], [animateColor][ androidx.compose.animation.animateColor],
  * [Transition.animateValue], etc.
  *
@@ -6522,12 +6813,12 @@ public fun <T> updateTransition(targetState: T, label: String? = null): Transiti
  * A [TransitionState] that supports a deferred phase before the automatic transition begins.
  *
  * This state is designed for scenarios where a transition should be held in an intermediate,
- * manually-controlled state (e.g., during a predictive back gesture) before proceeding to its final
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 736–770)
 
+     * `targetState`.
      *
      * Upon completion of the animation, [currentState] will be changed to [targetState].
      *
@@ -6562,12 +6853,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                     waitForCompositionAfterTargetStateChange()
                     if (!wasRunning) {
                         isFirstFrameAfterTargetStateComposition = true
-                    }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 771–805)
 
+                    }
                 }
                 if (currentState != targetState) {
                     if (fraction < 1f) {
@@ -6602,12 +6893,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                                     oldVelocity = ZeroVelocity
                                 } else {
                                     oldVelocity = AnimationVector1D(1f / oldDuration)
-                                }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 806–840)
 
+                                }
                             }
                             val newAnimation = runningAnimation ?: SeekingAnimationState()
                             newAnimation.animationSpec = newSpec
@@ -6642,12 +6933,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 "Previous instance: ${this.transition}, new instance: $transition"
         }
         this.transition = transition
-    }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 841–875)
 
+    }
 
     override fun transitionRemoved() {
         this.transition = null
@@ -6682,12 +6973,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
                 // for the animation to change the value. The fraction may not be the best way
                 // to advance a regular animation.
                 seekToFraction()
-            }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 876–910)
 
+            }
         }
     }
 
@@ -6722,12 +7013,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         // The initial velocity of the animation
         var initialVelocity: AnimationVector1D? = null
 
-        // The total duration of the transition's animations. This is the totalDurationNanos
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 911–945)
 
+        // The total duration of the transition's animations. This is the totalDurationNanos
         // at the time that this was created for initial value animations. Note that this can
         // be different from the animationSpec's duration.
         var durationNanos: Long = 0L
@@ -6762,12 +7053,12 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
  * Creates a [Transition] and puts it in the [currentState][TransitionState.currentState] of the
  * provided [transitionState]. If the [TransitionState.targetState] changes, the [Transition] will
  * change where it will animate to.
- *
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 946–980)
 
+ *
  * __Remember__: The provided [transitionState] needs to be [remember]ed.
  *
  * Compared to [updateTransition] that takes a targetState, this function supports a different
@@ -6802,12 +7093,12 @@ public fun <T> rememberTransition(
                 }
             }
         }
-    if (transitionState is SeekableTransitionState) {
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 981–1015)
 
+    if (transitionState is SeekableTransitionState) {
         val coroutineScope = rememberCoroutineScope()
         DisposableEffect(coroutineScope) {
             val thread = getCurrentThread()
@@ -6842,6 +7133,5 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         onDispose {
             // Clean up on the way out, to ensure the observers are not stuck in an in-between
             // state.
-            transition.onDisposed()
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
