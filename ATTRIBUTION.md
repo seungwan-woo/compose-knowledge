@@ -14,8 +14,8 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-animatable-interruption-result-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -35,36 +35,36 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-modifier-node-attachment-scope-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-rememberupdatedstate-current-value-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -1302,519 +1302,498 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1016-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1051-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1086-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1121-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1156-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1191-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1218-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1226-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1253-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1261-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1288-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1296-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1323-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1331-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1358-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1366-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1393-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1401-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1428-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1436-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1463-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1471-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1498-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1506-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1533-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1541-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1568-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1576-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1603-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1611-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1638-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1646-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1673-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1681-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1708-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1716-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1743-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1751-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1778-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1786-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1813-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1821-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1848-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1856-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1883-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1891-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1918-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1926-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1953-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1961-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1988-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-1996-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2023-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2031-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2058-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2066-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2093-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2101-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2128-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2136-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2163-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2171-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2198-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2206-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2233-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2241-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2268-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2276-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2303-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2310-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2338-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2345-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2373-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2380-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2408-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2415-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2443-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2450-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-246-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2477-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
-    "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2512-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
-    "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2547-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
-    "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2582-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "id": "live-androidx-animation-animation-core-animation-core-transition-lines-2485-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-281-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-316-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-351-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-386-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-421-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-456-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-491-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-526-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-561-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-596-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-631-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-666-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-701-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-736-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-771-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-806-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-841-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-876-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-911-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-946-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-animation-animation-core-animation-core-transition-lines-981-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
-    "revision": "99ddcf3cc7570a0ebb8c6597747d6bd177e40b86",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
+    "revision": "8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9",
     "path": "compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
