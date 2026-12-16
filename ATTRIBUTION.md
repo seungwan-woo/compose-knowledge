@@ -23038,6 +23038,41 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261216-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L14-L16",
+    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "path": "docs/tips/2026-12-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261216-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L18-L54",
+    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "path": "docs/tips/2026-12-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261216-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L56-L58",
+    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "path": "docs/tips/2026-12-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261216-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L60-L65",
+    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "path": "docs/tips/2026-12-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261216-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L67-L73",
+    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "path": "docs/tips/2026-12-16.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "unknown-reference-source",
     "resource": "https://raw.githubusercontent.com/androidx/androidx/07bb66ae1eada12632eb10c75246d7b2c5ba6ede/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt",
     "revision": "07bb66ae1eada12632eb10c75246d7b2c5ba6ede",
