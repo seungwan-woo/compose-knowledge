@@ -2791,6 +2791,7 @@
       "fqn": "kotlinx.coroutines",
       "license": "Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)",
       "repo": "Kotlin/kotlinx.coroutines",
+      "revisionLookup": "git",
       "ref": "master",
       "path": "docs/topics/coroutines-cancellation.md",
       "symbols": [
@@ -2974,6 +2975,7 @@
       "fqn": "kotlinx.coroutines.CoroutineScope",
       "license": "Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)",
       "repo": "Kotlin/kotlinx.coroutines",
+      "revisionLookup": "git",
       "ref": "master",
       "path": "kotlinx-coroutines-core/common/src/CoroutineScope.kt",
       "symbols": [
