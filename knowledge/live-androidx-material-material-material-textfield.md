@@ -51,19 +51,16 @@ sources:
       import androidx.compose.foundation.text.BasicTextField
       import androidx.compose.foundation.text.KeyboardActions
       import androidx.compose.foundation.text.KeyboardOptions
-  - id: live-androidx-material-material-material-textfield-lines-1015-source
+  - id: live-androidx-material-material-material-textfield-lines-1019-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 1015
-    endLine: 1049
-    sha256: 497e8986a4b27879bb789152f9fe3331443719b14cfbc9840fe6ffdb62833155
+    startLine: 1019
+    endLine: 1053
+    sha256: 85110750542be5e28a435a9c6cb54ca6df436648e4804b18d39c581bf316bfc9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                  labelBaseline + paddingToLabel + inputFieldHeight + bottomPaddingValue
-              } else {
-                  topPaddingValue + inputFieldHeight + bottomPaddingValue
               }
           return constraints.constrainHeight(
               maxOf(middleSectionHeight.roundToInt(), leadingHeight, trailingHeight)
@@ -96,19 +93,19 @@ sources:
               width - trailingPlaceable.width,
               Alignment.CenterVertically.align(trailingPlaceable.height, height),
           )
-  - id: live-androidx-material-material-material-textfield-lines-1050-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 1050
-    endLine: 1084
-    sha256: 7869758831ffd77d38c44baaeecd2e646903f678337545cc734b86aee2e6194b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           labelPlaceable?.let {
               // if it's a single line, the label's start position is in the center of the
               // container. When it's a multiline text field, the label's start position is at the
+  - id: live-androidx-material-material-material-textfield-lines-1054-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 1054
+    endLine: 1088
+    sha256: a862f498a416225a9eb90fc51a8fc7e920e6ac147ddb8d329b22dd6be5d174d9
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               // top with padding
               val startPosition =
                   if (singleLine) {
@@ -141,6 +138,9 @@ sources:
           trailingPlaceable: Placeable?,
           singleLine: Boolean,
           density: Float,
+          paddingValues: PaddingValues,
+      ) {
+          val topPadding = (paddingValues.calculateTopPadding().value * density).roundToInt()
   - id: live-androidx-material-material-material-textfield-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
@@ -186,20 +186,17 @@ sources:
        *   [Typography.subtitle1] when the text field is not in focus
        * @param placeholder the optional placeholder to be displayed when the text field is in focus and
        *   the input text is empty. The default text style for internal [Text] is [Typography.subtitle1]
-  - id: live-androidx-material-material-material-textfield-lines-1085-source
+  - id: live-androidx-material-material-material-textfield-lines-1089-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 1085
-    endLine: 1119
-    sha256: 1cb7b1ac072919d5273430a141c8658235ff224148970f62b5ac38fd2d6970ab
+    startLine: 1089
+    endLine: 1123
+    sha256: 5b69257834eab3d38ebc56a4a7aff21a78f06974c2cbd769f21318622557650d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-          paddingValues: PaddingValues,
-      ) {
-          val topPadding = (paddingValues.calculateTopPadding().value * density).roundToInt()
-
+    excerpt: |2-
+      
           leadingPlaceable?.placeRelative(
               0,
               Alignment.CenterVertically.align(leadingPlaceable.height, height),
@@ -230,19 +227,20 @@ sources:
               it.placeRelative(widthOrZero(leadingPlaceable), placeholderVerticalPosition)
           }
       }
-  - id: live-androidx-material-material-material-textfield-lines-1120-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 1120
-    endLine: 1144
-    sha256: da6399dd8a466696d95c5929419bc580badb88e265113187ed10a514c76af687
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+
       /** A draw modifier that draws a bottom indicator line in [TextField] */
       internal fun Modifier.drawIndicatorLine(indicatorBorder: BorderStroke): Modifier {
           val strokeWidthDp = indicatorBorder.width
+  - id: live-androidx-material-material-material-textfield-lines-1124-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 1124
+    endLine: 1145
+    sha256: 71215875a88e3122bca7a1e394b8e5f7f8071db01c30bd5e8cdf4a22ff7ab837
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
           return drawWithContent {
               drawContent()
               if (strokeWidthDp == Dp.Hairline) return@drawWithContent
@@ -303,12 +301,12 @@ sources:
        * @param scrollState Scroll state that manages either horizontal or vertical scroll of the text
   - id: live-androidx-material-material-material-textfield-lines-168-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
     startLine: 168
     endLine: 202
-    sha256: 166a852ce7ef90db5331261b2eb56f0af4b4f1a66f716dfa3396831aaa8b3b13
+    sha256: 03a663c8f9106e58d75572bbb41cad0064770c8339e45ccf6b39e833623f0a92
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *   field. If [lineLimits] is [SingleLine], this text field is treated as single line with
@@ -322,6 +320,13 @@ sources:
        *   appearance or preview the text field in different states. Note that if `null` is provided,
        *   interactions will still happen internally.
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.TextField. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Composable
       public fun TextField(
           state: TextFieldState,
@@ -339,6 +344,16 @@ sources:
           keyboardOptions: KeyboardOptions = KeyboardOptions.Default,
           onKeyboardAction: KeyboardActionHandler? = null,
           lineLimits: TextFieldLineLimits = TextFieldLineLimits.Default,
+  - id: live-androidx-material-material-material-textfield-lines-203-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 203
+    endLine: 237
+    sha256: d065abb46c82bdb42bb353cb249c3e3dd2579654a311cca812f4ad8f4ad391aa
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           scrollState: ScrollState = rememberScrollState(),
           shape: Shape = TextFieldDefaults.TextFieldShape,
           colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
@@ -346,16 +361,6 @@ sources:
       ) {
           @Suppress("NAME_SHADOWING")
           val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
-  - id: live-androidx-material-material-material-textfield-lines-203-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 203
-    endLine: 237
-    sha256: 56cd604cf1747da652e9f0dd36b01fd2705a1df686aec170c37428ece26a9d67
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           // If color is not provided via the text style, use content color as a default
           val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
           val mergedTextStyle = textStyle.merge(TextStyle(color = textColor))
@@ -384,6 +389,16 @@ sources:
               decorator = { innerTextField ->
                   val textPostTransformation =
                       if (outputTransformation == null) {
+  - id: live-androidx-material-material-material-textfield-lines-238-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 238
+    endLine: 272
+    sha256: a875a7619e5783ac12ec1407389c2885fdcf09ac279038cda85a3b0e2f271dfa
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           state.text.toString()
                       } else {
                           // TODO: use constructor to create TextFieldBuffer from TextFieldState when
@@ -391,16 +406,6 @@ sources:
                           lateinit var buffer: TextFieldBuffer
                           state.edit { buffer = this }
                           // after edit completes, mutations on buffer are ineffective
-  - id: live-androidx-material-material-material-textfield-lines-238-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 238
-    endLine: 272
-    sha256: db58694087fd2ae09b914560c1a45e78f929e1973dc31c174972c77ea46865f1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           with(outputTransformation) { buffer.transformOutput() }
                           buffer.asCharSequence().toString()
                       }
@@ -429,6 +434,16 @@ sources:
        * field](https://m2.material.io/components/text-fields#filled-text-field).
        *
        * Filled text fields have more visual emphasis than outlined text fields, making them stand out
+  - id: live-androidx-material-material-material-textfield-lines-273-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 273
+    endLine: 304
+    sha256: c2f4aa423fb8d611854ef1d5a246869d86c6d4e2b906b5f7443bb757c9d4ea34
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * when surrounded by other content and components.
        *
        * ![Filled text field
@@ -436,16 +451,6 @@ sources:
        *
        * If you are looking for an outlined version, see [OutlinedTextField].
        *
-  - id: live-androidx-material-material-material-textfield-lines-273-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 273
-    endLine: 300
-    sha256: e56c009be3f6f95d3a220de4a7ab551ca09186aef457c8d2cc6b006efcea0087
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * If apart from input text change you also want to observe the cursor location, selection range, or
        * IME composition use the TextField overload with the [TextFieldValue] parameter instead.
        *
@@ -471,19 +476,19 @@ sources:
        * @param trailingIcon the optional trailing icon to be displayed at the end of the text field
        *   container
        * @param isError indicates if the text field's current value is in error. If set to true, the
+  - id: live-androidx-material-material-material-textfield-lines-305-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 305
+    endLine: 332
+    sha256: 5e325fc118e45d5fff4b6934f2ed80655c26cf6acad087d618d1f6b96c261182
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *   label, bottom indicator and trailing icon by default will be displayed in error color
        * @param visualTransformation transforms the visual representation of the input [value] For
        *   example, you can use
-  - id: live-androidx-material-material-material-textfield-lines-301-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 301
-    endLine: 327
-    sha256: 15508fb08369279e62ab5af4e17f22f822e527f17b3e4b51b9a68c192c1c2f25
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   [PasswordVisualTransformation][androidx.compose.ui.text.input.PasswordVisualTransformation] to
        *   create a password text field. By default no visual transformation is applied
        * @param keyboardOptions software keyboard options that contains configuration such as
@@ -509,26 +514,23 @@ sources:
        *   this text field in different states. See [TextFieldDefaults.textFieldColors]
        */
       @Deprecated(
-          "Use the TextField(state: TextFieldState, ...) overload instead. To migrate: " +
-              "create a TextFieldState via rememberTextFieldState(initialText) in composition or " +
-  - id: live-androidx-material-material-material-textfield-lines-328-source
+  - id: live-androidx-material-material-material-textfield-lines-333-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 328
-    endLine: 362
-    sha256: f767d69e92d4da9337823c9b78f2f8cd6cb9271eb9221485dd01da02d26e0b78
+    startLine: 333
+    endLine: 367
+    sha256: 673c813ecde2206935981b4bda6fef20de540eeb6a5c5cfc4f99ab1758d24471
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-              "TextFieldState(initialText) in a state holder; read text from state.text and update " +
-              "it programmatically via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); " +
-              "observe text changes for side effects via snapshotFlow { state.text }.collect { ... }; " +
-              "and replace onValueChange input filtering with InputTransformation, visualTransformation " +
-              "with OutputTransformation (or SecureTextField for passwords), singleLine/maxLines/" +
-              "minLines with TextFieldLineLimits, and keyboardActions with KeyboardActionHandler. See " +
-              "https://developer.android.com/develop/ui/compose/text/migrate-state-based for full " +
-              "migration guidance."
+          "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; it " +
+              "has been superseded by Material 3. The Material 3 equivalent is the " +
+              "androidx.compose.material3.TextField(state: TextFieldState, ...) overload (create a " +
+              "state with rememberTextFieldState(initialText) and read state.text). See " +
+              "https://developer.android.com/develop/ui/compose/text/migrate-state-based for state " +
+              "migration guidance. " +
+              "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       @Composable
       public fun TextField(
@@ -556,6 +558,7 @@ sources:
           @Suppress("NAME_SHADOWING")
           val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
           // If color is not provided via the text style, use content color as a default
+          val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
   - id: live-androidx-material-material-material-textfield-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
@@ -601,17 +604,16 @@ sources:
       import androidx.compose.ui.text.input.ImeAction
       import androidx.compose.ui.text.input.KeyboardType
       import androidx.compose.ui.text.input.TextFieldValue
-  - id: live-androidx-material-material-material-textfield-lines-363-source
+  - id: live-androidx-material-material-material-textfield-lines-368-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 363
-    endLine: 397
-    sha256: 7217f7cf029da86540bf3cb40829c132c4682da3f01d1277d26b2844740a9d6d
+    startLine: 368
+    endLine: 402
+    sha256: 21c06a4f75297af5c03a25e923909358a4d5e2e63fb39f28423e65bd13f4af80
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
           val mergedTextStyle = textStyle.merge(TextStyle(color = textColor))
 
           BasicTextField(
@@ -646,17 +648,17 @@ sources:
                           placeholder = placeholder,
                           label = label,
                           leadingIcon = leadingIcon,
-  - id: live-androidx-material-material-material-textfield-lines-398-source
+                          trailingIcon = trailingIcon,
+  - id: live-androidx-material-material-material-textfield-lines-403-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 398
-    endLine: 432
-    sha256: d09db1a84764c923d6ab1d8307415f532c4d73b5b3afd528379f899df1cb5e65
+    startLine: 403
+    endLine: 437
+    sha256: 1a52e89da0d98e447f0ce5d037ccfd5e976b50d79d249b23ca6574d71fb3033c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                          trailingIcon = trailingIcon,
                           singleLine = singleLine,
                           enabled = enabled,
                           isError = isError,
@@ -691,17 +693,17 @@ sources:
           singleLine: Boolean = false,
           maxLines: Int = Int.MAX_VALUE,
           interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
-  - id: live-androidx-material-material-material-textfield-lines-433-source
+          shape: Shape =
+  - id: live-androidx-material-material-material-textfield-lines-438-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 433
-    endLine: 467
-    sha256: 27c70349ff9d1e17f37b59e126b946c09025b1ac21c4e48e47c73eb12e97cfaa
+    startLine: 438
+    endLine: 472
+    sha256: 352718e7ad5860043e3056b39272e45667fb02b56899d34ccbc301edd603573a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-          shape: Shape =
               MaterialTheme.shapes.small.copy(bottomEnd = ZeroCornerSize, bottomStart = ZeroCornerSize),
           colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
       ) {
@@ -736,17 +738,17 @@ sources:
        * Filled text fields have more visual emphasis than outlined text fields, making them stand out
        * when surrounded by other content and components.
        *
-  - id: live-androidx-material-material-material-textfield-lines-468-source
+       * ![Filled text field
+  - id: live-androidx-material-material-material-textfield-lines-473-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 468
-    endLine: 498
-    sha256: 9d4e5324016c63bcea89da7d7716d1a0cde06ab03436250beb35f72b7bd90e68
+    startLine: 473
+    endLine: 502
+    sha256: 3d10c2cf4cc04dd656aab30d0cfd8c8c1efa883cc5ea0875279f1060a5a134ad
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * ![Filled text field
        * image](https://developer.android.com/images/reference/androidx/compose/material/filled-text-field.png)
        *
        * If you are looking for an outlined version, see [OutlinedTextField]. For a text field
@@ -777,13 +779,13 @@ sources:
        *   container
        * @param trailingIcon the optional trailing icon to be displayed at the end of the text field
        *   container
-  - id: live-androidx-material-material-material-textfield-lines-499-source
+  - id: live-androidx-material-material-material-textfield-lines-503-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 499
-    endLine: 524
+    startLine: 503
+    endLine: 528
     sha256: c4ae8ba8cd0bab7816a420e6344d4f3e908d98f1f2efb16c0de22dbe20840d75
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -813,30 +815,27 @@ sources:
        * @param shape the shape of the text field's container
        * @param colors [TextFieldColors] that will be used to resolve color of the text, content
        *   (including label, placeholder, leading and trailing icons, indicator line) and background for
-  - id: live-androidx-material-material-material-textfield-lines-525-source
+  - id: live-androidx-material-material-material-textfield-lines-529-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 525
-    endLine: 559
-    sha256: cdc91d4655ae274591d89791619c8b845fca516aa3147fb536b66a7f887bc93f
+    startLine: 529
+    endLine: 563
+    sha256: 4c8d2eed80b217745340da6f7b15b0e77e40feae69f6fe3bc1a1361aec0c43ae
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *   this text field in different states. See [TextFieldDefaults.textFieldColors]
        */
       @Deprecated(
-          "Use the TextField(state: TextFieldState, ...) overload instead. To migrate: " +
-              "create a TextFieldState via rememberTextFieldState(initialText, initialSelection) in " +
-              "composition or TextFieldState(initialText, initialSelection) in a state holder; read " +
-              "text and selection from state.text and state.selection, and update them programmatically " +
-              "via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); observe changes for " +
-              "side effects via snapshotFlow { state.text }.collect { ... }; and replace onValueChange " +
-              "input filtering with InputTransformation, visualTransformation with OutputTransformation " +
-              "(or SecureTextField for passwords), singleLine/maxLines/minLines with " +
-              "TextFieldLineLimits, and keyboardActions with KeyboardActionHandler. See " +
-              "https://developer.android.com/develop/ui/compose/text/migrate-state-based for full " +
-              "migration guidance."
+          "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; it " +
+              "has been superseded by Material 3. The Material 3 equivalent is the " +
+              "androidx.compose.material3.TextField(state: TextFieldState, ...) overload (create a " +
+              "state with rememberTextFieldState(initialText, initialSelection) and read state.text " +
+              "and state.selection). See " +
+              "https://developer.android.com/develop/ui/compose/text/migrate-state-based for state " +
+              "migration guidance. " +
+              "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       @Composable
       public fun TextField(
@@ -858,19 +857,19 @@ sources:
           maxLines: Int = if (singleLine) 1 else Int.MAX_VALUE,
           minLines: Int = 1,
           interactionSource: MutableInteractionSource? = null,
-  - id: live-androidx-material-material-material-textfield-lines-560-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 560
-    endLine: 594
-    sha256: 9860c57b5efafd609f244a4d0d55d5eb580990e1241900275dd8b63d6d51a904
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           shape: Shape = TextFieldDefaults.TextFieldShape,
           colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
       ) {
+  - id: live-androidx-material-material-material-textfield-lines-564-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 564
+    endLine: 598
+    sha256: e850e2fe705f2272174ad771bd3fc4afb457f03ca832edaa6f86843b1bff8f45
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           @Suppress("NAME_SHADOWING")
           val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
           // If color is not provided via the text style, use content color as a default
@@ -903,19 +902,19 @@ sources:
                   @Composable { innerTextField ->
                       // places leading icon, text field with label and placeholder, trailing icon
                       TextFieldDefaults.TextFieldDecorationBox(
-  - id: live-androidx-material-material-material-textfield-lines-595-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 595
-    endLine: 629
-    sha256: 9bfb0b172d99f21902aa107da989b0f801e17b7ab79949e02a72dc7caf61d97b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           value = value.text,
                           visualTransformation = visualTransformation,
                           innerTextField = innerTextField,
+  - id: live-androidx-material-material-material-textfield-lines-599-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 599
+    endLine: 633
+    sha256: f1365a9c58943ae800b37ad9692da5cd6cfb7336ed74c5ea592ebe24a0efa60a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           placeholder = placeholder,
                           label = label,
                           leadingIcon = leadingIcon,
@@ -948,19 +947,19 @@ sources:
           leadingIcon: @Composable (() -> Unit)? = null,
           trailingIcon: @Composable (() -> Unit)? = null,
           isError: Boolean = false,
-  - id: live-androidx-material-material-material-textfield-lines-630-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 630
-    endLine: 664
-    sha256: 17cd64b8cef3acb15851bcad962078f51eb1728bb9fb42b70a933a1aebdf1dc4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           visualTransformation: VisualTransformation = VisualTransformation.None,
           keyboardOptions: KeyboardOptions = KeyboardOptions.Default,
           keyboardActions: KeyboardActions = KeyboardActions(),
+  - id: live-androidx-material-material-material-textfield-lines-634-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 634
+    endLine: 668
+    sha256: 02212334cd9f99866a0f62f23bf6156c1225599e0c534dbdae27de82a5774d4b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           singleLine: Boolean = false,
           maxLines: Int = Int.MAX_VALUE,
           interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
@@ -993,19 +992,19 @@ sources:
 
       /**
        * Composable responsible for measuring and laying out leading and trailing icons, label,
-  - id: live-androidx-material-material-material-textfield-lines-665-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 665
-    endLine: 699
-    sha256: 74f8a5d7d74ad6febd59dd35dbac9193a8ef60c764c4c3c78a0c6e0db1ab174a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * placeholder and the input field.
        */
       @Composable
+  - id: live-androidx-material-material-material-textfield-lines-669-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 669
+    endLine: 703
+    sha256: bbdca7a96b01094fc4ba3598cd2aedee29ca43449215430c10f77ef47b73b130
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       internal fun TextFieldLayout(
           modifier: Modifier,
           textField: @Composable () -> Unit,
@@ -1038,20 +1037,20 @@ sources:
                           modifier = Modifier.layoutId(TrailingId).minimumInteractiveComponentSize(),
                           contentAlignment = Alignment.Center,
                       ) {
-  - id: live-androidx-material-material-material-textfield-lines-700-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 700
-    endLine: 734
-    sha256: 43bb48ec6c6bcf0b569f4983f6a5c4e3402a0a6521f7f533042598aaf1225a54
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           trailing()
                       }
                   }
-
+  - id: live-androidx-material-material-material-textfield-lines-704-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 704
+    endLine: 738
+    sha256: 9896fff468cb4b45a86bb8585b5faaad820ccd496276712ffc64c1a836e40c3e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+      
                   val startTextFieldPadding = paddingValues.calculateStartPadding(layoutDirection)
                   val endTextFieldPadding = paddingValues.calculateEndPadding(layoutDirection)
                   val padding =
@@ -1083,6 +1082,8 @@ sources:
                   }
               },
               measurePolicy = measurePolicy,
+          )
+      }
   - id: live-androidx-material-material-material-textfield-lines-71-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
@@ -1128,19 +1129,16 @@ sources:
        * You can control the initial text input and selection:
        *
        * @sample androidx.compose.material.samples.TextFieldWithInitialValueAndSelection
-  - id: live-androidx-material-material-material-textfield-lines-735-source
+  - id: live-androidx-material-material-material-textfield-lines-739-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 735
-    endLine: 769
-    sha256: 375f4e4bb19467e8e55c223b9a0fe29bf5f7ea4f8faae0a227b782e3329a7fdf
+    startLine: 739
+    endLine: 773
+    sha256: 4b14c1f7c55bff82d314432e70d90e629a291623cf010a4c4ac00b2b5450c6d5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          )
-      }
-
+    excerpt: |-
       private class TextFieldMeasurePolicy(
           private val singleLine: Boolean,
           private val animationProgress: Float,
@@ -1173,19 +1171,19 @@ sources:
               // measure label
               val labelConstraints =
                   looseConstraints.offset(
-  - id: live-androidx-material-material-material-textfield-lines-770-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 770
-    endLine: 804
-    sha256: 7bd6449a0bb9a400852f2cea2ab872b6a202b1b7b805c9b53adc4d9f3297b34f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       vertical = -bottomPaddingValue,
                       horizontal = -occupiedSpaceHorizontally,
                   )
+  - id: live-androidx-material-material-material-textfield-lines-774-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 774
+    endLine: 808
+    sha256: 2e6c3181bdee7aec8ac1b763587abf383e944ac34d358bbd95922c879cc7be9b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               val labelPlaceable =
                   measurables.fastFirstOrNull { it.layoutId == LabelId }?.measure(labelConstraints)
               val lastBaseline =
@@ -1218,19 +1216,19 @@ sources:
                   measurables
                       .fastFirstOrNull { it.layoutId == PlaceholderId }
                       ?.measure(placeholderConstraints)
-  - id: live-androidx-material-material-material-textfield-lines-805-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 805
-    endLine: 839
-    sha256: ad917aad1ca385cbdd0947c58f593776e2e64b9abfa4ad7148a5edb8bf8d056d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+
               val width =
                   calculateWidth(
+  - id: live-androidx-material-material-material-textfield-lines-809-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 809
+    endLine: 843
+    sha256: 11210ff9e246de01e65cfa51e581e628a6f180446d939d875319247ce1d1bb72
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       widthOrZero(leadingPlaceable),
                       widthOrZero(trailingPlaceable),
                       textFieldPlaceable.width,
@@ -1263,19 +1261,19 @@ sources:
                           placeholderPlaceable,
                           leadingPlaceable,
                           trailingPlaceable,
-  - id: live-androidx-material-material-material-textfield-lines-840-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 840
-    endLine: 874
-    sha256: f3397dd6ae30e147e8b7488a41fbf24f820465383f3ca659506201e865ba0190
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           singleLine,
                           labelEndPosition,
                           effectiveLabelBaseline + topPadding,
+  - id: live-androidx-material-material-material-textfield-lines-844-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 844
+    endLine: 878
+    sha256: 6ab05c097ce90de00f245a9309bd56c92e3e9729a262f31b48dac4e90f08803d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           animationProgress,
                           density,
                       )
@@ -1308,19 +1306,19 @@ sources:
               measurables: List<IntrinsicMeasurable>,
               width: Int,
           ): Int {
-  - id: live-androidx-material-material-material-textfield-lines-875-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 875
-    endLine: 909
-    sha256: b38b265280ed4e386c1efa834ab617cafc6dfa0ba45759423c4d52b36f76f799
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               return intrinsicHeight(measurables, width) { intrinsicMeasurable, w ->
                   intrinsicMeasurable.minIntrinsicHeight(w)
               }
+  - id: live-androidx-material-material-material-textfield-lines-879-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 879
+    endLine: 913
+    sha256: 15722f9af0c960812e46bce6767cf37f73f10aafe0fde3fab238cf6a7bb4c5d8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           override fun IntrinsicMeasureScope.maxIntrinsicWidth(
@@ -1353,19 +1351,19 @@ sources:
                       .fastFirstOrNull { it.layoutId == LabelId }
                       ?.let { intrinsicMeasurer(it, height) } ?: 0
               val trailingWidth =
-  - id: live-androidx-material-material-material-textfield-lines-910-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 910
-    endLine: 944
-    sha256: d33951a7ddf9fd546df78b572ff8c73f34463a005df6037a8262cb37d5a342f6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   measurables
                       .fastFirstOrNull { it.layoutId == TrailingId }
                       ?.let { intrinsicMeasurer(it, height) } ?: 0
+  - id: live-androidx-material-material-material-textfield-lines-914-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 914
+    endLine: 948
+    sha256: dc8a2c2941723d4e098e7a8fc4ebbfd7b2f2233dce03760b5e3c6c5f7a904aca
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               val leadingWidth =
                   measurables
                       .fastFirstOrNull { it.layoutId == LeadingId }
@@ -1398,19 +1396,19 @@ sources:
                               remainingWidth.subtractConstraintSafely(
                                   it.maxIntrinsicWidth(Constraints.Infinity)
                               )
-  - id: live-androidx-material-material-material-textfield-lines-945-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 945
-    endLine: 979
-    sha256: c29a0be7c5d7882ebc4f60ec429c5c13f2b706fee8581cb4b23f9e8c5b08700d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           intrinsicMeasurer(it, width)
                       } ?: 0
               val trailingHeight =
+  - id: live-androidx-material-material-material-textfield-lines-949-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 949
+    endLine: 983
+    sha256: 2cead6ec534a6dba05fe0dfe26de5233015531c5db8773e04ed0ebc7a04f80c5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   measurables
                       .fastFirstOrNull { it.layoutId == TrailingId }
                       ?.let {
@@ -1443,20 +1441,20 @@ sources:
                   constraints = Constraints(),
                   density = density,
                   paddingValues = paddingValues,
-  - id: live-androidx-material-material-material-textfield-lines-980-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
-    startLine: 980
-    endLine: 1014
-    sha256: 3acdc9f8c8aa13c8a8d2aa3636e5acb9753de16250a4fb30286b190cd9fc0c12
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               )
           }
       }
-
+  - id: live-androidx-material-material-material-textfield-lines-984-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt
+    startLine: 984
+    endLine: 1018
+    sha256: 716e81c374585249914eceae02aca9a5ee98a90ae1a4f5f047228b6f4caaddfd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       private fun calculateWidth(
           leadingWidth: Int,
           trailingWidth: Int,
@@ -1488,6 +1486,9 @@ sources:
           val inputFieldHeight = max(textFieldHeight, placeholderHeight)
           val middleSectionHeight =
               if (hasLabel) {
+                  labelBaseline + paddingToLabel + inputFieldHeight + bottomPaddingValue
+              } else {
+                  topPaddingValue + inputFieldHeight + bottomPaddingValue
 compose:
   id: live-androidx-material-material-material-textfield
   artifact: androidx.compose.material:material
@@ -1502,25 +1503,25 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-textfield-lines-1-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-1015
-      title: androidx.compose.material TextField.kt source (lines 1015–1049)
+    - id: live-androidx-material-material-material-textfield-lines-1019
+      title: androidx.compose.material TextField.kt source (lines 1019–1053)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-1015-source
+        - live-androidx-material-material-material-textfield-lines-1019-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-1050
-      title: androidx.compose.material TextField.kt source (lines 1050–1084)
+    - id: live-androidx-material-material-material-textfield-lines-1054
+      title: androidx.compose.material TextField.kt source (lines 1054–1088)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-1050-source
+        - live-androidx-material-material-material-textfield-lines-1054-source
       relatedIds: []
     - id: live-androidx-material-material-material-textfield-lines-106
       title: androidx.compose.material TextField.kt source (lines 106–140)
@@ -1532,24 +1533,24 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-textfield-lines-106-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-1085
-      title: androidx.compose.material TextField.kt source (lines 1085–1119)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-textfield-lines-1085-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-1120
-      title: androidx.compose.material TextField.kt source (lines 1120–1144)
+    - id: live-androidx-material-material-material-textfield-lines-1089
+      title: androidx.compose.material TextField.kt source (lines 1089–1123)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-1120-source
+        - live-androidx-material-material-material-textfield-lines-1089-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-textfield-lines-1124
+      title: androidx.compose.material TextField.kt source (lines 1124–1145)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-textfield-lines-1124-source
       relatedIds: []
     - id: live-androidx-material-material-material-textfield-lines-141
       title: androidx.compose.material TextField.kt source (lines 141–167)
@@ -1589,7 +1590,7 @@ compose:
         - live-androidx-material-material-material-textfield-lines-238-source
       relatedIds: []
     - id: live-androidx-material-material-material-textfield-lines-273
-      title: androidx.compose.material TextField.kt source (lines 273–300)
+      title: androidx.compose.material TextField.kt source (lines 273–304)
       aliases:
         - androidx.compose.material.TextField
       requires:
@@ -1598,25 +1599,24 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-textfield-lines-273-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-301
-      title: androidx.compose.material TextField.kt source (lines 301–327)
-      aliases:
-        - androidx.compose.material.TextField
+    - id: live-androidx-material-material-material-textfield-lines-305
+      title: androidx.compose.material TextField.kt source (lines 305–332)
+      aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-301-source
+        - live-androidx-material-material-material-textfield-lines-305-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-328
-      title: androidx.compose.material TextField.kt source (lines 328–362)
+    - id: live-androidx-material-material-material-textfield-lines-333
+      title: androidx.compose.material TextField.kt source (lines 333–367)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-328-source
+        - live-androidx-material-material-material-textfield-lines-333-source
       relatedIds: []
     - id: live-androidx-material-material-material-textfield-lines-36
       title: androidx.compose.material TextField.kt source (lines 36–70)
@@ -1627,110 +1627,110 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-textfield-lines-36-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-363
-      title: androidx.compose.material TextField.kt source (lines 363–397)
+    - id: live-androidx-material-material-material-textfield-lines-368
+      title: androidx.compose.material TextField.kt source (lines 368–402)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-363-source
+        - live-androidx-material-material-material-textfield-lines-368-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-398
-      title: androidx.compose.material TextField.kt source (lines 398–432)
+    - id: live-androidx-material-material-material-textfield-lines-403
+      title: androidx.compose.material TextField.kt source (lines 403–437)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-398-source
+        - live-androidx-material-material-material-textfield-lines-403-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-433
-      title: androidx.compose.material TextField.kt source (lines 433–467)
+    - id: live-androidx-material-material-material-textfield-lines-438
+      title: androidx.compose.material TextField.kt source (lines 438–472)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-433-source
+        - live-androidx-material-material-material-textfield-lines-438-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-468
-      title: androidx.compose.material TextField.kt source (lines 468–498)
+    - id: live-androidx-material-material-material-textfield-lines-473
+      title: androidx.compose.material TextField.kt source (lines 473–502)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-468-source
+        - live-androidx-material-material-material-textfield-lines-473-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-499
-      title: androidx.compose.material TextField.kt source (lines 499–524)
+    - id: live-androidx-material-material-material-textfield-lines-503
+      title: androidx.compose.material TextField.kt source (lines 503–528)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-499-source
+        - live-androidx-material-material-material-textfield-lines-503-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-525
-      title: androidx.compose.material TextField.kt source (lines 525–559)
+    - id: live-androidx-material-material-material-textfield-lines-529
+      title: androidx.compose.material TextField.kt source (lines 529–563)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-525-source
+        - live-androidx-material-material-material-textfield-lines-529-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-560
-      title: androidx.compose.material TextField.kt source (lines 560–594)
+    - id: live-androidx-material-material-material-textfield-lines-564
+      title: androidx.compose.material TextField.kt source (lines 564–598)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-560-source
+        - live-androidx-material-material-material-textfield-lines-564-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-595
-      title: androidx.compose.material TextField.kt source (lines 595–629)
+    - id: live-androidx-material-material-material-textfield-lines-599
+      title: androidx.compose.material TextField.kt source (lines 599–633)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-595-source
+        - live-androidx-material-material-material-textfield-lines-599-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-630
-      title: androidx.compose.material TextField.kt source (lines 630–664)
+    - id: live-androidx-material-material-material-textfield-lines-634
+      title: androidx.compose.material TextField.kt source (lines 634–668)
       aliases:
         - androidx.compose.material.TextField
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-630-source
+        - live-androidx-material-material-material-textfield-lines-634-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-665
-      title: androidx.compose.material TextField.kt source (lines 665–699)
+    - id: live-androidx-material-material-material-textfield-lines-669
+      title: androidx.compose.material TextField.kt source (lines 669–703)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-665-source
+        - live-androidx-material-material-material-textfield-lines-669-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-700
-      title: androidx.compose.material TextField.kt source (lines 700–734)
+    - id: live-androidx-material-material-material-textfield-lines-704
+      title: androidx.compose.material TextField.kt source (lines 704–738)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-700-source
+        - live-androidx-material-material-material-textfield-lines-704-source
       relatedIds: []
     - id: live-androidx-material-material-material-textfield-lines-71
       title: androidx.compose.material TextField.kt source (lines 71–105)
@@ -1742,77 +1742,77 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-textfield-lines-71-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-735
-      title: androidx.compose.material TextField.kt source (lines 735–769)
+    - id: live-androidx-material-material-material-textfield-lines-739
+      title: androidx.compose.material TextField.kt source (lines 739–773)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-735-source
+        - live-androidx-material-material-material-textfield-lines-739-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-770
-      title: androidx.compose.material TextField.kt source (lines 770–804)
+    - id: live-androidx-material-material-material-textfield-lines-774
+      title: androidx.compose.material TextField.kt source (lines 774–808)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-770-source
+        - live-androidx-material-material-material-textfield-lines-774-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-805
-      title: androidx.compose.material TextField.kt source (lines 805–839)
+    - id: live-androidx-material-material-material-textfield-lines-809
+      title: androidx.compose.material TextField.kt source (lines 809–843)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-805-source
+        - live-androidx-material-material-material-textfield-lines-809-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-840
-      title: androidx.compose.material TextField.kt source (lines 840–874)
+    - id: live-androidx-material-material-material-textfield-lines-844
+      title: androidx.compose.material TextField.kt source (lines 844–878)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-840-source
+        - live-androidx-material-material-material-textfield-lines-844-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-875
-      title: androidx.compose.material TextField.kt source (lines 875–909)
+    - id: live-androidx-material-material-material-textfield-lines-879
+      title: androidx.compose.material TextField.kt source (lines 879–913)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-875-source
+        - live-androidx-material-material-material-textfield-lines-879-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-910
-      title: androidx.compose.material TextField.kt source (lines 910–944)
+    - id: live-androidx-material-material-material-textfield-lines-914
+      title: androidx.compose.material TextField.kt source (lines 914–948)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-910-source
+        - live-androidx-material-material-material-textfield-lines-914-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-945
-      title: androidx.compose.material TextField.kt source (lines 945–979)
+    - id: live-androidx-material-material-material-textfield-lines-949
+      title: androidx.compose.material TextField.kt source (lines 949–983)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-945-source
+        - live-androidx-material-material-material-textfield-lines-949-source
       relatedIds: []
-    - id: live-androidx-material-material-material-textfield-lines-980
-      title: androidx.compose.material TextField.kt source (lines 980–1014)
+    - id: live-androidx-material-material-material-textfield-lines-984
+      title: androidx.compose.material TextField.kt source (lines 984–1018)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-textfield-lines-980-source
+        - live-androidx-material-material-material-textfield-lines-984-source
       relatedIds: []
 ---
 
@@ -1860,11 +1860,8 @@ import androidx.compose.foundation.text.KeyboardOptions
 
 Sources: [live-androidx-material-material-material-textfield-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 1015–1049)
+## androidx.compose.material TextField.kt source (lines 1019–1053)
 
-            labelBaseline + paddingToLabel + inputFieldHeight + bottomPaddingValue
-        } else {
-            topPaddingValue + inputFieldHeight + bottomPaddingValue
         }
     return constraints.constrainHeight(
         maxOf(middleSectionHeight.roundToInt(), leadingHeight, trailingHeight)
@@ -1897,14 +1894,14 @@ private fun Placeable.PlacementScope.placeWithLabel(
         width - trailingPlaceable.width,
         Alignment.CenterVertically.align(trailingPlaceable.height, height),
     )
-
-Sources: [live-androidx-material-material-material-textfield-lines-1015-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 1050–1084)
-
     labelPlaceable?.let {
         // if it's a single line, the label's start position is in the center of the
         // container. When it's a multiline text field, the label's start position is at the
+
+Sources: [live-androidx-material-material-material-textfield-lines-1019-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 1054–1088)
+
         // top with padding
         val startPosition =
             if (singleLine) {
@@ -1937,8 +1934,11 @@ private fun Placeable.PlacementScope.placeWithoutLabel(
     trailingPlaceable: Placeable?,
     singleLine: Boolean,
     density: Float,
+    paddingValues: PaddingValues,
+) {
+    val topPadding = (paddingValues.calculateTopPadding().value * density).roundToInt()
 
-Sources: [live-androidx-material-material-material-textfield-lines-1050-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-1054-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
 ## androidx.compose.material TextField.kt source (lines 106–140)
 
@@ -1980,11 +1980,8 @@ Sources: [live-androidx-material-material-material-textfield-lines-1050-source](
 
 Sources: [live-androidx-material-material-material-textfield-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 1085–1119)
+## androidx.compose.material TextField.kt source (lines 1089–1123)
 
-    paddingValues: PaddingValues,
-) {
-    val topPadding = (paddingValues.calculateTopPadding().value * density).roundToInt()
 
     leadingPlaceable?.placeRelative(
         0,
@@ -2017,14 +2014,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-106-source](h
     }
 }
 
-
-Sources: [live-androidx-material-material-material-textfield-lines-1085-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 1120–1144)
-
 /** A draw modifier that draws a bottom indicator line in [TextField] */
 internal fun Modifier.drawIndicatorLine(indicatorBorder: BorderStroke): Modifier {
     val strokeWidthDp = indicatorBorder.width
+
+Sources: [live-androidx-material-material-material-textfield-lines-1089-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 1124–1145)
+
     return drawWithContent {
         drawContent()
         if (strokeWidthDp == Dp.Hairline) return@drawWithContent
@@ -2048,7 +2045,7 @@ internal val TextFieldTopPadding
     get() = 2.dp
 
 
-Sources: [live-androidx-material-material-material-textfield-lines-1120-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-1124-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
 ## androidx.compose.material TextField.kt source (lines 141–167)
 
@@ -2095,6 +2092,13 @@ Sources: [live-androidx-material-material-material-textfield-lines-141-source](h
  *   appearance or preview the text field in different states. Note that if `null` is provided,
  *   interactions will still happen internally.
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.TextField. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Composable
 public fun TextField(
     state: TextFieldState,
@@ -2112,6 +2116,11 @@ public fun TextField(
     keyboardOptions: KeyboardOptions = KeyboardOptions.Default,
     onKeyboardAction: KeyboardActionHandler? = null,
     lineLimits: TextFieldLineLimits = TextFieldLineLimits.Default,
+
+Sources: [live-androidx-material-material-material-textfield-lines-168-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 203–237)
+
     scrollState: ScrollState = rememberScrollState(),
     shape: Shape = TextFieldDefaults.TextFieldShape,
     colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
@@ -2119,11 +2128,6 @@ public fun TextField(
 ) {
     @Suppress("NAME_SHADOWING")
     val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
-
-Sources: [live-androidx-material-material-material-textfield-lines-168-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 203–237)
-
     // If color is not provided via the text style, use content color as a default
     val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
     val mergedTextStyle = textStyle.merge(TextStyle(color = textColor))
@@ -2152,6 +2156,11 @@ Sources: [live-androidx-material-material-material-textfield-lines-168-source](h
         decorator = { innerTextField ->
             val textPostTransformation =
                 if (outputTransformation == null) {
+
+Sources: [live-androidx-material-material-material-textfield-lines-203-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 238–272)
+
                     state.text.toString()
                 } else {
                     // TODO: use constructor to create TextFieldBuffer from TextFieldState when
@@ -2159,11 +2168,6 @@ Sources: [live-androidx-material-material-material-textfield-lines-168-source](h
                     lateinit var buffer: TextFieldBuffer
                     state.edit { buffer = this }
                     // after edit completes, mutations on buffer are ineffective
-
-Sources: [live-androidx-material-material-material-textfield-lines-203-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 238–272)
-
                     with(outputTransformation) { buffer.transformOutput() }
                     buffer.asCharSequence().toString()
                 }
@@ -2192,6 +2196,11 @@ Sources: [live-androidx-material-material-material-textfield-lines-203-source](h
  * field](https://m2.material.io/components/text-fields#filled-text-field).
  *
  * Filled text fields have more visual emphasis than outlined text fields, making them stand out
+
+Sources: [live-androidx-material-material-material-textfield-lines-238-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 273–304)
+
  * when surrounded by other content and components.
  *
  * ![Filled text field
@@ -2199,11 +2208,6 @@ Sources: [live-androidx-material-material-material-textfield-lines-203-source](h
  *
  * If you are looking for an outlined version, see [OutlinedTextField].
  *
-
-Sources: [live-androidx-material-material-material-textfield-lines-238-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 273–300)
-
  * If apart from input text change you also want to observe the cursor location, selection range, or
  * IME composition use the TextField overload with the [TextFieldValue] parameter instead.
  *
@@ -2229,14 +2233,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-238-source](h
  * @param trailingIcon the optional trailing icon to be displayed at the end of the text field
  *   container
  * @param isError indicates if the text field's current value is in error. If set to true, the
+
+Sources: [live-androidx-material-material-material-textfield-lines-273-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 305–332)
+
  *   label, bottom indicator and trailing icon by default will be displayed in error color
  * @param visualTransformation transforms the visual representation of the input [value] For
  *   example, you can use
-
-Sources: [live-androidx-material-material-material-textfield-lines-273-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 301–327)
-
  *   [PasswordVisualTransformation][androidx.compose.ui.text.input.PasswordVisualTransformation] to
  *   create a password text field. By default no visual transformation is applied
  * @param keyboardOptions software keyboard options that contains configuration such as
@@ -2262,21 +2266,18 @@ Sources: [live-androidx-material-material-material-textfield-lines-273-source](h
  *   this text field in different states. See [TextFieldDefaults.textFieldColors]
  */
 @Deprecated(
-    "Use the TextField(state: TextFieldState, ...) overload instead. To migrate: " +
-        "create a TextFieldState via rememberTextFieldState(initialText) in composition or " +
 
-Sources: [live-androidx-material-material-material-textfield-lines-301-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-305-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 328–362)
+## androidx.compose.material TextField.kt source (lines 333–367)
 
-        "TextFieldState(initialText) in a state holder; read text from state.text and update " +
-        "it programmatically via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); " +
-        "observe text changes for side effects via snapshotFlow { state.text }.collect { ... }; " +
-        "and replace onValueChange input filtering with InputTransformation, visualTransformation " +
-        "with OutputTransformation (or SecureTextField for passwords), singleLine/maxLines/" +
-        "minLines with TextFieldLineLimits, and keyboardActions with KeyboardActionHandler. See " +
-        "https://developer.android.com/develop/ui/compose/text/migrate-state-based for full " +
-        "migration guidance."
+    "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; it " +
+        "has been superseded by Material 3. The Material 3 equivalent is the " +
+        "androidx.compose.material3.TextField(state: TextFieldState, ...) overload (create a " +
+        "state with rememberTextFieldState(initialText) and read state.text). See " +
+        "https://developer.android.com/develop/ui/compose/text/migrate-state-based for state " +
+        "migration guidance. " +
+        "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 @Composable
 public fun TextField(
@@ -2304,8 +2305,9 @@ public fun TextField(
     @Suppress("NAME_SHADOWING")
     val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
     // If color is not provided via the text style, use content color as a default
+    val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
 
-Sources: [live-androidx-material-material-material-textfield-lines-328-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-333-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
 ## androidx.compose.material TextField.kt source (lines 36–70)
 
@@ -2347,9 +2349,8 @@ import androidx.compose.ui.text.input.TextFieldValue
 
 Sources: [live-androidx-material-material-material-textfield-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 363–397)
+## androidx.compose.material TextField.kt source (lines 368–402)
 
-    val textColor = textStyle.color.takeOrElse { colors.textColor(enabled).value }
     val mergedTextStyle = textStyle.merge(TextStyle(color = textColor))
 
     BasicTextField(
@@ -2384,12 +2385,12 @@ Sources: [live-androidx-material-material-material-textfield-lines-36-source](ht
                     placeholder = placeholder,
                     label = label,
                     leadingIcon = leadingIcon,
-
-Sources: [live-androidx-material-material-material-textfield-lines-363-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 398–432)
-
                     trailingIcon = trailingIcon,
+
+Sources: [live-androidx-material-material-material-textfield-lines-368-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 403–437)
+
                     singleLine = singleLine,
                     enabled = enabled,
                     isError = isError,
@@ -2424,12 +2425,12 @@ public fun TextField(
     singleLine: Boolean = false,
     maxLines: Int = Int.MAX_VALUE,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
-
-Sources: [live-androidx-material-material-material-textfield-lines-398-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 433–467)
-
     shape: Shape =
+
+Sources: [live-androidx-material-material-material-textfield-lines-403-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 438–472)
+
         MaterialTheme.shapes.small.copy(bottomEnd = ZeroCornerSize, bottomStart = ZeroCornerSize),
     colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
 ) {
@@ -2464,12 +2465,12 @@ Sources: [live-androidx-material-material-material-textfield-lines-398-source](h
  * Filled text fields have more visual emphasis than outlined text fields, making them stand out
  * when surrounded by other content and components.
  *
-
-Sources: [live-androidx-material-material-material-textfield-lines-433-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 468–498)
-
  * ![Filled text field
+
+Sources: [live-androidx-material-material-material-textfield-lines-438-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 473–502)
+
  * image](https://developer.android.com/images/reference/androidx/compose/material/filled-text-field.png)
  *
  * If you are looking for an outlined version, see [OutlinedTextField]. For a text field
@@ -2501,9 +2502,9 @@ Sources: [live-androidx-material-material-material-textfield-lines-433-source](h
  * @param trailingIcon the optional trailing icon to be displayed at the end of the text field
  *   container
 
-Sources: [live-androidx-material-material-material-textfield-lines-468-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-473-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 499–524)
+## androidx.compose.material TextField.kt source (lines 503–528)
 
  * @param isError indicates if the text field's current value is in error state. If set to true, the
  *   label, bottom indicator and trailing icon by default will be displayed in error color
@@ -2532,24 +2533,21 @@ Sources: [live-androidx-material-material-material-textfield-lines-468-source](h
  * @param colors [TextFieldColors] that will be used to resolve color of the text, content
  *   (including label, placeholder, leading and trailing icons, indicator line) and background for
 
-Sources: [live-androidx-material-material-material-textfield-lines-499-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-503-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 525–559)
+## androidx.compose.material TextField.kt source (lines 529–563)
 
  *   this text field in different states. See [TextFieldDefaults.textFieldColors]
  */
 @Deprecated(
-    "Use the TextField(state: TextFieldState, ...) overload instead. To migrate: " +
-        "create a TextFieldState via rememberTextFieldState(initialText, initialSelection) in " +
-        "composition or TextFieldState(initialText, initialSelection) in a state holder; read " +
-        "text and selection from state.text and state.selection, and update them programmatically " +
-        "via state.edit { ... } or state.setTextAndPlaceCursorAtEnd(text); observe changes for " +
-        "side effects via snapshotFlow { state.text }.collect { ... }; and replace onValueChange " +
-        "input filtering with InputTransformation, visualTransformation with OutputTransformation " +
-        "(or SecureTextField for passwords), singleLine/maxLines/minLines with " +
-        "TextFieldLineLimits, and keyboardActions with KeyboardActionHandler. See " +
-        "https://developer.android.com/develop/ui/compose/text/migrate-state-based for full " +
-        "migration guidance."
+    "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; it " +
+        "has been superseded by Material 3. The Material 3 equivalent is the " +
+        "androidx.compose.material3.TextField(state: TextFieldState, ...) overload (create a " +
+        "state with rememberTextFieldState(initialText, initialSelection) and read state.text " +
+        "and state.selection). See " +
+        "https://developer.android.com/develop/ui/compose/text/migrate-state-based for state " +
+        "migration guidance. " +
+        "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 @Composable
 public fun TextField(
@@ -2571,14 +2569,14 @@ public fun TextField(
     maxLines: Int = if (singleLine) 1 else Int.MAX_VALUE,
     minLines: Int = 1,
     interactionSource: MutableInteractionSource? = null,
-
-Sources: [live-androidx-material-material-material-textfield-lines-525-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 560–594)
-
     shape: Shape = TextFieldDefaults.TextFieldShape,
     colors: TextFieldColors = TextFieldDefaults.textFieldColors(),
 ) {
+
+Sources: [live-androidx-material-material-material-textfield-lines-529-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 564–598)
+
     @Suppress("NAME_SHADOWING")
     val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
     // If color is not provided via the text style, use content color as a default
@@ -2611,14 +2609,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-525-source](h
             @Composable { innerTextField ->
                 // places leading icon, text field with label and placeholder, trailing icon
                 TextFieldDefaults.TextFieldDecorationBox(
-
-Sources: [live-androidx-material-material-material-textfield-lines-560-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 595–629)
-
                     value = value.text,
                     visualTransformation = visualTransformation,
                     innerTextField = innerTextField,
+
+Sources: [live-androidx-material-material-material-textfield-lines-564-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 599–633)
+
                     placeholder = placeholder,
                     label = label,
                     leadingIcon = leadingIcon,
@@ -2651,14 +2649,14 @@ public fun TextField(
     leadingIcon: @Composable (() -> Unit)? = null,
     trailingIcon: @Composable (() -> Unit)? = null,
     isError: Boolean = false,
-
-Sources: [live-androidx-material-material-material-textfield-lines-595-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 630–664)
-
     visualTransformation: VisualTransformation = VisualTransformation.None,
     keyboardOptions: KeyboardOptions = KeyboardOptions.Default,
     keyboardActions: KeyboardActions = KeyboardActions(),
+
+Sources: [live-androidx-material-material-material-textfield-lines-599-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 634–668)
+
     singleLine: Boolean = false,
     maxLines: Int = Int.MAX_VALUE,
     interactionSource: MutableInteractionSource = remember { MutableInteractionSource() },
@@ -2691,14 +2689,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-595-source](h
 
 /**
  * Composable responsible for measuring and laying out leading and trailing icons, label,
-
-Sources: [live-androidx-material-material-material-textfield-lines-630-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 665–699)
-
  * placeholder and the input field.
  */
 @Composable
+
+Sources: [live-androidx-material-material-material-textfield-lines-634-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 669–703)
+
 internal fun TextFieldLayout(
     modifier: Modifier,
     textField: @Composable () -> Unit,
@@ -2731,14 +2729,14 @@ internal fun TextFieldLayout(
                     modifier = Modifier.layoutId(TrailingId).minimumInteractiveComponentSize(),
                     contentAlignment = Alignment.Center,
                 ) {
-
-Sources: [live-androidx-material-material-material-textfield-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 700–734)
-
                     trailing()
                 }
             }
+
+Sources: [live-androidx-material-material-material-textfield-lines-669-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 704–738)
+
 
             val startTextFieldPadding = paddingValues.calculateStartPadding(layoutDirection)
             val endTextFieldPadding = paddingValues.calculateEndPadding(layoutDirection)
@@ -2771,8 +2769,11 @@ Sources: [live-androidx-material-material-material-textfield-lines-665-source](h
             }
         },
         measurePolicy = measurePolicy,
+    )
+}
 
-Sources: [live-androidx-material-material-material-textfield-lines-700-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+Sources: [live-androidx-material-material-material-textfield-lines-704-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
 ## androidx.compose.material TextField.kt source (lines 71–105)
 
@@ -2814,10 +2815,7 @@ import kotlin.math.roundToInt
 
 Sources: [live-androidx-material-material-material-textfield-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
 
-## androidx.compose.material TextField.kt source (lines 735–769)
-
-    )
-}
+## androidx.compose.material TextField.kt source (lines 739–773)
 
 private class TextFieldMeasurePolicy(
     private val singleLine: Boolean,
@@ -2851,14 +2849,14 @@ private class TextFieldMeasurePolicy(
         // measure label
         val labelConstraints =
             looseConstraints.offset(
-
-Sources: [live-androidx-material-material-material-textfield-lines-735-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 770–804)
-
                 vertical = -bottomPaddingValue,
                 horizontal = -occupiedSpaceHorizontally,
             )
+
+Sources: [live-androidx-material-material-material-textfield-lines-739-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 774–808)
+
         val labelPlaceable =
             measurables.fastFirstOrNull { it.layoutId == LabelId }?.measure(labelConstraints)
         val lastBaseline =
@@ -2892,13 +2890,13 @@ Sources: [live-androidx-material-material-material-textfield-lines-735-source](h
                 .fastFirstOrNull { it.layoutId == PlaceholderId }
                 ?.measure(placeholderConstraints)
 
-Sources: [live-androidx-material-material-material-textfield-lines-770-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 805–839)
-
-
         val width =
             calculateWidth(
+
+Sources: [live-androidx-material-material-material-textfield-lines-774-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 809–843)
+
                 widthOrZero(leadingPlaceable),
                 widthOrZero(trailingPlaceable),
                 textFieldPlaceable.width,
@@ -2931,14 +2929,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-770-source](h
                     placeholderPlaceable,
                     leadingPlaceable,
                     trailingPlaceable,
-
-Sources: [live-androidx-material-material-material-textfield-lines-805-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 840–874)
-
                     singleLine,
                     labelEndPosition,
                     effectiveLabelBaseline + topPadding,
+
+Sources: [live-androidx-material-material-material-textfield-lines-809-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 844–878)
+
                     animationProgress,
                     density,
                 )
@@ -2971,14 +2969,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-805-source](h
         measurables: List<IntrinsicMeasurable>,
         width: Int,
     ): Int {
-
-Sources: [live-androidx-material-material-material-textfield-lines-840-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 875–909)
-
         return intrinsicHeight(measurables, width) { intrinsicMeasurable, w ->
             intrinsicMeasurable.minIntrinsicHeight(w)
         }
+
+Sources: [live-androidx-material-material-material-textfield-lines-844-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 879–913)
+
     }
 
     override fun IntrinsicMeasureScope.maxIntrinsicWidth(
@@ -3011,14 +3009,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-840-source](h
                 .fastFirstOrNull { it.layoutId == LabelId }
                 ?.let { intrinsicMeasurer(it, height) } ?: 0
         val trailingWidth =
-
-Sources: [live-androidx-material-material-material-textfield-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 910–944)
-
             measurables
                 .fastFirstOrNull { it.layoutId == TrailingId }
                 ?.let { intrinsicMeasurer(it, height) } ?: 0
+
+Sources: [live-androidx-material-material-material-textfield-lines-879-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 914–948)
+
         val leadingWidth =
             measurables
                 .fastFirstOrNull { it.layoutId == LeadingId }
@@ -3051,14 +3049,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-875-source](h
                         remainingWidth.subtractConstraintSafely(
                             it.maxIntrinsicWidth(Constraints.Infinity)
                         )
-
-Sources: [live-androidx-material-material-material-textfield-lines-910-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 945–979)
-
                     intrinsicMeasurer(it, width)
                 } ?: 0
         val trailingHeight =
+
+Sources: [live-androidx-material-material-material-textfield-lines-914-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 949–983)
+
             measurables
                 .fastFirstOrNull { it.layoutId == TrailingId }
                 ?.let {
@@ -3091,14 +3089,14 @@ Sources: [live-androidx-material-material-material-textfield-lines-910-source](h
             constraints = Constraints(),
             density = density,
             paddingValues = paddingValues,
-
-Sources: [live-androidx-material-material-material-textfield-lines-945-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
-
-## androidx.compose.material TextField.kt source (lines 980–1014)
-
         )
     }
 }
+
+Sources: [live-androidx-material-material-material-textfield-lines-949-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+
+## androidx.compose.material TextField.kt source (lines 984–1018)
+
 
 private fun calculateWidth(
     leadingWidth: Int,
@@ -3131,5 +3129,8 @@ private fun calculateHeight(
     val inputFieldHeight = max(textFieldHeight, placeholderHeight)
     val middleSectionHeight =
         if (hasLabel) {
+            labelBaseline + paddingToLabel + inputFieldHeight + bottomPaddingValue
+        } else {
+            topPaddingValue + inputFieldHeight + bottomPaddingValue
 
-Sources: [live-androidx-material-material-material-textfield-lines-980-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)
+Sources: [live-androidx-material-material-material-textfield-lines-984-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/TextField.kt)

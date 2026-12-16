@@ -51,16 +51,30 @@ sources:
       import androidx.compose.foundation.layout.RowScope
       import androidx.compose.foundation.layout.defaultMinSize
       import androidx.compose.foundation.layout.padding
-  - id: live-androidx-material-material-material-button-lines-106-source
+  - id: live-androidx-material-material-material-button-lines-105-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 106
-    endLine: 140
-    sha256: 9aedf37b905e9632f6cb33a491ac1abc30809c90beb08c991909194b6bfdcdb2
+    startLine: 105
+    endLine: 139
+    sha256: 5ae4f360e4297490fed3ff88303c9b4875186b15d611750687467453b623a288
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  imports = ["androidx.compose.material3.Button"],
+              ),
+      )
+      @OptIn(ExperimentalMaterialApi::class)
+      @Composable
+      public fun Button(
+          onClick: () -> Unit,
+          modifier: Modifier = Modifier,
+          enabled: Boolean = true,
+          interactionSource: MutableInteractionSource? = null,
+          elevation: ButtonElevation? = ButtonDefaults.elevation(),
+          shape: Shape = MaterialTheme.shapes.small,
+          border: BorderStroke? = null,
+          colors: ButtonColors = ButtonDefaults.buttonColors(),
           contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
           content: @Composable RowScope.() -> Unit,
       ) {
@@ -82,6 +96,16 @@ sources:
                   ProvideTextStyle(value = MaterialTheme.typography.button) {
                       Row(
                           Modifier.defaultMinSize(
+  - id: live-androidx-material-material-material-button-lines-140-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 140
+    endLine: 174
+    sha256: 2208b45cb4498f4ed6e5e0f22a81d8a8d0e1a5e3a70bbc297a676b74be4d5b1f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                   minWidth = ButtonDefaults.MinWidth,
                                   minHeight = ButtonDefaults.MinHeight,
                               )
@@ -96,16 +120,6 @@ sources:
       }
 
       /**
-  - id: live-androidx-material-material-material-button-lines-141-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 141
-    endLine: 175
-    sha256: ead1c9272768b1438d90763260982b9c93636c72435e2f3cbeb4bc6896a383f9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * [Material Design outlined button](https://material.io/components/buttons#outlined-button)
        *
        * Outlined buttons are medium-emphasis buttons. They contain actions that are important, but aren't
@@ -127,6 +141,16 @@ sources:
        *   still happen internally.
        * @param elevation [ButtonElevation] used to resolve the elevation for this button in different
        *   states. An OutlinedButton typically has no elevation, see [Button] for a button with elevation.
+  - id: live-androidx-material-material-material-button-lines-175-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 175
+    endLine: 209
+    sha256: 95697589dc35b524bc75c43f1689d4a12f62b7063b077ac5fa99b7224262975a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param shape Defines the button's shape as well as its shadow
        * @param border Border to draw around the button
        * @param colors [ButtonColors] that will be used to resolve the background and content color for
@@ -135,22 +159,25 @@ sources:
        *   content
        * @param content The content displayed on the button, expected to be text, icon or image.
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.OutlinedButton. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+          replaceWith =
+              ReplaceWith(
+                  expression =
+                      "OutlinedButton(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
+                  imports = ["androidx.compose.material3.OutlinedButton"],
+              ),
+      )
       @Composable
       @NonRestartableComposable
       public fun OutlinedButton(
           onClick: () -> Unit,
           modifier: Modifier = Modifier,
           enabled: Boolean = true,
-  - id: live-androidx-material-material-material-button-lines-176-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 176
-    endLine: 210
-    sha256: 330a9f09018106442fb9bedb5261796be721be55147d1823dc12884d97dbb68f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           interactionSource: MutableInteractionSource? = null,
           elevation: ButtonElevation? = null,
           shape: Shape = MaterialTheme.shapes.small,
@@ -159,6 +186,16 @@ sources:
           contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
           content: @Composable RowScope.() -> Unit,
       ): Unit =
+  - id: live-androidx-material-material-material-button-lines-210-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 210
+    endLine: 244
+    sha256: 26b82f8996c5473b05806f8b98587347f532aa44469a0d9ce83628fa6f19acef
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           Button(
               onClick = onClick,
               modifier = modifier,
@@ -186,16 +223,6 @@ sources:
        * @sample androidx.compose.material.samples.TextButtonSample
        * @param onClick Will be called when the user clicks the button
        * @param modifier Modifier to be applied to the button
-  - id: live-androidx-material-material-material-button-lines-211-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 211
-    endLine: 245
-    sha256: 052dcb9ab61c98cdc359141775c5250fbf5f8f015681706a6a3443087cb04e74
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * @param enabled Controls the enabled state of the button. When `false`, this button will not be
        *   clickable
        * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
@@ -204,6 +231,16 @@ sources:
        *   still happen internally.
        * @param elevation [ButtonElevation] used to resolve the elevation for this button in different
        *   states. A TextButton typically has no elevation, see [Button] for a button with elevation.
+  - id: live-androidx-material-material-material-button-lines-245-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 245
+    endLine: 279
+    sha256: faaa3a539728d638b49d5f97dacb4e643bd4a666a4a308602e74d2163e16d7b6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param shape Defines the button's shape as well as its shadow
        * @param border Border to draw around the button
        * @param colors [ButtonColors] that will be used to resolve the background and content color for
@@ -212,6 +249,19 @@ sources:
        *   content
        * @param content The content displayed on the button, expected to be text.
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.TextButton. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+          replaceWith =
+              ReplaceWith(
+                  expression =
+                      "TextButton(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
+                  imports = ["androidx.compose.material3.TextButton"],
+              ),
+      )
       @Composable
       @NonRestartableComposable
       public fun TextButton(
@@ -226,21 +276,21 @@ sources:
           contentPadding: PaddingValues = ButtonDefaults.TextButtonContentPadding,
           content: @Composable RowScope.() -> Unit,
       ): Unit =
+  - id: live-androidx-material-material-material-button-lines-280-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 280
+    endLine: 314
+    sha256: 8d842f212387ce05fda4a812ec12f21e377012524dc20650eb5d1443c04002f4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           Button(
               onClick = onClick,
               modifier = modifier,
               enabled = enabled,
               interactionSource = interactionSource,
-  - id: live-androidx-material-material-material-button-lines-246-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 246
-    endLine: 280
-    sha256: 76e77de60858bef5046bea1e60f1da7a33b6a871774b05be677e3745a7e1af27
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               elevation = elevation,
               shape = shape,
               border = border,
@@ -254,6 +304,13 @@ sources:
        *
        * See [ButtonDefaults.elevation] for the default elevation used in a [Button].
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.ButtonElevation. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Stable
       public interface ButtonElevation {
           /**
@@ -264,6 +321,16 @@ sources:
            */
           @Composable
           public fun elevation(enabled: Boolean, interactionSource: InteractionSource): State<Dp>
+  - id: live-androidx-material-material-material-button-lines-315-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 315
+    endLine: 349
+    sha256: b862f352f052418b03937428a7d12c628cb34c73ab97cac18d43a9419419e61a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       }
 
       /**
@@ -273,19 +340,16 @@ sources:
        * [ButtonDefaults.outlinedButtonColors] for the default colors used in a [OutlinedButton]. See
        * [ButtonDefaults.textButtonColors] for the default colors used in a [TextButton].
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.ButtonColors. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Stable
       public interface ButtonColors {
           /**
-  - id: live-androidx-material-material-material-button-lines-281-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 281
-    endLine: 315
-    sha256: 08e37cdf3a8bde0df360853f9e376f873596d17f7c994cf0dd4f726104efbb1c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * Represents the background color for this button, depending on [enabled].
            *
            * @param enabled whether the button is enabled
@@ -301,6 +365,23 @@ sources:
       }
 
       /** Contains the default values used by [Button] */
+      @Deprecated(
+  - id: live-androidx-material-material-material-button-lines-350-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 350
+    endLine: 384
+    sha256: f3f0649d24e06b2691a66487dade9166e5aa315277fc467b288a4a047c3c8551
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.ButtonDefaults. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       public object ButtonDefaults {
           private val ButtonHorizontalPadding = 16.dp
           private val ButtonVerticalPadding = 8.dp
@@ -321,16 +402,6 @@ sources:
           public val MinWidth: Dp = 64.dp
 
           /**
-  - id: live-androidx-material-material-material-button-lines-316-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 316
-    endLine: 350
-    sha256: 4ebec96e2847d303283ac25c7ad252d80da4ca12204b29c619febc2310f20a30
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * The default min height applied for the [Button]. Note that you can override it by applying
            * Modifier.heightIn directly on [Button].
            */
@@ -340,77 +411,6 @@ sources:
            * The default size of the icon when used inside a [Button].
            *
            * @sample androidx.compose.material.samples.ButtonWithIconSample
-           */
-          public val IconSize: Dp = 18.dp
-
-          /**
-           * The default size of the spacing between an icon and a text when they used inside a [Button].
-           *
-           * @sample androidx.compose.material.samples.ButtonWithIconSample
-           */
-          public val IconSpacing: Dp = 8.dp
-
-          /**
-           * Creates a [ButtonElevation] that will animate between the provided values according to the
-           * Material specification for a [Button].
-           *
-           * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
-           *   [Interaction]s.
-           * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
-           * @param disabledElevation the elevation to use when the [Button] is not enabled.
-           */
-          @Deprecated("Use another overload of elevation", level = DeprecationLevel.HIDDEN)
-          @Composable
-          public fun elevation(
-              defaultElevation: Dp = 2.dp,
-              pressedElevation: Dp = 8.dp,
-              disabledElevation: Dp = 0.dp,
-          ): ButtonElevation =
-  - id: live-androidx-material-material-material-button-lines-351-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 351
-    endLine: 385
-    sha256: 00e6e0bcaa5cb988deffd3a59eb4c97753eacea23a36c097823c5d7ec5e84ea6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              elevation(
-                  defaultElevation,
-                  pressedElevation,
-                  disabledElevation,
-                  hoveredElevation = 4.dp,
-                  focusedElevation = 4.dp,
-              )
-
-          /**
-           * Creates a [ButtonElevation] that will animate between the provided values according to the
-           * Material specification for a [Button].
-           *
-           * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
-           *   [Interaction]s.
-           * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
-           * @param disabledElevation the elevation to use when the [Button] is not enabled.
-           * @param hoveredElevation the elevation to use when the [Button] is enabled and is hovered.
-           * @param focusedElevation the elevation to use when the [Button] is enabled and is focused.
-           */
-          @Suppress("UNUSED_PARAMETER")
-          @Composable
-          public fun elevation(
-              defaultElevation: Dp = 2.dp,
-              pressedElevation: Dp = 8.dp,
-              disabledElevation: Dp = 0.dp,
-              hoveredElevation: Dp = 4.dp,
-              focusedElevation: Dp = 4.dp,
-          ): ButtonElevation {
-              return remember(
-                  defaultElevation,
-                  pressedElevation,
-                  disabledElevation,
-                  hoveredElevation,
-                  focusedElevation,
-              ) {
   - id: live-androidx-material-material-material-button-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
@@ -456,16 +456,87 @@ sources:
        * The default text style for internal [Text] components will be set to [Typography.button].
        *
        * @sample androidx.compose.material.samples.ButtonSample
-  - id: live-androidx-material-material-material-button-lines-386-source
+  - id: live-androidx-material-material-material-button-lines-385-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 386
-    endLine: 420
-    sha256: 5fb66256f94f55d9067c6d71f793fb8b8e37e3037e690bf6f8357dae0a5d1a2b
+    startLine: 385
+    endLine: 419
+    sha256: 480fe7a4ec7398bc34f7c471d97e2e46db507d90b1e1f9d5d06716fd4a5a4e6e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+           */
+          public val IconSize: Dp = 18.dp
+
+          /**
+           * The default size of the spacing between an icon and a text when they used inside a [Button].
+           *
+           * @sample androidx.compose.material.samples.ButtonWithIconSample
+           */
+          public val IconSpacing: Dp = 8.dp
+
+          /**
+           * Creates a [ButtonElevation] that will animate between the provided values according to the
+           * Material specification for a [Button].
+           *
+           * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
+           *   [Interaction]s.
+           * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
+           * @param disabledElevation the elevation to use when the [Button] is not enabled.
+           */
+          @Deprecated("Use another overload of elevation", level = DeprecationLevel.HIDDEN)
+          @Composable
+          public fun elevation(
+              defaultElevation: Dp = 2.dp,
+              pressedElevation: Dp = 8.dp,
+              disabledElevation: Dp = 0.dp,
+          ): ButtonElevation =
+              elevation(
+                  defaultElevation,
+                  pressedElevation,
+                  disabledElevation,
+                  hoveredElevation = 4.dp,
+                  focusedElevation = 4.dp,
+              )
+
+          /**
+  - id: live-androidx-material-material-material-button-lines-420-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 420
+    endLine: 454
+    sha256: fa5b498124b0ec761cdfdc56d1bb5e350fcf3f3acf0d6264ae67d3e58adb9f44
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+           * Creates a [ButtonElevation] that will animate between the provided values according to the
+           * Material specification for a [Button].
+           *
+           * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
+           *   [Interaction]s.
+           * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
+           * @param disabledElevation the elevation to use when the [Button] is not enabled.
+           * @param hoveredElevation the elevation to use when the [Button] is enabled and is hovered.
+           * @param focusedElevation the elevation to use when the [Button] is enabled and is focused.
+           */
+          @Suppress("UNUSED_PARAMETER")
+          @Composable
+          public fun elevation(
+              defaultElevation: Dp = 2.dp,
+              pressedElevation: Dp = 8.dp,
+              disabledElevation: Dp = 0.dp,
+              hoveredElevation: Dp = 4.dp,
+              focusedElevation: Dp = 4.dp,
+          ): ButtonElevation {
+              return remember(
+                  defaultElevation,
+                  pressedElevation,
+                  disabledElevation,
+                  hoveredElevation,
+                  focusedElevation,
+              ) {
                   DefaultButtonElevation(
                       defaultElevation = defaultElevation,
                       pressedElevation = pressedElevation,
@@ -475,7 +546,17 @@ sources:
                   )
               }
           }
-
+  - id: live-androidx-material-material-material-button-lines-455-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 455
+    endLine: 489
+    sha256: 9ed16532c45b010707c287db16c1bc33d7c5d498f596b84b63a38bab93a1b9ca
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           /**
            * Creates a [ButtonColors] that represents the default background and content colors used in a
            * [Button].
@@ -501,16 +582,6 @@ sources:
                   contentColor = contentColor,
                   disabledBackgroundColor = disabledBackgroundColor,
                   disabledContentColor = disabledContentColor,
-  - id: live-androidx-material-material-material-button-lines-421-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 421
-    endLine: 455
-    sha256: 22e8c5a756f0fb7d22145f1912d835c93ba72c7bb072e378c118d4efac872c37
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               )
 
           /**
@@ -520,6 +591,16 @@ sources:
            * @param backgroundColor the background color of this [OutlinedButton]
            * @param contentColor the content color of this [OutlinedButton] when enabled
            * @param disabledContentColor the content color of this [OutlinedButton] when not enabled
+  - id: live-androidx-material-material-material-button-lines-490-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 490
+    endLine: 524
+    sha256: 0c8069230d33a485daa048c6e3ccf58e4082460bc4a4a5d2121ca813ef174009
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            */
           @Composable
           public fun outlinedButtonColors(
@@ -546,16 +627,6 @@ sources:
           @Composable
           public fun textButtonColors(
               backgroundColor: Color = Color.Transparent,
-  - id: live-androidx-material-material-material-button-lines-456-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 456
-    endLine: 490
-    sha256: 02ac4dd7c4b04a759c66061eba6bedbf945d8e4315ef7e397e5277b74350ec7b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               contentColor: Color = MaterialTheme.colors.primary,
               disabledContentColor: Color =
                   MaterialTheme.colors.onSurface.copy(alpha = ContentAlpha.disabled),
@@ -565,6 +636,16 @@ sources:
                   contentColor = contentColor,
                   disabledBackgroundColor = backgroundColor,
                   disabledContentColor = disabledContentColor,
+  - id: live-androidx-material-material-material-button-lines-525-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 525
+    endLine: 559
+    sha256: d233f859c3e4da08197e76cabafae6afbd39957fae1218a04f07508fda70dcee
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               )
 
           /** The default color opacity used for an [OutlinedButton]'s border color */
@@ -591,16 +672,6 @@ sources:
                   top = ContentPadding.calculateTopPadding(),
                   end = TextButtonHorizontalPadding,
                   bottom = ContentPadding.calculateBottomPadding(),
-  - id: live-androidx-material-material-material-button-lines-491-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 491
-    endLine: 525
-    sha256: 88d3a083e68ee193db35b1941dcbc2640238c0145b571716d764c09307eff1de
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               )
       }
 
@@ -610,6 +681,16 @@ sources:
           private val defaultElevation: Dp,
           private val pressedElevation: Dp,
           private val disabledElevation: Dp,
+  - id: live-androidx-material-material-material-button-lines-560-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 560
+    endLine: 594
+    sha256: 79b42a9d89a4ab679daa6a49f95b616bf138b9337543f2a0457a125b909de180
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           private val hoveredElevation: Dp,
           private val focusedElevation: Dp,
       ) : ButtonElevation {
@@ -636,16 +717,6 @@ sources:
                           }
                           is PressInteraction.Release -> {
                               interactions.remove(interaction.press)
-  - id: live-androidx-material-material-material-button-lines-526-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 526
-    endLine: 560
-    sha256: 2276f3628e0dd33a073aa2cc311fbd23aa2f4a2d2b5dfd4f4e3bc22bf4338389
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           }
                           is PressInteraction.Cancel -> {
                               interactions.remove(interaction.press)
@@ -655,7 +726,17 @@ sources:
               }
 
               val interaction = interactions.lastOrNull()
-
+  - id: live-androidx-material-material-material-button-lines-595-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 595
+    endLine: 629
+    sha256: fd31baae2fd0c0aa66ecbf99b88357f475e1a8ad62face26bf6f115f1936e432
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
               val target =
                   if (!enabled) {
                       disabledElevation
@@ -681,16 +762,6 @@ sources:
                                   pressedElevation -> PressInteraction.Press(Offset.Zero)
                                   hoveredElevation -> HoverInteraction.Enter()
                                   focusedElevation -> FocusInteraction.Focus()
-  - id: live-androidx-material-material-material-button-lines-561-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 561
-    endLine: 595
-    sha256: 27b456a9c1cd26b1a02e317f85345e92691fddee2068bc58019fa0331d4ad612
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                                   else -> null
                               }
                           animatable.animateElevation(
@@ -700,6 +771,16 @@ sources:
                           )
                       }
                   }
+  - id: live-androidx-material-material-material-button-lines-630-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 630
+    endLine: 664
+    sha256: 004e34c0cfe5c95bdbf4ae76651c5ca294eea7e3cf0dd2e65a08f8c584b1bfc4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
               }
 
               return animatable.asState()
@@ -726,16 +807,6 @@ sources:
 
           override fun equals(other: Any?): Boolean {
               if (this === other) return true
-  - id: live-androidx-material-material-material-button-lines-596-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    startLine: 596
-    endLine: 616
-    sha256: 29304df84cfee540b3d667032018b229e66497807d26b4303fe87d23fd2649e3
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               if (other == null || this::class != other::class) return false
 
               other as DefaultButtonColors
@@ -744,7 +815,16 @@ sources:
               if (contentColor != other.contentColor) return false
               if (disabledBackgroundColor != other.disabledBackgroundColor) return false
               if (disabledContentColor != other.disabledContentColor) return false
-
+  - id: live-androidx-material-material-material-button-lines-665-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    startLine: 665
+    endLine: 676
+    sha256: de9512b1863e50901d0d17f5419d8afe18a0e9e41aa32212143b334afff96f81
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
               return true
           }
 
@@ -758,12 +838,12 @@ sources:
       }
   - id: live-androidx-material-material-material-button-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: fb131fc567757a3361c53b093a78c1e757eca97f
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
     startLine: 71
-    endLine: 105
-    sha256: ddda54968831a0489c14aae2571d83b556ef0c0974966e1eacbba0408dcee1e8
+    endLine: 104
+    sha256: 416afccd19c06b5c84ec9882e79d095615eb9e4ccf0fe0017be5230dcb3c811f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *
@@ -790,17 +870,16 @@ sources:
        *   content
        * @param content The content displayed on the button, expected to be text, icon or image.
        */
-      @OptIn(ExperimentalMaterialApi::class)
-      @Composable
-      public fun Button(
-          onClick: () -> Unit,
-          modifier: Modifier = Modifier,
-          enabled: Boolean = true,
-          interactionSource: MutableInteractionSource? = null,
-          elevation: ButtonElevation? = ButtonDefaults.elevation(),
-          shape: Shape = MaterialTheme.shapes.small,
-          border: BorderStroke? = null,
-          colors: ButtonColors = ButtonDefaults.buttonColors(),
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.Button. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+          replaceWith =
+              ReplaceWith(
+                  expression =
+                      "Button(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
 compose:
   id: live-androidx-material-material-material-button
   artifact: androidx.compose.material:material
@@ -815,21 +894,35 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-button-lines-1-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-106
-      title: androidx.compose.material Button.kt source (lines 106–140)
+    - id: live-androidx-material-material-material-button-lines-105
+      title: androidx.compose.material Button.kt source (lines 105–139)
       aliases:
         - androidx.compose.material.Button
+        - androidx.compose.material.ButtonElevation
+        - androidx.compose.material.ButtonColors
         - androidx.compose.material.ButtonDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-106-source
+        - live-androidx-material-material-material-button-lines-105-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-141
-      title: androidx.compose.material Button.kt source (lines 141–175)
+    - id: live-androidx-material-material-material-button-lines-140
+      title: androidx.compose.material Button.kt source (lines 140–174)
       aliases:
         - androidx.compose.material.Button
+        - androidx.compose.material.OutlinedButton
+        - androidx.compose.material.ButtonElevation
+        - androidx.compose.material.ButtonDefaults
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-button-lines-140-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-button-lines-175
+      title: androidx.compose.material Button.kt source (lines 175–209)
+      aliases:
         - androidx.compose.material.OutlinedButton
         - androidx.compose.material.ButtonElevation
         - androidx.compose.material.ButtonColors
@@ -838,25 +931,23 @@ compose:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-141-source
+        - live-androidx-material-material-material-button-lines-175-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-176
-      title: androidx.compose.material Button.kt source (lines 176–210)
+    - id: live-androidx-material-material-material-button-lines-210
+      title: androidx.compose.material Button.kt source (lines 210–244)
       aliases:
         - androidx.compose.material.Button
+        - androidx.compose.material.TextButton
         - androidx.compose.material.ButtonElevation
-        - androidx.compose.material.ButtonColors
-        - androidx.compose.material.ButtonDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-176-source
+        - live-androidx-material-material-material-button-lines-210-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-211
-      title: androidx.compose.material Button.kt source (lines 211–245)
+    - id: live-androidx-material-material-material-button-lines-245
+      title: androidx.compose.material Button.kt source (lines 245–279)
       aliases:
-        - androidx.compose.material.Button
         - androidx.compose.material.TextButton
         - androidx.compose.material.ButtonElevation
         - androidx.compose.material.ButtonColors
@@ -865,25 +956,36 @@ compose:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-211-source
+        - live-androidx-material-material-material-button-lines-245-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-246
-      title: androidx.compose.material Button.kt source (lines 246–280)
+    - id: live-androidx-material-material-material-button-lines-280
+      title: androidx.compose.material Button.kt source (lines 280–314)
+      aliases:
+        - androidx.compose.material.Button
+        - androidx.compose.material.ButtonElevation
+        - androidx.compose.material.ButtonDefaults
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-button-lines-280-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-button-lines-315
+      title: androidx.compose.material Button.kt source (lines 315–349)
       aliases:
         - androidx.compose.material.Button
         - androidx.compose.material.OutlinedButton
         - androidx.compose.material.TextButton
-        - androidx.compose.material.ButtonElevation
         - androidx.compose.material.ButtonColors
         - androidx.compose.material.ButtonDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-246-source
+        - live-androidx-material-material-material-button-lines-315-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-281
-      title: androidx.compose.material Button.kt source (lines 281–315)
+    - id: live-androidx-material-material-material-button-lines-350
+      title: androidx.compose.material Button.kt source (lines 350–384)
       aliases:
         - androidx.compose.material.Button
         - androidx.compose.material.ButtonDefaults
@@ -891,29 +993,7 @@ compose:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-281-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-316
-      title: androidx.compose.material Button.kt source (lines 316–350)
-      aliases:
-        - androidx.compose.material.Button
-        - androidx.compose.material.ButtonElevation
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-button-lines-316-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-351
-      title: androidx.compose.material Button.kt source (lines 351–385)
-      aliases:
-        - androidx.compose.material.Button
-        - androidx.compose.material.ButtonElevation
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-button-lines-351-source
+        - live-androidx-material-material-material-button-lines-350-source
       relatedIds: []
     - id: live-androidx-material-material-material-button-lines-36
       title: androidx.compose.material Button.kt source (lines 36–70)
@@ -924,82 +1004,104 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-button-lines-36-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-386
-      title: androidx.compose.material Button.kt source (lines 386–420)
+    - id: live-androidx-material-material-material-button-lines-385
+      title: androidx.compose.material Button.kt source (lines 385–419)
       aliases:
         - androidx.compose.material.Button
+        - androidx.compose.material.ButtonElevation
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-button-lines-385-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-button-lines-420
+      title: androidx.compose.material Button.kt source (lines 420–454)
+      aliases:
+        - androidx.compose.material.Button
+        - androidx.compose.material.ButtonElevation
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-button-lines-420-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-button-lines-455
+      title: androidx.compose.material Button.kt source (lines 455–489)
+      aliases:
+        - androidx.compose.material.Button
+        - androidx.compose.material.OutlinedButton
         - androidx.compose.material.ButtonColors
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-386-source
+        - live-androidx-material-material-material-button-lines-455-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-421
-      title: androidx.compose.material Button.kt source (lines 421–455)
+    - id: live-androidx-material-material-material-button-lines-490
+      title: androidx.compose.material Button.kt source (lines 490–524)
       aliases:
-        - androidx.compose.material.OutlinedButton
         - androidx.compose.material.TextButton
         - androidx.compose.material.ButtonColors
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-421-source
+        - live-androidx-material-material-material-button-lines-490-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-456
-      title: androidx.compose.material Button.kt source (lines 456–490)
+    - id: live-androidx-material-material-material-button-lines-525
+      title: androidx.compose.material Button.kt source (lines 525–559)
       aliases:
         - androidx.compose.material.Button
         - androidx.compose.material.OutlinedButton
         - androidx.compose.material.TextButton
-        - androidx.compose.material.ButtonColors
+        - androidx.compose.material.ButtonElevation
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-456-source
+        - live-androidx-material-material-material-button-lines-525-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-491
-      title: androidx.compose.material Button.kt source (lines 491–525)
+    - id: live-androidx-material-material-material-button-lines-560
+      title: androidx.compose.material Button.kt source (lines 560–594)
       aliases:
         - androidx.compose.material.ButtonElevation
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-491-source
+        - live-androidx-material-material-material-button-lines-560-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-526
-      title: androidx.compose.material Button.kt source (lines 526–560)
+    - id: live-androidx-material-material-material-button-lines-595
+      title: androidx.compose.material Button.kt source (lines 595–629)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-526-source
+        - live-androidx-material-material-material-button-lines-595-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-561
-      title: androidx.compose.material Button.kt source (lines 561–595)
+    - id: live-androidx-material-material-material-button-lines-630
+      title: androidx.compose.material Button.kt source (lines 630–664)
       aliases:
         - androidx.compose.material.ButtonColors
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-561-source
+        - live-androidx-material-material-material-button-lines-630-source
       relatedIds: []
-    - id: live-androidx-material-material-material-button-lines-596
-      title: androidx.compose.material Button.kt source (lines 596–616)
+    - id: live-androidx-material-material-material-button-lines-665
+      title: androidx.compose.material Button.kt source (lines 665–676)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-button-lines-596-source
+        - live-androidx-material-material-material-button-lines-665-source
       relatedIds: []
     - id: live-androidx-material-material-material-button-lines-71
-      title: androidx.compose.material Button.kt source (lines 71–105)
+      title: androidx.compose.material Button.kt source (lines 71–104)
       aliases:
         - androidx.compose.material.Button
         - androidx.compose.material.ButtonElevation
@@ -1057,8 +1159,22 @@ import androidx.compose.foundation.layout.padding
 
 Sources: [live-androidx-material-material-material-button-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
 
-## androidx.compose.material Button.kt source (lines 106–140)
+## androidx.compose.material Button.kt source (lines 105–139)
 
+            imports = ["androidx.compose.material3.Button"],
+        ),
+)
+@OptIn(ExperimentalMaterialApi::class)
+@Composable
+public fun Button(
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    enabled: Boolean = true,
+    interactionSource: MutableInteractionSource? = null,
+    elevation: ButtonElevation? = ButtonDefaults.elevation(),
+    shape: Shape = MaterialTheme.shapes.small,
+    border: BorderStroke? = null,
+    colors: ButtonColors = ButtonDefaults.buttonColors(),
     contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
     content: @Composable RowScope.() -> Unit,
 ) {
@@ -1080,6 +1196,11 @@ Sources: [live-androidx-material-material-material-button-lines-1-source](https:
             ProvideTextStyle(value = MaterialTheme.typography.button) {
                 Row(
                     Modifier.defaultMinSize(
+
+Sources: [live-androidx-material-material-material-button-lines-105-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 140–174)
+
                             minWidth = ButtonDefaults.MinWidth,
                             minHeight = ButtonDefaults.MinHeight,
                         )
@@ -1094,11 +1215,6 @@ Sources: [live-androidx-material-material-material-button-lines-1-source](https:
 }
 
 /**
-
-Sources: [live-androidx-material-material-material-button-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 141–175)
-
  * [Material Design outlined button](https://material.io/components/buttons#outlined-button)
  *
  * Outlined buttons are medium-emphasis buttons. They contain actions that are important, but aren't
@@ -1120,6 +1236,11 @@ Sources: [live-androidx-material-material-material-button-lines-106-source](http
  *   still happen internally.
  * @param elevation [ButtonElevation] used to resolve the elevation for this button in different
  *   states. An OutlinedButton typically has no elevation, see [Button] for a button with elevation.
+
+Sources: [live-androidx-material-material-material-button-lines-140-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 175–209)
+
  * @param shape Defines the button's shape as well as its shadow
  * @param border Border to draw around the button
  * @param colors [ButtonColors] that will be used to resolve the background and content color for
@@ -1128,17 +1249,25 @@ Sources: [live-androidx-material-material-material-button-lines-106-source](http
  *   content
  * @param content The content displayed on the button, expected to be text, icon or image.
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.OutlinedButton. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+    replaceWith =
+        ReplaceWith(
+            expression =
+                "OutlinedButton(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
+            imports = ["androidx.compose.material3.OutlinedButton"],
+        ),
+)
 @Composable
 @NonRestartableComposable
 public fun OutlinedButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
-
-Sources: [live-androidx-material-material-material-button-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 176–210)
-
     interactionSource: MutableInteractionSource? = null,
     elevation: ButtonElevation? = null,
     shape: Shape = MaterialTheme.shapes.small,
@@ -1147,6 +1276,11 @@ Sources: [live-androidx-material-material-material-button-lines-141-source](http
     contentPadding: PaddingValues = ButtonDefaults.ContentPadding,
     content: @Composable RowScope.() -> Unit,
 ): Unit =
+
+Sources: [live-androidx-material-material-material-button-lines-175-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 210–244)
+
     Button(
         onClick = onClick,
         modifier = modifier,
@@ -1174,11 +1308,6 @@ Sources: [live-androidx-material-material-material-button-lines-141-source](http
  * @sample androidx.compose.material.samples.TextButtonSample
  * @param onClick Will be called when the user clicks the button
  * @param modifier Modifier to be applied to the button
-
-Sources: [live-androidx-material-material-material-button-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 211–245)
-
  * @param enabled Controls the enabled state of the button. When `false`, this button will not be
  *   clickable
  * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
@@ -1187,6 +1316,11 @@ Sources: [live-androidx-material-material-material-button-lines-176-source](http
  *   still happen internally.
  * @param elevation [ButtonElevation] used to resolve the elevation for this button in different
  *   states. A TextButton typically has no elevation, see [Button] for a button with elevation.
+
+Sources: [live-androidx-material-material-material-button-lines-210-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 245–279)
+
  * @param shape Defines the button's shape as well as its shadow
  * @param border Border to draw around the button
  * @param colors [ButtonColors] that will be used to resolve the background and content color for
@@ -1195,6 +1329,19 @@ Sources: [live-androidx-material-material-material-button-lines-176-source](http
  *   content
  * @param content The content displayed on the button, expected to be text.
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.TextButton. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+    replaceWith =
+        ReplaceWith(
+            expression =
+                "TextButton(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
+            imports = ["androidx.compose.material3.TextButton"],
+        ),
+)
 @Composable
 @NonRestartableComposable
 public fun TextButton(
@@ -1209,16 +1356,16 @@ public fun TextButton(
     contentPadding: PaddingValues = ButtonDefaults.TextButtonContentPadding,
     content: @Composable RowScope.() -> Unit,
 ): Unit =
+
+Sources: [live-androidx-material-material-material-button-lines-245-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 280–314)
+
     Button(
         onClick = onClick,
         modifier = modifier,
         enabled = enabled,
         interactionSource = interactionSource,
-
-Sources: [live-androidx-material-material-material-button-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 246–280)
-
         elevation = elevation,
         shape = shape,
         border = border,
@@ -1232,6 +1379,13 @@ Sources: [live-androidx-material-material-material-button-lines-211-source](http
  *
  * See [ButtonDefaults.elevation] for the default elevation used in a [Button].
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.ButtonElevation. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Stable
 public interface ButtonElevation {
     /**
@@ -1242,6 +1396,11 @@ public interface ButtonElevation {
      */
     @Composable
     public fun elevation(enabled: Boolean, interactionSource: InteractionSource): State<Dp>
+
+Sources: [live-androidx-material-material-material-button-lines-280-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 315–349)
+
 }
 
 /**
@@ -1251,14 +1410,16 @@ public interface ButtonElevation {
  * [ButtonDefaults.outlinedButtonColors] for the default colors used in a [OutlinedButton]. See
  * [ButtonDefaults.textButtonColors] for the default colors used in a [TextButton].
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.ButtonColors. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Stable
 public interface ButtonColors {
     /**
-
-Sources: [live-androidx-material-material-material-button-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 281–315)
-
      * Represents the background color for this button, depending on [enabled].
      *
      * @param enabled whether the button is enabled
@@ -1274,6 +1435,18 @@ Sources: [live-androidx-material-material-material-button-lines-246-source](http
 }
 
 /** Contains the default values used by [Button] */
+@Deprecated(
+
+Sources: [live-androidx-material-material-material-button-lines-315-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 350–384)
+
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.ButtonDefaults. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 public object ButtonDefaults {
     private val ButtonHorizontalPadding = 16.dp
     private val ButtonVerticalPadding = 8.dp
@@ -1294,11 +1467,6 @@ public object ButtonDefaults {
     public val MinWidth: Dp = 64.dp
 
     /**
-
-Sources: [live-androidx-material-material-material-button-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 316–350)
-
      * The default min height applied for the [Button]. Note that you can override it by applying
      * Modifier.heightIn directly on [Button].
      */
@@ -1308,74 +1476,8 @@ Sources: [live-androidx-material-material-material-button-lines-281-source](http
      * The default size of the icon when used inside a [Button].
      *
      * @sample androidx.compose.material.samples.ButtonWithIconSample
-     */
-    public val IconSize: Dp = 18.dp
 
-    /**
-     * The default size of the spacing between an icon and a text when they used inside a [Button].
-     *
-     * @sample androidx.compose.material.samples.ButtonWithIconSample
-     */
-    public val IconSpacing: Dp = 8.dp
-
-    /**
-     * Creates a [ButtonElevation] that will animate between the provided values according to the
-     * Material specification for a [Button].
-     *
-     * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
-     *   [Interaction]s.
-     * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
-     * @param disabledElevation the elevation to use when the [Button] is not enabled.
-     */
-    @Deprecated("Use another overload of elevation", level = DeprecationLevel.HIDDEN)
-    @Composable
-    public fun elevation(
-        defaultElevation: Dp = 2.dp,
-        pressedElevation: Dp = 8.dp,
-        disabledElevation: Dp = 0.dp,
-    ): ButtonElevation =
-
-Sources: [live-androidx-material-material-material-button-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 351–385)
-
-        elevation(
-            defaultElevation,
-            pressedElevation,
-            disabledElevation,
-            hoveredElevation = 4.dp,
-            focusedElevation = 4.dp,
-        )
-
-    /**
-     * Creates a [ButtonElevation] that will animate between the provided values according to the
-     * Material specification for a [Button].
-     *
-     * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
-     *   [Interaction]s.
-     * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
-     * @param disabledElevation the elevation to use when the [Button] is not enabled.
-     * @param hoveredElevation the elevation to use when the [Button] is enabled and is hovered.
-     * @param focusedElevation the elevation to use when the [Button] is enabled and is focused.
-     */
-    @Suppress("UNUSED_PARAMETER")
-    @Composable
-    public fun elevation(
-        defaultElevation: Dp = 2.dp,
-        pressedElevation: Dp = 8.dp,
-        disabledElevation: Dp = 0.dp,
-        hoveredElevation: Dp = 4.dp,
-        focusedElevation: Dp = 4.dp,
-    ): ButtonElevation {
-        return remember(
-            defaultElevation,
-            pressedElevation,
-            disabledElevation,
-            hoveredElevation,
-            focusedElevation,
-        ) {
-
-Sources: [live-androidx-material-material-material-button-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+Sources: [live-androidx-material-material-material-button-lines-350-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
 
 ## androidx.compose.material Button.kt source (lines 36–70)
 
@@ -1417,8 +1519,74 @@ import androidx.compose.ui.unit.dp
 
 Sources: [live-androidx-material-material-material-button-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
 
-## androidx.compose.material Button.kt source (lines 386–420)
+## androidx.compose.material Button.kt source (lines 385–419)
 
+     */
+    public val IconSize: Dp = 18.dp
+
+    /**
+     * The default size of the spacing between an icon and a text when they used inside a [Button].
+     *
+     * @sample androidx.compose.material.samples.ButtonWithIconSample
+     */
+    public val IconSpacing: Dp = 8.dp
+
+    /**
+     * Creates a [ButtonElevation] that will animate between the provided values according to the
+     * Material specification for a [Button].
+     *
+     * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
+     *   [Interaction]s.
+     * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
+     * @param disabledElevation the elevation to use when the [Button] is not enabled.
+     */
+    @Deprecated("Use another overload of elevation", level = DeprecationLevel.HIDDEN)
+    @Composable
+    public fun elevation(
+        defaultElevation: Dp = 2.dp,
+        pressedElevation: Dp = 8.dp,
+        disabledElevation: Dp = 0.dp,
+    ): ButtonElevation =
+        elevation(
+            defaultElevation,
+            pressedElevation,
+            disabledElevation,
+            hoveredElevation = 4.dp,
+            focusedElevation = 4.dp,
+        )
+
+    /**
+
+Sources: [live-androidx-material-material-material-button-lines-385-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 420–454)
+
+     * Creates a [ButtonElevation] that will animate between the provided values according to the
+     * Material specification for a [Button].
+     *
+     * @param defaultElevation the elevation to use when the [Button] is enabled, and has no other
+     *   [Interaction]s.
+     * @param pressedElevation the elevation to use when the [Button] is enabled and is pressed.
+     * @param disabledElevation the elevation to use when the [Button] is not enabled.
+     * @param hoveredElevation the elevation to use when the [Button] is enabled and is hovered.
+     * @param focusedElevation the elevation to use when the [Button] is enabled and is focused.
+     */
+    @Suppress("UNUSED_PARAMETER")
+    @Composable
+    public fun elevation(
+        defaultElevation: Dp = 2.dp,
+        pressedElevation: Dp = 8.dp,
+        disabledElevation: Dp = 0.dp,
+        hoveredElevation: Dp = 4.dp,
+        focusedElevation: Dp = 4.dp,
+    ): ButtonElevation {
+        return remember(
+            defaultElevation,
+            pressedElevation,
+            disabledElevation,
+            hoveredElevation,
+            focusedElevation,
+        ) {
             DefaultButtonElevation(
                 defaultElevation = defaultElevation,
                 pressedElevation = pressedElevation,
@@ -1428,6 +1596,11 @@ Sources: [live-androidx-material-material-material-button-lines-36-source](https
             )
         }
     }
+
+Sources: [live-androidx-material-material-material-button-lines-420-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 455–489)
+
 
     /**
      * Creates a [ButtonColors] that represents the default background and content colors used in a
@@ -1454,11 +1627,6 @@ Sources: [live-androidx-material-material-material-button-lines-36-source](https
             contentColor = contentColor,
             disabledBackgroundColor = disabledBackgroundColor,
             disabledContentColor = disabledContentColor,
-
-Sources: [live-androidx-material-material-material-button-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 421–455)
-
         )
 
     /**
@@ -1468,6 +1636,11 @@ Sources: [live-androidx-material-material-material-button-lines-386-source](http
      * @param backgroundColor the background color of this [OutlinedButton]
      * @param contentColor the content color of this [OutlinedButton] when enabled
      * @param disabledContentColor the content color of this [OutlinedButton] when not enabled
+
+Sources: [live-androidx-material-material-material-button-lines-455-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 490–524)
+
      */
     @Composable
     public fun outlinedButtonColors(
@@ -1494,11 +1667,6 @@ Sources: [live-androidx-material-material-material-button-lines-386-source](http
     @Composable
     public fun textButtonColors(
         backgroundColor: Color = Color.Transparent,
-
-Sources: [live-androidx-material-material-material-button-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 456–490)
-
         contentColor: Color = MaterialTheme.colors.primary,
         disabledContentColor: Color =
             MaterialTheme.colors.onSurface.copy(alpha = ContentAlpha.disabled),
@@ -1508,6 +1676,11 @@ Sources: [live-androidx-material-material-material-button-lines-421-source](http
             contentColor = contentColor,
             disabledBackgroundColor = backgroundColor,
             disabledContentColor = disabledContentColor,
+
+Sources: [live-androidx-material-material-material-button-lines-490-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 525–559)
+
         )
 
     /** The default color opacity used for an [OutlinedButton]'s border color */
@@ -1534,11 +1707,6 @@ Sources: [live-androidx-material-material-material-button-lines-421-source](http
             top = ContentPadding.calculateTopPadding(),
             end = TextButtonHorizontalPadding,
             bottom = ContentPadding.calculateBottomPadding(),
-
-Sources: [live-androidx-material-material-material-button-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 491–525)
-
         )
 }
 
@@ -1548,6 +1716,11 @@ private class DefaultButtonElevation(
     private val defaultElevation: Dp,
     private val pressedElevation: Dp,
     private val disabledElevation: Dp,
+
+Sources: [live-androidx-material-material-material-button-lines-525-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 560–594)
+
     private val hoveredElevation: Dp,
     private val focusedElevation: Dp,
 ) : ButtonElevation {
@@ -1574,11 +1747,6 @@ private class DefaultButtonElevation(
                     }
                     is PressInteraction.Release -> {
                         interactions.remove(interaction.press)
-
-Sources: [live-androidx-material-material-material-button-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 526–560)
-
                     }
                     is PressInteraction.Cancel -> {
                         interactions.remove(interaction.press)
@@ -1588,6 +1756,11 @@ Sources: [live-androidx-material-material-material-button-lines-491-source](http
         }
 
         val interaction = interactions.lastOrNull()
+
+Sources: [live-androidx-material-material-material-button-lines-560-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 595–629)
+
 
         val target =
             if (!enabled) {
@@ -1614,11 +1787,6 @@ Sources: [live-androidx-material-material-material-button-lines-491-source](http
                             pressedElevation -> PressInteraction.Press(Offset.Zero)
                             hoveredElevation -> HoverInteraction.Enter()
                             focusedElevation -> FocusInteraction.Focus()
-
-Sources: [live-androidx-material-material-material-button-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 561–595)
-
                             else -> null
                         }
                     animatable.animateElevation(
@@ -1628,6 +1796,11 @@ Sources: [live-androidx-material-material-material-button-lines-526-source](http
                     )
                 }
             }
+
+Sources: [live-androidx-material-material-material-button-lines-595-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 630–664)
+
         }
 
         return animatable.asState()
@@ -1654,11 +1827,6 @@ private class DefaultButtonColors(
 
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
-
-Sources: [live-androidx-material-material-material-button-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
-
-## androidx.compose.material Button.kt source (lines 596–616)
-
         if (other == null || this::class != other::class) return false
 
         other as DefaultButtonColors
@@ -1667,6 +1835,11 @@ Sources: [live-androidx-material-material-material-button-lines-561-source](http
         if (contentColor != other.contentColor) return false
         if (disabledBackgroundColor != other.disabledBackgroundColor) return false
         if (disabledContentColor != other.disabledContentColor) return false
+
+
+Sources: [live-androidx-material-material-material-button-lines-630-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+
+## androidx.compose.material Button.kt source (lines 665–676)
 
         return true
     }
@@ -1681,9 +1854,9 @@ Sources: [live-androidx-material-material-material-button-lines-561-source](http
 }
 
 
-Sources: [live-androidx-material-material-material-button-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+Sources: [live-androidx-material-material-material-button-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
 
-## androidx.compose.material Button.kt source (lines 71–105)
+## androidx.compose.material Button.kt source (lines 71–104)
 
  *
  * If you need to add an icon just put it inside the [content] slot together with a spacing and a
@@ -1709,16 +1882,15 @@ Sources: [live-androidx-material-material-material-button-lines-596-source](http
  *   content
  * @param content The content displayed on the button, expected to be text, icon or image.
  */
-@OptIn(ExperimentalMaterialApi::class)
-@Composable
-public fun Button(
-    onClick: () -> Unit,
-    modifier: Modifier = Modifier,
-    enabled: Boolean = true,
-    interactionSource: MutableInteractionSource? = null,
-    elevation: ButtonElevation? = ButtonDefaults.elevation(),
-    shape: Shape = MaterialTheme.shapes.small,
-    border: BorderStroke? = null,
-    colors: ButtonColors = ButtonDefaults.buttonColors(),
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.Button. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+    replaceWith =
+        ReplaceWith(
+            expression =
+                "Button(onClick = onClick, modifier = modifier, enabled = enabled, shape = shape, colors = colors, elevation = elevation, border = border, contentPadding = contentPadding, interactionSource = interactionSource, content = content)",
 
-Sources: [live-androidx-material-material-material-button-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+Sources: [live-androidx-material-material-material-button-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
