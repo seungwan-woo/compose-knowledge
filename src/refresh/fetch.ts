@@ -4,6 +4,11 @@ import { promisify } from 'node:util';
 const exec = promisify(execFile);
 const allowed = new Set(['developer.android.com', 'm3.material.io', 'android.googlesource.com', 'api.github.com', 'raw.githubusercontent.com']);
 export interface HttpResponse { status: number; headers: Record<string, string>; body: string; }
+export class SourceHttpError extends Error {
+  constructor(readonly status: number, url: string) {
+    super(`HTTP ${status} fetching ${url}`);
+  }
+}
 type Request = (url: string) => Promise<HttpResponse>;
 function trusted(url: string): URL {
   const parsed = new URL(url);
@@ -23,7 +28,7 @@ export async function fetchWithPolicy(url: string, request: Request, wait: (ms: 
         await wait(2000 * 2 ** attempt); continue;
       }
       if (response.status === 429 || response.status >= 500 && response.status <= 599) {
-        if (attempt === 5) throw new Error(`HTTP ${response.status} fetching ${current}`);
+        if (attempt === 5) throw new SourceHttpError(response.status, current);
         const retry = response.headers['retry-after'];
         const seconds = retry && /^\d+$/.test(retry) ? Number(retry) * 1000 : retry ? Date.parse(retry) - Date.now() : 0;
         // Abort instead of violating a server-requested wait that exceeds this run's budget.
@@ -39,7 +44,7 @@ export async function fetchWithPolicy(url: string, request: Request, wait: (ms: 
       current = trusted(new URL(response.headers.location, current).href).href;
       continue;
     }
-    if (response.status < 200 || response.status >= 300) throw new Error(`HTTP ${response.status} fetching ${current}`);
+    if (response.status < 200 || response.status >= 300) throw new SourceHttpError(response.status, current);
     return response.body;
   }
   throw new Error('Too many redirects');

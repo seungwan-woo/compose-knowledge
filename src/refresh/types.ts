@@ -13,13 +13,14 @@ export interface CrawlSource {
   path?: string;
   repo?: string;
   ref?: string;
+  revisionLookup?: 'git';
 }
 export interface CrawlConfig { schemaVersion: 1; sources: CrawlSource[]; }
 export interface SourceStatus {
   id: string;
   url: string;
-  status: 'ingested' | 'monitor-only';
-  revision: string;
+  status: 'ingested' | 'monitor-only' | 'retained' | 'unavailable';
+  revision: string | null;
   sections: number;
   note?: string;
 }
