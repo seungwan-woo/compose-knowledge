@@ -53,12 +53,12 @@ sources:
       import androidx.compose.ui.graphics.shadow.Shadow
   - id: live-androidx-ui-ui-ui-draw-shadow-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
     startLine: 106
     endLine: 140
-    sha256: b1cb3050196d9bc83c8762b6192dce78041498c82db7867544c6bfc445597fa8
+    sha256: 7e0f7914d4d2005b835d76669e2194e592164543c8d8b86fdb615855faa712df
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @see graphicsLayer
@@ -82,7 +82,7 @@ sources:
       /**
        * Draws a drop shadow behind the rest of the content with the geometry specified by the given shape
        * and the shadow properties defined by the [Shadow]. This is different than [Modifier.shadow] as
-       * this does not introduce a graphicsLayer to render elevation based shadows. This shadow is
+       * this does not introduce a [graphicsLayer] to render elevation based shadows. This shadow is
        * rendered without a single light source and will render consistently regardless of the on screen
        * position of the content.
        *
@@ -98,17 +98,17 @@ sources:
       /**
   - id: live-androidx-ui-ui-ui-draw-shadow-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
     startLine: 141
     endLine: 175
-    sha256: 18589e5b3c49ffd46f97b1f660fb43983dcdb0bd0746da7edb8c967148baca57
+    sha256: 355c67834fbc58d831886ac47be757eb5b6826d6027458f9d32169c43432a7dc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * Draws a drop shadow behind the rest of the content with the geometry specified by the given shape
        * and the shadow properties defined the [DropShadowScope]. This is different than [Modifier.shadow]
-       * as this does not introduce a graphicsLayer to render elevation based shadows. This shadow is
+       * as this does not introduce a [graphicsLayer] to render elevation based shadows. This shadow is
        * rendered without a single light source and will render consistently regardless of the on screen
        * position of the content. This is similar to [Modifier.dropShadow] except that specification of
        * drop shadow parameters is done with the lambda with [DropShadowScope] allows for more efficient
@@ -125,7 +125,7 @@ sources:
       /**
        * Draws an inner shadow on top of the rest of the content with the geometry specified by the given
        * shape and the shadow properties defined by the [Shadow]. This is different than [Modifier.shadow]
-       * as this does not introduce a graphicsLayer to render elevation based shadows. Additionally this
+       * as this does not introduce a [graphicsLayer] to render elevation based shadows. Additionally this
        * shadow will render only within the geometry and can be used to provide a recessed like visual
        * effect. This shadow is rendered without a single light source and will render consistently
        * regardless of the on screen position of the content.
@@ -143,16 +143,16 @@ sources:
        * Draws an inner shadow behind the rest of the content with the geometry specified by the given
   - id: live-androidx-ui-ui-ui-draw-shadow-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt
     startLine: 176
     endLine: 210
-    sha256: a2b8aeca4d90ab6921f92484eefb45cf0dab972007fb25a1ead297ba31e9e8b7
+    sha256: 84f46148c334905771e873469e9b6dc66ddfb009d30dc67c56493269f73fa8b1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
        * shape and the shadow properties defined the [InnerShadowScope]. This is different than
-       * [Modifier.shadow] as this does not introduce a graphicsLayer to render elevation based shadows.
+       * [Modifier.shadow] as this does not introduce a [graphicsLayer] to render elevation based shadows.
        * This shadow is rendered without a single light source and will render consistently regardless of
        * the on screen position of the content. This is similar to [Modifier.innerShadow] except that
        * specification of inner shadow parameters is done with the lambda with [InnerShadowScope] allows
@@ -1506,7 +1506,7 @@ public fun Modifier.shadow(
 /**
  * Draws a drop shadow behind the rest of the content with the geometry specified by the given shape
  * and the shadow properties defined by the [Shadow]. This is different than [Modifier.shadow] as
- * this does not introduce a graphicsLayer to render elevation based shadows. This shadow is
+ * this does not introduce a [graphicsLayer] to render elevation based shadows. This shadow is
  * rendered without a single light source and will render consistently regardless of the on screen
  * position of the content.
  *
@@ -1521,13 +1521,13 @@ public fun Modifier.dropShadow(shape: Shape, shadow: Shadow): Modifier =
 
 /**
 
-Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
+Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
 
 ## androidx.compose.ui.draw Shadow.kt source (lines 141–175)
 
  * Draws a drop shadow behind the rest of the content with the geometry specified by the given shape
  * and the shadow properties defined the [DropShadowScope]. This is different than [Modifier.shadow]
- * as this does not introduce a graphicsLayer to render elevation based shadows. This shadow is
+ * as this does not introduce a [graphicsLayer] to render elevation based shadows. This shadow is
  * rendered without a single light source and will render consistently regardless of the on screen
  * position of the content. This is similar to [Modifier.dropShadow] except that specification of
  * drop shadow parameters is done with the lambda with [DropShadowScope] allows for more efficient
@@ -1544,7 +1544,7 @@ public fun Modifier.dropShadow(shape: Shape, block: DropShadowScope.() -> Unit):
 /**
  * Draws an inner shadow on top of the rest of the content with the geometry specified by the given
  * shape and the shadow properties defined by the [Shadow]. This is different than [Modifier.shadow]
- * as this does not introduce a graphicsLayer to render elevation based shadows. Additionally this
+ * as this does not introduce a [graphicsLayer] to render elevation based shadows. Additionally this
  * shadow will render only within the geometry and can be used to provide a recessed like visual
  * effect. This shadow is rendered without a single light source and will render consistently
  * regardless of the on screen position of the content.
@@ -1561,12 +1561,12 @@ public fun Modifier.innerShadow(shape: Shape, shadow: Shadow): Modifier =
 /**
  * Draws an inner shadow behind the rest of the content with the geometry specified by the given
 
-Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
+Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
 
 ## androidx.compose.ui.draw Shadow.kt source (lines 176–210)
 
  * shape and the shadow properties defined the [InnerShadowScope]. This is different than
- * [Modifier.shadow] as this does not introduce a graphicsLayer to render elevation based shadows.
+ * [Modifier.shadow] as this does not introduce a [graphicsLayer] to render elevation based shadows.
  * This shadow is rendered without a single light source and will render consistently regardless of
  * the on screen position of the content. This is similar to [Modifier.innerShadow] except that
  * specification of inner shadow parameters is done with the lambda with [InnerShadowScope] allows
@@ -1601,7 +1601,7 @@ public fun Modifier.innerShadow(shape: Shape, block: InnerShadowScope.() -> Unit
 @JvmDefaultWithCompatibility public interface InnerShadowScope : ShadowScope
 
 
-Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
+Sources: [live-androidx-ui-ui-ui-draw-shadow-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/Shadow.kt)
 
 ## androidx.compose.ui.draw Shadow.kt source (lines 211–245)
 

@@ -53,18 +53,31 @@ sources:
        * General semantics properties, mainly used for accessibility and testing.
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 1016
     endLine: 1050
-    sha256: 361bb69d2ab7de14a714422aa43a68b32cff80ba0d4a105c52c8bb9bf56d6005
+    sha256: c9e9ba8ce92d9ee93c85b661addaf531dbedf27242c96fd12b88d0a7db987509
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
+    excerpt: |2-
+               * to immediately announce changes to this node.
+               */
+              public val Assertive: LiveRegionMode
+                  get() = LiveRegionMode(1)
+          }
+
+          public override fun toString(): String =
+              when (this) {
+                  Polite -> "Polite"
+                  Assertive -> "Assertive"
+                  else -> "Unknown"
+              }
+      }
+
       /**
-       * SemanticsPropertyReceiver is the scope provided by semantics {} blocks, letting you set key/value
-       * pairs primarily via extension functions.
+       * [SemanticsPropertyReceiver] is the scope provided by semantics {} blocks, letting you set
+       * key/value pairs primarily via extension functions.
        */
       public interface SemanticsPropertyReceiver {
           public operator fun <T> set(key: SemanticsPropertyKey<T>, value: T)
@@ -83,6 +96,16 @@ sources:
        */
       public var SemanticsPropertyReceiver.contentDescription: String
           get() = throwSemanticsGetNotSupported()
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1051-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1051
+    endLine: 1085
+    sha256: 23b2c29bb2dd325c39d4d13a413cb3f98148ee4732ac9a5c10f9cf159959f60f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           set(value) {
               set(SemanticsProperties.ContentDescription, listOf(value))
           }
@@ -96,16 +119,6 @@ sources:
       public var SemanticsPropertyReceiver.hintText: String by SemanticsProperties.HintText
 
       /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1051-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1051
-    endLine: 1085
-    sha256: 0fddb0865a87a5a647b9c20c616602195be8b4dea61a7f646d6c716f7335699b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * Developer-set state description of the semantics node.
        *
        * For example: on/off. If this not set, accessibility services will derive the state from other
@@ -128,19 +141,6 @@ sources:
        * on a slider control, this will allow screen readers to communicate the slider's state.
        */
       public var SemanticsPropertyReceiver.progressBarRangeInfo: ProgressBarRangeInfo by
-          SemanticsProperties.ProgressBarRangeInfo
-
-      /**
-       * The node is marked as heading for accessibility.
-       *
-       * @see SemanticsProperties.Heading
-       */
-      public fun SemanticsPropertyReceiver.heading(): Unit {
-          this[SemanticsProperties.Heading] = Unit
-      }
-
-      /**
-       * The node is marked as a text entry key for accessibility. This is used to indicate that this
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
@@ -188,14 +188,27 @@ sources:
                   },
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 1086
     endLine: 1120
-    sha256: e586d353428ae9e587baf967e684c322910800a9e1c21280a3938589f6313915
+    sha256: 044fb9c7a6a82906ba0835efcae5f8c9f0dc63a69544808c09bcbe145cb6a313
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          SemanticsProperties.ProgressBarRangeInfo
+
+      /**
+       * The node is marked as heading for accessibility.
+       *
+       * @see SemanticsProperties.Heading
+       */
+      public fun SemanticsPropertyReceiver.heading(): Unit {
+          this[SemanticsProperties.Heading] = Unit
+      }
+
+      /**
+       * The node is marked as a text entry key for accessibility. This is used to indicate that this
        * composable acts as a key within a text entry interface, such as a custom on-screen keyboard.
        * Accessibility services can use this information to provide a better experience for users
        * interacting with custom text input methods.
@@ -218,6 +231,16 @@ sources:
        * granular information to users when a pane's appearance or content changes.
        *
        * A pane acts like a window or fragment container: it can host interactive or clickable elements
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1121-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1121
+    endLine: 1155
+    sha256: c6bbea84b3eb0ddc7818693a8c21a0ed2f01d4e021ef36986439e37c8b6f0cfc
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * inside it, but a node with [paneTitle] cannot be merged into an ancestor node. Placing a node
        * with [paneTitle] (or a component that sets [paneTitle] internally) inside a parent that merges
        * descendant semantics (such as `Modifier.semantics(mergeDescendants = true)`,
@@ -231,16 +254,6 @@ sources:
 
       /**
        * Whether this semantics node is disabled. Note that proper [SemanticsActions] should still be
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1121-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1121
-    endLine: 1155
-    sha256: eb2a0c7c98bff8dfc5e150cb43ba093a8102fa35dfa28536a57253c7d3dafc4c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * added when this property is set.
        *
        * @see SemanticsProperties.Disabled
@@ -263,6 +276,16 @@ sources:
       public var SemanticsPropertyReceiver.liveRegion: LiveRegionMode by SemanticsProperties.LiveRegion
 
       /**
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1156-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1156
+    endLine: 1190
+    sha256: 4d340639f7433cf365a6df1c07eb774ea43b35f5f8cf46eda0d6e2b126534fc6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * Whether this semantics node is focused. The presence of this property indicates this node is
        * focusable
        *
@@ -276,16 +299,6 @@ sources:
        *
        * @see SemanticsProperties.IsContainer
        */
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1156-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1156
-    endLine: 1190
-    sha256: 30c5d9ce6c77227d57b0a807ea70328912fb60f10bd23d7350e4d4686b1c7f10
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       @Deprecated("Use `isTraversalGroup` instead.", replaceWith = ReplaceWith("isTraversalGroup"))
       @Suppress("DEPRECATION")
       public var SemanticsPropertyReceiver.isContainer: Boolean by SemanticsProperties.IsContainer
@@ -307,7 +320,17 @@ sources:
        *
        * This property allows the node to remain visible and interactive to Accessibility Services
        * declared as accessibility tools that assist users with disabilities, while simultaneously hiding
-       * this node and its generated AccessibilityEvents from other Accessibility Services that are not
+       * this node and its generated `AccessibilityEvents` from other Accessibility Services that are not
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1191-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1191
+    endLine: 1225
+    sha256: ca42fdd20590c10e8b6eafc614bb3680266795f5f7158cdcd5fbd61d3058394b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * declared as accessibility tools.
        *
        * If looking for a way to hide the node from all Accessibility Services then consider
@@ -321,16 +344,6 @@ sources:
        * Whether this node is specially known to be invisible to the user.
        *
        * For example, if the node is currently occluded by a dark semitransparent pane above it, then for
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1191-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1191
-    endLine: 1225
-    sha256: fa4b7087460832e2593cf7f4fec682da3855c51a233545cf5e58fe3c2dd101a5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * all practical purposes the node is invisible to the user, but the system cannot automatically
        * determine that. To make the screen reader linear navigation skip over this type of invisible
        * node, this property can be set.
@@ -353,6 +366,16 @@ sources:
        * If present, this node is considered hidden from accessibility services.
        *
        * For example, if the node is currently occluded by a dark semitransparent pane above it, then for
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1226-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1226
+    endLine: 1260
+    sha256: 930f3fb430202da5a2333e89400a671f8cb79c0c2e57ed2f035f58015c4dbc86
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * all practical purposes the node should not be announced to the user. Since the system cannot
        * automatically determine that, this property can be set to make the screen reader linear
        * navigation skip over this type of node.
@@ -366,16 +389,6 @@ sources:
       }
 
       /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1226-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1226
-    endLine: 1260
-    sha256: d8234340fc7d02a502fdd92152d9b99a19d619f7455a0b0098f01748ccef7f31
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * Content field type information.
        *
        * This API can be used to indicate to Autofill services what _kind of field_ is associated with
@@ -398,6 +411,16 @@ sources:
 
       /**
        * The current value of a component that can be autofilled.
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1261-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1261
+    endLine: 1295
+    sha256: 566ee941647ba9851e0facee819f8dc5dd1495386fd6e283a327d730e87a89f4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * This property is used to expose the component's current data *to* the autofill service. The
        * service can then read this value, for example, to save it for future autofill suggestions.
@@ -411,22 +434,12 @@ sources:
       public var SemanticsPropertyReceiver.fillableData: FillableData by SemanticsProperties.FillableData
 
       /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1261-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1261
-    endLine: 1295
-    sha256: 3f5d91cf816ab4fdc297da4a7778ae342949992f675341a4b8bb776fd099ca09
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * A value to manually control screenreader traversal order.
        *
        * This API can be used to customize TalkBack traversal order. When the `traversalIndex` property is
-       * set on a traversalGroup or on a screenreader-focusable node, then the sorting algorithm will
-       * prioritize nodes with smaller `traversalIndex`s earlier. The default traversalIndex value is
-       * zero, and traversalIndices are compared at a peer level.
+       * set on a `traversalGroup` or on a screenreader-focusable node, then the sorting algorithm will
+       * prioritize nodes with smaller `traversalIndex`s earlier. The default [traversalIndex] value is
+       * zero, and `traversalIndices` are compared at a peer level.
        *
        * For example,` traversalIndex = -1f` can be used to force a top bar to be ordered earlier, and
        * `traversalIndex = 1f` to make a bottom bar ordered last, in the edge cases where this does not
@@ -443,6 +456,16 @@ sources:
           SemanticsProperties.HorizontalScrollAxisRange
 
       /** The vertical scroll state of this node if this node is scrollable. */
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1296-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1296
+    endLine: 1330
+    sha256: f870edffee218f7885521e913eff796b36159490c66b8c9f681a8d1f1b5d3a28
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       public var SemanticsPropertyReceiver.verticalScrollAxisRange: ScrollAxisRange by
           SemanticsProperties.VerticalScrollAxisRange
 
@@ -456,16 +479,6 @@ sources:
 
       /**
        * Whether this element is a Dialog. Not to be confused with if this element is _part of_ a Dialog.
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1296-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1296
-    endLine: 1330
-    sha256: 72a2dcd05a19810e1681f7d528df8e2a7b185f8c5c119a1357f1caeb539e93b5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        */
       public fun SemanticsPropertyReceiver.dialog(): Unit {
           this[SemanticsProperties.IsDialog] = Unit
@@ -487,7 +500,17 @@ sources:
        * - In Compose's built-in unit test framework, use with
        *   [onNodeWithTag][androidx.compose.ui.test.onNodeWithTag].
        * - For newer AccessibilityNodeInfo-based integration test frameworks, it can be matched in the
-       *   extras with key "androidx.compose.ui.semantics.testTag"
+       *   extras with key "`androidx.compose.ui.semantics.testTag`"
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1331-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1331
+    endLine: 1365
+    sha256: 1a7e57685e9c3ae55344aa75a502f3924151a56b516cf19a3a6723c7222824f8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * - For legacy AccessibilityNodeInfo-based integration tests, it's optionally exposed as the
        *   resource id if [testTagsAsResourceId] is true (for matching with 'By.res' in UIAutomator).
        */
@@ -501,16 +524,6 @@ sources:
       public var SemanticsPropertyReceiver.text: AnnotatedString
           get() = throwSemanticsGetNotSupported()
           set(value) {
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1331-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1331
-    endLine: 1365
-    sha256: 598ec34d59165224ea83c68aee3a7a950dd7e5591363483611c047561d6517d7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               set(SemanticsProperties.Text, listOf(value))
           }
 
@@ -533,6 +546,16 @@ sources:
        *
        * This is an actual user input of the fields, e.g. a real password, after any input transformations
        * that might change or reject that input have been applied. This value is not affected by visual
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1366-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1366
+    endLine: 1400
+    sha256: e9bbe1d6f2a6456fd261c65b2306bb875015f150273f63e5f4844447836ffbde
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * transformations.
        */
       public var SemanticsPropertyReceiver.inputText: AnnotatedString by SemanticsProperties.InputText
@@ -545,16 +568,7 @@ sources:
        */
       public var SemanticsPropertyReceiver.editableText: AnnotatedString by
           SemanticsProperties.EditableText
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1366-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1366
-    endLine: 1400
-    sha256: e82a779a1b2029c407e96ac2db2f219b9ee84f8fbf8d6f3906930edc6b405ce8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+
       /** Text selection range for the text field. */
       public var SemanticsPropertyReceiver.textSelectionRange: TextRange by
           SemanticsProperties.TextSelectionRange
@@ -577,6 +591,16 @@ sources:
       public var SemanticsPropertyReceiver.imeAction: ImeAction by SemanticsProperties.ImeAction
 
       /**
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1401-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1401
+    endLine: 1435
+    sha256: 69571a1f340aa32d756fd2774be60b9f7cde23f00478aa808cc07f005cf14329
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * Whether this element is selected (out of a list of possible selections).
        *
        * The presence of this property indicates that the element is selectable.
@@ -590,17 +614,7 @@ sources:
        */
       public var SemanticsPropertyReceiver.collectionInfo: CollectionInfo by
           SemanticsProperties.CollectionInfo
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1401-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1401
-    endLine: 1435
-    sha256: 204c36a5469f559500f98c14432ed9b5a2f96d0d03f3d8c0b1d1b55dcce68033
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
+
       /**
        * This semantics marks node as an items of a collection and provides the required information.
        *
@@ -622,19 +636,6 @@ sources:
        * This semantics provides the state of a text that has active suggestions. Text with suggestions
        * are typically associated with typing transliteration languages such as Chinese, Japanese, Korean
        * where multiple text replacement suggestions appear.
-       *
-       * It is used by accessibility services to determine what speech feedback should be announced as the
-       * user is typing a transliteration text. For example, whether to announce that a replacement text
-       * is selected.
-       */
-      public var SemanticsPropertyReceiver.inputTextSuggestionState: InputTextSuggestionState by
-          SemanticsProperties.InputTextSuggestionState
-
-      /** Whether this semantics node is editable, e.g. an editable text field. */
-      public var SemanticsPropertyReceiver.isEditable: Boolean by SemanticsProperties.IsEditable
-
-      /**
-       * Marks this semantics node as a password field (e.g. for credentials and sensitive text input).
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-141-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
@@ -681,14 +682,27 @@ sources:
           public val HintText: SemanticsPropertyKey<String> = AccessibilityKey<String>(name = "HintText")
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1436-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 1436
     endLine: 1470
-    sha256: 1fb3b864f016424b8fcb418cecf712012dc4427b59de6011436209f5b742dbaa
+    sha256: 744112b5b5432b7a6a7ee8d2d77aeb37137af12380b53869e7ef60b9797f3a03
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+       *
+       * It is used by accessibility services to determine what speech feedback should be announced as the
+       * user is typing a transliteration text. For example, whether to announce that a replacement text
+       * is selected.
+       */
+      public var SemanticsPropertyReceiver.inputTextSuggestionState: InputTextSuggestionState by
+          SemanticsProperties.InputTextSuggestionState
+
+      /** Whether this semantics node is editable, e.g. an editable text field. */
+      public var SemanticsPropertyReceiver.isEditable: Boolean by SemanticsProperties.IsEditable
+
+      /**
+       * Marks this semantics node as a password field (e.g. for credentials and sensitive text input).
        *
        * Setting password semantics identifies the node as a credential field, ensuring appropriate
        * handling for credential security, autofill, and speech masking. If the password text is visually
@@ -711,6 +725,16 @@ sources:
       }
 
       @Deprecated(message = "Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1471-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1471
+    endLine: 1505
+    sha256: 8b4262af5730eb6bf85d8dbd176634120e3abfeb0ff277b3663dcf596f56ef76
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       public fun SemanticsPropertyReceiver.password(): Unit {
           password(isPasswordObfuscated = true)
       }
@@ -723,16 +747,7 @@ sources:
       public fun SemanticsPropertyReceiver.error(description: String): Unit {
           this[SemanticsProperties.Error] = description
       }
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1471-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1471
-    endLine: 1505
-    sha256: 92e33912815a9b50ce19ff9d3b9b5e08dd64b263563aacdde0ac747bf5c50c4e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+
       /**
        * The index of an item identified by a given key. The key is usually defined during the creation of
        * the container. If the key did not match any of the items' keys, the [mapping] must return -1.
@@ -755,6 +770,16 @@ sources:
        *
        * Unlike [collectionInfo] which marks a collection of any elements and asks developer to provide
        * all the required information like number of elements etc., this semantics will populate the
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1506-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1506
+    endLine: 1540
+    sha256: b855b1f2110755f9dc8a7c7a99ab0ecb94896b15f531a298db9bdf22311f05f9
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * number of selectable elements automatically. Note that if you use this semantics with lazy
        * collections, it won't get the number of elements in the collection.
        *
@@ -767,19 +792,10 @@ sources:
       /** Custom actions which are defined by app developers. */
       public var SemanticsPropertyReceiver.customActions: List<CustomAccessibilityAction> by
           SemanticsActions.CustomActions
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1506-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1506
-    endLine: 1540
-    sha256: 4f418560d4f599a3227c7c5bf2b79b1a02ca11df8f04065932dfcb3b01da81e7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+
       /**
        * Action to get a Text/TextField node's [TextLayoutResult]. The result is the first element of
-       * layout (the argument of the AccessibilityAction).
+       * layout (the argument of the [AccessibilityAction]).
        *
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.GetTextLayoutResult] is called.
@@ -799,6 +815,16 @@ sources:
        */
       public fun SemanticsPropertyReceiver.onClick(
           label: String? = null,
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1541-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1541
+    endLine: 1575
+    sha256: 797fc4474cd7c394faf74fbf732093af8a88299dcce20ff9551ba3d4f78ac533
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           action: (() -> Boolean)?,
       ): Unit {
           this[SemanticsActions.OnClick] = AccessibilityAction(label, action)
@@ -812,16 +838,6 @@ sources:
        */
       public fun SemanticsPropertyReceiver.onLongClick(
           label: String? = null,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1541-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1541
-    endLine: 1575
-    sha256: 360fd2f6e907f4bd41eba98c7ac0bdb168662af92996f09b7bd48b0f91a53e88
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           action: (() -> Boolean)?,
       ): Unit {
           this[SemanticsActions.OnLongClick] = AccessibilityAction(label, action)
@@ -844,7 +860,17 @@ sources:
       ): Unit {
           this[SemanticsActions.ScrollBy] = AccessibilityAction(label, action)
       }
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1576-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1576
+    endLine: 1610
+    sha256: ff2d1a7c6261c33316eef07fbafa2a8a0ac7c6f568b35d3052fb7b271d54f266
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      
       /**
        * Action to scroll by a specified amount and return how much of the offset was actually consumed.
        * E.g. if the node can't scroll at all in the given direction, [Offset.Zero] should be returned.
@@ -857,16 +883,6 @@ sources:
        * @param action Action to be performed when [SemanticsActions.ScrollByOffset] is called.
        */
       public fun SemanticsPropertyReceiver.scrollByOffset(
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1576-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1576
-    endLine: 1610
-    sha256: 81ec6973a3b075ccb3b466ea7f304fa0762b420883d165cc1441cbd9d160ecba
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           action: suspend (offset: Offset) -> Offset
       ): Unit {
           this[SemanticsActions.ScrollByOffset] = action
@@ -889,6 +905,16 @@ sources:
        *
        * Expected to be used in conjunction with [contentType] and [contentDataType] properties.
        *
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1611-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1611
+    endLine: 1645
+    sha256: f7bee851d61cf2831a534e34c6fb823a805907cf387e5fb0990dd7d1a56b0bdf
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.OnAutofillText] is called.
        */
@@ -902,16 +928,6 @@ sources:
           action: ((AnnotatedString) -> Boolean)?,
       ): Unit {
           @Suppress("DEPRECATION")
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1611-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1611
-    endLine: 1645
-    sha256: d6b6d6ee6bb98d982f1a8eef39d534774f5e2c65aadfa2db860f2bfbc74da644
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           this[SemanticsActions.OnAutofillText] = AccessibilityAction(label, action)
       }
 
@@ -934,12 +950,22 @@ sources:
           action: ((FillableData) -> Boolean)?,
       ): Unit {
           this[SemanticsActions.OnFillData] = AccessibilityAction(label, action)
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1646-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1646
+    endLine: 1680
+    sha256: 18fc659f0e70a25ff877c6712ba2abefbe9ff5c8c26e88aca6f9ad6769874853
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       }
 
       /**
        * Action to set the current value of the progress bar.
        *
-       * Expected to be used in conjunction with progressBarRangeInfo.
+       * Expected to be used in conjunction with [progressBarRangeInfo].
        *
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.SetProgress] is called.
@@ -947,16 +973,6 @@ sources:
       public fun SemanticsPropertyReceiver.setProgress(
           label: String? = null,
           action: ((Float) -> Boolean)?,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1646-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1646
-    endLine: 1680
-    sha256: 3d0ef1644db98687bda39faa053ab1c681a14a174e0f0f251baea75ec03ece5e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       ): Unit {
           this[SemanticsActions.SetProgress] = AccessibilityAction(label, action)
       }
@@ -979,6 +995,16 @@ sources:
       /**
        * Action to set the text substitution of this node.
        *
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1681-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1681
+    endLine: 1715
+    sha256: 3dbae99665d0ac1fde8921ff988e3beb6fd1236e1ec52c0868b7a8610f5e62d4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * Expected to be used on non-editable text.
        *
        * Note, this action doesn't show the text substitution. Please call
@@ -992,16 +1018,6 @@ sources:
           action: ((AnnotatedString) -> Boolean)?,
       ): Unit {
           this[SemanticsActions.SetTextSubstitution] = AccessibilityAction(label, action)
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1681-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1681
-    endLine: 1715
-    sha256: c9006d62d33f390898ce6b99c5e91462193d69dde664aff3a0019d8b2ec46ece
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       }
 
       /**
@@ -1024,6 +1040,16 @@ sources:
       /**
        * Action to clear the text substitution of this node.
        *
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1716-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1716
+    endLine: 1750
+    sha256: a7b348fb76b532372f312c0d895d7fc7e112e985de039a3143ed5848ead430cd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * Expected to be used on non-editable text.
        *
        * @param label Optional label for this action.
@@ -1037,16 +1063,6 @@ sources:
       }
 
       /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1716-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1716
-    endLine: 1750
-    sha256: f49687d84f1f278907261da55ffe9a1728a606d6a2255205ea97b846cec6bee9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * Action to insert text into this node at the current cursor position, or replacing the selection
        * if text is selected.
        *
@@ -1069,6 +1085,16 @@ sources:
        * Expected to be used on editable text fields.
        *
        * @param imeActionType The IME type, such as [ImeAction.Next] or [ImeAction.Search]
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1751-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1751
+    endLine: 1785
+    sha256: 1c3b10170d9a6971eef29322b1060d9e0a6b8e59141f0aa4605ac3290e7626d7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param label Optional label for this action.
        * @param action Action to be performed when [SemanticsActions.OnImeAction] is called.
        * @see SemanticsProperties.ImeAction
@@ -1082,17 +1108,7 @@ sources:
           this[SemanticsProperties.ImeAction] = imeActionType
           this[SemanticsActions.OnImeAction] = AccessibilityAction(label, action)
       }
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1751-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1751
-    endLine: 1785
-    sha256: bf8ad648d1a9b64a1b27b49c7aaf62a5a88de50aea93c98112e329d154c2688f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
+
       // b/322269946
       @Suppress("unused")
       @Deprecated(
@@ -1114,19 +1130,6 @@ sources:
 
       /**
        * Action to set text selection by character index range.
-       *
-       * If this action is provided, the selection data must be provided using [textSelectionRange].
-       *
-       * @param label Optional label for this action.
-       * @param action Action to be performed when the [SemanticsActions.SetSelection] is called. The
-       *   parameters to the action are: `startIndex`, `endIndex`, and whether the indices are relative to
-       *   the original text or the transformed text (when a `VisualTransformation` is applied).
-       */
-      public fun SemanticsPropertyReceiver.setSelection(
-          label: String? = null,
-          action: ((startIndex: Int, endIndex: Int, relativeToOriginalText: Boolean) -> Boolean)?,
-      ): Unit {
-          this[SemanticsActions.SetSelection] = AccessibilityAction(label, action)
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-176-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
@@ -1174,14 +1177,27 @@ sources:
            * element or do customizations. Most roles can be automatically resolved by the semantics
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1786-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 1786
     endLine: 1820
-    sha256: 223bbfb34f78a0e72ea023c62082786b9b76e90f47d5f8780ebe1df53498e713
+    sha256: e911de83a10ebd01979133f4a298278ec9038d97d8758021c6b940a5ed81dc92
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+       *
+       * If this action is provided, the selection data must be provided using [textSelectionRange].
+       *
+       * @param label Optional label for this action.
+       * @param action Action to be performed when the [SemanticsActions.SetSelection] is called. The
+       *   parameters to the action are: `startIndex`, `endIndex`, and whether the indices are relative to
+       *   the original text or the transformed text (when a `VisualTransformation` is applied).
+       */
+      public fun SemanticsPropertyReceiver.setSelection(
+          label: String? = null,
+          action: ((startIndex: Int, endIndex: Int, relativeToOriginalText: Boolean) -> Boolean)?,
+      ): Unit {
+          this[SemanticsActions.SetSelection] = AccessibilityAction(label, action)
       }
 
       /**
@@ -1204,6 +1220,16 @@ sources:
        * @param action Action to be performed when the [SemanticsActions.CutText] is called.
        */
       public fun SemanticsPropertyReceiver.cutText(
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1821-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1821
+    endLine: 1855
+    sha256: 6d3e7b816f7c3dcbb56aafb14c893b9772e07a1c6232ea87ad41cbb9cb3a5a23
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           label: String? = null,
           action: (() -> Boolean)?,
       ): Unit {
@@ -1217,16 +1243,6 @@ sources:
        * triggered, the element must also have the [SemanticsProperties.Focused] property set.
        *
        * @param label Optional label for this action.
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1821-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1821
-    endLine: 1855
-    sha256: 79cc30a5e968c4dc4f9d7d0e161d9934582d13fef1a9bf002abfeef3ebad903a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * @param action Action to be performed when the [SemanticsActions.PasteText] is called.
        * @see focused
        */
@@ -1249,6 +1265,16 @@ sources:
 
       /**
        * Action to collapse an expandable node.
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1856-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1856
+    endLine: 1890
+    sha256: 8629db43bd28b4a6032771ed53f43a0a2ce0b1ad7a1eb870a125c24e79060eac
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.Collapse] is called.
@@ -1262,16 +1288,6 @@ sources:
 
       /**
        * Action to dismiss a dismissible node.
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1856-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1856
-    endLine: 1890
-    sha256: ccd3550a8c1a006f1581fa175b0a5d646f58c2860ab2139a10fb7cb4c464c53a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.Dismiss] is called.
@@ -1294,6 +1310,16 @@ sources:
           action: (() -> Boolean)?,
       ): Unit {
           this[SemanticsActions.RequestFocus] = AccessibilityAction(label, action)
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1891-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1891
+    endLine: 1925
+    sha256: d668149b64628b8195db79422830c7723962727244e58f037416eeba1664f9f7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       }
 
       /**
@@ -1307,16 +1333,6 @@ sources:
        */
       public fun SemanticsPropertyReceiver.pageUp(label: String? = null, action: (() -> Boolean)?): Unit {
           this[SemanticsActions.PageUp] = AccessibilityAction(label, action)
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1891-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1891
-    endLine: 1925
-    sha256: 3f2797c3b985eebba79f7157cefacf6fe5621be44d2a16c330112e97f7c157d0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       }
 
       /**
@@ -1339,6 +1355,16 @@ sources:
        * Action to page left.
        *
        * Using [Role.Carousel] will prevent this action from being sent to accessibility services.
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1926-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1926
+    endLine: 1960
+    sha256: dca0f9ae7b4a112d846889a126247637166dc9ed662a36af20234e9dfb3c7f0b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * @param label Optional label for this action.
        * @param action Action to be performed when the [SemanticsActions.PageLeft] is called.
@@ -1352,16 +1378,6 @@ sources:
       }
 
       /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1926-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1926
-    endLine: 1960
-    sha256: 50ec87975fa075e65e818c7c41c458f8c590a9a3b49154e99c7ba80c750857e1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * Action to page right.
        *
        * Using [Role.Carousel] will prevent this action from being sent to accessibility services.
@@ -1384,6 +1400,16 @@ sources:
        * @param action Action to be performed when the [SemanticsActions.GetScrollViewportLength] is
        *   called.
        */
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1961-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 1961
+    endLine: 1976
+    sha256: cddf2bbd2a2d40332c178ca23b14a5a9b7cbfe84233ca24d7d8e6d3f4874bd74
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
       public fun SemanticsPropertyReceiver.getScrollViewportLength(
           label: String? = null,
           action: (() -> Float?),
@@ -1397,16 +1423,6 @@ sources:
                       it.add(viewport)
                       true
                   }
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1961-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 1961
-    endLine: 1963
-    sha256: 5f886b40c82498eb10e7972ddbb416a2aa97be76f19d7e6bcc42c89d205b8ed4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               }
       }
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-211-source
@@ -1456,12 +1472,12 @@ sources:
               AccessibilityKey<List<AnnotatedString>>(
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 246
     endLine: 280
-    sha256: a05722083296e1948de68226c1c69aa4d970de971cb230a1f8e9d53c767636ee
+    sha256: 0ea462b198c730c8c957f5899214d872e6f4b70a4294f81039c55bc9b557efb4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   name = "Text",
@@ -1480,7 +1496,10 @@ sources:
 
           /** @see SemanticsPropertyReceiver.inputText */
           public val InputText: SemanticsPropertyKey<AnnotatedString> =
-              AccessibilityKey<AnnotatedString>(name = "InputText")
+              SemanticsPropertyKey<AnnotatedString>(
+                  name = "InputText",
+                  isImportantForAccessibility = false,
+              )
 
           /** @see SemanticsPropertyReceiver.editableText */
           public val EditableText: SemanticsPropertyKey<AnnotatedString> =
@@ -1496,20 +1515,20 @@ sources:
 
           /** @see SemanticsPropertyReceiver.onImeAction */
           public val ImeAction: SemanticsPropertyKey<ImeAction> = AccessibilityKey<ImeAction>("ImeAction")
-
-          /** @see SemanticsPropertyReceiver.selected */
-          public val Selected: SemanticsPropertyKey<Boolean> = AccessibilityKey<Boolean>("Selected")
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 281
     endLine: 315
-    sha256: 665dfcd1abd463ec3ca21371651e94cf8095863a4abbf48598abf3a9fab133a2
+    sha256: 7aed53d65a0bb7863cd93ba559cfb706e74598bc95844fb87c54dfec30a6f113
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
       
+          /** @see SemanticsPropertyReceiver.selected */
+          public val Selected: SemanticsPropertyKey<Boolean> = AccessibilityKey<Boolean>("Selected")
+
           /** @see SemanticsPropertyReceiver.toggleableState */
           public val ToggleableState: SemanticsPropertyKey<ToggleableState> =
               AccessibilityKey<ToggleableState>("ToggleableState")
@@ -1541,19 +1560,19 @@ sources:
 
           /** @see SemanticsPropertyReceiver.backgroundColor */
           public val BackgroundColor: SemanticsPropertyKey<ColorProducer> =
-              SemanticsPropertyKey<ColorProducer>(
-                  name = "BackgroundColor",
-                  mergePolicy = { parentValue, _ -> parentValue },
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 316
     endLine: 350
-    sha256: 7e75c657cea92e767f06f09829232bcf2deba7934d7de036dfe0bebcc18f2001
+    sha256: b8a32fe9c8170d64b6d89dfc365bcee75869cfd9135bbb19fef83589ad481a22
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+              SemanticsPropertyKey<ColorProducer>(
+                  name = "BackgroundColor",
+                  mergePolicy = { parentValue, _ -> parentValue },
               )
 
           /** @see SemanticsPropertyReceiver.shape */
@@ -1572,8 +1591,8 @@ sources:
        * Ths object defines keys of the actions which can be set in semantics and performed on the
        * semantics node.
        *
-       * Each of these is intended to be set by the respective SemanticsPropertyReceiver extension instead
-       * of used directly.
+       * Each of these is intended to be set by the respective [SemanticsPropertyReceiver] extension
+       * instead of used directly.
        */
       /*@VisibleForTesting*/
       public object SemanticsActions {
@@ -1585,21 +1604,20 @@ sources:
           /** @see SemanticsPropertyReceiver.onClick */
           public val OnClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("OnClick")
-
-          /** @see SemanticsPropertyReceiver.onLongClick */
-          public val OnLongClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
-              ActionPropertyKey<() -> Boolean>("OnLongClick")
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 351
     endLine: 385
-    sha256: 20efddb3d5c28d992130210ff90b50ec491b39ddb9bf3add280b9a549390dc39
+    sha256: 768f73d066f2d4bbd2c85d9800aa57f83d8f7e3cef57b1bce721114e494a4a4c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
+          /** @see SemanticsPropertyReceiver.onLongClick */
+          public val OnLongClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
+              ActionPropertyKey<() -> Boolean>("OnLongClick")
+
           /** @see SemanticsPropertyReceiver.scrollBy */
           public val ScrollBy:
               SemanticsPropertyKey<AccessibilityAction<(x: Float, y: Float) -> Boolean>> =
@@ -1622,31 +1640,28 @@ sources:
           )
           public val OnAutofillText:
               SemanticsPropertyKey<AccessibilityAction<(AnnotatedString) -> Boolean>> =
-              ActionPropertyKey<(AnnotatedString) -> Boolean>("OnAutofillText")
+              ActionPropertyKey<(AnnotatedString) -> Boolean>(
+                  name = "OnAutofillText",
+                  isImportantForAccessibility = false,
+              )
 
           /** @see SemanticsPropertyReceiver.onFillData */
           public val OnFillData: SemanticsPropertyKey<AccessibilityAction<(FillableData) -> Boolean>> =
-              ActionPropertyKey<(FillableData) -> Boolean>("OnFillData")
-
-          /** @see SemanticsPropertyReceiver.setProgress */
-          public val SetProgress:
-              SemanticsPropertyKey<AccessibilityAction<(progress: Float) -> Boolean>> =
-              ActionPropertyKey<(progress: Float) -> Boolean>("SetProgress")
-
-          /** @see SemanticsPropertyReceiver.setSelection */
+              ActionPropertyKey<(FillableData) -> Boolean>(
+                  name = "OnFillData",
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 36
     endLine: 70
-    sha256: b6aef87ff91678dfe7614b22c944d8f5dc3d60eada5dd14b1453cfae41dc2b35
+    sha256: b6a48dd49625dd6583f37abad3de50e58fa234e63488a2b168f3ca57ee602e9a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *
-       * Each of these is intended to be set by the respective SemanticsPropertyReceiver extension instead
-       * of used directly.
+       * Each of these is intended to be set by the respective [SemanticsPropertyReceiver] extension
+       * instead of used directly.
        */
       /*@VisibleForTesting*/
       public object SemanticsProperties {
@@ -1681,14 +1696,23 @@ sources:
               )
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 386
     endLine: 420
-    sha256: 260fe332d34d926587ecc7bd1a2d20602e8c450604f3d4d66436e092bed193a9
+    sha256: 7f6702b6677501dde3bf2ffbed8e3a1f326d29e5557f33070d585ddbb3d02bb4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  isImportantForAccessibility = false,
+              )
+
+          /** @see SemanticsPropertyReceiver.setProgress */
+          public val SetProgress:
+              SemanticsPropertyKey<AccessibilityAction<(progress: Float) -> Boolean>> =
+              ActionPropertyKey<(progress: Float) -> Boolean>("SetProgress")
+
+          /** @see SemanticsPropertyReceiver.setSelection */
           public val SetSelection:
               SemanticsPropertyKey<AccessibilityAction<(Int, Int, Boolean) -> Boolean>> =
               ActionPropertyKey<(Int, Int, Boolean) -> Boolean>("SetSelection")
@@ -1715,7 +1739,17 @@ sources:
           public val InsertTextAtCursor:
               SemanticsPropertyKey<AccessibilityAction<(AnnotatedString) -> Boolean>> =
               ActionPropertyKey<(AnnotatedString) -> Boolean>("InsertTextAtCursor")
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 421
+    endLine: 455
+    sha256: fb4abdd1ee6a93743bc8119bf0f12e8f35c06e0daaf5fd2c00df5e78b25e8c57
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           /** @see SemanticsPropertyReceiver.onImeAction */
           public val OnImeAction: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("PerformImeAction")
@@ -1724,16 +1758,6 @@ sources:
           @Suppress("unused")
           @Deprecated(
               message = "Use `SemanticsActions.OnImeAction` instead.",
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 421
-    endLine: 455
-    sha256: 7a6868912a7184e8465e82f3b7ee6538354a94d133647b76f89c64664e7b4a9f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               replaceWith =
                   ReplaceWith(
                       "OnImeAction",
@@ -1760,7 +1784,17 @@ sources:
           /** @see SemanticsPropertyReceiver.expand */
           public val Expand: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("Expand")
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-456-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 456
+    endLine: 490
+    sha256: 16ed64388ca040330acb6f32c7cad78add2413e75bfd153be9996f2bd43f9479
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           /** @see SemanticsPropertyReceiver.collapse */
           public val Collapse: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("Collapse")
@@ -1768,16 +1802,7 @@ sources:
           /** @see SemanticsPropertyReceiver.dismiss */
           public val Dismiss: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("Dismiss")
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-456-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 456
-    endLine: 490
-    sha256: a50eab0004ec9f929c20bcf41aeb4bc3bfdc3b4cf0c0c79d5155338d14eda94c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
           /** @see SemanticsPropertyReceiver.requestFocus */
           public val RequestFocus: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("RequestFocus")
@@ -1804,7 +1829,17 @@ sources:
           /** @see SemanticsPropertyReceiver.pageRight */
           public val PageRight: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
               ActionPropertyKey<() -> Boolean>("PageRight")
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 491
+    endLine: 525
+    sha256: f331c0604a10f3a5c61e337f6bd798240e7942861ebb3d3e9707dba4823d71b7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           /** @see SemanticsPropertyReceiver.getScrollViewportLength */
           public val GetScrollViewportLength:
               SemanticsPropertyKey<AccessibilityAction<(MutableList<Float>) -> Boolean>> =
@@ -1812,18 +1847,8 @@ sources:
       }
 
       /**
-       * SemanticsPropertyKey is the infrastructure for setting key/value pairs inside semantics blocks in
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 491
-    endLine: 525
-    sha256: d7623fdcd1d345befeb9a4c447b4f355c97eaaa58da2389ebb4dda337a8f1ac5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-       * a type-safe way. Each key has one particular statically defined value type T.
+       * [SemanticsPropertyKey] is the infrastructure for setting key/value pairs inside semantics blocks
+       * in a type-safe way. Each key has one particular statically defined value type T.
        */
       public class SemanticsPropertyKey<T>(
           /** The name of the property. Should be the same as the constant from which it is accessed. */
@@ -1849,24 +1874,25 @@ sources:
            */
           internal var isImportantForAccessibility = false
               private set
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-526-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 526
+    endLine: 560
+    sha256: 1ebb0bf401d0dd9d896857cdadbe0d66957b457a291f25d32efba7e1303eb6d0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           /**
            * If this value is non-null, this semantics property will be exposed as an accessibility extra
-           * via AccessibilityNodeInfo.getExtras with this value used as the key for the extra.
+           * via `AccessibilityNodeInfo.getExtras` with this value used as the key for the extra.
            */
           @ExperimentalComposeUiHostApi
           public var accessibilityExtraKey: String? = null
               internal set
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-526-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 526
-    endLine: 560
-    sha256: 408daabdf94df8cd9f2cc244e05c35bbd9fc71ef3f62ba585e0e08e1d7bd1cf1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
           internal constructor(name: String, isImportantForAccessibility: Boolean) : this(name) {
               this.isImportantForAccessibility = isImportantForAccessibility
           }
@@ -1885,14 +1911,24 @@ sources:
           /**
            * Method implementing the semantics merge policy of a particular key.
            *
-           * When mergeDescendants is set on a semantics node, then this function will called for each
+           * When `mergeDescendants` is set on a semantics node, then this function will called for each
            * descendant node of a given key in depth-first-search order. The parent value accumulates the
            * result of merging the values seen so far, similar to reduce().
            *
            * The default implementation returns the parent value if one exists, otherwise uses the child
-           * element. This means by default, a SemanticsNode with mergeDescendants = true winds up with
-           * the first value found for each key in its subtree in depth-first-search order.
+           * element. This means by default, a [SemanticsNode] with `mergeDescendants` = true winds up
+           * with the first value found for each key in its subtree in depth-first-search order.
            */
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 561
+    endLine: 595
+    sha256: 27014cb92c6508be66b0902aa3d6f5a9de3c4aaec99a1b3589deab270364ff1a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           public fun merge(parentValue: T?, childValue: T): T? {
               return mergePolicy(parentValue, childValue)
           }
@@ -1902,16 +1938,6 @@ sources:
           // TODO(KT-32770): Cannot deprecate this either as the getter is considered called by "by"
           public final operator fun getValue(
               thisRef: SemanticsPropertyReceiver,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 561
-    endLine: 595
-    sha256: dc72a39859cd33056b270aeb9e333e34fcf16b9b95501b4d370cbb4b7d77f3a4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               property: KProperty<*>,
           ): T {
               return throwSemanticsGetNotSupported()
@@ -1938,6 +1964,16 @@ sources:
       }
 
       @Suppress("NOTHING_TO_INLINE")
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-596-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 596
+    endLine: 630
+    sha256: 8832e352283802a9bb2128ba6bcbfb4a044f87b1696222ae1527c88a488a6d7c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       // inline to avoid different static initialization order on different targets.
       // See https://youtrack.jetbrains.com/issue/KT-65040 for more information.
       internal inline fun <T> AccessibilityKey(name: String) =
@@ -1947,16 +1983,6 @@ sources:
       // inline to avoid different static initialization order on different targets
       // See https://youtrack.jetbrains.com/issue/KT-65040 for more information.
       internal inline fun <T> AccessibilityKey(name: String, noinline mergePolicy: (T?, T) -> T?) =
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-596-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 596
-    endLine: 630
-    sha256: 1364ac535a76201a6bab25a2613def3dcb6417d5ed39521dc9b924f14d769e28
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           SemanticsPropertyKey(name = name, isImportantForAccessibility = true, mergePolicy = mergePolicy)
 
       /**
@@ -1966,9 +1992,9 @@ sources:
        * @param action The function to invoke when this action is performed. The function should return a
        *   boolean result indicating whether the action is successfully handled. For example, a scroll
        *   forward action should return false if the widget is not enabled or has reached the end of the
-       *   list. If multiple semantics blocks with the same AccessibilityAction are provided, the
-       *   resulting AccessibilityAction's label/action will be the label/action of the outermost modifier
-       *   with this key and nonnull label/action, or null if no nonnull label/action is found.
+       *   list. If multiple semantics blocks with the same [AccessibilityAction] are provided, the
+       *   resulting [AccessibilityAction]'s label/action will be the label/action of the outermost
+       *   modifier with this key and nonnull label/action, or null if no nonnull label/action is found.
        */
       public class AccessibilityAction<T : Function<Boolean>>(
           public val label: String?,
@@ -1983,7 +2009,17 @@ sources:
 
               return true
           }
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 631
+    endLine: 665
+    sha256: 8cf0f856ca3c60dbf773a83250f7b98fa5c1bf85caa5f6d8cd177b7477e7f5c0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           override fun hashCode(): Int {
               var result = label?.hashCode() ?: 0
               result = 31 * result + action.hashCode()
@@ -1992,24 +2028,18 @@ sources:
 
           override fun toString(): String {
               return "AccessibilityAction(label=$label, action=$action)"
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 631
-    endLine: 665
-    sha256: 288b724bfa6eceb408f72905503791da35f4fd848cd1517a6e437e15acb930a1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           }
       }
 
       @Suppress("NOTHING_TO_INLINE")
       // inline to break static initialization cycle issue
-      private inline fun <T : Function<Boolean>> ActionPropertyKey(name: String) =
-          AccessibilityKey<AccessibilityAction<T>>(
+      private inline fun <T : Function<Boolean>> ActionPropertyKey(
+          name: String,
+          isImportantForAccessibility: Boolean = true,
+      ) =
+          SemanticsPropertyKey<AccessibilityAction<T>>(
               name = name,
+              isImportantForAccessibility = isImportantForAccessibility,
               mergePolicy = { parentValue, childValue ->
                   AccessibilityAction(
                       parentValue?.label ?: childValue.label,
@@ -2024,6 +2054,16 @@ sources:
        * @param label The description of this action
        * @param action The function to invoke when this action is performed. The function should have no
        *   arguments and return a boolean result indicating whether the action is successfully handled.
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-666-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 666
+    endLine: 700
+    sha256: c546c93d21cfe1f8fcdb456cb683691218e6372a12a0ad8da6e883626fa6a4d8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        */
       public class CustomAccessibilityAction(public val label: String, public val action: () -> Boolean) {
           override fun equals(other: Any?): Boolean {
@@ -2037,16 +2077,6 @@ sources:
           }
 
           override fun hashCode(): Int {
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-666-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 666
-    endLine: 700
-    sha256: 5bed765c37432faa2ef6861b8c6895699257c0d76e440f5cf5238c95a9bfa3f2
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               var result = label.hashCode()
               result = 31 * result + action.hashCode()
               return result
@@ -2061,7 +2091,7 @@ sources:
        * Accessibility range information, to represent the status of a progress bar or seekable progress
        * bar.
        *
-       * @param current current value in the range. Must not be NaN.
+       * @param current current value in the range. Must not be `NaN`.
        * @param range range of this node
        * @param steps if greater than `0`, specifies the number of discrete values, evenly distributed
        *   between across the whole value range. If `0`, any value from the range specified can be chosen.
@@ -2069,6 +2099,16 @@ sources:
        */
       public class ProgressBarRangeInfo(
           public val current: Float,
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-701-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 701
+    endLine: 735
+    sha256: 35a0f5ffea59ca3d9dfecde09776d4387652e2d3a0a3b66983fff9cfc5103fed
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           public val range: ClosedFloatingPointRange<Float>,
           /*@IntRange(from = 0)*/
           public val steps: Int = 0,
@@ -2081,16 +2121,7 @@ sources:
               /** Accessibility range information to present indeterminate progress bar */
               public val Indeterminate: ProgressBarRangeInfo = ProgressBarRangeInfo(0f, 0f..0f)
           }
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-701-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 701
-    endLine: 735
-    sha256: dd737a2d1245c6f8725f7efb4f2ce1b0360f2b8ae0c944f7d890a99e990e28d1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+
           override fun equals(other: Any?): Boolean {
               if (this === other) return true
               if (other !is ProgressBarRangeInfo) return false
@@ -2113,18 +2144,6 @@ sources:
               return "ProgressBarRangeInfo(current=$current, range=$range, steps=$steps)"
           }
       }
-
-      /**
-       * Information about the collection.
-       *
-       * A collection of items has [rowCount] rows and [columnCount] columns. For example, a vertical list
-       * is a collection with one column, as many rows as the list items that are important for
-       * accessibility; A table is a collection with several rows and several columns.
-       *
-       * @param rowCount the number of rows in the collection, or -1 if unknown
-       * @param columnCount the number of columns in the collection, or -1 if unknown
-       */
-      public class CollectionInfo(public val rowCount: Int, public val columnCount: Int) {
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-71-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
@@ -2171,14 +2190,27 @@ sources:
           public val IsContainer: SemanticsPropertyKey<Boolean> = AccessibilityKey<Boolean>("IsContainer")
   - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
     startLine: 736
     endLine: 770
-    sha256: eb0f87becbf4bd700a72325ba361cd0dc97d651118c4ccd25cdf00173e073dbb
+    sha256: e409f860e6ed54d11a179361e1fdb13bfbf4496419d05444f3658ef1a29102dd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      
+      /**
+       * Information about the collection.
+       *
+       * A collection of items has [rowCount] rows and [columnCount] columns. For example, a vertical list
+       * is a collection with one column, as many rows as the list items that are important for
+       * accessibility; A table is a collection with several rows and several columns.
+       *
+       * @param rowCount the number of rows in the collection, or -1 if unknown
+       * @param columnCount the number of columns in the collection, or -1 if unknown
+       */
+      public class CollectionInfo(public val rowCount: Int, public val columnCount: Int) {
+
           override fun equals(other: Any?): Boolean {
               if (this === other) return true
               if (other !is CollectionInfo) return false
@@ -2201,6 +2233,16 @@ sources:
       }
 
       /**
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-771-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 771
+    endLine: 805
+    sha256: 4381856eaebd20b16b0ca142eded16ae96601dcd82b9935ed7956317257a896d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * Information about the item of a collection.
        *
        * A collection item is contained in a collection, it starts at a given [rowIndex] and [columnIndex]
@@ -2214,16 +2256,6 @@ sources:
        */
       public class CollectionItemInfo(
           public val rowIndex: Int,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-771-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 771
-    endLine: 805
-    sha256: 23117251d1103a91f229d6358c0a0d450a1ccdfaf097907656f310ea2bc5077e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           public val rowSpan: Int,
           public val columnIndex: Int,
           public val columnSpan: Int,
@@ -2246,6 +2278,16 @@ sources:
               result = 31 * result + columnIndex.hashCode()
               result = 31 * result + columnSpan.hashCode()
               return result
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 806
+    endLine: 840
+    sha256: cf780d14e6ce268cb08b60e255bea69b8f313f6936c98fe7f1a59dd6d41abf62
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           override fun toString(): String {
@@ -2259,16 +2301,6 @@ sources:
        * @param value current 0-based scroll position value (either in pixels, or lazy-item count)
        * @param maxValue maximum bound for [value], or [Float.POSITIVE_INFINITY] if still unknown
        * @param reverseScrolling for horizontal scroll, when this is `true`, 0 [value] will mean right,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 806
-    endLine: 840
-    sha256: b5c354563dbc8df861cd417dcc6719005755ecfa7b9d765a831ccc49e6491d71
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   when`false`, 0 [value] will mean left. For vertical scroll, when this is `true`, 0 [value] will
        *   mean bottom, when `false`, 0 [value] will mean top
        */
@@ -2291,6 +2323,16 @@ sources:
        * On Android, this semantics property is only supported on SDK >= 37.
        *
        * @param isCommittedByInputMethodEditor whether the current text was committed by an input method
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-841-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 841
+    endLine: 875
+    sha256: 8901e452fa2439130f08fa2179a1126a8168da7e4173e4d34e9685d3551bd7e4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *   editor done by the user, will stay false if the committed text was done programmatically, e.g.
        *   via Accessibility service.
        * @param isTransliterationSuggestionSelected whether a replacement text suggestion is selected to
@@ -2304,16 +2346,6 @@ sources:
        */
       public class InputTextSuggestionState(
           public val isCommittedByInputMethodEditor: Boolean = false,
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-841-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 841
-    endLine: 875
-    sha256: a2f4d7986ae87e8566b834d8f72f667193656421bac58bc073a3c6f51edfe3f1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           public val isTransliterationSuggestionSelected: Boolean = false,
       ) {
           override fun toString(): String =
@@ -2336,7 +2368,17 @@ sources:
 
               return true
           }
-
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 876
+    endLine: 910
+    sha256: d57cb3553faa7ef83f6912634afd5924dfd7090dac33cca1a1777bed2544a4b5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+      
           @Suppress("unused")
           @Deprecated(
               message = "Use the new constructor that accepts the [isSuggestionSelected] parameter",
@@ -2349,16 +2391,6 @@ sources:
 
       /**
        * The type of user interface element. Accessibility services might use this to describe the element
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 876
-    endLine: 910
-    sha256: 5de21d786988274573ed288b5a2160dd6dd282ebbe59ada38c823e4e8208f5ac
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * or do customizations. Most roles can be automatically resolved by the semantics properties of
        * this element. But some elements with subtle differences need an exact role. If an exact role is
        * not listed, [SemanticsPropertyReceiver.role] should not be set and the framework will
@@ -2381,6 +2413,16 @@ sources:
                * [SemanticsProperties.Disabled], [SemanticsProperties.StateDescription],
                * [SemanticsActions.OnClick]
                */
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 911
+    endLine: 945
+    sha256: 172eacb4daf7b6184f9574da9ec652cc15487e4739c0494a5d522db6da3e64be
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               public val Checkbox: Role
                   get() = Role(1)
 
@@ -2394,18 +2436,8 @@ sources:
                   get() = Role(2)
 
               /**
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 911
-    endLine: 945
-    sha256: 2feb125f4b8b1d7a7bd829726b1a03fdefd95f044c852630c321833101db3f88
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-               * This element is a RadioButton which is a component to represent two states, selected and
-               * not selected. Associated semantics properties for accessibility:
+               * This element is a [RadioButton] which is a component to represent two states, selected
+               * and not selected. Associated semantics properties for accessibility:
                * [SemanticsProperties.Disabled], [SemanticsProperties.StateDescription],
                * [SemanticsActions.OnClick]
                */
@@ -2426,6 +2458,16 @@ sources:
                * [SemanticsProperties.ContentDescription]
                */
               public val Image: Role
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-946-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 946
+    endLine: 980
+    sha256: 887516b21b47ce45250dfed250f25d6365f6fc3b2de9cef477ad8a263b26bafb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   get() = Role(5)
 
               /**
@@ -2439,16 +2481,6 @@ sources:
                * This element is a value picker. It should support the following accessibility actions to
                * enable selection of the next and previous values:
                *
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-946-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 946
-    endLine: 980
-    sha256: 305495f5c8f7491d9391a486c41b177b3e400eb317a40d80a64a0f5f34c3bbbf
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                * [android.view.accessibility.AccessibilityNodeInfo.ACTION_SCROLL_FORWARD]: Select the next
                * value.
                *
@@ -2471,6 +2503,16 @@ sources:
                */
               public val Carousel: Role
                   get() = Role(8)
+  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-981-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
+    startLine: 981
+    endLine: 1015
+    sha256: 9dc6975c55fbeab5385976dba4859ca3984fa4afcb8b820bf2894217ad621f80
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           public override fun toString(): String =
@@ -2484,16 +2526,6 @@ sources:
                   DropdownList -> "DropdownList"
                   ValuePicker -> "Picker"
                   Carousel -> "Carousel"
-  - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-981-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt
-    startLine: 981
-    endLine: 1015
-    sha256: 9071e118f7b4df89afc1755dc293b22f58b6444887c6eb076d340a7ceef40026
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   else -> "Unknown"
               }
       }
@@ -2516,19 +2548,6 @@ sources:
 
               /**
                * Live region mode specifying that accessibility services should interrupt ongoing speech
-               * to immediately announce changes to this node.
-               */
-              public val Assertive: LiveRegionMode
-                  get() = LiveRegionMode(1)
-          }
-
-          public override fun toString(): String =
-              when (this) {
-                  Polite -> "Polite"
-                  Assertive -> "Assertive"
-                  else -> "Unknown"
-              }
-      }
 compose:
   id: live-androidx-ui-ui-ui-semantics-semanticsproperties
   artifact: androidx.compose.ui:ui
@@ -2548,9 +2567,9 @@ compose:
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsPropertyKey
+        - androidx.compose.ui.semantics.LiveRegionMode
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.contentDescription
-        - androidx.compose.ui.semantics.hintText
         - androidx.compose.ui.semantics.text
       requires:
         - artifact: androidx.compose.ui:ui
@@ -2564,10 +2583,10 @@ compose:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.ProgressBarRangeInfo
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.hintText
         - androidx.compose.ui.semantics.stateDescription
         - androidx.compose.ui.semantics.backgroundColor
         - androidx.compose.ui.semantics.progressBarRangeInfo
-        - androidx.compose.ui.semantics.heading
         - androidx.compose.ui.semantics.text
       requires:
         - artifact: androidx.compose.ui:ui
@@ -2595,11 +2614,10 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1086–1120)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
-        - androidx.compose.ui.semantics.SemanticsActions
+        - androidx.compose.ui.semantics.ProgressBarRangeInfo
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.heading
         - androidx.compose.ui.semantics.textEntryKey
-        - androidx.compose.ui.semantics.paneTitle
-        - androidx.compose.ui.semantics.disabled
         - androidx.compose.ui.semantics.text
       requires:
         - artifact: androidx.compose.ui:ui
@@ -2611,11 +2629,12 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1121–1155)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
+        - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.LiveRegionMode
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.paneTitle
         - androidx.compose.ui.semantics.disabled
         - androidx.compose.ui.semantics.liveRegion
-        - androidx.compose.ui.semantics.focused
         - androidx.compose.ui.semantics.text
       requires:
         - artifact: androidx.compose.ui:ui
@@ -2628,9 +2647,9 @@ compose:
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.focused
         - androidx.compose.ui.semantics.isContainer
         - androidx.compose.ui.semantics.isTraversalGroup
-        - androidx.compose.ui.semantics.isSensitiveData
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2642,6 +2661,7 @@ compose:
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.isSensitiveData
         - androidx.compose.ui.semantics.invisibleToUser
         - androidx.compose.ui.semantics.hideFromAccessibility
       requires:
@@ -2655,10 +2675,9 @@ compose:
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.hideFromAccessibility
         - androidx.compose.ui.semantics.contentType
         - androidx.compose.ui.semantics.contentDataType
-        - androidx.compose.ui.semantics.fillableData
-        - androidx.compose.ui.semantics.onFillData
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2672,10 +2691,10 @@ compose:
         - androidx.compose.ui.semantics.ScrollAxisRange
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.isTraversalGroup
+        - androidx.compose.ui.semantics.fillableData
         - androidx.compose.ui.semantics.traversalIndex
         - androidx.compose.ui.semantics.horizontalScrollAxisRange
-        - androidx.compose.ui.semantics.verticalScrollAxisRange
-        - androidx.compose.ui.semantics.popup
+        - androidx.compose.ui.semantics.onFillData
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2686,13 +2705,14 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1296–1330)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
+        - androidx.compose.ui.semantics.ScrollAxisRange
         - androidx.compose.ui.semantics.Role
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.verticalScrollAxisRange
+        - androidx.compose.ui.semantics.popup
         - androidx.compose.ui.semantics.dialog
         - androidx.compose.ui.semantics.role
         - androidx.compose.ui.semantics.testTag
-        - androidx.compose.ui.semantics.text
-        - androidx.compose.ui.semantics.editableText
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2705,10 +2725,10 @@ compose:
         - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.testTag
         - androidx.compose.ui.semantics.text
         - androidx.compose.ui.semantics.textSubstitution
         - androidx.compose.ui.semantics.isShowingTextSubstitution
-        - androidx.compose.ui.semantics.inputText
         - androidx.compose.ui.semantics.editableText
         - androidx.compose.ui.semantics.password
       requires:
@@ -2721,15 +2741,14 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1366–1400)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
-        - androidx.compose.ui.semantics.CollectionInfo
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.inputText
+        - androidx.compose.ui.semantics.editableText
         - androidx.compose.ui.semantics.textSelectionRange
         - androidx.compose.ui.semantics.textCompositionRange
         - androidx.compose.ui.semantics.imeAction
-        - androidx.compose.ui.semantics.selected
-        - androidx.compose.ui.semantics.collectionInfo
-        - androidx.compose.ui.semantics.collectionItemInfo
+        - androidx.compose.ui.semantics.password
         - androidx.compose.ui.semantics.onImeAction
       requires:
         - artifact: androidx.compose.ui:ui
@@ -2741,17 +2760,14 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1401–1435)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
+        - androidx.compose.ui.semantics.CollectionInfo
         - androidx.compose.ui.semantics.CollectionItemInfo
-        - androidx.compose.ui.semantics.InputTextSuggestionState
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
         - androidx.compose.ui.semantics.selected
         - androidx.compose.ui.semantics.collectionInfo
         - androidx.compose.ui.semantics.collectionItemInfo
         - androidx.compose.ui.semantics.toggleableState
-        - androidx.compose.ui.semantics.inputTextSuggestionState
-        - androidx.compose.ui.semantics.isEditable
-        - androidx.compose.ui.semantics.password
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2777,10 +2793,13 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1436–1470)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
+        - androidx.compose.ui.semantics.InputTextSuggestionState
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.selected
+        - androidx.compose.ui.semantics.inputTextSuggestionState
+        - androidx.compose.ui.semantics.isEditable
         - androidx.compose.ui.semantics.password
-        - androidx.compose.ui.semantics.error
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2791,17 +2810,14 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1471–1505)
       aliases:
         - androidx.compose.ui.semantics.SemanticsProperties
-        - androidx.compose.ui.semantics.SemanticsActions
-        - androidx.compose.ui.semantics.CustomAccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
-        - androidx.compose.ui.semantics.selected
         - androidx.compose.ui.semantics.collectionInfo
+        - androidx.compose.ui.semantics.password
+        - androidx.compose.ui.semantics.error
         - androidx.compose.ui.semantics.indexForKey
         - androidx.compose.ui.semantics.maxTextLength
         - androidx.compose.ui.semantics.shape
-        - androidx.compose.ui.semantics.selectableGroup
-        - androidx.compose.ui.semantics.customActions
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2811,12 +2827,16 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1506
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1506–1540)
       aliases:
+        - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
+        - androidx.compose.ui.semantics.CustomAccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.selected
+        - androidx.compose.ui.semantics.selectableGroup
+        - androidx.compose.ui.semantics.customActions
         - androidx.compose.ui.semantics.getTextLayoutResult
         - androidx.compose.ui.semantics.onClick
-        - androidx.compose.ui.semantics.onLongClick
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2831,6 +2851,7 @@ compose:
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.horizontalScrollAxisRange
         - androidx.compose.ui.semantics.verticalScrollAxisRange
+        - androidx.compose.ui.semantics.onLongClick
         - androidx.compose.ui.semantics.scrollBy
         - androidx.compose.ui.semantics.scrollByOffset
       requires:
@@ -2847,9 +2868,11 @@ compose:
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.contentType
         - androidx.compose.ui.semantics.contentDataType
+        - androidx.compose.ui.semantics.horizontalScrollAxisRange
+        - androidx.compose.ui.semantics.verticalScrollAxisRange
+        - androidx.compose.ui.semantics.scrollBy
+        - androidx.compose.ui.semantics.scrollByOffset
         - androidx.compose.ui.semantics.scrollToIndex
-        - androidx.compose.ui.semantics.onAutofillText
-        - androidx.compose.ui.semantics.onFillData
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2862,10 +2885,9 @@ compose:
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
-        - androidx.compose.ui.semantics.progressBarRangeInfo
         - androidx.compose.ui.semantics.fillableData
+        - androidx.compose.ui.semantics.onAutofillText
         - androidx.compose.ui.semantics.onFillData
-        - androidx.compose.ui.semantics.setProgress
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2878,10 +2900,10 @@ compose:
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.progressBarRangeInfo
         - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.setProgress
         - androidx.compose.ui.semantics.setText
-        - androidx.compose.ui.semantics.setTextSubstitution
-        - androidx.compose.ui.semantics.showTextSubstitution
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2895,8 +2917,8 @@ compose:
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.setTextSubstitution
         - androidx.compose.ui.semantics.showTextSubstitution
-        - androidx.compose.ui.semantics.clearTextSubstitution
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2906,14 +2928,13 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1716
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1716–1750)
       aliases:
-        - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
         - androidx.compose.ui.semantics.selected
+        - androidx.compose.ui.semantics.clearTextSubstitution
         - androidx.compose.ui.semantics.insertTextAtCursor
-        - androidx.compose.ui.semantics.onImeAction
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2923,14 +2944,13 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1751
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1751–1785)
       aliases:
+        - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
-        - androidx.compose.ui.semantics.textSelectionRange
         - androidx.compose.ui.semantics.onImeAction
         - androidx.compose.ui.semantics.performImeAction
-        - androidx.compose.ui.semantics.setSelection
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2956,11 +2976,12 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1786
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1786–1820)
       aliases:
-        - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.textSelectionRange
+        - androidx.compose.ui.semantics.setSelection
         - androidx.compose.ui.semantics.copyText
         - androidx.compose.ui.semantics.cutText
       requires:
@@ -2972,6 +2993,7 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1821
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1821–1855)
       aliases:
+        - androidx.compose.ui.semantics.SemanticsProperties
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
@@ -2979,7 +3001,6 @@ compose:
         - androidx.compose.ui.semantics.pasteText
         - androidx.compose.ui.semantics.expand
         - androidx.compose.ui.semantics.collapse
-        - androidx.compose.ui.semantics.dismiss
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -2991,11 +3012,10 @@ compose:
       aliases:
         - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.AccessibilityAction
-        - androidx.compose.ui.semantics.Role
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.collapse
         - androidx.compose.ui.semantics.dismiss
         - androidx.compose.ui.semantics.requestFocus
-        - androidx.compose.ui.semantics.pageUp
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3009,8 +3029,8 @@ compose:
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.Role
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.pageUp
         - androidx.compose.ui.semantics.pageDown
-        - androidx.compose.ui.semantics.pageLeft
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3024,8 +3044,8 @@ compose:
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.Role
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.pageLeft
         - androidx.compose.ui.semantics.pageRight
-        - androidx.compose.ui.semantics.getScrollViewportLength
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3033,8 +3053,12 @@ compose:
         - live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1926-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1961
-      title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1961–1963)
-      aliases: []
+      title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1961–1976)
+      aliases:
+        - androidx.compose.ui.semantics.SemanticsActions
+        - androidx.compose.ui.semantics.AccessibilityAction
+        - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.getScrollViewportLength
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3067,7 +3091,6 @@ compose:
         - androidx.compose.ui.semantics.editableText
         - androidx.compose.ui.semantics.textSelectionRange
         - androidx.compose.ui.semantics.textCompositionRange
-        - androidx.compose.ui.semantics.selected
         - androidx.compose.ui.semantics.onImeAction
       requires:
         - artifact: androidx.compose.ui:ui
@@ -3082,6 +3105,7 @@ compose:
         - androidx.compose.ui.semantics.InputTextSuggestionState
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.backgroundColor
+        - androidx.compose.ui.semantics.selected
         - androidx.compose.ui.semantics.toggleableState
         - androidx.compose.ui.semantics.inputTextSuggestionState
         - androidx.compose.ui.semantics.isEditable
@@ -3105,7 +3129,6 @@ compose:
         - androidx.compose.ui.semantics.shape
         - androidx.compose.ui.semantics.getTextLayoutResult
         - androidx.compose.ui.semantics.onClick
-        - androidx.compose.ui.semantics.onLongClick
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3119,12 +3142,11 @@ compose:
         - androidx.compose.ui.semantics.SemanticsPropertyKey
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.onLongClick
         - androidx.compose.ui.semantics.scrollBy
         - androidx.compose.ui.semantics.scrollByOffset
         - androidx.compose.ui.semantics.scrollToIndex
         - androidx.compose.ui.semantics.onFillData
-        - androidx.compose.ui.semantics.setProgress
-        - androidx.compose.ui.semantics.setSelection
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3151,16 +3173,16 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 386–420)
       aliases:
-        - androidx.compose.ui.semantics.SemanticsActions
         - androidx.compose.ui.semantics.SemanticsPropertyKey
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.setProgress
         - androidx.compose.ui.semantics.setText
         - androidx.compose.ui.semantics.setTextSubstitution
         - androidx.compose.ui.semantics.showTextSubstitution
         - androidx.compose.ui.semantics.clearTextSubstitution
         - androidx.compose.ui.semantics.insertTextAtCursor
-        - androidx.compose.ui.semantics.onImeAction
+        - androidx.compose.ui.semantics.setSelection
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3174,13 +3196,12 @@ compose:
         - androidx.compose.ui.semantics.SemanticsPropertyKey
         - androidx.compose.ui.semantics.AccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+        - androidx.compose.ui.semantics.onImeAction
         - androidx.compose.ui.semantics.performImeAction
         - androidx.compose.ui.semantics.copyText
         - androidx.compose.ui.semantics.cutText
         - androidx.compose.ui.semantics.pasteText
         - androidx.compose.ui.semantics.expand
-        - androidx.compose.ui.semantics.collapse
-        - androidx.compose.ui.semantics.dismiss
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3195,12 +3216,13 @@ compose:
         - androidx.compose.ui.semantics.CustomAccessibilityAction
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.customActions
+        - androidx.compose.ui.semantics.collapse
+        - androidx.compose.ui.semantics.dismiss
         - androidx.compose.ui.semantics.requestFocus
         - androidx.compose.ui.semantics.pageUp
         - androidx.compose.ui.semantics.pageDown
         - androidx.compose.ui.semantics.pageLeft
         - androidx.compose.ui.semantics.pageRight
-        - androidx.compose.ui.semantics.getScrollViewportLength
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3211,7 +3233,10 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 491–525)
       aliases:
         - androidx.compose.ui.semantics.SemanticsPropertyKey
+        - androidx.compose.ui.semantics.AccessibilityAction
+        - androidx.compose.ui.semantics.SemanticsPropertyReceiver
         - androidx.compose.ui.semantics.testTag
+        - androidx.compose.ui.semantics.getScrollViewportLength
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3220,8 +3245,7 @@ compose:
       relatedIds: []
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-526
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 526–560)
-      aliases:
-        - androidx.compose.ui.semantics.SemanticsPropertyReceiver
+      aliases: []
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3231,7 +3255,6 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 561–595)
       aliases:
-        - androidx.compose.ui.semantics.SemanticsPropertyKey
         - androidx.compose.ui.semantics.SemanticsPropertyReceiver
       requires:
         - artifact: androidx.compose.ui:ui
@@ -3253,8 +3276,8 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 631–665)
       aliases:
+        - androidx.compose.ui.semantics.SemanticsPropertyKey
         - androidx.compose.ui.semantics.AccessibilityAction
-        - androidx.compose.ui.semantics.CustomAccessibilityAction
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3276,7 +3299,6 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 701–735)
       aliases:
         - androidx.compose.ui.semantics.ProgressBarRangeInfo
-        - androidx.compose.ui.semantics.CollectionInfo
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3311,7 +3333,6 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 736–770)
       aliases:
         - androidx.compose.ui.semantics.CollectionInfo
-        - androidx.compose.ui.semantics.CollectionItemInfo
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3331,11 +3352,10 @@ compose:
     - id: live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 806–840)
       aliases:
+        - androidx.compose.ui.semantics.CollectionItemInfo
         - androidx.compose.ui.semantics.ScrollAxisRange
-        - androidx.compose.ui.semantics.InputTextSuggestionState
         - androidx.compose.ui.semantics.dialog
         - androidx.compose.ui.semantics.text
-        - androidx.compose.ui.semantics.selected
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3346,6 +3366,8 @@ compose:
       title: androidx.compose.ui.semantics SemanticsProperties.kt source (lines 841–875)
       aliases:
         - androidx.compose.ui.semantics.InputTextSuggestionState
+        - androidx.compose.ui.semantics.text
+        - androidx.compose.ui.semantics.selected
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -3450,10 +3472,23 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1-source](h
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1016–1050)
 
+         * to immediately announce changes to this node.
+         */
+        public val Assertive: LiveRegionMode
+            get() = LiveRegionMode(1)
+    }
+
+    public override fun toString(): String =
+        when (this) {
+            Polite -> "Polite"
+            Assertive -> "Assertive"
+            else -> "Unknown"
+        }
+}
 
 /**
- * SemanticsPropertyReceiver is the scope provided by semantics {} blocks, letting you set key/value
- * pairs primarily via extension functions.
+ * [SemanticsPropertyReceiver] is the scope provided by semantics {} blocks, letting you set
+ * key/value pairs primarily via extension functions.
  */
 public interface SemanticsPropertyReceiver {
     public operator fun <T> set(key: SemanticsPropertyKey<T>, value: T)
@@ -3472,6 +3507,11 @@ public interface SemanticsPropertyReceiver {
  */
 public var SemanticsPropertyReceiver.contentDescription: String
     get() = throwSemanticsGetNotSupported()
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1051–1085)
+
     set(value) {
         set(SemanticsProperties.ContentDescription, listOf(value))
     }
@@ -3485,11 +3525,6 @@ public var SemanticsPropertyReceiver.contentDescription: String
 public var SemanticsPropertyReceiver.hintText: String by SemanticsProperties.HintText
 
 /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1051–1085)
-
  * Developer-set state description of the semantics node.
  *
  * For example: on/off. If this not set, accessibility services will derive the state from other
@@ -3512,21 +3547,8 @@ public var SemanticsPropertyReceiver.backgroundColor: ColorProducer by
  * on a slider control, this will allow screen readers to communicate the slider's state.
  */
 public var SemanticsPropertyReceiver.progressBarRangeInfo: ProgressBarRangeInfo by
-    SemanticsProperties.ProgressBarRangeInfo
 
-/**
- * The node is marked as heading for accessibility.
- *
- * @see SemanticsProperties.Heading
- */
-public fun SemanticsPropertyReceiver.heading(): Unit {
-    this[SemanticsProperties.Heading] = Unit
-}
-
-/**
- * The node is marked as a text entry key for accessibility. This is used to indicate that this
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 106–140)
 
@@ -3570,6 +3592,19 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-106-source]
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1086–1120)
 
+    SemanticsProperties.ProgressBarRangeInfo
+
+/**
+ * The node is marked as heading for accessibility.
+ *
+ * @see SemanticsProperties.Heading
+ */
+public fun SemanticsPropertyReceiver.heading(): Unit {
+    this[SemanticsProperties.Heading] = Unit
+}
+
+/**
+ * The node is marked as a text entry key for accessibility. This is used to indicate that this
  * composable acts as a key within a text entry interface, such as a custom on-screen keyboard.
  * Accessibility services can use this information to provide a better experience for users
  * interacting with custom text input methods.
@@ -3592,6 +3627,11 @@ public fun SemanticsPropertyReceiver.textEntryKey(): Unit {
  * granular information to users when a pane's appearance or content changes.
  *
  * A pane acts like a window or fragment container: it can host interactive or clickable elements
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1121–1155)
+
  * inside it, but a node with [paneTitle] cannot be merged into an ancestor node. Placing a node
  * with [paneTitle] (or a component that sets [paneTitle] internally) inside a parent that merges
  * descendant semantics (such as `Modifier.semantics(mergeDescendants = true)`,
@@ -3605,11 +3645,6 @@ public var SemanticsPropertyReceiver.paneTitle: String by SemanticsProperties.Pa
 
 /**
  * Whether this semantics node is disabled. Note that proper [SemanticsActions] should still be
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1121–1155)
-
  * added when this property is set.
  *
  * @see SemanticsProperties.Disabled
@@ -3632,6 +3667,11 @@ public fun SemanticsPropertyReceiver.disabled(): Unit {
 public var SemanticsPropertyReceiver.liveRegion: LiveRegionMode by SemanticsProperties.LiveRegion
 
 /**
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1156–1190)
+
  * Whether this semantics node is focused. The presence of this property indicates this node is
  * focusable
  *
@@ -3645,11 +3685,6 @@ public var SemanticsPropertyReceiver.focused: Boolean by SemanticsProperties.Foc
  *
  * @see SemanticsProperties.IsContainer
  */
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1156–1190)
-
 @Deprecated("Use `isTraversalGroup` instead.", replaceWith = ReplaceWith("isTraversalGroup"))
 @Suppress("DEPRECATION")
 public var SemanticsPropertyReceiver.isContainer: Boolean by SemanticsProperties.IsContainer
@@ -3671,7 +3706,12 @@ public var SemanticsPropertyReceiver.isTraversalGroup: Boolean by
  *
  * This property allows the node to remain visible and interactive to Accessibility Services
  * declared as accessibility tools that assist users with disabilities, while simultaneously hiding
- * this node and its generated AccessibilityEvents from other Accessibility Services that are not
+ * this node and its generated `AccessibilityEvents` from other Accessibility Services that are not
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1191–1225)
+
  * declared as accessibility tools.
  *
  * If looking for a way to hide the node from all Accessibility Services then consider
@@ -3685,11 +3725,6 @@ public var SemanticsPropertyReceiver.isSensitiveData: Boolean by SemanticsProper
  * Whether this node is specially known to be invisible to the user.
  *
  * For example, if the node is currently occluded by a dark semitransparent pane above it, then for
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1191–1225)
-
  * all practical purposes the node is invisible to the user, but the system cannot automatically
  * determine that. To make the screen reader linear navigation skip over this type of invisible
  * node, this property can be set.
@@ -3712,6 +3747,11 @@ public fun SemanticsPropertyReceiver.invisibleToUser(): Unit {
  * If present, this node is considered hidden from accessibility services.
  *
  * For example, if the node is currently occluded by a dark semitransparent pane above it, then for
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1226–1260)
+
  * all practical purposes the node should not be announced to the user. Since the system cannot
  * automatically determine that, this property can be set to make the screen reader linear
  * navigation skip over this type of node.
@@ -3725,11 +3765,6 @@ public fun SemanticsPropertyReceiver.hideFromAccessibility(): Unit {
 }
 
 /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1226–1260)
-
  * Content field type information.
  *
  * This API can be used to indicate to Autofill services what _kind of field_ is associated with
@@ -3752,6 +3787,11 @@ public var SemanticsPropertyReceiver.contentDataType: ContentDataType by
 
 /**
  * The current value of a component that can be autofilled.
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1226-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1261–1295)
+
  *
  * This property is used to expose the component's current data *to* the autofill service. The
  * service can then read this value, for example, to save it for future autofill suggestions.
@@ -3765,17 +3805,12 @@ public var SemanticsPropertyReceiver.contentDataType: ContentDataType by
 public var SemanticsPropertyReceiver.fillableData: FillableData by SemanticsProperties.FillableData
 
 /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1226-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1261–1295)
-
  * A value to manually control screenreader traversal order.
  *
  * This API can be used to customize TalkBack traversal order. When the `traversalIndex` property is
- * set on a traversalGroup or on a screenreader-focusable node, then the sorting algorithm will
- * prioritize nodes with smaller `traversalIndex`s earlier. The default traversalIndex value is
- * zero, and traversalIndices are compared at a peer level.
+ * set on a `traversalGroup` or on a screenreader-focusable node, then the sorting algorithm will
+ * prioritize nodes with smaller `traversalIndex`s earlier. The default [traversalIndex] value is
+ * zero, and `traversalIndices` are compared at a peer level.
  *
  * For example,` traversalIndex = -1f` can be used to force a top bar to be ordered earlier, and
  * `traversalIndex = 1f` to make a bottom bar ordered last, in the edge cases where this does not
@@ -3792,6 +3827,11 @@ public var SemanticsPropertyReceiver.horizontalScrollAxisRange: ScrollAxisRange 
     SemanticsProperties.HorizontalScrollAxisRange
 
 /** The vertical scroll state of this node if this node is scrollable. */
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1261-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1296–1330)
+
 public var SemanticsPropertyReceiver.verticalScrollAxisRange: ScrollAxisRange by
     SemanticsProperties.VerticalScrollAxisRange
 
@@ -3805,11 +3845,6 @@ public fun SemanticsPropertyReceiver.popup(): Unit {
 
 /**
  * Whether this element is a Dialog. Not to be confused with if this element is _part of_ a Dialog.
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1261-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1296–1330)
-
  */
 public fun SemanticsPropertyReceiver.dialog(): Unit {
     this[SemanticsProperties.IsDialog] = Unit
@@ -3831,7 +3866,12 @@ public var SemanticsPropertyReceiver.role: Role by SemanticsProperties.Role
  * - In Compose's built-in unit test framework, use with
  *   [onNodeWithTag][androidx.compose.ui.test.onNodeWithTag].
  * - For newer AccessibilityNodeInfo-based integration test frameworks, it can be matched in the
- *   extras with key "androidx.compose.ui.semantics.testTag"
+ *   extras with key "`androidx.compose.ui.semantics.testTag`"
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1296-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1331–1365)
+
  * - For legacy AccessibilityNodeInfo-based integration tests, it's optionally exposed as the
  *   resource id if [testTagsAsResourceId] is true (for matching with 'By.res' in UIAutomator).
  */
@@ -3845,11 +3885,6 @@ public var SemanticsPropertyReceiver.testTag: String by SemanticsProperties.Test
 public var SemanticsPropertyReceiver.text: AnnotatedString
     get() = throwSemanticsGetNotSupported()
     set(value) {
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1296-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1331–1365)
-
         set(SemanticsProperties.Text, listOf(value))
     }
 
@@ -3872,6 +3907,11 @@ public var SemanticsPropertyReceiver.isShowingTextSubstitution: Boolean by
  *
  * This is an actual user input of the fields, e.g. a real password, after any input transformations
  * that might change or reject that input have been applied. This value is not affected by visual
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1331-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1366–1400)
+
  * transformations.
  */
 public var SemanticsPropertyReceiver.inputText: AnnotatedString by SemanticsProperties.InputText
@@ -3884,11 +3924,6 @@ public var SemanticsPropertyReceiver.inputText: AnnotatedString by SemanticsProp
  */
 public var SemanticsPropertyReceiver.editableText: AnnotatedString by
     SemanticsProperties.EditableText
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1331-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1366–1400)
 
 /** Text selection range for the text field. */
 public var SemanticsPropertyReceiver.textSelectionRange: TextRange by
@@ -3912,6 +3947,11 @@ public var SemanticsPropertyReceiver.textCompositionRange: TextRange? by
 public var SemanticsPropertyReceiver.imeAction: ImeAction by SemanticsProperties.ImeAction
 
 /**
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1401–1435)
+
  * Whether this element is selected (out of a list of possible selections).
  *
  * The presence of this property indicates that the element is selectable.
@@ -3925,11 +3965,6 @@ public var SemanticsPropertyReceiver.selected: Boolean by SemanticsProperties.Se
  */
 public var SemanticsPropertyReceiver.collectionInfo: CollectionInfo by
     SemanticsProperties.CollectionInfo
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1401–1435)
-
 
 /**
  * This semantics marks node as an items of a collection and provides the required information.
@@ -3952,21 +3987,8 @@ public var SemanticsPropertyReceiver.toggleableState: ToggleableState by
  * This semantics provides the state of a text that has active suggestions. Text with suggestions
  * are typically associated with typing transliteration languages such as Chinese, Japanese, Korean
  * where multiple text replacement suggestions appear.
- *
- * It is used by accessibility services to determine what speech feedback should be announced as the
- * user is typing a transliteration text. For example, whether to announce that a replacement text
- * is selected.
- */
-public var SemanticsPropertyReceiver.inputTextSuggestionState: InputTextSuggestionState by
-    SemanticsProperties.InputTextSuggestionState
 
-/** Whether this semantics node is editable, e.g. an editable text field. */
-public var SemanticsPropertyReceiver.isEditable: Boolean by SemanticsProperties.IsEditable
-
-/**
- * Marks this semantics node as a password field (e.g. for credentials and sensitive text input).
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 141–175)
 
@@ -4011,6 +4033,19 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-141-source]
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1436–1470)
 
  *
+ * It is used by accessibility services to determine what speech feedback should be announced as the
+ * user is typing a transliteration text. For example, whether to announce that a replacement text
+ * is selected.
+ */
+public var SemanticsPropertyReceiver.inputTextSuggestionState: InputTextSuggestionState by
+    SemanticsProperties.InputTextSuggestionState
+
+/** Whether this semantics node is editable, e.g. an editable text field. */
+public var SemanticsPropertyReceiver.isEditable: Boolean by SemanticsProperties.IsEditable
+
+/**
+ * Marks this semantics node as a password field (e.g. for credentials and sensitive text input).
+ *
  * Setting password semantics identifies the node as a credential field, ensuring appropriate
  * handling for credential security, autofill, and speech masking. If the password text is visually
  * revealed to the user, pass [isPasswordObfuscated] as `false` to allow screen readers (such as
@@ -4032,6 +4067,11 @@ public fun SemanticsPropertyReceiver.password(isPasswordObfuscated: Boolean = tr
 }
 
 @Deprecated(message = "Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1471–1505)
+
 public fun SemanticsPropertyReceiver.password(): Unit {
     password(isPasswordObfuscated = true)
 }
@@ -4044,11 +4084,6 @@ public fun SemanticsPropertyReceiver.password(): Unit {
 public fun SemanticsPropertyReceiver.error(description: String): Unit {
     this[SemanticsProperties.Error] = description
 }
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1471–1505)
 
 /**
  * The index of an item identified by a given key. The key is usually defined during the creation of
@@ -4072,6 +4107,11 @@ public var SemanticsPropertyReceiver.shape: Shape by SemanticsProperties.Shape
  *
  * Unlike [collectionInfo] which marks a collection of any elements and asks developer to provide
  * all the required information like number of elements etc., this semantics will populate the
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1506–1540)
+
  * number of selectable elements automatically. Note that if you use this semantics with lazy
  * collections, it won't get the number of elements in the collection.
  *
@@ -4085,14 +4125,9 @@ public fun SemanticsPropertyReceiver.selectableGroup(): Unit {
 public var SemanticsPropertyReceiver.customActions: List<CustomAccessibilityAction> by
     SemanticsActions.CustomActions
 
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1506–1540)
-
 /**
  * Action to get a Text/TextField node's [TextLayoutResult]. The result is the first element of
- * layout (the argument of the AccessibilityAction).
+ * layout (the argument of the [AccessibilityAction]).
  *
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.GetTextLayoutResult] is called.
@@ -4112,6 +4147,11 @@ public fun SemanticsPropertyReceiver.getTextLayoutResult(
  */
 public fun SemanticsPropertyReceiver.onClick(
     label: String? = null,
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1541–1575)
+
     action: (() -> Boolean)?,
 ): Unit {
     this[SemanticsActions.OnClick] = AccessibilityAction(label, action)
@@ -4125,11 +4165,6 @@ public fun SemanticsPropertyReceiver.onClick(
  */
 public fun SemanticsPropertyReceiver.onLongClick(
     label: String? = null,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1541–1575)
-
     action: (() -> Boolean)?,
 ): Unit {
     this[SemanticsActions.OnLongClick] = AccessibilityAction(label, action)
@@ -4153,6 +4188,11 @@ public fun SemanticsPropertyReceiver.scrollBy(
     this[SemanticsActions.ScrollBy] = AccessibilityAction(label, action)
 }
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1576–1610)
+
+
 /**
  * Action to scroll by a specified amount and return how much of the offset was actually consumed.
  * E.g. if the node can't scroll at all in the given direction, [Offset.Zero] should be returned.
@@ -4165,11 +4205,6 @@ public fun SemanticsPropertyReceiver.scrollBy(
  * @param action Action to be performed when [SemanticsActions.ScrollByOffset] is called.
  */
 public fun SemanticsPropertyReceiver.scrollByOffset(
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1576–1610)
-
     action: suspend (offset: Offset) -> Offset
 ): Unit {
     this[SemanticsActions.ScrollByOffset] = action
@@ -4192,6 +4227,11 @@ public fun SemanticsPropertyReceiver.scrollToIndex(
  *
  * Expected to be used in conjunction with [contentType] and [contentDataType] properties.
  *
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1611–1645)
+
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.OnAutofillText] is called.
  */
@@ -4205,11 +4245,6 @@ public fun SemanticsPropertyReceiver.onAutofillText(
     action: ((AnnotatedString) -> Boolean)?,
 ): Unit {
     @Suppress("DEPRECATION")
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1611–1645)
-
     this[SemanticsActions.OnAutofillText] = AccessibilityAction(label, action)
 }
 
@@ -4232,12 +4267,17 @@ public fun SemanticsPropertyReceiver.onFillData(
     action: ((FillableData) -> Boolean)?,
 ): Unit {
     this[SemanticsActions.OnFillData] = AccessibilityAction(label, action)
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1646–1680)
+
 }
 
 /**
  * Action to set the current value of the progress bar.
  *
- * Expected to be used in conjunction with progressBarRangeInfo.
+ * Expected to be used in conjunction with [progressBarRangeInfo].
  *
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.SetProgress] is called.
@@ -4245,11 +4285,6 @@ public fun SemanticsPropertyReceiver.onFillData(
 public fun SemanticsPropertyReceiver.setProgress(
     label: String? = null,
     action: ((Float) -> Boolean)?,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1646–1680)
-
 ): Unit {
     this[SemanticsActions.SetProgress] = AccessibilityAction(label, action)
 }
@@ -4272,6 +4307,11 @@ public fun SemanticsPropertyReceiver.setText(
 /**
  * Action to set the text substitution of this node.
  *
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1681–1715)
+
  * Expected to be used on non-editable text.
  *
  * Note, this action doesn't show the text substitution. Please call
@@ -4285,11 +4325,6 @@ public fun SemanticsPropertyReceiver.setTextSubstitution(
     action: ((AnnotatedString) -> Boolean)?,
 ): Unit {
     this[SemanticsActions.SetTextSubstitution] = AccessibilityAction(label, action)
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1681–1715)
-
 }
 
 /**
@@ -4312,6 +4347,11 @@ public fun SemanticsPropertyReceiver.showTextSubstitution(
 /**
  * Action to clear the text substitution of this node.
  *
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1716–1750)
+
  * Expected to be used on non-editable text.
  *
  * @param label Optional label for this action.
@@ -4325,11 +4365,6 @@ public fun SemanticsPropertyReceiver.clearTextSubstitution(
 }
 
 /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1716–1750)
-
  * Action to insert text into this node at the current cursor position, or replacing the selection
  * if text is selected.
  *
@@ -4352,6 +4387,11 @@ public fun SemanticsPropertyReceiver.insertTextAtCursor(
  * Expected to be used on editable text fields.
  *
  * @param imeActionType The IME type, such as [ImeAction.Next] or [ImeAction.Search]
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1751–1785)
+
  * @param label Optional label for this action.
  * @param action Action to be performed when [SemanticsActions.OnImeAction] is called.
  * @see SemanticsProperties.ImeAction
@@ -4365,11 +4405,6 @@ public fun SemanticsPropertyReceiver.onImeAction(
     this[SemanticsProperties.ImeAction] = imeActionType
     this[SemanticsActions.OnImeAction] = AccessibilityAction(label, action)
 }
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1751–1785)
-
 
 // b/322269946
 @Suppress("unused")
@@ -4392,21 +4427,8 @@ public fun SemanticsPropertyReceiver.performImeAction(
 
 /**
  * Action to set text selection by character index range.
- *
- * If this action is provided, the selection data must be provided using [textSelectionRange].
- *
- * @param label Optional label for this action.
- * @param action Action to be performed when the [SemanticsActions.SetSelection] is called. The
- *   parameters to the action are: `startIndex`, `endIndex`, and whether the indices are relative to
- *   the original text or the transformed text (when a `VisualTransformation` is applied).
- */
-public fun SemanticsPropertyReceiver.setSelection(
-    label: String? = null,
-    action: ((startIndex: Int, endIndex: Int, relativeToOriginalText: Boolean) -> Boolean)?,
-): Unit {
-    this[SemanticsActions.SetSelection] = AccessibilityAction(label, action)
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 176–210)
 
@@ -4450,6 +4472,19 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-176-source]
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1786–1820)
 
+ *
+ * If this action is provided, the selection data must be provided using [textSelectionRange].
+ *
+ * @param label Optional label for this action.
+ * @param action Action to be performed when the [SemanticsActions.SetSelection] is called. The
+ *   parameters to the action are: `startIndex`, `endIndex`, and whether the indices are relative to
+ *   the original text or the transformed text (when a `VisualTransformation` is applied).
+ */
+public fun SemanticsPropertyReceiver.setSelection(
+    label: String? = null,
+    action: ((startIndex: Int, endIndex: Int, relativeToOriginalText: Boolean) -> Boolean)?,
+): Unit {
+    this[SemanticsActions.SetSelection] = AccessibilityAction(label, action)
 }
 
 /**
@@ -4472,6 +4507,11 @@ public fun SemanticsPropertyReceiver.copyText(
  * @param action Action to be performed when the [SemanticsActions.CutText] is called.
  */
 public fun SemanticsPropertyReceiver.cutText(
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1821–1855)
+
     label: String? = null,
     action: (() -> Boolean)?,
 ): Unit {
@@ -4485,11 +4525,6 @@ public fun SemanticsPropertyReceiver.cutText(
  * triggered, the element must also have the [SemanticsProperties.Focused] property set.
  *
  * @param label Optional label for this action.
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1821–1855)
-
  * @param action Action to be performed when the [SemanticsActions.PasteText] is called.
  * @see focused
  */
@@ -4512,6 +4547,11 @@ public fun SemanticsPropertyReceiver.expand(label: String? = null, action: (() -
 
 /**
  * Action to collapse an expandable node.
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1856–1890)
+
  *
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.Collapse] is called.
@@ -4525,11 +4565,6 @@ public fun SemanticsPropertyReceiver.collapse(
 
 /**
  * Action to dismiss a dismissible node.
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1856–1890)
-
  *
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.Dismiss] is called.
@@ -4552,6 +4587,11 @@ public fun SemanticsPropertyReceiver.requestFocus(
     action: (() -> Boolean)?,
 ): Unit {
     this[SemanticsActions.RequestFocus] = AccessibilityAction(label, action)
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1891–1925)
+
 }
 
 /**
@@ -4565,11 +4605,6 @@ public fun SemanticsPropertyReceiver.requestFocus(
  */
 public fun SemanticsPropertyReceiver.pageUp(label: String? = null, action: (() -> Boolean)?): Unit {
     this[SemanticsActions.PageUp] = AccessibilityAction(label, action)
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1891–1925)
-
 }
 
 /**
@@ -4592,6 +4627,11 @@ public fun SemanticsPropertyReceiver.pageDown(
  * Action to page left.
  *
  * Using [Role.Carousel] will prevent this action from being sent to accessibility services.
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1926–1960)
+
  *
  * @param label Optional label for this action.
  * @param action Action to be performed when the [SemanticsActions.PageLeft] is called.
@@ -4605,11 +4645,6 @@ public fun SemanticsPropertyReceiver.pageLeft(
 }
 
 /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1926–1960)
-
  * Action to page right.
  *
  * Using [Role.Carousel] will prevent this action from being sent to accessibility services.
@@ -4632,6 +4667,11 @@ public fun SemanticsPropertyReceiver.pageRight(
  * @param action Action to be performed when the [SemanticsActions.GetScrollViewportLength] is
  *   called.
  */
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1961–1976)
+
 public fun SemanticsPropertyReceiver.getScrollViewportLength(
     label: String? = null,
     action: (() -> Float?),
@@ -4645,16 +4685,11 @@ public fun SemanticsPropertyReceiver.getScrollViewportLength(
                 it.add(viewport)
                 true
             }
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 1961–1963)
-
         }
 }
 
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 211–245)
 
@@ -4714,7 +4749,10 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-211-source]
 
     /** @see SemanticsPropertyReceiver.inputText */
     public val InputText: SemanticsPropertyKey<AnnotatedString> =
-        AccessibilityKey<AnnotatedString>(name = "InputText")
+        SemanticsPropertyKey<AnnotatedString>(
+            name = "InputText",
+            isImportantForAccessibility = false,
+        )
 
     /** @see SemanticsPropertyReceiver.editableText */
     public val EditableText: SemanticsPropertyKey<AnnotatedString> =
@@ -4731,13 +4769,13 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-211-source]
     /** @see SemanticsPropertyReceiver.onImeAction */
     public val ImeAction: SemanticsPropertyKey<ImeAction> = AccessibilityKey<ImeAction>("ImeAction")
 
-    /** @see SemanticsPropertyReceiver.selected */
-    public val Selected: SemanticsPropertyKey<Boolean> = AccessibilityKey<Boolean>("Selected")
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 281–315)
 
+
+    /** @see SemanticsPropertyReceiver.selected */
+    public val Selected: SemanticsPropertyKey<Boolean> = AccessibilityKey<Boolean>("Selected")
 
     /** @see SemanticsPropertyReceiver.toggleableState */
     public val ToggleableState: SemanticsPropertyKey<ToggleableState> =
@@ -4770,14 +4808,14 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-246-source]
 
     /** @see SemanticsPropertyReceiver.backgroundColor */
     public val BackgroundColor: SemanticsPropertyKey<ColorProducer> =
-        SemanticsPropertyKey<ColorProducer>(
-            name = "BackgroundColor",
-            mergePolicy = { parentValue, _ -> parentValue },
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 316–350)
 
+        SemanticsPropertyKey<ColorProducer>(
+            name = "BackgroundColor",
+            mergePolicy = { parentValue, _ -> parentValue },
         )
 
     /** @see SemanticsPropertyReceiver.shape */
@@ -4796,8 +4834,8 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-281-source]
  * Ths object defines keys of the actions which can be set in semantics and performed on the
  * semantics node.
  *
- * Each of these is intended to be set by the respective SemanticsPropertyReceiver extension instead
- * of used directly.
+ * Each of these is intended to be set by the respective [SemanticsPropertyReceiver] extension
+ * instead of used directly.
  */
 /*@VisibleForTesting*/
 public object SemanticsActions {
@@ -4810,14 +4848,14 @@ public object SemanticsActions {
     public val OnClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("OnClick")
 
-    /** @see SemanticsPropertyReceiver.onLongClick */
-    public val OnLongClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
-        ActionPropertyKey<() -> Boolean>("OnLongClick")
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 351–385)
 
+    /** @see SemanticsPropertyReceiver.onLongClick */
+    public val OnLongClick: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
+        ActionPropertyKey<() -> Boolean>("OnLongClick")
 
     /** @see SemanticsPropertyReceiver.scrollBy */
     public val ScrollBy:
@@ -4841,26 +4879,23 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-316-source]
     )
     public val OnAutofillText:
         SemanticsPropertyKey<AccessibilityAction<(AnnotatedString) -> Boolean>> =
-        ActionPropertyKey<(AnnotatedString) -> Boolean>("OnAutofillText")
+        ActionPropertyKey<(AnnotatedString) -> Boolean>(
+            name = "OnAutofillText",
+            isImportantForAccessibility = false,
+        )
 
     /** @see SemanticsPropertyReceiver.onFillData */
     public val OnFillData: SemanticsPropertyKey<AccessibilityAction<(FillableData) -> Boolean>> =
-        ActionPropertyKey<(FillableData) -> Boolean>("OnFillData")
+        ActionPropertyKey<(FillableData) -> Boolean>(
+            name = "OnFillData",
 
-    /** @see SemanticsPropertyReceiver.setProgress */
-    public val SetProgress:
-        SemanticsPropertyKey<AccessibilityAction<(progress: Float) -> Boolean>> =
-        ActionPropertyKey<(progress: Float) -> Boolean>("SetProgress")
-
-    /** @see SemanticsPropertyReceiver.setSelection */
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 36–70)
 
  *
- * Each of these is intended to be set by the respective SemanticsPropertyReceiver extension instead
- * of used directly.
+ * Each of these is intended to be set by the respective [SemanticsPropertyReceiver] extension
+ * instead of used directly.
  */
 /*@VisibleForTesting*/
 public object SemanticsProperties {
@@ -4894,10 +4929,19 @@ public object SemanticsProperties {
             },
         )
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 386–420)
 
+            isImportantForAccessibility = false,
+        )
+
+    /** @see SemanticsPropertyReceiver.setProgress */
+    public val SetProgress:
+        SemanticsPropertyKey<AccessibilityAction<(progress: Float) -> Boolean>> =
+        ActionPropertyKey<(progress: Float) -> Boolean>("SetProgress")
+
+    /** @see SemanticsPropertyReceiver.setSelection */
     public val SetSelection:
         SemanticsPropertyKey<AccessibilityAction<(Int, Int, Boolean) -> Boolean>> =
         ActionPropertyKey<(Int, Int, Boolean) -> Boolean>("SetSelection")
@@ -4925,6 +4969,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-36-source](
         SemanticsPropertyKey<AccessibilityAction<(AnnotatedString) -> Boolean>> =
         ActionPropertyKey<(AnnotatedString) -> Boolean>("InsertTextAtCursor")
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 421–455)
+
+
     /** @see SemanticsPropertyReceiver.onImeAction */
     public val OnImeAction: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("PerformImeAction")
@@ -4933,11 +4982,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-36-source](
     @Suppress("unused")
     @Deprecated(
         message = "Use `SemanticsActions.OnImeAction` instead.",
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 421–455)
-
         replaceWith =
             ReplaceWith(
                 "OnImeAction",
@@ -4965,6 +5009,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386-source]
     public val Expand: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("Expand")
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 456–490)
+
+
     /** @see SemanticsPropertyReceiver.collapse */
     public val Collapse: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("Collapse")
@@ -4972,11 +5021,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-386-source]
     /** @see SemanticsPropertyReceiver.dismiss */
     public val Dismiss: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("Dismiss")
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 456–490)
 
     /** @see SemanticsPropertyReceiver.requestFocus */
     public val RequestFocus: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
@@ -5005,6 +5049,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source]
     public val PageRight: SemanticsPropertyKey<AccessibilityAction<() -> Boolean>> =
         ActionPropertyKey<() -> Boolean>("PageRight")
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 491–525)
+
+
     /** @see SemanticsPropertyReceiver.getScrollViewportLength */
     public val GetScrollViewportLength:
         SemanticsPropertyKey<AccessibilityAction<(MutableList<Float>) -> Boolean>> =
@@ -5012,13 +5061,8 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-421-source]
 }
 
 /**
- * SemanticsPropertyKey is the infrastructure for setting key/value pairs inside semantics blocks in
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 491–525)
-
- * a type-safe way. Each key has one particular statically defined value type T.
+ * [SemanticsPropertyKey] is the infrastructure for setting key/value pairs inside semantics blocks
+ * in a type-safe way. Each key has one particular statically defined value type T.
  */
 public class SemanticsPropertyKey<T>(
     /** The name of the property. Should be the same as the constant from which it is accessed. */
@@ -5045,18 +5089,18 @@ public class SemanticsPropertyKey<T>(
     internal var isImportantForAccessibility = false
         private set
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 526–560)
+
+
     /**
      * If this value is non-null, this semantics property will be exposed as an accessibility extra
-     * via AccessibilityNodeInfo.getExtras with this value used as the key for the extra.
+     * via `AccessibilityNodeInfo.getExtras` with this value used as the key for the extra.
      */
     @ExperimentalComposeUiHostApi
     public var accessibilityExtraKey: String? = null
         internal set
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 526–560)
 
     internal constructor(name: String, isImportantForAccessibility: Boolean) : this(name) {
         this.isImportantForAccessibility = isImportantForAccessibility
@@ -5076,14 +5120,19 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source]
     /**
      * Method implementing the semantics merge policy of a particular key.
      *
-     * When mergeDescendants is set on a semantics node, then this function will called for each
+     * When `mergeDescendants` is set on a semantics node, then this function will called for each
      * descendant node of a given key in depth-first-search order. The parent value accumulates the
      * result of merging the values seen so far, similar to reduce().
      *
      * The default implementation returns the parent value if one exists, otherwise uses the child
-     * element. This means by default, a SemanticsNode with mergeDescendants = true winds up with
-     * the first value found for each key in its subtree in depth-first-search order.
+     * element. This means by default, a [SemanticsNode] with `mergeDescendants` = true winds up
+     * with the first value found for each key in its subtree in depth-first-search order.
      */
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 561–595)
+
     public fun merge(parentValue: T?, childValue: T): T? {
         return mergePolicy(parentValue, childValue)
     }
@@ -5093,11 +5142,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-491-source]
     // TODO(KT-32770): Cannot deprecate this either as the getter is considered called by "by"
     public final operator fun getValue(
         thisRef: SemanticsPropertyReceiver,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 561–595)
-
         property: KProperty<*>,
     ): T {
         return throwSemanticsGetNotSupported()
@@ -5124,6 +5168,11 @@ private fun <T> throwSemanticsGetNotSupported(): T {
 }
 
 @Suppress("NOTHING_TO_INLINE")
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 596–630)
+
 // inline to avoid different static initialization order on different targets.
 // See https://youtrack.jetbrains.com/issue/KT-65040 for more information.
 internal inline fun <T> AccessibilityKey(name: String) =
@@ -5133,11 +5182,6 @@ internal inline fun <T> AccessibilityKey(name: String) =
 // inline to avoid different static initialization order on different targets
 // See https://youtrack.jetbrains.com/issue/KT-65040 for more information.
 internal inline fun <T> AccessibilityKey(name: String, noinline mergePolicy: (T?, T) -> T?) =
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 596–630)
-
     SemanticsPropertyKey(name = name, isImportantForAccessibility = true, mergePolicy = mergePolicy)
 
 /**
@@ -5147,9 +5191,9 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-561-source]
  * @param action The function to invoke when this action is performed. The function should return a
  *   boolean result indicating whether the action is successfully handled. For example, a scroll
  *   forward action should return false if the widget is not enabled or has reached the end of the
- *   list. If multiple semantics blocks with the same AccessibilityAction are provided, the
- *   resulting AccessibilityAction's label/action will be the label/action of the outermost modifier
- *   with this key and nonnull label/action, or null if no nonnull label/action is found.
+ *   list. If multiple semantics blocks with the same [AccessibilityAction] are provided, the
+ *   resulting [AccessibilityAction]'s label/action will be the label/action of the outermost
+ *   modifier with this key and nonnull label/action, or null if no nonnull label/action is found.
  */
 public class AccessibilityAction<T : Function<Boolean>>(
     public val label: String?,
@@ -5165,6 +5209,11 @@ public class AccessibilityAction<T : Function<Boolean>>(
         return true
     }
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 631–665)
+
+
     override fun hashCode(): Int {
         var result = label?.hashCode() ?: 0
         result = 31 * result + action.hashCode()
@@ -5173,19 +5222,18 @@ public class AccessibilityAction<T : Function<Boolean>>(
 
     override fun toString(): String {
         return "AccessibilityAction(label=$label, action=$action)"
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 631–665)
-
     }
 }
 
 @Suppress("NOTHING_TO_INLINE")
 // inline to break static initialization cycle issue
-private inline fun <T : Function<Boolean>> ActionPropertyKey(name: String) =
-    AccessibilityKey<AccessibilityAction<T>>(
+private inline fun <T : Function<Boolean>> ActionPropertyKey(
+    name: String,
+    isImportantForAccessibility: Boolean = true,
+) =
+    SemanticsPropertyKey<AccessibilityAction<T>>(
         name = name,
+        isImportantForAccessibility = isImportantForAccessibility,
         mergePolicy = { parentValue, childValue ->
             AccessibilityAction(
                 parentValue?.label ?: childValue.label,
@@ -5200,6 +5248,11 @@ private inline fun <T : Function<Boolean>> ActionPropertyKey(name: String) =
  * @param label The description of this action
  * @param action The function to invoke when this action is performed. The function should have no
  *   arguments and return a boolean result indicating whether the action is successfully handled.
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 666–700)
+
  */
 public class CustomAccessibilityAction(public val label: String, public val action: () -> Boolean) {
     override fun equals(other: Any?): Boolean {
@@ -5213,11 +5266,6 @@ public class CustomAccessibilityAction(public val label: String, public val acti
     }
 
     override fun hashCode(): Int {
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 666–700)
-
         var result = label.hashCode()
         result = 31 * result + action.hashCode()
         return result
@@ -5232,7 +5280,7 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source]
  * Accessibility range information, to represent the status of a progress bar or seekable progress
  * bar.
  *
- * @param current current value in the range. Must not be NaN.
+ * @param current current value in the range. Must not be `NaN`.
  * @param range range of this node
  * @param steps if greater than `0`, specifies the number of discrete values, evenly distributed
  *   between across the whole value range. If `0`, any value from the range specified can be chosen.
@@ -5240,6 +5288,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-631-source]
  */
 public class ProgressBarRangeInfo(
     public val current: Float,
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 701–735)
+
     public val range: ClosedFloatingPointRange<Float>,
     /*@IntRange(from = 0)*/
     public val steps: Int = 0,
@@ -5252,11 +5305,6 @@ public class ProgressBarRangeInfo(
         /** Accessibility range information to present indeterminate progress bar */
         public val Indeterminate: ProgressBarRangeInfo = ProgressBarRangeInfo(0f, 0f..0f)
     }
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 701–735)
 
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
@@ -5281,20 +5329,7 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-666-source]
     }
 }
 
-/**
- * Information about the collection.
- *
- * A collection of items has [rowCount] rows and [columnCount] columns. For example, a vertical list
- * is a collection with one column, as many rows as the list items that are important for
- * accessibility; A table is a collection with several rows and several columns.
- *
- * @param rowCount the number of rows in the collection, or -1 if unknown
- * @param columnCount the number of columns in the collection, or -1 if unknown
- */
-public class CollectionInfo(public val rowCount: Int, public val columnCount: Int) {
-
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 71–105)
 
@@ -5338,6 +5373,19 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-71-source](
 
 ## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 736–770)
 
+
+/**
+ * Information about the collection.
+ *
+ * A collection of items has [rowCount] rows and [columnCount] columns. For example, a vertical list
+ * is a collection with one column, as many rows as the list items that are important for
+ * accessibility; A table is a collection with several rows and several columns.
+ *
+ * @param rowCount the number of rows in the collection, or -1 if unknown
+ * @param columnCount the number of columns in the collection, or -1 if unknown
+ */
+public class CollectionInfo(public val rowCount: Int, public val columnCount: Int) {
+
     override fun equals(other: Any?): Boolean {
         if (this === other) return true
         if (other !is CollectionInfo) return false
@@ -5360,6 +5408,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-71-source](
 }
 
 /**
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 771–805)
+
  * Information about the item of a collection.
  *
  * A collection item is contained in a collection, it starts at a given [rowIndex] and [columnIndex]
@@ -5373,11 +5426,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-71-source](
  */
 public class CollectionItemInfo(
     public val rowIndex: Int,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 771–805)
-
     public val rowSpan: Int,
     public val columnIndex: Int,
     public val columnSpan: Int,
@@ -5400,6 +5448,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-736-source]
         result = 31 * result + columnIndex.hashCode()
         result = 31 * result + columnSpan.hashCode()
         return result
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 806–840)
+
     }
 
     override fun toString(): String {
@@ -5413,11 +5466,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-736-source]
  * @param value current 0-based scroll position value (either in pixels, or lazy-item count)
  * @param maxValue maximum bound for [value], or [Float.POSITIVE_INFINITY] if still unknown
  * @param reverseScrolling for horizontal scroll, when this is `true`, 0 [value] will mean right,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 806–840)
-
  *   when`false`, 0 [value] will mean left. For vertical scroll, when this is `true`, 0 [value] will
  *   mean bottom, when `false`, 0 [value] will mean top
  */
@@ -5440,6 +5488,11 @@ public class ScrollAxisRange(
  * On Android, this semantics property is only supported on SDK >= 37.
  *
  * @param isCommittedByInputMethodEditor whether the current text was committed by an input method
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 841–875)
+
  *   editor done by the user, will stay false if the committed text was done programmatically, e.g.
  *   via Accessibility service.
  * @param isTransliterationSuggestionSelected whether a replacement text suggestion is selected to
@@ -5453,11 +5506,6 @@ public class ScrollAxisRange(
  */
 public class InputTextSuggestionState(
     public val isCommittedByInputMethodEditor: Boolean = false,
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 841–875)
-
     public val isTransliterationSuggestionSelected: Boolean = false,
 ) {
     override fun toString(): String =
@@ -5481,6 +5529,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source]
         return true
     }
 
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 876–910)
+
+
     @Suppress("unused")
     @Deprecated(
         message = "Use the new constructor that accepts the [isSuggestionSelected] parameter",
@@ -5493,11 +5546,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-806-source]
 
 /**
  * The type of user interface element. Accessibility services might use this to describe the element
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 876–910)
-
  * or do customizations. Most roles can be automatically resolved by the semantics properties of
  * this element. But some elements with subtle differences need an exact role. If an exact role is
  * not listed, [SemanticsPropertyReceiver.role] should not be set and the framework will
@@ -5520,6 +5568,11 @@ public value class Role private constructor(@Suppress("unused") private val valu
          * [SemanticsProperties.Disabled], [SemanticsProperties.StateDescription],
          * [SemanticsActions.OnClick]
          */
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 911–945)
+
         public val Checkbox: Role
             get() = Role(1)
 
@@ -5533,13 +5586,8 @@ public value class Role private constructor(@Suppress("unused") private val valu
             get() = Role(2)
 
         /**
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 911–945)
-
-         * This element is a RadioButton which is a component to represent two states, selected and
-         * not selected. Associated semantics properties for accessibility:
+         * This element is a [RadioButton] which is a component to represent two states, selected
+         * and not selected. Associated semantics properties for accessibility:
          * [SemanticsProperties.Disabled], [SemanticsProperties.StateDescription],
          * [SemanticsActions.OnClick]
          */
@@ -5560,6 +5608,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source]
          * [SemanticsProperties.ContentDescription]
          */
         public val Image: Role
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 946–980)
+
             get() = Role(5)
 
         /**
@@ -5573,11 +5626,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-876-source]
          * This element is a value picker. It should support the following accessibility actions to
          * enable selection of the next and previous values:
          *
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 946–980)
-
          * [android.view.accessibility.AccessibilityNodeInfo.ACTION_SCROLL_FORWARD]: Select the next
          * value.
          *
@@ -5600,6 +5648,11 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source]
          */
         public val Carousel: Role
             get() = Role(8)
+
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+
+## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 981–1015)
+
     }
 
     public override fun toString(): String =
@@ -5613,11 +5666,6 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-911-source]
             DropdownList -> "DropdownList"
             ValuePicker -> "Picker"
             Carousel -> "Carousel"
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
-
-## androidx.compose.ui.semantics SemanticsProperties.kt source (lines 981–1015)
-
             else -> "Unknown"
         }
 }
@@ -5640,18 +5688,5 @@ public value class LiveRegionMode private constructor(@Suppress("unused") privat
 
         /**
          * Live region mode specifying that accessibility services should interrupt ongoing speech
-         * to immediately announce changes to this node.
-         */
-        public val Assertive: LiveRegionMode
-            get() = LiveRegionMode(1)
-    }
 
-    public override fun toString(): String =
-        when (this) {
-            Polite -> "Polite"
-            Assertive -> "Assertive"
-            else -> "Unknown"
-        }
-}
-
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsproperties-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsProperties.kt)

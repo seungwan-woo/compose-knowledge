@@ -50,16 +50,17 @@ sources:
       public interface PointerInputModifier : Modifier.Element {
           public val pointerInputFilter: PointerInputFilter
       }
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1011-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1012-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1011
-    endLine: 1045
-    sha256: ca8a45c7a502bee33bcb3e1e7833f5725aea1b66d8b2d7969bacae1a9884ea45
+    startLine: 1012
+    endLine: 1046
+    sha256: 2690bb6003db4aa044fb3a200d80dab01dffe459a8a0532bfb671f363e09d355
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              uptimeMillis: Long,
               position: Offset,
           ) : this(
               uptimeMillis = uptimeMillis,
@@ -94,17 +95,17 @@ sources:
       @kotlin.jvm.JvmInline public value class PointerId(public val value: Long)
 
       /**
-       * Describes what aspects of a change has been consumed.
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1046-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1047-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1046
-    endLine: 1080
-    sha256: 0f84d81e0011b5aad19ffd2cb89e70fc5098322599aba7b43b5cab6b92bad58a
+    startLine: 1047
+    endLine: 1081
+    sha256: 84d4b03f5e919b069d99a6ee51f2ed629488c345c2a2690f4f245aa93a6ddbca
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * Describes what aspects of a change has been consumed.
        *
        * @param positionChange True if a position change in this event has been consumed.
        * @param downChange True if a change to down or up has been consumed.
@@ -139,17 +140,18 @@ sources:
               "Partial consumption was deprecated. Use PointerEvent.isConsumed " +
                   "and PointerEvent.consume() instead."
           )
-          public var downChange: Boolean = downChange
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 106
     endLine: 140
-    sha256: 27efcd2915bd7705fb3eda5aca26c8b599deff4b4eb11c2d11b88d02117054d5
+    sha256: 7e36ef74872c1b506ef204dce8060753ce26c89355de65e3874c7874c1715c12
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |-
+      /** Describes a pointer input change event that has occurred at a particular point in time. */
+      public expect class PointerEvent
       internal constructor(
           changes: List<PointerInputChange>,
           internalPointerEvent: InternalPointerEvent?,
@@ -183,17 +185,17 @@ sources:
        * `true` when the secondary button (right mouse button) is pressed or `false` when it isn't
        * pressed.
        */
-      public expect val PointerButtons.isSecondaryPressed: Boolean
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1081-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1082-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1081
-    endLine: 1115
-    sha256: 79cc23cdc7baaf561ec33f0455f25255c3c5b4edee6d814af3dd8fca48aed668
+    startLine: 1082
+    endLine: 1116
+    sha256: 0e22f4edab1a09f8d4991182321df02f6dd36ce373808997877fa400bd8b339a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+          public var downChange: Boolean = downChange
               get() = change?.consumedDelegate?.downChange ?: (change?.downChange ?: field)
               set(value) {
                   change?.consumedDelegate?.downChange = value
@@ -205,7 +207,7 @@ sources:
       /**
        * The enumeration of passes where [PointerInputChange] traverses up and down the UI tree.
        *
-       * PointerInputChanges traverse throw the hierarchy in the following passes:
+       * [PointerInputChange]s traverse throw the hierarchy in the following passes:
        * 1. [Initial]: Down the tree from ancestor to descendant.
        * 2. [Main]: Up the tree from descendant to ancestor.
        * 3. [Final]: Down the tree from ancestor to descendant.
@@ -228,16 +230,17 @@ sources:
           Main,
           Final,
       }
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1116-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1117-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1116
-    endLine: 1150
-    sha256: f19e706a427ec718a4bd091b1c680ecd95d1c317ecef20420a2b4d4bbea03039
+    startLine: 1117
+    endLine: 1151
+    sha256: 3a2daee06380286e98782a6487ae1002cef7adac9356c1ba414a3bd8857a127a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
+      
       /**
        * True if this [PointerInputChange] represents a pointer coming in contact with the screen and that
        * change has not been consumed.
@@ -272,17 +275,17 @@ sources:
       /**
        * True if this [PointerInputChange] represents a pointer moving on the screen ignoring how much of
        * that movement may have been consumed.
-       */
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1151-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1152-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1151
-    endLine: 1185
-    sha256: cd40da683994a3b0856268a582747b85061e1b679ae5d3657b9f1f9e1487e725
+    startLine: 1152
+    endLine: 1186
+    sha256: 986aa592dfe671660ca1bc9e5146c3dfde335727a17c4abdac760e76438d8265
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+       */
       public fun PointerInputChange.positionChangedIgnoreConsumed(): Boolean =
           this.positionChangeInternal(true) != Offset.Zero
 
@@ -317,17 +320,17 @@ sources:
       /** True if any aspect of this [PointerInputChange] has been consumed. */
       @Deprecated(
           "Partial consumption has been deprecated. Use isConsumed instead",
-          replaceWith = ReplaceWith("isConsumed"),
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1186-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1187-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1186
-    endLine: 1220
-    sha256: 6209485f4bee42404192c6dc09fd17a79b73ea282fd4cb3d613b3d71fe87b4ba
+    startLine: 1187
+    endLine: 1221
+    sha256: fd47d65263a187099b75245045e16380089c0e90eca9df63b926f18a91b83234
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2
+          replaceWith = ReplaceWith("isConsumed"),
       )
       public fun PointerInputChange.anyChangeConsumed(): Boolean = isConsumed
 
@@ -361,18 +364,17 @@ sources:
       public fun PointerInputChange.consumeAllChanges() {
           consume()
       }
-
-      /**
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1221-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1222-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1221
-    endLine: 1255
-    sha256: 0266b711b163112ac3bc336bba87cc3cd2213f59a19f1fd228b5252c2ef042c9
+    startLine: 1222
+    endLine: 1256
+    sha256: 4327a8330614957881fbc2452c18c292370f9a17553803f58bf680652e4a0cc6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      /**
        * Returns `true` if the pointer has moved outside of the region of `(0, 0, size.width,
        * size.height)` or `false` if the current pointer is up or it is inside the given bounds.
        */
@@ -392,10 +394,10 @@ sources:
 
       /**
        * Returns `true` if the pointer has moved outside of the pointer region. For Touch events, this is
-       * (-extendedTouchPadding.width, -extendedTouchPadding.height, size.width +
-       * extendedTouchPadding.width, size.height + extendedTouchPadding.height) and for other events, this
-       * is `(0, 0, size.width, size.height)`. Returns`false` if the current pointer is up or it is inside
-       * the pointer region.
+       * `(-extendedTouchPadding.width, -extendedTouchPadding.height, size.width +
+       * extendedTouchPadding.width, size.height + extendedTouchPadding.height)` and for other events,
+       * this is `(0, 0, size.width, size.height)`. Returns`false` if the current pointer is up or it is
+       * inside the pointer region.
        */
       public fun PointerInputChange.isOutOfBounds(size: IntSize, extendedTouchPadding: Size): Boolean {
           // Set to 1 when the pointer type is touch, 0 otherwise
@@ -407,17 +409,17 @@ sources:
           val y = position.y
 
           // Set extentX to 0 when the pointer type is *not* touch
-          val extentX = extendedTouchPadding.width * isTouch
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1256-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1257-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 1256
-    endLine: 1267
-    sha256: a15c567aeb32b77c52abe8c213d3c44e39242e4e8df1c94372f36ababc5c1afa
+    startLine: 1257
+    endLine: 1269
+    sha256: d3e56cc60a4443417bf73f72e06d9571f193318a3f83441226cd933a089cb73e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+          val extentX = extendedTouchPadding.width * isTouch
           val maxX = size.width + extentX
 
           // Set extentY to 0 when the pointer type is *not* touch
@@ -431,14 +433,16 @@ sources:
       private inline fun Boolean.toInt() = if (this) 1 else 0
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 141
     endLine: 175
-    sha256: 888b5d193f62f279c666312bcae64a35dd65f314c57c66cf8ea0a7504628a130
+    sha256: b59f40bd2581439747e9150a7184b4ec1afd132ef4d7f44a44998cf356e0075f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |
+      public expect val PointerButtons.isSecondaryPressed: Boolean
+
       /**
        * `true` when the tertiary button (middle mouse button) is pressed or `false` when it isn't
        * pressed.
@@ -471,19 +475,18 @@ sources:
        * Returns the index of first button pressed as used in [isPressed] or `-1` if no button is pressed.
        */
       public expect fun PointerButtons.indexOfFirstPressed(): Int
-
-      /**
-       * Returns the index of last button pressed as used in [isPressed] or `-1` if no button is pressed.
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 176
     endLine: 210
-    sha256: 0028f9935c9e9c57e972455838cbeed11d548f279a5b9556d33b78e638bcd5ca
+    sha256: 9dbc5031621fe75e151dd768b3939e990f0e619df1262677dc77e581a4fb98ab
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |
+      /**
+       * Returns the index of last button pressed as used in [isPressed] or `-1` if no button is pressed.
        */
       public expect fun PointerButtons.indexOfLastPressed(): Int
 
@@ -516,20 +519,19 @@ sources:
 
       /** `true` when the Shift key is pressed. */
       public expect val PointerKeyboardModifiers.isShiftPressed: Boolean
-
-      /** `true` when the Function key is pressed. */
-      public expect val PointerKeyboardModifiers.isFunctionPressed: Boolean
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 211
     endLine: 245
-    sha256: 84842f074b654c4099414d637aa850198f3efe31702beafd4e1f89bb8f8a9d5d
+    sha256: 688242d4317898c950133ed8a23122464b373c83d40208642ef61d27c89be45b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
-      
+      /** `true` when the Function key is pressed. */
+      public expect val PointerKeyboardModifiers.isFunctionPressed: Boolean
+
       /** `true` when the keyboard's Caps Lock is on. */
       public expect val PointerKeyboardModifiers.isCapsLockOn: Boolean
 
@@ -562,19 +564,19 @@ sources:
                   get() = PointerType(1)
 
               /** A mouse pointer. */
-              public val Mouse: PointerType
-                  get() = PointerType(2)
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 246
     endLine: 280
-    sha256: aa8d6a241e7317f003694423e01ebeb61edb8bbb778debc5f70d012b1ce6806c
+    sha256: 306f46ac0e5311fe444390e04a180089bc9097240d0b5511e32d20c9d4d89b65
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
+              public val Mouse: PointerType
+                  get() = PointerType(2)
+
               /** A stylus. */
               public val Stylus: PointerType
                   get() = PointerType(3)
@@ -607,18 +609,18 @@ sources:
 
               /**
                * The cursor has entered the input region. This will only be sent after the cursor is
-               * hovering when in the input region.
-               *
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 281
     endLine: 315
-    sha256: 4991f32cf3ac37b2cbbc8cba970dd8634a23224e83f16cb4215f4213cee65e53
+    sha256: 9b706ae599db00080403c7486bf75729964d59a11f59ddce6a649550abf3ccfb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+               * hovering when in the input region.
+               *
                * For example, the user's cursor is outside the input region and presses the button prior
                * to entering the input region. The [Enter] event will be sent when the button is released
                * inside the input region.
@@ -652,18 +654,18 @@ sources:
                   get() = PointerEventType(7)
 
               /**
-               * An intermediate scale move. This can happen, for example, due to a trackpad gesture
-               * recognized by the platform. This event indicates that the
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 316
     endLine: 350
-    sha256: da4c9e1c8074a0af3b9d3ca4dfa25c586a8ca6b433c9b155a438a5dceb4b7d81
+    sha256: 4f47f4c8219bda09602957eadff03679c3dbd4763ed8be806afb74dc1b31ef55
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+               * An intermediate scale move. This can happen, for example, due to a trackpad gesture
+               * recognized by the platform. This event indicates that the
                * [PointerInputChange.scaleFactor]'s [Offset] may be different from 1.
                */
               public val ScaleChange: PointerEventType
@@ -696,19 +698,18 @@ sources:
               public val PanEnd: PointerEventType
                   get() = PointerEventType(12)
           }
-
-          public override fun toString(): String =
-              when (this) {
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 351
     endLine: 385
-    sha256: 22f2e8d012562663f8ab8b8f4d9c4581e14e6a2675bb5028bbbc7b888e2a4ca9
+    sha256: d9dda032cf7c4d7230e911738589b3b2cff0e923ad7b0310b3949d8747736085
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          public override fun toString(): String =
+              when (this) {
                   Press -> "Press"
                   Release -> "Release"
                   Move -> "Move"
@@ -734,30 +735,28 @@ sources:
        *
        * Note 1: A [PointerEvent]'s [PointerEventType] is the cause of an event and the associated
        * [PointerInputChange]'s properties reflecting that. Most of those are exclusive, in other words, a
-       * Press/Release [PointerEventType] will not cause a scrollDelta change and a Scroll
-       * [PointerEventType] will not cause a pressed or previousPressed change. However, either a a Scroll
-       * or a Press/Release may contain a position change in its [PointerInputChange]s. (You can imagine
-       * one finger moving while another is lifted up.)
+       * Press/Release [PointerEventType] will not cause a [scrollDelta] change and a Scroll
+       * [PointerEventType] will not cause a pressed or [previousPressed] change. However, either a a
+       * Scroll or a Press/Release may contain a position change in its [PointerInputChange]s. (You can
+       * imagine one finger moving while another is lifted up.)
        *
        * Examples of [PointerEventType] and the associated [PointerInputChange] property changes:
        * - Press -> press will change (position may change) but scroll delta will not.
        * - Release -> press will change (position may change) but scroll delta will not.
-       * - Move -> position will change but press and scroll delta will not.
-       * - Scroll -> scroll delta will change (position may change) but press will not.
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 36
     endLine: 70
-    sha256: ca0e48341d700f9ed7cd5a5ed678aa41c71ee2a16c71071a09bbadf2cfc01a79
+    sha256: c848924068b374595b6ef1d019048acae10c64503ac85fa5dcbb58f07c548fdb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |-
       /**
-       * A PointerInputFilter represents a single entity that receives [PointerInputChange]s), interprets
-       * them, and consumes the aspects of the changes that it is react to such that other
-       * PointerInputFilters don't also react to them.
+       * A [PointerInputFilter] represents a single entity that receives [PointerInputChange]s),
+       * interprets them, and consumes the aspects of the changes that it is react to such that other
+       * [PointerInputFilter]s don't also react to them.
        */
       public abstract class PointerInputFilter {
 
@@ -783,21 +782,24 @@ sources:
           /**
            * Invoked to notify the handler that no more calls to [PointerInputFilter] will be made, until
            * at least new pointers exist. This can occur for a few reasons:
-           * 1. Android dispatches ACTION_CANCEL to Compose.
-           * 2. This [PointerInputFilter] is no longer associated with a LayoutNode.
-           * 3. This [PointerInputFilter]'s associated LayoutNode is no longer in the composition tree.
+           * 1. Android dispatches `ACTION_CANCEL` to Compose.
+           * 2. This [PointerInputFilter] is no longer associated with a
+           *    [androidx.compose.ui.node.LayoutNode].
+           * 3. This [PointerInputFilter]'s associated [androidx.compose.ui.node.LayoutNode] is no longer
+           *    in the composition tree.
            */
-          public abstract fun onCancel()
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 386
-    endLine: 415
-    sha256: 3a6c94f6f089e8c7b729ab7fbaee3228a731e72cc6fe081f84d5ff5401567745
+    endLine: 416
+    sha256: 6527d71e8ab67a100c32d6eceef51ee8b2c70d76035392de3e1273792e5a11d5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * - Move -> position will change but press and scroll delta will not.
+       * - Scroll -> scroll delta will change (position may change) but press will not.
        *
        * Note 2: The [position] values can be outside the actual bounds of the element itself meaning the
        * numbers can be negative or larger than the element bounds.
@@ -827,17 +829,17 @@ sources:
        * @param previousPressed `true` if the pointer event was considered "pressed." For example , if a
        *   finger was touching the screen or a mouse button was pressed, [previousPressed] would be
        *   `true`.
-       * @param isInitiallyConsumed whether the change was consumed from the start or not. This value can
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-416-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-417-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 416
-    endLine: 450
-    sha256: 50dad7e9ea0a3bee447e3ae8ac607b792a34d8bd8f5438fc4e463730a0479cb1
+    startLine: 417
+    endLine: 451
+    sha256: fa88c4c43668590986c6958b7dd42fc81a52594b082e13abb91f74647fc80933
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param isInitiallyConsumed whether the change was consumed from the start or not. This value can
        *   change over time as change is propagated through the pointer handlers. To query the actual
        *   status of the change use [isConsumed]
        * @param type The device type that produced the event, such as [mouse][PointerType.Mouse], or
@@ -872,17 +874,17 @@ sources:
           public val scrollDelta: Offset = Offset.Zero,
           public val scaleFactor: Float = 1f,
           public val panOffset: Offset = Offset.Zero,
-      ) {
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-451-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-452-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 451
-    endLine: 485
-    sha256: a4ebe1c8e1f5673cbf742329671aee016dbb026eac7e6a8d822d6e39610ef62f
+    startLine: 452
+    endLine: 486
+    sha256: 8e74db665914d13bdc3e96c2b4a8bc3d9f42a4def27fb6a68494c7b51d47270e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      ) {
           public constructor(
               id: PointerId,
               uptimeMillis: Long,
@@ -917,17 +919,17 @@ sources:
               id: PointerId,
               uptimeMillis: Long,
               position: Offset,
-              pressed: Boolean,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-486-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-487-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 486
-    endLine: 520
-    sha256: 0ad206e37a27a85376209cff790f5b432a805698ad84f5767e0447562dae60c8
+    startLine: 487
+    endLine: 521
+    sha256: 43885dd6e81f90437d18ea72462f3e32c48f27c9ac264789a54831bf2a29ede1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              pressed: Boolean,
               pressure: Float,
               previousUptimeMillis: Long,
               previousPosition: Offset,
@@ -962,17 +964,17 @@ sources:
               type: PointerType = PointerType.Touch,
               scrollDelta: Offset = Offset.Zero,
           ) : this(
-              id = id,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-521-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-522-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 521
-    endLine: 555
-    sha256: b3666bf79f0be5e442f68a10495e7de7e02d38fc69a517163b6eb5e55664704a
+    startLine: 522
+    endLine: 556
+    sha256: 6770ed40c75167975d69bab012536665f244e16b3ec7abee66e7956cdab494a1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              id = id,
               uptimeMillis = uptimeMillis,
               position = position,
               pressed = pressed,
@@ -1007,17 +1009,17 @@ sources:
               type: PointerType = PointerType.Touch,
           ) : this(
               id,
-              uptimeMillis,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-556-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-557-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 556
-    endLine: 590
-    sha256: aabc1eab2f6137f7cc23b2b4ae0655427418716a875d255c7df905281ec1534e
+    startLine: 557
+    endLine: 591
+    sha256: 6c8757e8f9d799095707a451486622587a55e141f9134c22637447620d68c31f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              uptimeMillis,
               position,
               pressed,
               pressure = 1.0f,
@@ -1052,17 +1054,17 @@ sources:
               pressed = pressed,
               pressure = pressure,
               previousUptimeMillis = previousUptimeMillis,
-              previousPosition = previousPosition,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-591-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-592-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 591
-    endLine: 625
-    sha256: 41fb1ac08fe24bf208896c2ef5870fa5e4efeed9818ec8c2b12eed76c9b1ef39
+    startLine: 592
+    endLine: 626
+    sha256: 975457a778e0bb40079f1d957a14e3828429818fad900b63e7cbaf3cbc1dad19
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              previousPosition = previousPosition,
               previousPressed = previousPressed,
               isInitiallyConsumed = isInitiallyConsumed,
               type = type,
@@ -1097,17 +1099,17 @@ sources:
 
           internal var downChange = isInitiallyConsumed
           internal var positionChange = isInitiallyConsumed
-          // Used by shallow copies (see [copy]) to share the consumed state across pointer input changes
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-626-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-627-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 626
-    endLine: 660
-    sha256: 34460330798240ec81a447552bf908da1835fd6261f07ca3e1f55c4fe448bc60
+    startLine: 627
+    endLine: 661
+    sha256: 36c914db82a609e3148096393934089575bb9e4739f5823778611d89d0f80ac2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          // Used by shallow copies (see [copy]) to share the consumed state across pointer input changes
           internal var consumedDelegate: PointerInputChange? = null
 
           /**
@@ -1142,17 +1144,17 @@ sources:
           @Deprecated(
               level = DeprecationLevel.HIDDEN,
               replaceWith =
-                  ReplaceWith(
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-661-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-662-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 661
-    endLine: 695
-    sha256: e7b5db46ae0e86128812ea9148d609db9bf4967a05a33a6f7f6d23e7000cff7f
+    startLine: 662
+    endLine: 696
+    sha256: ba89ad87159652bdad8c9c75c72ee441d1088301b848e3bdc6d4ba55e07ff6ee
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  ReplaceWith(
                       "copy(id,currentTime, currentPosition, currentPressed, previousTime," +
                           "previousPosition, previousPressed, consumed, type, this.scrollDelta)"
                   ),
@@ -1187,17 +1189,17 @@ sources:
                       panOffset = this.panOffset,
                       originalEventPosition = this.originalEventPosition,
                   )
-                  .also {
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-696-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-697-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 696
-    endLine: 730
-    sha256: a4959bd9933f5659a228b8b5a886604e342d2fe5196bbfb2739c8069ff8b728b
+    startLine: 697
+    endLine: 731
+    sha256: 981a4f0fa1fad5cd552c57f2a321b670f2c49f08d9587a6bf50f10adbf954460
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  .also {
                       // This method makes a deep copy, copy the consumed state directly without setting
                       // the consumed delegate, which is used for shallow copies.
                       it.positionChange = this.positionChange
@@ -1232,17 +1234,18 @@ sources:
                       previousTime = previousTime,
                       previousPosition = previousPosition,
                       previousPressed = previousPressed,
-                      type = type,
   - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
     startLine: 71
     endLine: 105
-    sha256: 560ec1021b4699c380df1f047f4c77fd0213f0558e193e127fe1c6985acb75e9
+    sha256: 3c45a9b98cb3725fe34a2e8ac88f37340ed801cee06013545d946b763147196d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+          public abstract fun onCancel()
+
           internal var layoutCoordinates: LayoutCoordinates? = null
 
           /** The layout size assigned to this [PointerInputFilter]. */
@@ -1275,19 +1278,17 @@ sources:
           public open val shareWithSiblings: Boolean
               get() = false
       }
-
-      /** Describes a pointer input change event that has occurred at a particular point in time. */
-      public expect class PointerEvent
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-731-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-732-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 731
-    endLine: 765
-    sha256: bfacd87596be36f042003eb954a0ea76278c30dfdea7feebdd9f909701743992
+    startLine: 732
+    endLine: 766
+    sha256: 16a183175915f5ee97cbac5f000a3d2438dfc075f1f1eb992c6e47b097724c1a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      type = type,
                       historical = this.historical,
                       scrollDelta = scrollDelta,
                   )
@@ -1322,17 +1323,17 @@ sources:
               scrollDelta: Offset = this.scrollDelta,
           ): PointerInputChange =
               PointerInputChange(
-                      id = id,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-766-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-767-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 766
-    endLine: 800
-    sha256: b88263208e286381e8d301404020e83a6ba8b138a7c3bf3fcbf281e13ff5d9e7
+    startLine: 767
+    endLine: 801
+    sha256: 316b03b089ececdb34d06798dfa978705880af77528adf7de3e87dd1f622f444
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      id = id,
                       uptimeMillis = currentTime,
                       position = currentPosition,
                       pressed = currentPressed,
@@ -1367,17 +1368,17 @@ sources:
               id: PointerId = this.id,
               currentTime: Long = this.uptimeMillis,
               currentPosition: Offset = this.position,
-              currentPressed: Boolean = this.pressed,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-801-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-802-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 801
-    endLine: 835
-    sha256: 8451b3176bab6901e9220ee79aa44e6ef4d7a8efd7a72675eb5f9f13be113576
+    startLine: 802
+    endLine: 836
+    sha256: 1ebf92d195eae6e6af4e06af97aca8118609e4cc7d0721edb8aa744b0625be5a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              currentPressed: Boolean = this.pressed,
               pressure: Float = this.pressure,
               previousTime: Long = this.previousUptimeMillis,
               previousPosition: Offset = this.previousPosition,
@@ -1412,17 +1413,17 @@ sources:
           /**
            * Make a shallow copy of the [PointerInputChange]
            *
-           * **NOTE:** Due to the need of the inner contract of the [PointerInputChange], this method
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-836-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-837-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 836
-    endLine: 870
-    sha256: 046345f22f76374ec37b97483835d519e2de259e77c55dab83f4c1c53a69e244
+    startLine: 837
+    endLine: 871
+    sha256: 0cd80f20a19cb18a51060b3234597c319de8208bdbab7f3bb5f973e2c344a5e9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+           * **NOTE:** Due to the need of the inner contract of the [PointerInputChange], this method
            * performs a shallow copy of the [PointerInputChange]. Any [consume] call between any of the
            * copies will consume any other copy automatically. Therefore, copy with the new [isConsumed]
            * is not possible. Consider creating a new [PointerInputChange].
@@ -1457,17 +1458,17 @@ sources:
                       // This method makes a shallow copy, copy the delegate to share the consumed state
                       // across instances. The local consumed state is irrelevant since we won't look at
                       // it, meaning there's no need to copy positionChange and downChange.
-                      it.consumedDelegate = this.consumedDelegate ?: this
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-871-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-872-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 871
-    endLine: 905
-    sha256: 16d46ede98107525c7050e7a5bff17d5954a0f1f88f3a4b89aba1897957fe90d
+    startLine: 872
+    endLine: 906
+    sha256: 61cffa801df5a023af7908f1d3d4a981b15db8aa53de49052c835b4ab85f8921
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      it.consumedDelegate = this.consumedDelegate ?: this
                   }
 
           /**
@@ -1502,17 +1503,17 @@ sources:
                       previousPressed = previousPressed,
                       isInitiallyConsumed = false, // doesn't matter, we will copy the consumed booleans
                       type = type,
-                      historical = historical,
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-906-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-907-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 906
-    endLine: 940
-    sha256: 1383c14436b520037475d1bfbbbd1b456a9a83af10146cd523d8014d4ce247a9
+    startLine: 907
+    endLine: 941
+    sha256: cc96060befad156883ff8c5839be73598be524c9fef04194704e4e15a09c9da4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      historical = historical,
                       scrollDelta = scrollDelta,
                       scaleFactor = this.scaleFactor,
                       panOffset = this.panOffset,
@@ -1547,17 +1548,17 @@ sources:
               scrollDelta: Offset = this.scrollDelta,
               scaleFactor: Float = this.scaleFactor,
               panOffset: Offset = this.panOffset,
-          ): PointerInputChange =
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-941-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-942-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 941
-    endLine: 975
-    sha256: 81cb5204809b268fb84e8686fada6619a13f18ea1e32c379794237d5756944eb
+    startLine: 942
+    endLine: 976
+    sha256: 197a37008dd53b4144cf8de8bce70cd4ea844ba57c310666231fb0a8562cc2ce
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          ): PointerInputChange =
               PointerInputChange(
                       id = id,
                       uptimeMillis = currentTime,
@@ -1592,17 +1593,17 @@ sources:
                   "previousPosition=$previousPosition, " +
                   "previousPressed=$previousPressed, " +
                   "isConsumed=$isConsumed, " +
-                  "type=$type, " +
-  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-976-source
+  - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-977-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt
-    startLine: 976
-    endLine: 1010
-    sha256: 739dedc8891b0ee7c07f544f3ac3f2b4bd386a5f85f8f857e60f97e44bbcaeab
+    startLine: 977
+    endLine: 1011
+    sha256: 74041a089b538961d096cd05246538e5b2e4192d73bbe9900545240f8be89de8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  "type=$type, " +
                   "historical=$historical, " +
                   "scrollDelta=$scrollDelta, " +
                   "scaleFactor=$scaleFactor, " +
@@ -1637,7 +1638,6 @@ sources:
 
           @Deprecated(message = "Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
           public constructor(
-              uptimeMillis: Long,
 compose:
   id: live-androidx-ui-ui-ui-input-pointer-pointerevent
   artifact: androidx.compose.ui:ui
@@ -1654,8 +1654,8 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1011
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1011–1045)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1012
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1012–1046)
       aliases:
         - androidx.compose.ui.input.pointer.HistoricalChange
         - androidx.compose.ui.input.pointer.PointerId
@@ -1663,10 +1663,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1011-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1012-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1046
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1046–1080)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1047
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1047–1081)
       aliases:
         - androidx.compose.ui.input.pointer.PointerEvent
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1676,7 +1676,7 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1046-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1047-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106
       title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 106–140)
@@ -1684,7 +1684,6 @@ compose:
         - androidx.compose.ui.input.pointer.PointerEvent
         - androidx.compose.ui.input.pointer.PointerButtons
         - androidx.compose.ui.input.pointer.isPrimaryPressed
-        - androidx.compose.ui.input.pointer.isSecondaryPressed
         - androidx.compose.ui.input.pointer.PointerKeyboardModifiers
         - androidx.compose.ui.input.pointer.PointerEventType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1694,8 +1693,8 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1081
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1081–1115)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1082
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1082–1116)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.PointerEventPass
@@ -1703,10 +1702,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1081-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1082-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1116
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1116–1150)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1117
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1117–1151)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.changedToDown
@@ -1718,10 +1717,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1116-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1117-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1151
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1151–1185)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1152
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1152–1186)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.positionChangedIgnoreConsumed
@@ -1732,10 +1731,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1151-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1152-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1186
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1186–1220)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1187
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1187–1221)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.positionChange
@@ -1747,10 +1746,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1186-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1187-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1221
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1221–1255)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1222
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1222–1256)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1759,16 +1758,16 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1221-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1222-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1256
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1256–1267)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1257
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1257–1269)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1256-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1257-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-141
       title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 141–175)
@@ -1792,6 +1791,7 @@ compose:
       title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 176–210)
       aliases:
         - androidx.compose.ui.input.pointer.PointerButtons
+        - androidx.compose.ui.input.pointer.isPressed
         - androidx.compose.ui.input.pointer.indexOfLastPressed
         - androidx.compose.ui.input.pointer.PointerKeyboardModifiers
         - androidx.compose.ui.input.pointer.isCtrlPressed
@@ -1800,7 +1800,6 @@ compose:
         - androidx.compose.ui.input.pointer.isAltGraphPressed
         - androidx.compose.ui.input.pointer.isSymPressed
         - androidx.compose.ui.input.pointer.isShiftPressed
-        - androidx.compose.ui.input.pointer.isFunctionPressed
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
@@ -1811,6 +1810,7 @@ compose:
       title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 211–245)
       aliases:
         - androidx.compose.ui.input.pointer.PointerKeyboardModifiers
+        - androidx.compose.ui.input.pointer.isFunctionPressed
         - androidx.compose.ui.input.pointer.isCapsLockOn
         - androidx.compose.ui.input.pointer.isScrollLockOn
         - androidx.compose.ui.input.pointer.isNumLockOn
@@ -1882,7 +1882,7 @@ compose:
         - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-36-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-386
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 386–415)
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 386–416)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
       requires:
@@ -1891,8 +1891,8 @@ compose:
       sourceIds:
         - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-386-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-416
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 416–450)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-417
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 417–451)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1901,10 +1901,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-416-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-417-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-451
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 451–485)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-452
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 452–486)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerId
@@ -1912,10 +1912,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-451-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-452-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-486
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 486–520)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-487
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 487–521)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerId
@@ -1923,10 +1923,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-486-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-487-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-521
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 521–555)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-522
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 522–556)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerId
@@ -1936,10 +1936,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-521-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-522-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-556
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 556–590)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-557
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 557–591)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.HistoricalChange
@@ -1949,10 +1949,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-556-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-557-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-591
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 591–625)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-592
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 592–626)
       aliases:
         - androidx.compose.ui.input.pointer.HistoricalChange
         - androidx.compose.ui.input.pointer.positionChange
@@ -1960,10 +1960,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-591-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-592-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-626
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 626–660)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-627
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 627–661)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.ConsumedData
@@ -1972,10 +1972,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-626-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-627-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-661
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 661–695)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-662
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 662–696)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1986,10 +1986,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-661-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-662-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-696
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 696–730)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-697
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 697–731)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -1999,21 +1999,20 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-696-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-697-source
       relatedIds: []
     - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71
       title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 71–105)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputFilter
-        - androidx.compose.ui.input.pointer.PointerEvent
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
         - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-731
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 731–765)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-732
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 732–766)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -2024,10 +2023,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-731-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-732-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-766
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 766–800)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-767
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 767–801)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.PointerId
@@ -2036,10 +2035,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-766-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-767-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-801
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 801–835)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-802
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 802–836)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -2048,37 +2047,10 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-801-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-802-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-836
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 836–870)
-      aliases:
-        - androidx.compose.ui.input.pointer.PointerType
-        - androidx.compose.ui.input.pointer.PointerInputChange
-        - androidx.compose.ui.input.pointer.HistoricalChange
-        - androidx.compose.ui.input.pointer.PointerId
-        - androidx.compose.ui.input.pointer.positionChange
-      requires:
-        - artifact: androidx.compose.ui:ui
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-836-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-871
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 871–905)
-      aliases:
-        - androidx.compose.ui.input.pointer.PointerType
-        - androidx.compose.ui.input.pointer.PointerInputChange
-        - androidx.compose.ui.input.pointer.HistoricalChange
-        - androidx.compose.ui.input.pointer.PointerId
-      requires:
-        - artifact: androidx.compose.ui:ui
-          version: null
-      sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-871-source
-      relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-906
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 906–940)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-837
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 837–871)
       aliases:
         - androidx.compose.ui.input.pointer.PointerType
         - androidx.compose.ui.input.pointer.PointerInputChange
@@ -2089,10 +2061,37 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-906-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-837-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-941
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 941–975)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-872
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 872–906)
+      aliases:
+        - androidx.compose.ui.input.pointer.PointerType
+        - androidx.compose.ui.input.pointer.PointerInputChange
+        - androidx.compose.ui.input.pointer.HistoricalChange
+        - androidx.compose.ui.input.pointer.PointerId
+      requires:
+        - artifact: androidx.compose.ui:ui
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-872-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-907
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 907–941)
+      aliases:
+        - androidx.compose.ui.input.pointer.PointerType
+        - androidx.compose.ui.input.pointer.PointerInputChange
+        - androidx.compose.ui.input.pointer.HistoricalChange
+        - androidx.compose.ui.input.pointer.PointerId
+        - androidx.compose.ui.input.pointer.positionChange
+      requires:
+        - artifact: androidx.compose.ui:ui
+          version: null
+      sourceIds:
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-907-source
+      relatedIds: []
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-942
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 942–976)
       aliases:
         - androidx.compose.ui.input.pointer.PointerInputChange
         - androidx.compose.ui.input.pointer.positionChange
@@ -2100,17 +2099,17 @@ compose:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-941-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-942-source
       relatedIds: []
-    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-976
-      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 976–1010)
+    - id: live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-977
+      title: androidx.compose.ui.input.pointer PointerEvent.kt source (lines 977–1011)
       aliases:
         - androidx.compose.ui.input.pointer.HistoricalChange
       requires:
         - artifact: androidx.compose.ui:ui
           version: null
       sourceIds:
-        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-976-source
+        - live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-977-source
       relatedIds: []
 ---
 
@@ -2158,8 +2157,9 @@ public interface PointerInputModifier : Modifier.Element {
 
 Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1011–1045)
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1012–1046)
 
+        uptimeMillis: Long,
         position: Offset,
     ) : this(
         uptimeMillis = uptimeMillis,
@@ -2194,12 +2194,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1-source](http
 @kotlin.jvm.JvmInline public value class PointerId(public val value: Long)
 
 /**
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1012-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1047–1081)
+
  * Describes what aspects of a change has been consumed.
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1011-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1046–1080)
-
  *
  * @param positionChange True if a position change in this event has been consumed.
  * @param downChange True if a change to down or up has been consumed.
@@ -2234,12 +2234,13 @@ public class ConsumedData(positionChange: Boolean = false, downChange: Boolean =
         "Partial consumption was deprecated. Use PointerEvent.isConsumed " +
             "and PointerEvent.consume() instead."
     )
-    public var downChange: Boolean = downChange
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1046-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1047-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 106–140)
 
+/** Describes a pointer input change event that has occurred at a particular point in time. */
+public expect class PointerEvent
 internal constructor(
     changes: List<PointerInputChange>,
     internalPointerEvent: InternalPointerEvent?,
@@ -2273,13 +2274,12 @@ public expect val PointerButtons.isPrimaryPressed: Boolean
  * `true` when the secondary button (right mouse button) is pressed or `false` when it isn't
  * pressed.
  */
-public expect val PointerButtons.isSecondaryPressed: Boolean
 
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1082–1116)
 
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1081–1115)
-
+    public var downChange: Boolean = downChange
         get() = change?.consumedDelegate?.downChange ?: (change?.downChange ?: field)
         set(value) {
             change?.consumedDelegate?.downChange = value
@@ -2291,7 +2291,7 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-106-source](ht
 /**
  * The enumeration of passes where [PointerInputChange] traverses up and down the UI tree.
  *
- * PointerInputChanges traverse throw the hierarchy in the following passes:
+ * [PointerInputChange]s traverse throw the hierarchy in the following passes:
  * 1. [Initial]: Down the tree from ancestor to descendant.
  * 2. [Main]: Up the tree from descendant to ancestor.
  * 3. [Final]: Down the tree from ancestor to descendant.
@@ -2315,10 +2315,10 @@ public enum class PointerEventPass {
     Final,
 }
 
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1082-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1081-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1117–1151)
 
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1116–1150)
 
 /**
  * True if this [PointerInputChange] represents a pointer coming in contact with the screen and that
@@ -2354,12 +2354,12 @@ public fun PointerInputChange.positionChanged(): Boolean =
 /**
  * True if this [PointerInputChange] represents a pointer moving on the screen ignoring how much of
  * that movement may have been consumed.
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1117-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1152–1186)
+
  */
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1116-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1151–1185)
-
 public fun PointerInputChange.positionChangedIgnoreConsumed(): Boolean =
     this.positionChangeInternal(true) != Offset.Zero
 
@@ -2394,12 +2394,12 @@ public fun PointerInputChange.positionChangeConsumed(): Boolean = isConsumed
 /** True if any aspect of this [PointerInputChange] has been consumed. */
 @Deprecated(
     "Partial consumption has been deprecated. Use isConsumed instead",
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1152-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1187–1221)
+
     replaceWith = ReplaceWith("isConsumed"),
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1151-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1186–1220)
-
 )
 public fun PointerInputChange.anyChangeConsumed(): Boolean = isConsumed
 
@@ -2434,12 +2434,12 @@ public fun PointerInputChange.consumeAllChanges() {
     consume()
 }
 
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1187-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1222–1256)
+
 /**
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1186-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1221–1255)
-
  * Returns `true` if the pointer has moved outside of the region of `(0, 0, size.width,
  * size.height)` or `false` if the current pointer is up or it is inside the given bounds.
  */
@@ -2459,10 +2459,10 @@ public fun PointerInputChange.isOutOfBounds(size: IntSize): Boolean {
 
 /**
  * Returns `true` if the pointer has moved outside of the pointer region. For Touch events, this is
- * (-extendedTouchPadding.width, -extendedTouchPadding.height, size.width +
- * extendedTouchPadding.width, size.height + extendedTouchPadding.height) and for other events, this
- * is `(0, 0, size.width, size.height)`. Returns`false` if the current pointer is up or it is inside
- * the pointer region.
+ * `(-extendedTouchPadding.width, -extendedTouchPadding.height, size.width +
+ * extendedTouchPadding.width, size.height + extendedTouchPadding.height)` and for other events,
+ * this is `(0, 0, size.width, size.height)`. Returns`false` if the current pointer is up or it is
+ * inside the pointer region.
  */
 public fun PointerInputChange.isOutOfBounds(size: IntSize, extendedTouchPadding: Size): Boolean {
     // Set to 1 when the pointer type is touch, 0 otherwise
@@ -2474,12 +2474,12 @@ public fun PointerInputChange.isOutOfBounds(size: IntSize, extendedTouchPadding:
     val y = position.y
 
     // Set extentX to 0 when the pointer type is *not* touch
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1222-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1257–1269)
+
     val extentX = extendedTouchPadding.width * isTouch
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1221-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 1256–1267)
-
     val maxX = size.width + extentX
 
     // Set extentY to 0 when the pointer type is *not* touch
@@ -2493,9 +2493,11 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1221-source](h
 private inline fun Boolean.toInt() = if (this) 1 else 0
 
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1256-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-1257-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 141–175)
+
+public expect val PointerButtons.isSecondaryPressed: Boolean
 
 /**
  * `true` when the tertiary button (middle mouse button) is pressed or `false` when it isn't
@@ -2530,13 +2532,13 @@ public expect val PointerButtons.areAnyPressed: Boolean
  */
 public expect fun PointerButtons.indexOfFirstPressed(): Int
 
-/**
- * Returns the index of last button pressed as used in [isPressed] or `-1` if no button is pressed.
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 176–210)
 
+/**
+ * Returns the index of last button pressed as used in [isPressed] or `-1` if no button is pressed.
  */
 public expect fun PointerButtons.indexOfLastPressed(): Int
 
@@ -2570,13 +2572,13 @@ public expect val PointerKeyboardModifiers.isSymPressed: Boolean
 /** `true` when the Shift key is pressed. */
 public expect val PointerKeyboardModifiers.isShiftPressed: Boolean
 
-/** `true` when the Function key is pressed. */
-public expect val PointerKeyboardModifiers.isFunctionPressed: Boolean
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 211–245)
 
+/** `true` when the Function key is pressed. */
+public expect val PointerKeyboardModifiers.isFunctionPressed: Boolean
 
 /** `true` when the keyboard's Caps Lock is on. */
 public expect val PointerKeyboardModifiers.isCapsLockOn: Boolean
@@ -2610,13 +2612,13 @@ public value class PointerType private constructor(private val value: Int) {
             get() = PointerType(1)
 
         /** A mouse pointer. */
-        public val Mouse: PointerType
-            get() = PointerType(2)
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 246–280)
 
+        public val Mouse: PointerType
+            get() = PointerType(2)
 
         /** A stylus. */
         public val Stylus: PointerType
@@ -2650,13 +2652,13 @@ public value class PointerEventType private constructor(internal val value: Int)
 
         /**
          * The cursor has entered the input region. This will only be sent after the cursor is
-         * hovering when in the input region.
-         *
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 281–315)
 
+         * hovering when in the input region.
+         *
          * For example, the user's cursor is outside the input region and presses the button prior
          * to entering the input region. The [Enter] event will be sent when the button is released
          * inside the input region.
@@ -2690,13 +2692,13 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-246-source](ht
             get() = PointerEventType(7)
 
         /**
-         * An intermediate scale move. This can happen, for example, due to a trackpad gesture
-         * recognized by the platform. This event indicates that the
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 316–350)
 
+         * An intermediate scale move. This can happen, for example, due to a trackpad gesture
+         * recognized by the platform. This event indicates that the
          * [PointerInputChange.scaleFactor]'s [Offset] may be different from 1.
          */
         public val ScaleChange: PointerEventType
@@ -2730,13 +2732,13 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-281-source](ht
             get() = PointerEventType(12)
     }
 
-    public override fun toString(): String =
-        when (this) {
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 351–385)
 
+    public override fun toString(): String =
+        when (this) {
             Press -> "Press"
             Release -> "Release"
             Move -> "Move"
@@ -2762,25 +2764,23 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-316-source](ht
  *
  * Note 1: A [PointerEvent]'s [PointerEventType] is the cause of an event and the associated
  * [PointerInputChange]'s properties reflecting that. Most of those are exclusive, in other words, a
- * Press/Release [PointerEventType] will not cause a scrollDelta change and a Scroll
- * [PointerEventType] will not cause a pressed or previousPressed change. However, either a a Scroll
- * or a Press/Release may contain a position change in its [PointerInputChange]s. (You can imagine
- * one finger moving while another is lifted up.)
+ * Press/Release [PointerEventType] will not cause a [scrollDelta] change and a Scroll
+ * [PointerEventType] will not cause a pressed or [previousPressed] change. However, either a a
+ * Scroll or a Press/Release may contain a position change in its [PointerInputChange]s. (You can
+ * imagine one finger moving while another is lifted up.)
  *
  * Examples of [PointerEventType] and the associated [PointerInputChange] property changes:
  * - Press -> press will change (position may change) but scroll delta will not.
  * - Release -> press will change (position may change) but scroll delta will not.
- * - Move -> position will change but press and scroll delta will not.
- * - Scroll -> scroll delta will change (position may change) but press will not.
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 36–70)
 
 /**
- * A PointerInputFilter represents a single entity that receives [PointerInputChange]s), interprets
- * them, and consumes the aspects of the changes that it is react to such that other
- * PointerInputFilters don't also react to them.
+ * A [PointerInputFilter] represents a single entity that receives [PointerInputChange]s),
+ * interprets them, and consumes the aspects of the changes that it is react to such that other
+ * [PointerInputFilter]s don't also react to them.
  */
 public abstract class PointerInputFilter {
 
@@ -2806,17 +2806,19 @@ public abstract class PointerInputFilter {
     /**
      * Invoked to notify the handler that no more calls to [PointerInputFilter] will be made, until
      * at least new pointers exist. This can occur for a few reasons:
-     * 1. Android dispatches ACTION_CANCEL to Compose.
-     * 2. This [PointerInputFilter] is no longer associated with a LayoutNode.
-     * 3. This [PointerInputFilter]'s associated LayoutNode is no longer in the composition tree.
+     * 1. Android dispatches `ACTION_CANCEL` to Compose.
+     * 2. This [PointerInputFilter] is no longer associated with a
+     *    [androidx.compose.ui.node.LayoutNode].
+     * 3. This [PointerInputFilter]'s associated [androidx.compose.ui.node.LayoutNode] is no longer
+     *    in the composition tree.
      */
-    public abstract fun onCancel()
 
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 386–416)
 
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 386–415)
-
+ * - Move -> position will change but press and scroll delta will not.
+ * - Scroll -> scroll delta will change (position may change) but press will not.
  *
  * Note 2: The [position] values can be outside the actual bounds of the element itself meaning the
  * numbers can be negative or larger than the element bounds.
@@ -2846,12 +2848,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-36-source](htt
  * @param previousPressed `true` if the pointer event was considered "pressed." For example , if a
  *   finger was touching the screen or a mouse button was pressed, [previousPressed] would be
  *   `true`.
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 417–451)
+
  * @param isInitiallyConsumed whether the change was consumed from the start or not. This value can
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 416–450)
-
  *   change over time as change is propagated through the pointer handlers. To query the actual
  *   status of the change use [isConsumed]
  * @param type The device type that produced the event, such as [mouse][PointerType.Mouse], or
@@ -2886,12 +2888,12 @@ public class PointerInputChange(
     public val scrollDelta: Offset = Offset.Zero,
     public val scaleFactor: Float = 1f,
     public val panOffset: Offset = Offset.Zero,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-417-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 452–486)
+
 ) {
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-416-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 451–485)
-
     public constructor(
         id: PointerId,
         uptimeMillis: Long,
@@ -2926,12 +2928,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-416-source](ht
         id: PointerId,
         uptimeMillis: Long,
         position: Offset,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-452-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 487–521)
+
         pressed: Boolean,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-451-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 486–520)
-
         pressure: Float,
         previousUptimeMillis: Long,
         previousPosition: Offset,
@@ -2966,12 +2968,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-451-source](ht
         type: PointerType = PointerType.Touch,
         scrollDelta: Offset = Offset.Zero,
     ) : this(
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-487-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 522–556)
+
         id = id,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-486-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 521–555)
-
         uptimeMillis = uptimeMillis,
         position = position,
         pressed = pressed,
@@ -3006,12 +3008,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-486-source](ht
         type: PointerType = PointerType.Touch,
     ) : this(
         id,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-522-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 557–591)
+
         uptimeMillis,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-521-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 556–590)
-
         position,
         pressed,
         pressure = 1.0f,
@@ -3046,12 +3048,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-521-source](ht
         pressed = pressed,
         pressure = pressure,
         previousUptimeMillis = previousUptimeMillis,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-557-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 592–626)
+
         previousPosition = previousPosition,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-556-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 591–625)
-
         previousPressed = previousPressed,
         isInitiallyConsumed = isInitiallyConsumed,
         type = type,
@@ -3086,12 +3088,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-556-source](ht
 
     internal var downChange = isInitiallyConsumed
     internal var positionChange = isInitiallyConsumed
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-592-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 627–661)
+
     // Used by shallow copies (see [copy]) to share the consumed state across pointer input changes
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-591-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 626–660)
-
     internal var consumedDelegate: PointerInputChange? = null
 
     /**
@@ -3126,12 +3128,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-591-source](ht
     @Deprecated(
         level = DeprecationLevel.HIDDEN,
         replaceWith =
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-627-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 662–696)
+
             ReplaceWith(
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-626-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 661–695)
-
                 "copy(id,currentTime, currentPosition, currentPressed, previousTime," +
                     "previousPosition, previousPressed, consumed, type, this.scrollDelta)"
             ),
@@ -3166,12 +3168,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-626-source](ht
                 panOffset = this.panOffset,
                 originalEventPosition = this.originalEventPosition,
             )
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-662-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 697–731)
+
             .also {
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-661-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 696–730)
-
                 // This method makes a deep copy, copy the consumed state directly without setting
                 // the consumed delegate, which is used for shallow copies.
                 it.positionChange = this.positionChange
@@ -3206,11 +3208,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-661-source](ht
                 previousTime = previousTime,
                 previousPosition = previousPosition,
                 previousPressed = previousPressed,
-                type = type,
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-696-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-697-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
 ## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 71–105)
+
+    public abstract fun onCancel()
 
     internal var layoutCoordinates: LayoutCoordinates? = null
 
@@ -3245,13 +3248,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-696-source](ht
         get() = false
 }
 
-/** Describes a pointer input change event that has occurred at a particular point in time. */
-public expect class PointerEvent
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
 
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 731–765)
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 732–766)
 
+                type = type,
                 historical = this.historical,
                 scrollDelta = scrollDelta,
             )
@@ -3286,12 +3288,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-71-source](htt
         scrollDelta: Offset = this.scrollDelta,
     ): PointerInputChange =
         PointerInputChange(
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-732-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 767–801)
+
                 id = id,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-731-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 766–800)
-
                 uptimeMillis = currentTime,
                 position = currentPosition,
                 pressed = currentPressed,
@@ -3326,12 +3328,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-731-source](ht
         id: PointerId = this.id,
         currentTime: Long = this.uptimeMillis,
         currentPosition: Offset = this.position,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-767-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 802–836)
+
         currentPressed: Boolean = this.pressed,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-766-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 801–835)
-
         pressure: Float = this.pressure,
         previousTime: Long = this.previousUptimeMillis,
         previousPosition: Offset = this.previousPosition,
@@ -3366,12 +3368,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-766-source](ht
     /**
      * Make a shallow copy of the [PointerInputChange]
      *
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-802-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 837–871)
+
      * **NOTE:** Due to the need of the inner contract of the [PointerInputChange], this method
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-801-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 836–870)
-
      * performs a shallow copy of the [PointerInputChange]. Any [consume] call between any of the
      * copies will consume any other copy automatically. Therefore, copy with the new [isConsumed]
      * is not possible. Consider creating a new [PointerInputChange].
@@ -3406,12 +3408,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-801-source](ht
                 // This method makes a shallow copy, copy the delegate to share the consumed state
                 // across instances. The local consumed state is irrelevant since we won't look at
                 // it, meaning there's no need to copy positionChange and downChange.
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-837-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 872–906)
+
                 it.consumedDelegate = this.consumedDelegate ?: this
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-836-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 871–905)
-
             }
 
     /**
@@ -3446,12 +3448,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-836-source](ht
                 previousPressed = previousPressed,
                 isInitiallyConsumed = false, // doesn't matter, we will copy the consumed booleans
                 type = type,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-872-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 907–941)
+
                 historical = historical,
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-871-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 906–940)
-
                 scrollDelta = scrollDelta,
                 scaleFactor = this.scaleFactor,
                 panOffset = this.panOffset,
@@ -3486,12 +3488,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-871-source](ht
         scrollDelta: Offset = this.scrollDelta,
         scaleFactor: Float = this.scaleFactor,
         panOffset: Offset = this.panOffset,
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-907-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 942–976)
+
     ): PointerInputChange =
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-906-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 941–975)
-
         PointerInputChange(
                 id = id,
                 uptimeMillis = currentTime,
@@ -3526,12 +3528,12 @@ Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-906-source](ht
             "previousPosition=$previousPosition, " +
             "previousPressed=$previousPressed, " +
             "isConsumed=$isConsumed, " +
+
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-942-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+
+## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 977–1011)
+
             "type=$type, " +
-
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-941-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
-
-## androidx.compose.ui.input.pointer PointerEvent.kt source (lines 976–1010)
-
             "historical=$historical, " +
             "scrollDelta=$scrollDelta, " +
             "scaleFactor=$scaleFactor, " +
@@ -3566,6 +3568,5 @@ public class HistoricalChange(
 
     @Deprecated(message = "Maintained for binary compatibility", level = DeprecationLevel.HIDDEN)
     public constructor(
-        uptimeMillis: Long,
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-976-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-pointerevent-lines-977-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/PointerEvent.kt)

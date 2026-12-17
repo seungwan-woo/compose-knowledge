@@ -222,12 +222,12 @@ sources:
       }
   - id: live-androidx-ui-ui-ui-semantics-semanticsmodifier-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsModifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsModifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsModifier.kt
     startLine: 36
     endLine: 70
-    sha256: 4450de3bada9513ac12c65556a346b48775151d2262e88a4941be0fb2e4384c8
+    sha256: 691f740e9383d24fca0f2c7fa2375a6fb61fbdb51ed391a34c91746a74e46ff3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           @Deprecated(
@@ -240,8 +240,8 @@ sources:
               get() = -1
 
           /**
-           * The SemanticsConfiguration holds substantive data, especially a list of key/value pairs such
-           * as (label -> "buttonName").
+           * The [SemanticsConfiguration] holds substantive data, especially a list of key/value pairs
+           * such as `(label -> "buttonName")`.
            */
           public val semanticsConfiguration: SemanticsConfiguration
       }
@@ -598,8 +598,8 @@ Sources: [live-androidx-ui-ui-ui-semantics-semanticsmodifier-lines-211-source](h
         get() = -1
 
     /**
-     * The SemanticsConfiguration holds substantive data, especially a list of key/value pairs such
-     * as (label -> "buttonName").
+     * The [SemanticsConfiguration] holds substantive data, especially a list of key/value pairs
+     * such as `(label -> "buttonName")`.
      */
     public val semanticsConfiguration: SemanticsConfiguration
 }
@@ -624,7 +624,7 @@ internal class EmptySemanticsModifier : Modifier.Node(), SemanticsModifierNode {
     override fun SemanticsPropertyReceiver.applySemantics() {}
 }
 
-Sources: [live-androidx-ui-ui-ui-semantics-semanticsmodifier-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsModifier.kt)
+Sources: [live-androidx-ui-ui-ui-semantics-semanticsmodifier-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/semantics/SemanticsModifier.kt)
 
 ## androidx.compose.ui.semantics SemanticsModifier.kt source (lines 71–105)
 

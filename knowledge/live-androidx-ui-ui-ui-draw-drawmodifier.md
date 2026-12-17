@@ -366,12 +366,12 @@ sources:
           internal var contentDrawScope: ContentDrawScope? = null
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 351
     endLine: 385
-    sha256: 2640c2c3a8deafd8942186e3963ae180f18685715eccf368302b3dfaf5f04e46
+    sha256: 79e3275f2e5eee64ca9a92ed1370d0d6e97274deb6cbe4b58ce0d789e4b8a594
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           internal var graphicsContextProvider: (() -> GraphicsContext)? = null
@@ -387,8 +387,8 @@ sources:
           /**
            * Returns a managed [GraphicsLayer] instance. This [GraphicsLayer] maybe newly created or
            * return a previously allocated instance. Consumers are not expected to release this instance
-           * as it is automatically recycled upon invalidation of the CacheDrawScope and released when the
-           * [DrawCacheModifier] is detached.
+           * as it is automatically recycled upon invalidation of the [CacheDrawScope] and released when
+           * the [DrawCacheModifier] is detached.
            */
           public fun obtainGraphicsLayer(): GraphicsLayer =
               graphicsContextProvider!!.invoke().createGraphicsLayer()
@@ -501,12 +501,12 @@ sources:
               get() = cacheParams.density.density
   - id: live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
-    revision: eb1efed658db573673a1e8bc5f9beaa131cac0e2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt
     startLine: 421
     endLine: 455
-    sha256: 623e2e79a91ce1bc8811a416e7ce84137093b2f8bda0f3ad13a5273cc9f30b75
+    sha256: 1d44cd92485b5736f481c956de0a1baa4ab3f94fe0194a248bed8d1c7e56ff0a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
       
@@ -522,7 +522,7 @@ sources:
 
       /**
        * Holder to a callback to be invoked during draw operations. This lambda captures and reuses
-       * parameters defined within the CacheDrawScope receiver scope lambda.
+       * parameters defined within the [CacheDrawScope] receiver scope lambda.
        */
       public class DrawResult internal constructor(internal var block: ContentDrawScope.() -> Unit)
 
@@ -1122,8 +1122,8 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source](https://and
     /**
      * Returns a managed [GraphicsLayer] instance. This [GraphicsLayer] maybe newly created or
      * return a previously allocated instance. Consumers are not expected to release this instance
-     * as it is automatically recycled upon invalidation of the CacheDrawScope and released when the
-     * [DrawCacheModifier] is detached.
+     * as it is automatically recycled upon invalidation of the [CacheDrawScope] and released when
+     * the [DrawCacheModifier] is detached.
      */
     public fun obtainGraphicsLayer(): GraphicsLayer =
         graphicsContextProvider!!.invoke().createGraphicsLayer()
@@ -1145,7 +1145,7 @@ Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-316-source](https://and
         size: IntSize = this@CacheDrawScope.size.toIntSize(),
         block: ContentDrawScope.() -> Unit,
 
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 36–70)
 
@@ -1242,7 +1242,7 @@ private object EmptyBuildDrawCacheParams : BuildDrawCacheParams {
 
 /**
  * Holder to a callback to be invoked during draw operations. This lambda captures and reuses
- * parameters defined within the CacheDrawScope receiver scope lambda.
+ * parameters defined within the [CacheDrawScope] receiver scope lambda.
  */
 public class DrawResult internal constructor(internal var block: ContentDrawScope.() -> Unit)
 
@@ -1265,7 +1265,7 @@ private class DrawWithContentElement(val onDraw: ContentDrawScope.() -> Unit) :
         name = "drawWithContent"
         properties["onDraw"] = onDraw
 
-Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/eb1efed658db573673a1e8bc5f9beaa131cac0e2/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
+Sources: [live-androidx-ui-ui-ui-draw-drawmodifier-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/draw/DrawModifier.kt)
 
 ## androidx.compose.ui.draw DrawModifier.kt source (lines 456–479)
 

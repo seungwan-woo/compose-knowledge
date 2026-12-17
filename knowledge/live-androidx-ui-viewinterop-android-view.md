@@ -53,12 +53,12 @@ sources:
       import androidx.compose.ui.InternalComposeUiApi
   - id: live-androidx-ui-viewinterop-android-view-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
-    revision: e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
     startLine: 106
     endLine: 136
-    sha256: fe56323f82e5657f9a251e7030dbf259a372363e56e0a3c92e27042056fdaeac
+    sha256: 44ec28b0b799b2dd27590008dbe6bb559557c1532f3ac152da52e18bee312af8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           AndroidView(factory = factory, modifier = modifier, update = update, onRelease = NoOpUpdate)
@@ -74,14 +74,14 @@ sources:
        * completes.
        *
        * [AndroidView] is commonly needed for using Views that are infeasible to be reimplemented in
-       * Compose and there is no corresponding Compose API. Common examples for the moment are WebView,
-       * SurfaceView, AdView, etc.
+       * Compose and there is no corresponding Compose API. Common examples for the moment are
+       * [android.webkit.WebView], [android.view.SurfaceView], `AdView`, etc.
        *
        * By default, [AndroidView] does not automatically pool or reuse Views. If placed inside of a
        * reusable container (including inside a [LazyRow][androidx.compose.foundation.lazy.LazyRow] or
        * [LazyColumn][androidx.compose.foundation.lazy.LazyColumn]), the View instances will always be
-       * discarded and recreated if the composition hierarchy containing the AndroidView changes, even if
-       * its group structure did not change and the View could have conceivably been reused.
+       * discarded and recreated if the composition hierarchy containing the [AndroidView] changes, even
+       * if its group structure did not change and the View could have conceivably been reused.
        *
        * Views are eligible for reuse if [AndroidView] is given a non-null [onReset] callback. Since it is
        * expensive to discard and recreate View instances, reusing Views can lead to noticeable
@@ -134,17 +134,17 @@ sources:
        *
   - id: live-androidx-ui-viewinterop-android-view-lines-167-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
-    revision: e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
     startLine: 167
     endLine: 201
-    sha256: d14935f63e38906848969c64b26b76a45ae1bd320c2113928b84d2b05830166c
+    sha256: da5e51bf8b445fd75eed171219951b9b281d66336c9181751dc940e585ee84ec
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * [AndroidView] will not clip its content to the layout bounds. Use [View.setClipToOutline] on the
        * child View to clip the contents, if desired. Developers will likely want to do this with all
-       * subclasses of SurfaceView to keep its contents contained.
+       * subclasses of [android.view.SurfaceView] to keep its contents contained.
        *
        * [AndroidView] automatically participates in nested scrolling when a descendant [View] dispatches
        * nested scroll events. This means this Composable can dispatch scroll deltas if it is placed
@@ -160,7 +160,7 @@ sources:
        *   composition hierarchy in a different context than its original creation. This callback is
        *   invoked before [update] and should prepare the view for general reuse. If `null` or not
        *   specified, the `AndroidView` instance will not support reuse, and the View instance will always
-       *   be discarded whenever the AndroidView is moved or removed from the composition hierarchy.
+       *   be discarded whenever the [AndroidView] is moved or removed from the composition hierarchy.
        * @param onRelease A callback invoked as a signal that this view instance has exited the
        *   composition hierarchy entirely and will not be reused again. Any additional resources used by
        *   the View should be freed at this time.
@@ -404,12 +404,12 @@ sources:
                   }
   - id: live-androidx-ui-viewinterop-android-view-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
     startLine: 36
     endLine: 70
-    sha256: 5cf656e7f1b34b7e567f22c81b2d9e13a58c2cb23f9b9125664b8373cadac726
+    sha256: 3de4bfe9ee91953cc54c5676a8419f7d1e802dbc3dc08576db3000b22437330c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.ui.Modifier
@@ -445,8 +445,8 @@ sources:
        * completes.
        *
        * [AndroidView] is commonly needed for using Views that are infeasible to be reimplemented in
-       * Compose and there is no corresponding Compose API. Common examples for the moment are WebView,
-       * SurfaceView, AdView, etc.
+       * Compose and there is no corresponding Compose API. Common examples for the moment are
+       * [android.webkit.WebView], [android.view.SurfaceView], `AdView`, etc.
   - id: live-androidx-ui-viewinterop-android-view-lines-377-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
@@ -474,20 +474,20 @@ sources:
       }
   - id: live-androidx-ui-viewinterop-android-view-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
-    revision: e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt
     startLine: 71
     endLine: 105
-    sha256: d76c590dc1553701b0d2d8a544d6570b27deb2266b503b996c28745c840774de
+    sha256: 8709c1cced0b0d8f5e119829d277e23e7d6fbfa8703704763df396cb648bc6f8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *
        * This overload of [AndroidView] does not automatically pool or reuse Views. If placed inside of a
        * reusable container (including inside a [LazyRow][androidx.compose.foundation.lazy.LazyRow] or
        * [LazyColumn][androidx.compose.foundation.lazy.LazyColumn]), the View instances will always be
-       * discarded and recreated if the composition hierarchy containing the AndroidView changes, even if
-       * its group structure did not change and the View could have conceivably been reused.
+       * discarded and recreated if the composition hierarchy containing the [AndroidView] changes, even
+       * if its group structure did not change and the View could have conceivably been reused.
        *
        * To opt-in for View reuse, call the overload of [AndroidView] that accepts an `onReset` callback,
        * and provide a non-null implementation for this callback. Since it is expensive to discard and
@@ -497,7 +497,7 @@ sources:
        *
        * [AndroidView] will not clip its content to the layout bounds. Use [View.setClipToOutline] on the
        * child View to clip the contents, if desired. Developers will likely want to do this with all
-       * subclasses of SurfaceView to keep its contents contained.
+       * subclasses of [android.view.SurfaceView] to keep its contents contained.
        *
        * [AndroidView] automatically participates in nested scrolling when a descendant [View] dispatches
        * nested scroll events. This means this Composable can dispatch scroll deltas if it is placed
@@ -696,14 +696,14 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-1-source](https://andr
  * completes.
  *
  * [AndroidView] is commonly needed for using Views that are infeasible to be reimplemented in
- * Compose and there is no corresponding Compose API. Common examples for the moment are WebView,
- * SurfaceView, AdView, etc.
+ * Compose and there is no corresponding Compose API. Common examples for the moment are
+ * [android.webkit.WebView], [android.view.SurfaceView], `AdView`, etc.
  *
  * By default, [AndroidView] does not automatically pool or reuse Views. If placed inside of a
  * reusable container (including inside a [LazyRow][androidx.compose.foundation.lazy.LazyRow] or
  * [LazyColumn][androidx.compose.foundation.lazy.LazyColumn]), the View instances will always be
- * discarded and recreated if the composition hierarchy containing the AndroidView changes, even if
- * its group structure did not change and the View could have conceivably been reused.
+ * discarded and recreated if the composition hierarchy containing the [AndroidView] changes, even
+ * if its group structure did not change and the View could have conceivably been reused.
  *
  * Views are eligible for reuse if [AndroidView] is given a non-null [onReset] callback. Since it is
  * expensive to discard and recreate View instances, reusing Views can lead to noticeable
@@ -715,7 +715,7 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-1-source](https://andr
  * that supports reusable elements. Reuse occurs when compatible instances of [AndroidView] are
  * inserted and removed during recomposition. Two instances of `AndroidView` are considered
 
-Sources: [live-androidx-ui-viewinterop-android-view-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
+Sources: [live-androidx-ui-viewinterop-android-view-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
 
 ## AndroidView lifecycle source (lines 137–166)
 
@@ -756,7 +756,7 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-137-source](https://an
 
  * [AndroidView] will not clip its content to the layout bounds. Use [View.setClipToOutline] on the
  * child View to clip the contents, if desired. Developers will likely want to do this with all
- * subclasses of SurfaceView to keep its contents contained.
+ * subclasses of [android.view.SurfaceView] to keep its contents contained.
  *
  * [AndroidView] automatically participates in nested scrolling when a descendant [View] dispatches
  * nested scroll events. This means this Composable can dispatch scroll deltas if it is placed
@@ -772,7 +772,7 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-137-source](https://an
  *   composition hierarchy in a different context than its original creation. This callback is
  *   invoked before [update] and should prepare the view for general reuse. If `null` or not
  *   specified, the `AndroidView` instance will not support reuse, and the View instance will always
- *   be discarded whenever the AndroidView is moved or removed from the composition hierarchy.
+ *   be discarded whenever the [AndroidView] is moved or removed from the composition hierarchy.
  * @param onRelease A callback invoked as a signal that this view instance has exited the
  *   composition hierarchy entirely and will not be reused again. Any additional resources used by
  *   the View should be freed at this time.
@@ -790,7 +790,7 @@ public fun <T : View> AndroidView(
 ) {
     val compositeKeyHash = currentCompositeKeyHashCode.hashCode()
 
-Sources: [live-androidx-ui-viewinterop-android-view-lines-167-source](https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
+Sources: [live-androidx-ui-viewinterop-android-view-lines-167-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
 
 ## AndroidView lifecycle source (lines 202–236)
 
@@ -1027,10 +1027,10 @@ import androidx.savedstate.compose.LocalSavedStateRegistryOwner
  * completes.
  *
  * [AndroidView] is commonly needed for using Views that are infeasible to be reimplemented in
- * Compose and there is no corresponding Compose API. Common examples for the moment are WebView,
- * SurfaceView, AdView, etc.
+ * Compose and there is no corresponding Compose API. Common examples for the moment are
+ * [android.webkit.WebView], [android.view.SurfaceView], `AdView`, etc.
 
-Sources: [live-androidx-ui-viewinterop-android-view-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
+Sources: [live-androidx-ui-viewinterop-android-view-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
 
 ## AndroidView lifecycle source (lines 377–392)
 
@@ -1059,8 +1059,8 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-377-source](https://an
  * This overload of [AndroidView] does not automatically pool or reuse Views. If placed inside of a
  * reusable container (including inside a [LazyRow][androidx.compose.foundation.lazy.LazyRow] or
  * [LazyColumn][androidx.compose.foundation.lazy.LazyColumn]), the View instances will always be
- * discarded and recreated if the composition hierarchy containing the AndroidView changes, even if
- * its group structure did not change and the View could have conceivably been reused.
+ * discarded and recreated if the composition hierarchy containing the [AndroidView] changes, even
+ * if its group structure did not change and the View could have conceivably been reused.
  *
  * To opt-in for View reuse, call the overload of [AndroidView] that accepts an `onReset` callback,
  * and provide a non-null implementation for this callback. Since it is expensive to discard and
@@ -1070,7 +1070,7 @@ Sources: [live-androidx-ui-viewinterop-android-view-lines-377-source](https://an
  *
  * [AndroidView] will not clip its content to the layout bounds. Use [View.setClipToOutline] on the
  * child View to clip the contents, if desired. Developers will likely want to do this with all
- * subclasses of SurfaceView to keep its contents contained.
+ * subclasses of [android.view.SurfaceView] to keep its contents contained.
  *
  * [AndroidView] automatically participates in nested scrolling when a descendant [View] dispatches
  * nested scroll events. This means this Composable can dispatch scroll deltas if it is placed
@@ -1091,4 +1091,4 @@ public fun <T : View> AndroidView(
     update: (T) -> Unit = NoOpUpdate,
 ) {
 
-Sources: [live-androidx-ui-viewinterop-android-view-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/e70f5406a4fa24bd3c2dfb27832ab5fa87c9c5c6/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)
+Sources: [live-androidx-ui-viewinterop-android-view-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/androidMain/kotlin/androidx/compose/ui/viewinterop/AndroidView.android.kt)

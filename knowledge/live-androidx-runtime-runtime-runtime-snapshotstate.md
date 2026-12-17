@@ -6,42 +6,6 @@ tags:
   - Compose
   - Android
 sources:
-  - id: contract-rememberupdatedstate-current-value-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
-    startLine: 317
-    endLine: 342
-    sha256: 361469368aebf06cbc3d82c5d9db2277ebd8689ec0dc2c547082d0f936945f1e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      /**
-       * [remember] a [mutableStateOf] [newValue] and update its value to [newValue] on each recomposition
-       * of the [rememberUpdatedState] call.
-       *
-       * [rememberUpdatedState] should be used when parameters or values computed during composition are
-       * referenced by a long-lived lambda or object expression. Recomposition will update the resulting
-       * [State] without recreating the long-lived lambda or object, allowing that object to persist
-       * without cancelling and resubscribing, or relaunching a long-lived operation that may be expensive
-       * or prohibitive to recreate and restart. This may be common when working with [DisposableEffect]
-       * or [LaunchedEffect], for example:
-       *
-       * @sample androidx.compose.runtime.samples.rememberUpdatedStateSampleWithDisposableEffect
-       *
-       * [LaunchedEffect]s often describe state machines that should not be reset and restarted if a
-       * parameter or event callback changes, but they should have the current value available when
-       * needed. For example:
-       *
-       * @sample androidx.compose.runtime.samples.rememberUpdatedStateSampleWithLaunchedEffect
-       *
-       * By using [rememberUpdatedState] a composable function can update these operations in progress.
-       */
-      @Composable
-      public fun <T> rememberUpdatedState(newValue: T): State<T> = remember {
-          mutableStateOf(newValue)
-      }
-          .apply { value = newValue }
   - id: live-androidx-runtime-runtime-runtime-snapshotstate-lines-1-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
@@ -396,12 +360,12 @@ sources:
           .apply { value = newValue }
   - id: live-androidx-runtime-runtime-runtime-snapshotstate-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
     startLine: 36
     endLine: 70
-    sha256: 556a6dffb59c71d8c5fa2f8b2520ea82a720fc7557ccd2294496e7b6c3ad0422
+    sha256: c51e02170cf32de36b09d059e31260773815b8f357f83cd7aabecd6b2cb59715
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.runtime.snapshots.withCurrent
@@ -412,7 +376,7 @@ sources:
       /**
        * Return a new [MutableState] initialized with the passed in [value]
        *
-       * The MutableState class is a single value holder whose reads and writes are observed by Compose.
+       * The [MutableState] class is a single value holder whose reads and writes are observed by Compose.
        * Additionally, writes to it are transacted as part of the [Snapshot] system.
        *
        * @param value the initial value for the [MutableState]
@@ -488,15 +452,6 @@ compose:
   artifact: androidx.compose.runtime:runtime
   fqn: androidx.compose.runtime
   sections:
-    - id: contract-rememberupdatedstate-current-value
-      title: rememberUpdatedState current values in a long-lived operation
-      aliases: []
-      requires:
-        - artifact: androidx.compose.runtime:runtime
-          version: null
-      sourceIds:
-        - contract-rememberupdatedstate-current-value-source
-      relatedIds: []
     - id: live-androidx-runtime-runtime-runtime-snapshotstate-lines-1
       title: androidx.compose.runtime SnapshotState.kt source (lines 1–35)
       aliases: []
@@ -615,37 +570,6 @@ compose:
 # androidx.compose.runtime SnapshotState.kt source
 
 Public source: https://android.googlesource.com/platform/frameworks/support/+/androidx-main/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt
-
-## rememberUpdatedState current values in a long-lived operation
-
-/**
- * [remember] a [mutableStateOf] [newValue] and update its value to [newValue] on each recomposition
- * of the [rememberUpdatedState] call.
- *
- * [rememberUpdatedState] should be used when parameters or values computed during composition are
- * referenced by a long-lived lambda or object expression. Recomposition will update the resulting
- * [State] without recreating the long-lived lambda or object, allowing that object to persist
- * without cancelling and resubscribing, or relaunching a long-lived operation that may be expensive
- * or prohibitive to recreate and restart. This may be common when working with [DisposableEffect]
- * or [LaunchedEffect], for example:
- *
- * @sample androidx.compose.runtime.samples.rememberUpdatedStateSampleWithDisposableEffect
- *
- * [LaunchedEffect]s often describe state machines that should not be reset and restarted if a
- * parameter or event callback changes, but they should have the current value available when
- * needed. For example:
- *
- * @sample androidx.compose.runtime.samples.rememberUpdatedStateSampleWithLaunchedEffect
- *
- * By using [rememberUpdatedState] a composable function can update these operations in progress.
- */
-@Composable
-public fun <T> rememberUpdatedState(newValue: T): State<T> = remember {
-    mutableStateOf(newValue)
-}
-    .apply { value = newValue }
-
-Sources: [contract-rememberupdatedstate-current-value-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt)
 
 ## androidx.compose.runtime SnapshotState.kt source (lines 1–35)
 
@@ -970,7 +894,7 @@ import kotlin.reflect.KProperty
 /**
  * Return a new [MutableState] initialized with the passed in [value]
  *
- * The MutableState class is a single value holder whose reads and writes are observed by Compose.
+ * The [MutableState] class is a single value holder whose reads and writes are observed by Compose.
  * Additionally, writes to it are transacted as part of the [Snapshot] system.
  *
  * @param value the initial value for the [MutableState]
@@ -998,7 +922,7 @@ public fun <T> mutableStateOf(
  * function, the current [RecomposeScope] will be subscribed to changes of that value.
  *
 
-Sources: [live-androidx-runtime-runtime-runtime-snapshotstate-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt)
+Sources: [live-androidx-runtime-runtime-runtime-snapshotstate-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/SnapshotState.kt)
 
 ## androidx.compose.runtime SnapshotState.kt source (lines 71–105)
 

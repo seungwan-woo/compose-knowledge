@@ -53,14 +53,15 @@ sources:
       import androidx.compose.foundation.interaction.MutableInteractionSource
   - id: live-androidx-menu-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1016
     endLine: 1050
-    sha256: 0c90f88a639718d50204da71d64f2d77f44b252613ead6b7a2dabb666e44a741
+    sha256: 40c72d15ccc33461b47d772a7ceac1eae6b4cfafd05c029080a8382493afb055
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              disabledTextColor: Color,
               disabledLeadingIconColor: Color,
               disabledTrailingIconColor: Color,
               containerColor: Color,
@@ -95,17 +96,17 @@ sources:
               disabledTrailingIconColor: Color = this.disabledTrailingIconColor,
           ): MenuItemColors =
               copy(
-                  textColor = textColor,
   - id: live-androidx-menu-lines-1051-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1051
     endLine: 1085
-    sha256: 5c1a3d67d038a8545c83dc7addf77ed8e0abd8dc093c861a3449b2e3ead6aa72
+    sha256: faa84de6c996b3f127e4dfb1b78eaaf62d2fe3082ae17b08cf49922339cdf1e2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  textColor = textColor,
                   leadingIconColor = leadingIconColor,
                   trailingIconColor = trailingIconColor,
                   disabledTextColor = disabledTextColor,
@@ -140,17 +141,17 @@ sources:
                   containerColor = containerColor.takeOrElse { this.containerColor },
                   disabledContainerColor =
                       disabledContainerColor.takeOrElse { this.disabledContainerColor },
-              )
   - id: live-androidx-menu-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 106
     endLine: 140
-    sha256: 2d4ef080471c5aa435c7e247bd5c8441ec0f7d8e9dca3226e36a452a2b43b250
+    sha256: bc29b69a015d6a63005f22126b4f21eb97b7bb35445dfdb5db4a31696321fc5d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
+      
       /**
        * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
        *
@@ -185,18 +186,18 @@ sources:
        * Example usage:
        *
        * @sample androidx.compose.material3.samples.MenuSample
-       *
   - id: live-androidx-menu-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1086
     endLine: 1120
-    sha256: 95d8dfe453473c66386300925e10b9eb379dc0f02553dca661ed558b576b7465
+    sha256: ca56f2f571622e0618637f055b76b7567e723f79d84ab607eaaa99358a21a126
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-      
+    excerpt: |2
+              )
+
           /**
            * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
            * the Color.Unspecified to mean “use the value from the source”
@@ -229,18 +230,17 @@ sources:
                   disabledLeadingIconColor = disabledLeadingIconColor,
                   disabledTrailingIconColor = disabledTrailingIconColor,
               )
-
-          /**
   - id: live-androidx-menu-lines-1121-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1121
     endLine: 1155
-    sha256: ad59bcfa35cc96999d2d03aaf252a6ef050ea54afc16b94790973cba27b1d92a
+    sha256: ff9b4e72ff7e93560dd650ca6aa369cf555b5eb94f1fff5cb20d775a970bf977
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          /**
            * Represents the text color for a menu item, depending on its [enabled] state.
            *
            * @param enabled whether the menu item is enabled
@@ -275,17 +275,17 @@ sources:
            *
            * @param enabled whether the menu item is enabled.
            */
-          @Stable
   - id: live-androidx-menu-lines-1156-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1156
     endLine: 1190
-    sha256: 2736cdb15a53430d89d029cb6d13f38f5df82cf9c218e9799fa9a3e47a770cfc
+    sha256: 434f4abd75ec311d3032d9c7d477f12bddf14fba8aec88cdcc91a1579c315552
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          @Stable
           internal fun containerColor(enabled: Boolean): Color {
               return if (enabled) containerColor else disabledContainerColor
           }
@@ -320,17 +320,17 @@ sources:
       }
 
       /**
-       * Represents the text, icon, and container colors used in a selectable [DropdownMenuItem] at
   - id: live-androidx-menu-lines-1191-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1191
     endLine: 1225
-    sha256: 30654cf431e063fd8682cf034d22a9bd046d7fb512c11f28105b64599d235401
+    sha256: 9bb25a53db20804a38e5528eea2bedfae6af61bbf0f4f4043d0fd5f2e7bfef23
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * Represents the text, icon, and container colors used in a selectable [DropdownMenuItem] at
        * different states.
        *
        * When the item is disabled, disabled colors take priority over selected colors.
@@ -365,17 +365,17 @@ sources:
           public val disabledContainerColor: Color,
           public val disabledLeadingIconColor: Color,
           public val disabledTrailingContentColor: Color,
-          public val selectedTextColor: Color,
   - id: live-androidx-menu-lines-1226-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1226
     endLine: 1260
-    sha256: 177aefeebfebdfc2c151b6813902e1e2a675d9f332d77c92eac6e12805ad9dd2
+    sha256: 5431f3b9818643571d454b96507d8df82570547cec7d735a254f54b621023071
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          public val selectedTextColor: Color,
           public val selectedContainerColor: Color,
           public val selectedLeadingIconColor: Color,
           public val selectedTrailingContentColor: Color,
@@ -410,17 +410,17 @@ sources:
               textColor: Color = this.textColor,
               containerColor: Color = this.containerColor,
               leadingIconColor: Color = this.leadingIconColor,
-              trailingContentColor: Color = this.trailingContentColor,
   - id: live-androidx-menu-lines-1261-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1261
     endLine: 1295
-    sha256: b33cd31ba0f5ca40f3bda4add6214e319d0526695ae12e84270821ac60eb2301
+    sha256: b5f3cd348c599d113ef723fbbed3121478c7e122a5ff22c59badc65694f21272
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              trailingContentColor: Color = this.trailingContentColor,
               disabledTextColor: Color = this.disabledTextColor,
               disabledContainerColor: Color = this.disabledContainerColor,
               disabledLeadingIconColor: Color = this.disabledLeadingIconColor,
@@ -455,17 +455,17 @@ sources:
            * Represents the text color for a selectable menu item, depending on its [enabled] and
            * [selected] state.
            *
-           * @param enabled whether the menu item is enabled
   - id: live-androidx-menu-lines-1296-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1296
     endLine: 1330
-    sha256: 5ffb9fd12f0fbcc178155222a6448db1d8d794fcfc59c33898531066ec72c12d
+    sha256: e5fe4ae1b888fef80275d06f5b3c4f878ca52fd455fc9424d3bfbc63174b281c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+           * @param enabled whether the menu item is enabled
            * @param selected whether the menu item is selected
            */
           @Stable
@@ -502,14 +502,15 @@ sources:
           }
   - id: live-androidx-menu-lines-1331-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1331
     endLine: 1365
-    sha256: bea9028576abda1b2eb963b1f839201636cf8f42dae2181ab54e4a2151893b73
+    sha256: e024e0a5fed3bffd798dbc17edc30464ef403fe49202e3ce647dfe21b7bcedc6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
           /**
            * Represents the trailing content color for a selectable menu item, depending on its [enabled]
            * and [selected] state.
@@ -544,17 +545,17 @@ sources:
                       selectedContainerColor
                   } else {
                       containerColor
-                  }
   - id: live-androidx-menu-lines-1366-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1366
     endLine: 1400
-    sha256: a9798b780d65b076bd390d33edd455f3551cfeaf6a72de53181213b5f8951404
+    sha256: 58a0aea5e34701e4c55760ac5b8c0b098cf47685bc9a5b778440437d7c48821a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  }
               } else {
                   disabledContainerColor
               }
@@ -589,17 +590,17 @@ sources:
               result = 31 * result + disabledContainerColor.hashCode()
               result = 31 * result + disabledLeadingIconColor.hashCode()
               result = 31 * result + disabledTrailingContentColor.hashCode()
-              result = 31 * result + selectedTextColor.hashCode()
   - id: live-androidx-menu-lines-1401-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1401
     endLine: 1435
-    sha256: d962f15e2033ec8a97ba3cec0c5bdae4619f2a458d9fced6ce049e00e9836f79
+    sha256: 791e8122d8af9deea70448d6ad5fe00486bb41346668ee95be3aed61d138bc69
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+              result = 31 * result + selectedTextColor.hashCode()
               result = 31 * result + selectedContainerColor.hashCode()
               result = 31 * result + selectedLeadingIconColor.hashCode()
               result = 31 * result + selectedTrailingContentColor.hashCode()
@@ -633,18 +634,17 @@ sources:
 
               return shape == other.shape && selectedShape == other.selectedShape
           }
-
-          override fun hashCode(): Int {
   - id: live-androidx-menu-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 141
     endLine: 175
-    sha256: 091be9076c312002d64d5d4451dbdfe197bc56fa93903acdd507ebe2c902a356
+    sha256: 378daa6e6de8dc75cabfb3a2f2087afc822ce3fde09924c5d65dd067fc56d43b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * Example usage with a [ScrollState] to control the menu items scroll position:
        *
        * @sample androidx.compose.material3.samples.MenuWithScrollStateSample
@@ -679,17 +679,17 @@ sources:
           tonalElevation: Dp = MenuDefaults.TonalElevation,
           shadowElevation: Dp = MenuDefaults.ShadowElevation,
           border: BorderStroke? = null,
-          content: @Composable ColumnScope.() -> Unit,
   - id: live-androidx-menu-lines-1436-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1436
     endLine: 1470
-    sha256: 4f2c6f9dcc9c4eb9892a8c9861e48513a122cac656e0fdedadd12413a08ee478
+    sha256: 4d61e4d9fa605b86b7c29e6d78d73b849304f2f273ce4f75c8bfe1e4f13d1b4c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |2
+          override fun hashCode(): Int {
               var result = shape.hashCode()
               result = 31 * result + selectedShape.hashCode()
 
@@ -723,18 +723,17 @@ sources:
 
               return shape == other.shape && inactiveShape == other.inactiveShape
           }
-
-          override fun hashCode(): Int {
   - id: live-androidx-menu-lines-1471-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1471
     endLine: 1505
-    sha256: 85a2aac47305259a563b499ba88cf61b0e618d139428934af9dc482bfe73072c
+    sha256: d531223eaf432b66cf92abe4a42b8f69d3c609c21317f753d74cf139139af272
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          override fun hashCode(): Int {
               var result = shape.hashCode()
               result = 31 * result + inactiveShape.hashCode()
 
@@ -769,17 +768,17 @@ sources:
        *
        * This allows selecting between standard positioning strategies (such as [Above], [Below], [Start],
        * [End], [Left], [Right]) or providing a [Custom] implementation for complex positioning logic.
-       */
   - id: live-androidx-menu-lines-1506-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1506
     endLine: 1540
-    sha256: 58fe01dd8c17c5ed5a3b0a69f3ef9874ea2bb680e1b3678ac27203b48df56b21
+    sha256: 16a20fdca1a193871c8985841c54f36cc21e36e111366f0a91047b533d7229da
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+       */
       @Immutable
       public class MenuAnchorPosition
       private constructor(
@@ -814,17 +813,17 @@ sources:
                       },
                       yCandidates = {
                           MenuPosition.yValuesFromCandidates(
-                              listOf(
   - id: live-androidx-menu-lines-1541-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1541
     endLine: 1575
-    sha256: 50e43703132dc11f0e4415ae54f61775e98f3f47a4f1da4c273c3bfef8b50bdc
+    sha256: ab5a107cd83b76016e534063fb559840da09a6258142dfac40d680c4831a22ca
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              listOf(
                                   bottomToAnchorTop,
                                   topToAnchorBottom,
                                   centerToAnchorTop,
@@ -859,17 +858,17 @@ sources:
                                   } else {
                                       rightToWindowRight
                                   },
-                              ),
   - id: live-androidx-menu-lines-1576-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1576
     endLine: 1610
-    sha256: 3d13bd5697e936d77df47802c3deb097f90a843bb34a791552b5e2384c66908a
+    sha256: 89a8bc9b7c2f0ba3e641acf6b6fcc2911332c228e77442f73250068f29ebc8f5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              ),
                               anchorBounds,
                               windowSize,
                               menuSize.width,
@@ -904,17 +903,17 @@ sources:
                   MenuAnchorPosition(
                       xCandidates = {
                           MenuPosition.xValuesFromCandidates(
-                              listOf(
   - id: live-androidx-menu-lines-1611-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1611
     endLine: 1645
-    sha256: 7f15d8eb8228e8815e132f907dbb34d9ee1a296ca61a6dbaf26e4a5cd85df038
+    sha256: d6b7351cb80620335965cd1476acc779254e3115146a36354037b2854010bc99
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              listOf(
                                   endToAnchorStart,
                                   startToAnchorEnd,
                                   if (anchorBounds.center.x < windowSize.width / 2) {
@@ -949,17 +948,17 @@ sources:
 
               /**
                * Position the menu to the right of its anchor.
-               *
   - id: live-androidx-menu-lines-1646-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1646
     endLine: 1680
-    sha256: f37367cd7e757431f0e63fe72fe9e925d601d2646d101d40bba243ecf244bc41
+    sha256: d337c4d4ebde2642f8fff798a8686d8d9962285c2a29e4b3202438003b155e69
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+               *
                * This strategy positions the menu on the right side regardless of the layout direction.
                */
               public val Right: MenuAnchorPosition =
@@ -994,17 +993,17 @@ sources:
                               ),
                               anchorBounds,
                               windowSize,
-                              menuSize.height,
   - id: live-androidx-menu-lines-1681-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1681
     endLine: 1715
-    sha256: 231427a3cf2eab79f7d8dc411c8b12e7ce14586632ab49de26bc33911c61bc03
+    sha256: a5cac5bb809a73b85276ddc5c13b78de270731e4902660bfb39114d896bad0b4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              menuSize.height,
                           )
                       },
                   )
@@ -1039,17 +1038,17 @@ sources:
                               listOf(
                                   topToAnchorTop,
                                   bottomToAnchorBottom,
-                                  if (anchorBounds.center.y < windowSize.height / 2) {
   - id: live-androidx-menu-lines-1716-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1716
     endLine: 1750
-    sha256: 1f5b8e266c8381463c3b89f56cd139325ef60b9c3aa07a5c5e7d7c9a95a97c2c
+    sha256: 62798fb13541f7ccdfee6192e7cf2c5f2a66b8131e1e76b91c512eb0e61c99e8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                  if (anchorBounds.center.y < windowSize.height / 2) {
                                       topToWindowTop
                                   } else {
                                       bottomToWindowBottom
@@ -1084,17 +1083,17 @@ sources:
                               anchorBounds,
                               windowSize,
                               menuSize.width,
-                              layoutDirection,
   - id: live-androidx-menu-lines-1751-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1751
     endLine: 1785
-    sha256: edb5b18c81e16f9c8ec65465ceae98ea8e325f9e067853d9adda89980c432e3a
+    sha256: 7ab014dc4a476b3b77584a726535efd007210df4cf16e32d431b6c178d0fd801
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                              layoutDirection,
                           )
                       },
                       yCandidates = {
@@ -1129,17 +1128,17 @@ sources:
                   xCandidates: MenuPositionScope.() -> IntList,
                   yCandidates: MenuPositionScope.() -> IntList,
               ): MenuAnchorPosition = MenuAnchorPosition(xCandidates, yCandidates)
-          }
   - id: live-androidx-menu-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 176
     endLine: 210
-    sha256: 39df1d2c54b91294c3a83a800500bf89aab8202bcec4ee11856499595e4d37c7
+    sha256: 69b82aa8ae5da2e2c5cf8513dbc1435d5fb9ee560786bfa908b5ac53d525de4a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          content: @Composable ColumnScope.() -> Unit,
       )
 
       /**
@@ -1174,17 +1173,17 @@ sources:
       @Composable
       public fun DropdownMenuPopup(
           expanded: Boolean,
-          onDismissRequest: () -> Unit,
   - id: live-androidx-menu-lines-1786-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1786
     endLine: 1820
-    sha256: 8241c5a012b74b93eaf9f6e4e7cf785dbf5325e2aad199e3dbe33649d2d9d333
+    sha256: c877bc4ca167cb0a849d34c1787ee66d15dc66cae6470a35944fcfa206a2d700
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          }
       }
 
       /**
@@ -1219,17 +1218,17 @@ sources:
           expandedState: MutableTransitionState<Boolean>,
           transformOrigin: () -> TransformOrigin,
           scrollState: ScrollState,
-          shape: Shape,
   - id: live-androidx-menu-lines-1821-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1821
     endLine: 1855
-    sha256: 01c2d61876ca1b23e34e73f1d2773d60099f6fad788bf9e9f342917b94edf79a
+    sha256: 0ea4e395d6db37e8121d49b0e904dfc04ac3446456da3777abb415a1a13b29e4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          shape: Shape,
           containerColor: Color,
           tonalElevation: Dp,
           shadowElevation: Dp,
@@ -1264,17 +1263,17 @@ sources:
                       this.alpha =
                           if (!isInspecting) alpha
                           else if (expandedState.targetState) ExpandedAlphaTarget else ClosedAlphaTarget
-                      this.transformOrigin = transformOrigin()
   - id: live-androidx-menu-lines-1856-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1856
     endLine: 1890
-    sha256: 795c391ccf97ec0684844b0dd567168c69fcd9e8bc60512b49b0097beac4bacf
+    sha256: ae30a7ff8221fb8ba140002aca564648d71bf31cb20dbcd580818f79e0d2b13d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      this.transformOrigin = transformOrigin()
                   },
               shape = shape,
               color = containerColor,
@@ -1309,17 +1308,17 @@ sources:
               transition.animateFloat(transitionSpec = { scaleAnimationSpec }) { expanded ->
                   if (expanded) ExpandedScaleTarget else ClosedScaleTarget
               }
-          val alpha by
   - id: live-androidx-menu-lines-1891-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1891
     endLine: 1925
-    sha256: 060a439da16b3231bccf0a5559427dcbf76d8d3833b78e87301a53aa837ad2d1
+    sha256: 082058deea22e97a9767289c6f7996918da21716c9a259545c4fa6c0dbeee2cc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          val alpha by
               transition.animateFloat(transitionSpec = { alphaAnimationSpec }) { expanded ->
                   if (expanded) ExpandedAlphaTarget else ClosedAlphaTarget
               }
@@ -1344,7 +1343,7 @@ sources:
 
       @Composable
       internal fun DropdownMenuItemContent(
-          selected: Boolean,
+          selected: Boolean?,
           onClick: () -> Unit,
           text: @Composable () -> Unit,
           modifier: Modifier,
@@ -1354,17 +1353,17 @@ sources:
           trailingContent: @Composable (() -> Unit)?,
           enabled: Boolean,
           colors: MenuItemColors,
-          shapes: MenuItemShapes,
   - id: live-androidx-menu-lines-1926-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1926
     endLine: 1960
-    sha256: 97daf9b347365601104fca9f5dac7f3e064ad82ef27b9f52634d77bbb64ee889
+    sha256: 5bc43170b2fedce881bc3cce8165d75bf296a9778e541acf35116e13de5d87c5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          shapes: MenuItemShapes,
           horizontalArrangement: Arrangement.Horizontal,
           contentPadding: PaddingValues,
           interactionSource: MutableInteractionSource?,
@@ -1399,17 +1398,17 @@ sources:
           supportingText: @Composable (() -> Unit)?,
           leadingIcon: @Composable (() -> Unit)?,
           selectedLeadingIcon: @Composable (() -> Unit)?,
-          trailingContent: @Composable (() -> Unit)?,
   - id: live-androidx-menu-lines-1961-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1961
     endLine: 1995
-    sha256: 05a197a53e1ae7f24e9acdc218e19ca73a6da8629e1f383f6f5a09ee922421ae
+    sha256: 3be56de97eee31fca53e3ed9514d63d2ba15b62d76e6d8b6c368b5d9857aad0b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          trailingContent: @Composable (() -> Unit)?,
           enabled: Boolean,
           colors: SelectableMenuItemColors,
           shapes: MenuItemShapes,
@@ -1440,21 +1439,21 @@ sources:
 
       @Composable
       private fun DropdownMenuItemContent(
-          selected: Boolean,
+          selected: Boolean?,
           onClick: () -> Unit,
           text: @Composable () -> Unit,
           modifier: Modifier,
-          supportingText: @Composable (() -> Unit)?,
   - id: live-androidx-menu-lines-1996-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1996
     endLine: 2030
-    sha256: d5c4755bfc9f8d4c7e8703c75afa980b6582fc0a0300ef1a445d04f07b743cd8
+    sha256: 1feee7a99c40f855679d828114e7ff442449bd5a4f5135a1cb9dae7d50566a2f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          supportingText: @Composable (() -> Unit)?,
           leadingIcon: @Composable (() -> Unit)?,
           selectedLeadingIcon: @Composable (() -> Unit)?,
           trailingContent: @Composable (() -> Unit)?,
@@ -1470,6 +1469,7 @@ sources:
       ) {
           @Suppress("NAME_SHADOWING")
           val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
+          val isSelected = selected == true
 
           // TODO Load the motionScheme tokens from the component tokens file
           val expandAndShrinkSpec = MotionSchemeKeyTokens.FastSpatial.value<IntSize>()
@@ -1477,9 +1477,9 @@ sources:
           val morphSpec = MotionSchemeKeyTokens.FastSpatial.value<Float>()
           val colorAnimationSpec = MotionSchemeKeyTokens.FastEffects.value<Color>()
 
-          val animatedContainerColor by
+          val animatedContainerColorState =
               animateColorAsState(targetValue = containerColor, animationSpec = colorAnimationSpec)
-          val itemShape = shapeByInteraction(shapes, selected, morphSpec)
+          val itemShape = shapeByInteraction(shapes, isSelected, morphSpec)
 
           val hasLeadingIcon = leadingIcon != null || selectedLeadingIcon != null
           val hasTrailingContent = trailingContent != null
@@ -1488,45 +1488,67 @@ sources:
               if (horizontalArrangement is MenuArrangement) {
                   MenuDefaults.itemHorizontalArrangement(
                       hasLeadingIcon = hasLeadingIcon,
-                      hasTrailingIcon = hasTrailingContent,
-                  )
   - id: live-androidx-menu-lines-2031-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 2031
     endLine: 2065
-    sha256: 70b03147cef3acb131d86d0e32caca80b53e6fb4050def1ae874101fd49b0bbb
+    sha256: ee771395b203568c13731879825722cc31b94a96fd9e35bffa959edc49d44aad
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      hasTrailingIcon = hasTrailingContent,
+                  )
               } else {
                   horizontalArrangement
               }
 
-          Surface(
-              selected = selected,
-              onClick = onClick,
-              modifier =
-                  modifier
-                      .fillMaxWidth()
-                      .padding(
-                          if (supportingText != null) {
-                              DropdownMenuSelectableItemWithSupportTexPadding
-                          } else {
-                              DropdownMenuSelectableItemPadding
-                          }
-                      ),
-              enabled = enabled,
-              shape = itemShape,
-              color = animatedContainerColor,
-              interactionSource = interactionSource,
-          ) {
+          val absoluteElevation = LocalAbsoluteTonalElevation.current
+          val tonalElevationEnabled = LocalTonalElevationEnabled.current
+          val colorScheme = MaterialTheme.colorScheme
+
+          val surfaceModifier =
+              modifier
+                  .fillMaxWidth()
+                  .padding(
+                      if (supportingText != null) {
+                          DropdownMenuSelectableItemWithSupportTexPadding
+                      } else {
+                          DropdownMenuSelectableItemPadding
+                      }
+                  )
+          val content: @Composable () -> Unit = {
               // TODO replace with token
               ProvideTextStyle(MaterialTheme.typography.labelLarge) {
                   Row(
                       modifier =
-                          Modifier.sizeIn(
+                          Modifier
+                              // Read in the draw phase, so the selection color transition doesn't
+                              // recompose this item. Surface clips the rect to itemShape.
+                              .drawBehind {
+                                  val rawColor = animatedContainerColorState.value
+                                  if (rawColor != Color.Unspecified) {
+                                      val color =
+                                          if (rawColor == colorScheme.surface && tonalElevationEnabled) {
+                                              colorScheme.surfaceColorAtElevation(absoluteElevation)
+                                          } else {
+  - id: live-androidx-menu-lines-2066-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2066
+    endLine: 2100
+    sha256: 76347419c346c57d1af76aeacabfb1cb4b32067dddb01ceb20468436c70b055b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                                              rawColor
+                                          }
+                                      drawRect(color = color)
+                                  }
+                              }
+                              .sizeIn(
                                   minWidth = DropdownMenuItemDefaultMinWidth,
                                   maxWidth = DropdownMenuItemDefaultMaxWidth,
                                   minHeight = SegmentedMenuTokens.Item,
@@ -1535,23 +1557,13 @@ sources:
                       horizontalArrangement = horizontalArrangement,
                       verticalAlignment = Alignment.CenterVertically,
                   ) {
-  - id: live-androidx-menu-lines-2066-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2066
-    endLine: 2100
-    sha256: 809c3a6c91c4884ef11317272f048e1ffdd883fcf43b65c719e8172b4cc05fd1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       if (hasLeadingIcon) {
                           CompositionLocalProvider(LocalContentColor provides leadingIconColor) {
                               Box(contentAlignment = Alignment.Center) {
                                   if (selectedLeadingIcon != null) {
                                       if (leadingIcon == null) {
                                           androidx.compose.animation.AnimatedVisibility(
-                                              visible = selected,
+                                              visible = isSelected,
                                               enter =
                                                   expandHorizontally(
                                                       animationSpec = expandAndShrinkSpec
@@ -1563,9 +1575,19 @@ sources:
                                           ) {
                                               WrappedLeadingIcon { selectedLeadingIcon() }
                                           }
-                                      } else if (selected) {
+                                      } else if (isSelected) {
                                           WrappedLeadingIcon { selectedLeadingIcon() }
                                       } else {
+  - id: live-androidx-menu-lines-2101-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2101
+    endLine: 2135
+    sha256: 469b453e580fa17b3988e9d1c95d55504f621196b8172ac2970335634fbdf8f3
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                           WrappedLeadingIcon { leadingIcon() }
                                       }
                                   } else {
@@ -1580,16 +1602,6 @@ sources:
                           // content, and is constrained to the space they leave. `fill = false` keeps the
                           // text at its natural width when it fits, so custom [horizontalArrangement]s
                           // still have free space to distribute.
-  - id: live-androidx-menu-lines-2101-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2101
-    endLine: 2135
-    sha256: 93dcb516d67408eb81ff817c464d815a3dbc5d4f54a94ed421a995e864673f02
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           Box(
                               modifier = Modifier.weight(1f, fill = false),
                               contentAlignment = Alignment.CenterStart,
@@ -1611,30 +1623,17 @@ sources:
                               Box(
                                   modifier =
                                       Modifier.defaultMinSize(
-                                          minWidth = SegmentedMenuTokens.ItemTrailingIconSize
-                                      ),
-                                  contentAlignment = Alignment.Center,
-                              ) {
-                                  trailingContent()
-                              }
-                          }
-                      }
-                  }
-              }
-          }
-      }
-
-      internal val MenuItemShapes.hasRoundedCornerShapes: Boolean
   - id: live-androidx-menu-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 211
     endLine: 245
-    sha256: 0d5dece77ef0df4937d1dbdd7a42e9d385b9caa1e0e95d72ca6d33b216ff1ab2
+    sha256: 0e309c65258d49203d8677ca6fa8e3984033e4d2bf5130fc2f63ceca6591e86c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          onDismissRequest: () -> Unit,
           modifier: Modifier = Modifier,
           popupPositionProvider: DropdownMenuPopupPositionProvider =
               MenuDefaults.rememberDropdownMenuPopupPositionProvider(MenuAnchorPosition.Below),
@@ -1669,17 +1668,65 @@ sources:
        *
        * ![Dropdown menu
        * image](https://developer.android.com/images/reference/androidx/compose/material3/exposed-dropdown-menu-selectable-items.png)
-       *
   - id: live-androidx-menu-lines-2136-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 2136
     endLine: 2170
-    sha256: bb822f86b121ce57dd5f590ad86420980fee67c0a4ea263a03361cb632cea8ff
+    sha256: 1fbe4ebbec141c964673a659471de1f278e17eee83397e26b90cc97328546cba
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                          minWidth = SegmentedMenuTokens.ItemTrailingIconSize
+                                      ),
+                                  contentAlignment = Alignment.Center,
+                              ) {
+                                  trailingContent()
+                              }
+                          }
+                      }
+                  }
+              }
+          }
+
+          if (selected != null) {
+              Surface(
+                  selected = selected,
+                  onClick = onClick,
+                  modifier = surfaceModifier,
+                  enabled = enabled,
+                  shape = itemShape,
+                  color = Color.Transparent,
+                  contentColor = contentColorFor(containerColor),
+                  interactionSource = interactionSource,
+                  content = content,
+              )
+          } else {
+              Surface(
+                  onClick = onClick,
+                  modifier = surfaceModifier,
+                  enabled = enabled,
+                  shape = itemShape,
+                  color = Color.Transparent,
+                  contentColor = contentColorFor(containerColor),
+                  interactionSource = interactionSource,
+                  content = content,
+              )
+  - id: live-androidx-menu-lines-2171-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2171
+    endLine: 2205
+    sha256: 1921269d02e3e4d4631b4167a6abf7c6515476ed4647fa635203ed584bd2eedc
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          }
+      }
+
+      internal val MenuItemShapes.hasRoundedCornerShapes: Boolean
           get() = shape is RoundedCornerShape && selectedShape is RoundedCornerShape
 
       internal val MenuGroupShapes.hasRoundedCornerShapes: Boolean
@@ -1711,20 +1758,20 @@ sources:
                           onClick = onClick,
                           interactionSource = interactionSource,
                           indication = ripple(true),
+  - id: live-androidx-menu-lines-2206-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2206
+    endLine: 2240
+    sha256: 861221a039f1106545fde351374e622ae2760072368e8620918ecd4b8c46dcbb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       )
                       .fillMaxWidth()
                       // Preferred min and max width used during the intrinsic measurement.
                       .sizeIn(
-  - id: live-androidx-menu-lines-2171-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2171
-    endLine: 2205
-    sha256: 93e4f40a062824a5d3cced28aa62d10bbbbda595e817140ba15ff2fc31feceda
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           minWidth = DropdownMenuItemDefaultMinWidth,
                           maxWidth = DropdownMenuItemDefaultMaxWidth,
                           minHeight = MenuListItemContainerHeight,
@@ -1756,20 +1803,20 @@ sources:
                                   end =
                                       if (trailingIcon != null) {
                                           DropdownMenuItemHorizontalPadding
+  - id: live-androidx-menu-lines-2241-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2241
+    endLine: 2275
+    sha256: ddb3f026bb40071a0bc74b2b9b122bb25323727485ee04a2930a56011948e28f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                       } else {
                                           0.dp
                                       },
                               )
-  - id: live-androidx-menu-lines-2206-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2206
-    endLine: 2240
-    sha256: 9239c0d8a10cb4732cb09cea57510c511d544aa947720fc76400d9a48dbfebc3
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       ) {
                           text()
                       }
@@ -1801,20 +1848,20 @@ sources:
                   }
               }
           val pivotY =
+  - id: live-androidx-menu-lines-2276-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2276
+    endLine: 2310
+    sha256: 5d58f13e046e1fc12400cc7beecb3b26d637dee1b0e0f1acf6eab3e5b3a2f5ed
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               when {
                   menuBounds.top >= anchorBounds.bottom -> 0f
                   menuBounds.bottom <= anchorBounds.top -> 1f
                   menuBounds.height == 0 -> 0f
-  - id: live-androidx-menu-lines-2241-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2241
-    endLine: 2275
-    sha256: 390339253e707bf462a8b99957f91bf4684dca3c7b439c67d1049da9fa6949a8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   else -> {
                       val intersectionCenter =
                           (max(anchorBounds.top, menuBounds.top) +
@@ -1846,20 +1893,20 @@ sources:
       }
 
       @Composable
+  - id: live-androidx-menu-lines-2311-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2311
+    endLine: 2345
+    sha256: 714e9684ea88588e4e9e7d5baf08fcaf8ee51b9a031f8640ce5fdc22a585a1e2
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       private fun shapeByInteraction(
           shapes: MenuItemShapes,
           selected: Boolean,
           animationSpec: FiniteAnimationSpec<Float>,
-  - id: live-androidx-menu-lines-2276-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2276
-    endLine: 2310
-    sha256: c63b2de1bde5780bf7b6460a84665c5c38d5aa7981723eb82fdee217b8be134c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       ): Shape {
           val shape =
               if (selected) {
@@ -1891,20 +1938,20 @@ sources:
               if (hasBeenHovered && !hovered) {
                   shapes.inactiveShape
               } else {
+  - id: live-androidx-menu-lines-2346-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2346
+    endLine: 2380
+    sha256: 702840eae38e5a7827042e818c56ad69a52c7567aa777d03a7b95fb0efdbfe14
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
                   shapes.shape
               }
 
           if (shapes.hasRoundedCornerShapes)
-  - id: live-androidx-menu-lines-2311-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2311
-    endLine: 2345
-    sha256: ea7d3bd82fb894e57f4417bfd58cef041115535cf60c8515d51aaa2659fc5268
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               return key(shapes.shape, shapes.inactiveShape) {
                   rememberAnimatedShape(shape as RoundedCornerShape, animationSpec)
               }
@@ -1935,21 +1982,20 @@ sources:
           val hasTrailingIcon: Boolean = true,
       ) : Arrangement.Horizontal {
           override val spacing = (leadingSpacing + trailingSpacing) / 2
-
+  - id: live-androidx-menu-lines-2381-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2381
+    endLine: 2415
+    sha256: 651daa0ef8854f42c50bf7afd007a632971ac6dc89cbbe146b1703a330aed73f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           constructor(spacing: Dp) : this(spacing, spacing)
 
           constructor(
               spacing: Dp,
-  - id: live-androidx-menu-lines-2346-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2346
-    endLine: 2380
-    sha256: 595a1a306565728e7fac059e9227ecdcd70f22ba2078e67bd4e8a0a9f74eb837
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               hasLeadingIcon: Boolean,
               hasTrailingIcon: Boolean,
           ) : this(spacing, spacing, hasLeadingIcon, hasTrailingIcon)
@@ -1981,20 +2027,20 @@ sources:
                       }
               }
           }
+  - id: live-androidx-menu-lines-2416-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2416
+    endLine: 2450
+    sha256: d006250ce14a26dd6cf33ff152436e025e63ecee3c8902b75e1c3a3afbadb1bd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
       }
 
       internal val MenuHorizontalMargin
           get() = 8.dp
-  - id: live-androidx-menu-lines-2381-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    startLine: 2381
-    endLine: 2413
-    sha256: da36d1d228ba367e3d7ec8771cc5331f223ec3f994a84d89e16507e957689ddf
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
       private val MenuListItemContainerHeight
           get() = 48.dp
       internal val DropdownMenuItemHorizontalPadding
@@ -2026,17 +2072,28 @@ sources:
       internal const val ExpandedScaleTarget = 1f
       internal const val ClosedScaleTarget = 0.8f
       internal const val ExpandedAlphaTarget = 1f
+  - id: live-androidx-menu-lines-2451-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    startLine: 2451
+    endLine: 2452
+    sha256: 6f57f445a8f4adb1e835fcdee2bc28ee72370e3da938bef8340480309612bf44
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
       internal const val ClosedAlphaTarget = 0f
   - id: live-androidx-menu-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 246
     endLine: 280
-    sha256: 06f05dfa7a51d1529ac9407483c2f4985a082b3f362f419d09007578fe58c061
+    sha256: fd2e2db7904935555e9e7718816dda4f50abddf0cb3f451ddf12f0537da706e8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * Example usage:
        *
        * @sample androidx.compose.material3.samples.GroupedMenuSample
@@ -2071,17 +2128,17 @@ sources:
           modifier: Modifier = Modifier,
           containerColor: Color = MenuDefaults.groupStandardContainerColor,
           tonalElevation: Dp = MenuDefaults.TonalElevation,
-          shadowElevation: Dp = MenuDefaults.ShadowElevation,
   - id: live-androidx-menu-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 281
     endLine: 315
-    sha256: 65b84e864c11f3606aa980f0c9be27fbcacd587a1014485175890c8827657cb9
+    sha256: 38b261717b096724375bb94ec421ec4fc4dc20cd9a80d277b898aed0662653ff
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          shadowElevation: Dp = MenuDefaults.ShadowElevation,
           border: BorderStroke? = null,
           contentPadding: PaddingValues = MenuDefaults.DropdownMenuGroupContentPadding,
           interactionSource: MutableInteractionSource? = null,
@@ -2116,17 +2173,17 @@ sources:
        * Menus display a list of choices on a temporary surface. They appear when users interact with a
        * button, action, or other control.
        *
-       * ![Dropdown menu
   - id: live-androidx-menu-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 316
     endLine: 350
-    sha256: 2188569b4636f94a7c8735899403dee28547c58597160eba6cf21c3b7029cdec
+    sha256: 3901620f1840f96fe3fef525de33c5e4c076d12cebefce998313e9d3e3dfc4f4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
+       * ![Dropdown menu
        * image](https://developer.android.com/images/reference/androidx/compose/material3/menu.png)
        *
        * Example usage:
@@ -2163,14 +2220,15 @@ sources:
       )
   - id: live-androidx-menu-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 351
     endLine: 385
-    sha256: 604f0a5f2572cad5906e47b50c93156ac6d5314ca77e6de8a43a3fa38279588e
+    sha256: 841ae442b34aaa2ff45827ffab3620ecd1496a3edc101872f3707d7f2df20635
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
+      
       /**
        * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
        *
@@ -2205,7 +2263,6 @@ sources:
        *
        * @material3expressive
        */
-      @Composable
   - id: live-androidx-menu-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
@@ -2253,14 +2310,15 @@ sources:
       import androidx.compose.material3.tokens.MotionSchemeKeyTokens
   - id: live-androidx-menu-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 386
     endLine: 420
-    sha256: c04c70dd246780aa598ab5e30071a010a4db9c36c99d04b17b12e90f248c0ae2
+    sha256: 76d621e8ce174aa5ca546c42e7e25957d605e0244d956ebecf9993ef6dfac295
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
+      @Composable
       public fun DropdownMenuItem(
           onClick: () -> Unit,
           text: @Composable () -> Unit,
@@ -2278,7 +2336,7 @@ sources:
       ) {
           DropdownMenuItemContent(
               text = text,
-              selected = false,
+              selected = null,
               onClick = onClick,
               modifier = modifier.semantics { role = Role.Button },
               supportingText = supportingText,
@@ -2295,17 +2353,17 @@ sources:
       }
 
       /**
-       * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
   - id: live-androidx-menu-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 421
     endLine: 455
-    sha256: 54060e9f9d5e31155077431ce37a48bdc38f32b37ee5ade39d5cdf3464c67436
+    sha256: 7734fa18eb61b37bfbd2a14f0f644bd4cb0c2f9d8ab247293f97fc8a6dc1790b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
        *
        * Menus display a list of choices on a temporary surface. They appear when users interact with a
        * button, action, or other control.
@@ -2340,17 +2398,17 @@ sources:
        *   item. There are two predefined [SelectableMenuItemColors] at
        *   [MenuDefaults.selectableItemColors] and [MenuDefaults.selectableItemVibrantColors] which you
        *   can use or modify.
-       * @param horizontalArrangement the horizontal arrangement of the menu item's children.
   - id: live-androidx-menu-lines-456-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 456
     endLine: 490
-    sha256: 4bce2ca7f6f3642484004c9b9143a2613dfffcbb78e6b0c5765edf62b0f4db60
+    sha256: a7491599f3879fdc6c2bac388588c29a2864150a05901c8d9dfb80fd21990a60
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param horizontalArrangement the horizontal arrangement of the menu item's children.
        * @param contentPadding the padding applied to the content of this menu item.
        * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
        *   emitting [Interaction]s for this menu item.
@@ -2385,17 +2443,17 @@ sources:
               trailingContent = trailingContent,
               selectedLeadingIcon = checkedLeadingIcon,
               enabled = enabled,
-              colors = colors,
   - id: live-androidx-menu-lines-491-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 491
     endLine: 525
-    sha256: 3a80e13912153ebb19eaa8ccc91e3d25c657893bbb142338a784a0d7f66f12f6
+    sha256: 7d96a004cb343f496568ecc5afe99d06a4c8ed4eb7e96e81863dec7593c2baae
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              colors = colors,
               shapes = shapes,
               horizontalArrangement = horizontalArrangement,
               contentPadding = contentPadding,
@@ -2430,17 +2488,17 @@ sources:
        *   [MenuDefaults.middleItemShape] for the middle items in a list, and
        *   [MenuDefaults.trailingItemShape] for the last item in a list.
        * @param modifier the [Modifier] to be applied to this menu item.
-       * @param leadingIcon optional leading icon to be displayed when the item is unchecked.
   - id: live-androidx-menu-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 526
     endLine: 560
-    sha256: 71c61ea151df92cd46a022ba04eda3039bb0dbda6703cc9951e04b5964e1e6d3
+    sha256: 2176c2d55bdaa564a8200753264e55a051aed9c54d2a3184f9ff1866da9bba0b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param leadingIcon optional leading icon to be displayed when the item is unchecked.
        * @param checkedLeadingIcon optional leading icon to be displayed when the item is checked.
        * @param trailingContent optional trailing content to be displayed at the end of the item's text.
        * @param supportingText optional supporting text of the menu item.
@@ -2475,17 +2533,17 @@ sources:
           shapes: MenuItemShapes,
           modifier: Modifier = Modifier,
           leadingIcon: @Composable (() -> Unit)? = null,
-          checkedLeadingIcon: @Composable (() -> Unit)? = null,
   - id: live-androidx-menu-lines-561-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 561
     endLine: 595
-    sha256: 4bdd2e827827781f9aa3f6df8ee3b019c44ec18dd642cc194cabf764a347865b
+    sha256: 59c68c22de02f0567610d86c3a129f46c5ba92758789c8c2478155ac00be5051
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          checkedLeadingIcon: @Composable (() -> Unit)? = null,
           trailingContent: @Composable (() -> Unit)? = null,
           supportingText: @Composable (() -> Unit)? = null,
           enabled: Boolean = true,
@@ -2520,17 +2578,17 @@ sources:
        * button, action, or other control.
        *
        * A menu item that changes its styling depending on the [checked] state.
-       *
   - id: live-androidx-menu-lines-596-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 596
     endLine: 630
-    sha256: 314e5338b47f4c6069f867cf7a00cccfccfff299a983bc73d2fb8ca8e455a846
+    sha256: 5676f27ee74256a64db7b677a82ca4c3ade4401fe74c4f5293410e5833044616
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * This composable is suitable for menu items that represent an on/off setting, behaving like a
        * checkbox or switch within the menu.
        *
@@ -2565,17 +2623,17 @@ sources:
           checked: Boolean,
           onCheckedChange: (Boolean) -> Unit,
           text: @Composable () -> Unit,
-          shapes: MenuItemShapes,
   - id: live-androidx-menu-lines-631-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 631
     endLine: 665
-    sha256: 16e77217c16e929c626f2ed836a13cb399706a474e45a045a592b388c6eae6c3
+    sha256: 455ab3bb3d2567af6baecdd89623ed9855cb7f64d565950875b2f572d611b7a4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          shapes: MenuItemShapes,
           modifier: Modifier = Modifier,
           leadingIcon: @Composable (() -> Unit)? = null,
           checkedLeadingIcon: @Composable (() -> Unit)? = null,
@@ -2610,17 +2668,17 @@ sources:
        * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
        *
        * Menus display a list of choices on a temporary surface. They appear when users interact with a
-       * button, action, or other control.
   - id: live-androidx-menu-lines-666-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 666
     endLine: 700
-    sha256: 200b8585d0b3a1076407bc9ce6ba5dfc55e978d8ef3f595240298f7e9930648b
+    sha256: 8f68707476959eaddfc3c2ce8e35bad6c7a2ab77190add8a9509125e21deb93d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * button, action, or other control.
        *
        * A menu item that changes its styling depending on the [selected] state.
        *
@@ -2655,17 +2713,17 @@ sources:
        * @param horizontalArrangement the horizontal arrangement of the menu item's children.
        * @param contentPadding the padding applied to the content of this menu item.
        * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
-       *   emitting [Interaction]s for this menu item.
   - id: live-androidx-menu-lines-701-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 701
     endLine: 735
-    sha256: 6cb0de2457e23dd39ea6a446e8dbec4d911d44e7559f61e4c642b986d9c3cfa5
+    sha256: 6707d4aa3700e2322521f5bd82eafbc09a1da88dfc56aac0b5f0cd3be4724b21
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *   emitting [Interaction]s for this menu item.
        *
        * @material3expressive
        */
@@ -2700,17 +2758,16 @@ sources:
               colors = colors,
               shapes = shapes,
               horizontalArrangement = horizontalArrangement,
-              contentPadding = contentPadding,
   - id: live-androidx-menu-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 71
     endLine: 105
-    sha256: 9c25dbd59f968a978ffdbd882f9bccfb5ec4e6d03afb0d97365c792b43c4a3ff
+    sha256: 900c63922563f3716413e8bf3faebde4ee8e08c7705cf4abdfb341037fd0126b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+    excerpt: |-
       import androidx.compose.material3.tokens.SegmentedMenuTokens
       import androidx.compose.runtime.Composable
       import androidx.compose.runtime.CompositionLocalProvider
@@ -2723,6 +2780,7 @@ sources:
       import androidx.compose.runtime.setValue
       import androidx.compose.ui.Alignment
       import androidx.compose.ui.Modifier
+      import androidx.compose.ui.draw.drawBehind
       import androidx.compose.ui.graphics.Color
       import androidx.compose.ui.graphics.Shape
       import androidx.compose.ui.graphics.TransformOrigin
@@ -2747,14 +2805,15 @@ sources:
       import kotlin.math.min
   - id: live-androidx-menu-lines-736-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 736
     endLine: 770
-    sha256: 6077893c1cc5ede2eb43e010095b70493ef7b5967ca83c9f4cb866483e0d3f49
+    sha256: c285d72338ab9b714560468bfc4cd81b6f8b429040c6fc166dcb52e1d40c694a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              contentPadding = contentPadding,
               interactionSource = interactionSource,
           )
       }
@@ -2789,17 +2848,17 @@ sources:
        * @param leadingIcon optional leading icon to be displayed when the item is unselected.
        * @param selectedLeadingIcon optional leading icon to be displayed when the item is selected.
        * @param trailingContent optional trailing content to be displayed at the end of the item's text.
-       * @param supportingText optional supporting text of the menu item.
   - id: live-androidx-menu-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 771
     endLine: 805
-    sha256: 12d87c3827345aa23b6a960247bbb9ebbb8df7a7548c7b00a9d63a2d176bbf7a
+    sha256: 765510bf239b78c3112788a3e3c3d8e2cbb035fbbc5466e3385bc0e96f386913
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param supportingText optional supporting text of the menu item.
        * @param enabled controls the enabled state of this menu item. When `false`, this component will
        *   not respond to user input.
        * @param colors [SelectableMenuItemColors] that will be used to resolve the colors for this menu
@@ -2834,17 +2893,17 @@ sources:
           selectedLeadingIcon: @Composable (() -> Unit)? = null,
           trailingContent: @Composable (() -> Unit)? = null,
           supportingText: @Composable (() -> Unit)? = null,
-          enabled: Boolean = true,
   - id: live-androidx-menu-lines-806-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 806
     endLine: 840
-    sha256: 1dfd67cdbe3a7bb850a75711077cc7d38ad970ccd27efae4b06287510fdd148d
+    sha256: b7e3d0a6fef3ba140dc6dd114fe51c751068e74c21523caaba328db700c81260
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          enabled: Boolean = true,
           colors: SelectableMenuItemColors = MenuDefaults.selectableItemColors(),
           horizontalArrangement: Arrangement.Horizontal =
               MenuDefaults.DropdownMenuItemHorizontalArrangement,
@@ -2879,17 +2938,17 @@ sources:
        *
        * This composable is suitable for menu items that represent an on/off setting, behaving like a
        * radio button within the menu.
-       *
   - id: live-androidx-menu-lines-841-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 841
     endLine: 875
-    sha256: 6315d0420775fc6c54f65b87d38f8ea12ef7bc5c4cb03c9cc1cd6a7901be51bf
+    sha256: d4be5142a8f0029ad96d08820a486755137eca881aad622bfaee7c487673ba07
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * ![Dropdown menu
        * image](https://developer.android.com/images/reference/androidx/compose/material3/exposed-dropdown-menu-selectable-items.png)
        *
@@ -2924,17 +2983,17 @@ sources:
           shapes: MenuItemShapes,
           modifier: Modifier = Modifier,
           leadingIcon: @Composable (() -> Unit)? = null,
-          selectedLeadingIcon: @Composable (() -> Unit)? = null,
   - id: live-androidx-menu-lines-876-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 876
     endLine: 910
-    sha256: 3323ebe1f186895c1d578d508110dbf2d5dd336e0237be112d46414f4dbe2551
+    sha256: 8f5ba0db869a8b0498061b4db99fc84de9e9c20e70be83c93ae33a022f3ff34d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          selectedLeadingIcon: @Composable (() -> Unit)? = null,
           trailingIcon: @Composable (() -> Unit)? = null,
           supportingText: @Composable (() -> Unit)? = null,
           enabled: Boolean = true,
@@ -2969,17 +3028,17 @@ sources:
        *   unchecked.
        * @param leadingIconColor the leading icon color of this [DropdownMenuItem] when enabled and
        *   unselected / unchecked.
-       * @param trailingIconColor the trailing icon color of this [DropdownMenuItem] when enabled and
   - id: live-androidx-menu-lines-911-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 911
     endLine: 945
-    sha256: 7758cf8c978b38b2f4f14ac4ff9d6abc0ec2630dd02f31e43a33521732eb3d9e
+    sha256: 56ce9e5c662145388beba8186c1a65919ae43a86c59cbb18d47aa58455a065ef
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param trailingIconColor the trailing icon color of this [DropdownMenuItem] when enabled and
        *   unselected / unchecked.
        * @param disabledTextColor the text color of this [DropdownMenuItem] when not enabled
        * @param disabledLeadingIconColor the leading icon color of this [DropdownMenuItem] when not
@@ -3014,17 +3073,17 @@ sources:
 
           /** The text color of this menu item when enabled and selected. */
           @Deprecated("Use SelectableMenuItemColors instead.")
-          public val selectedTextColor: Color
   - id: live-androidx-menu-lines-946-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 946
     endLine: 980
-    sha256: 39c45971acc15222699a8fe5e98c7fc2beeab24fcd5128199caba76ab16922a0
+    sha256: 210d430ae167b81d5f8658795e0edccd1708df9a8af699ac11da1d309adc72db
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          public val selectedTextColor: Color
               get() = textColor
 
           /** The leading icon color of this menu item when enabled and selected. */
@@ -3059,17 +3118,17 @@ sources:
               disabledTextColor = disabledTextColor,
               disabledLeadingIconColor = disabledLeadingIconColor,
               disabledTrailingIconColor = disabledTrailingIconColor,
-          ) {
   - id: live-androidx-menu-lines-981-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 981
     endLine: 1015
-    sha256: a6fc8e891a4e6140974856c7e7c9ab19fca0adc0bedc4d7f4e43ceedb2a29cba
+    sha256: 96dfc3664141246d9fc9db6539f92d27562df674f2f8fc8ddc3dc9537c2c94ab
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          ) {
               this.containerColor = containerColor
               this.disabledContainerColor = disabledContainerColor
           }
@@ -3104,7 +3163,6 @@ sources:
               textColor: Color,
               leadingIconColor: Color,
               trailingIconColor: Color,
-              disabledTextColor: Color,
 compose:
   id: live-androidx-menu
   artifact: androidx.compose.material3:material3
@@ -3507,13 +3565,31 @@ compose:
         - live-androidx-menu-lines-2346-source
       relatedIds: []
     - id: live-androidx-menu-lines-2381
-      title: Material 3 Menu source (lines 2381–2413)
+      title: Material 3 Menu source (lines 2381–2415)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
         - live-androidx-menu-lines-2381-source
+      relatedIds: []
+    - id: live-androidx-menu-lines-2416
+      title: Material 3 Menu source (lines 2416–2450)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material3:material3
+          version: null
+      sourceIds:
+        - live-androidx-menu-lines-2416-source
+      relatedIds: []
+    - id: live-androidx-menu-lines-2451
+      title: Material 3 Menu source (lines 2451–2452)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material3:material3
+          version: null
+      sourceIds:
+        - live-androidx-menu-lines-2451-source
       relatedIds: []
     - id: live-androidx-menu-lines-246
       title: Material 3 Menu source (lines 246–280)
@@ -3779,6 +3855,7 @@ Sources: [live-androidx-menu-lines-1-source](https://android.googlesource.com/pl
 
 ## Material 3 Menu source (lines 1016–1050)
 
+        disabledTextColor: Color,
         disabledLeadingIconColor: Color,
         disabledTrailingIconColor: Color,
         containerColor: Color,
@@ -3813,12 +3890,12 @@ Sources: [live-androidx-menu-lines-1-source](https://android.googlesource.com/pl
         disabledTrailingIconColor: Color = this.disabledTrailingIconColor,
     ): MenuItemColors =
         copy(
-            textColor = textColor,
 
-Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1051–1085)
 
+            textColor = textColor,
             leadingIconColor = leadingIconColor,
             trailingIconColor = trailingIconColor,
             disabledTextColor = disabledTextColor,
@@ -3853,11 +3930,11 @@ Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com
             containerColor = containerColor.takeOrElse { this.containerColor },
             disabledContainerColor =
                 disabledContainerColor.takeOrElse { this.disabledContainerColor },
-        )
 
-Sources: [live-androidx-menu-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 106–140)
+
 
 /**
  * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
@@ -3893,12 +3970,12 @@ Sources: [live-androidx-menu-lines-1051-source](https://android.googlesource.com
  * Example usage:
  *
  * @sample androidx.compose.material3.samples.MenuSample
- *
 
-Sources: [live-androidx-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1086–1120)
 
+        )
 
     /**
      * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
@@ -3933,12 +4010,12 @@ Sources: [live-androidx-menu-lines-106-source](https://android.googlesource.com/
             disabledTrailingIconColor = disabledTrailingIconColor,
         )
 
-    /**
 
-Sources: [live-androidx-menu-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1121–1155)
 
+    /**
      * Represents the text color for a menu item, depending on its [enabled] state.
      *
      * @param enabled whether the menu item is enabled
@@ -3973,12 +4050,12 @@ Sources: [live-androidx-menu-lines-1086-source](https://android.googlesource.com
      *
      * @param enabled whether the menu item is enabled.
      */
-    @Stable
 
-Sources: [live-androidx-menu-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1121-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1156–1190)
 
+    @Stable
     internal fun containerColor(enabled: Boolean): Color {
         return if (enabled) containerColor else disabledContainerColor
     }
@@ -4013,12 +4090,12 @@ Sources: [live-androidx-menu-lines-1121-source](https://android.googlesource.com
 }
 
 /**
- * Represents the text, icon, and container colors used in a selectable [DropdownMenuItem] at
 
-Sources: [live-androidx-menu-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1156-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1191–1225)
 
+ * Represents the text, icon, and container colors used in a selectable [DropdownMenuItem] at
  * different states.
  *
  * When the item is disabled, disabled colors take priority over selected colors.
@@ -4053,12 +4130,12 @@ public class SelectableMenuItemColors(
     public val disabledContainerColor: Color,
     public val disabledLeadingIconColor: Color,
     public val disabledTrailingContentColor: Color,
-    public val selectedTextColor: Color,
 
-Sources: [live-androidx-menu-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1191-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1226–1260)
 
+    public val selectedTextColor: Color,
     public val selectedContainerColor: Color,
     public val selectedLeadingIconColor: Color,
     public val selectedTrailingContentColor: Color,
@@ -4093,12 +4170,12 @@ Sources: [live-androidx-menu-lines-1191-source](https://android.googlesource.com
         textColor: Color = this.textColor,
         containerColor: Color = this.containerColor,
         leadingIconColor: Color = this.leadingIconColor,
-        trailingContentColor: Color = this.trailingContentColor,
 
-Sources: [live-androidx-menu-lines-1226-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1226-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1261–1295)
 
+        trailingContentColor: Color = this.trailingContentColor,
         disabledTextColor: Color = this.disabledTextColor,
         disabledContainerColor: Color = this.disabledContainerColor,
         disabledLeadingIconColor: Color = this.disabledLeadingIconColor,
@@ -4133,12 +4210,12 @@ Sources: [live-androidx-menu-lines-1226-source](https://android.googlesource.com
      * Represents the text color for a selectable menu item, depending on its [enabled] and
      * [selected] state.
      *
-     * @param enabled whether the menu item is enabled
 
-Sources: [live-androidx-menu-lines-1261-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1261-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1296–1330)
 
+     * @param enabled whether the menu item is enabled
      * @param selected whether the menu item is selected
      */
     @Stable
@@ -4174,10 +4251,10 @@ Sources: [live-androidx-menu-lines-1261-source](https://android.googlesource.com
         }
     }
 
-
-Sources: [live-androidx-menu-lines-1296-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1296-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1331–1365)
+
 
     /**
      * Represents the trailing content color for a selectable menu item, depending on its [enabled]
@@ -4213,12 +4290,12 @@ Sources: [live-androidx-menu-lines-1296-source](https://android.googlesource.com
                 selectedContainerColor
             } else {
                 containerColor
-            }
 
-Sources: [live-androidx-menu-lines-1331-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1331-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1366–1400)
 
+            }
         } else {
             disabledContainerColor
         }
@@ -4253,12 +4330,12 @@ Sources: [live-androidx-menu-lines-1331-source](https://android.googlesource.com
         result = 31 * result + disabledContainerColor.hashCode()
         result = 31 * result + disabledLeadingIconColor.hashCode()
         result = 31 * result + disabledTrailingContentColor.hashCode()
-        result = 31 * result + selectedTextColor.hashCode()
 
-Sources: [live-androidx-menu-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1401–1435)
 
+        result = 31 * result + selectedTextColor.hashCode()
         result = 31 * result + selectedContainerColor.hashCode()
         result = 31 * result + selectedLeadingIconColor.hashCode()
         result = 31 * result + selectedTrailingContentColor.hashCode()
@@ -4293,12 +4370,12 @@ public class MenuItemShapes(public val shape: Shape, public val selectedShape: S
         return shape == other.shape && selectedShape == other.selectedShape
     }
 
-    override fun hashCode(): Int {
 
-Sources: [live-androidx-menu-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 141–175)
 
+ *
  * Example usage with a [ScrollState] to control the menu items scroll position:
  *
  * @sample androidx.compose.material3.samples.MenuWithScrollStateSample
@@ -4333,12 +4410,12 @@ public expect fun DropdownMenu(
     tonalElevation: Dp = MenuDefaults.TonalElevation,
     shadowElevation: Dp = MenuDefaults.ShadowElevation,
     border: BorderStroke? = null,
-    content: @Composable ColumnScope.() -> Unit,
 
-Sources: [live-androidx-menu-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1436–1470)
 
+    override fun hashCode(): Int {
         var result = shape.hashCode()
         result = 31 * result + selectedShape.hashCode()
 
@@ -4373,12 +4450,12 @@ public class MenuGroupShapes(public val shape: Shape, public val inactiveShape: 
         return shape == other.shape && inactiveShape == other.inactiveShape
     }
 
-    override fun hashCode(): Int {
 
-Sources: [live-androidx-menu-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1471–1505)
 
+    override fun hashCode(): Int {
         var result = shape.hashCode()
         result = 31 * result + inactiveShape.hashCode()
 
@@ -4413,12 +4490,12 @@ internal class MenuPositionScopeImpl(
  *
  * This allows selecting between standard positioning strategies (such as [Above], [Below], [Start],
  * [End], [Left], [Right]) or providing a [Custom] implementation for complex positioning logic.
- */
 
-Sources: [live-androidx-menu-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1506–1540)
 
+ */
 @Immutable
 public class MenuAnchorPosition
 private constructor(
@@ -4453,12 +4530,12 @@ private constructor(
                 },
                 yCandidates = {
                     MenuPosition.yValuesFromCandidates(
-                        listOf(
 
-Sources: [live-androidx-menu-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1541–1575)
 
+                        listOf(
                             bottomToAnchorTop,
                             topToAnchorBottom,
                             centerToAnchorTop,
@@ -4493,12 +4570,12 @@ Sources: [live-androidx-menu-lines-1506-source](https://android.googlesource.com
                             } else {
                                 rightToWindowRight
                             },
-                        ),
 
-Sources: [live-androidx-menu-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1576–1610)
 
+                        ),
                         anchorBounds,
                         windowSize,
                         menuSize.width,
@@ -4533,12 +4610,12 @@ Sources: [live-androidx-menu-lines-1541-source](https://android.googlesource.com
             MenuAnchorPosition(
                 xCandidates = {
                     MenuPosition.xValuesFromCandidates(
-                        listOf(
 
-Sources: [live-androidx-menu-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1611–1645)
 
+                        listOf(
                             endToAnchorStart,
                             startToAnchorEnd,
                             if (anchorBounds.center.x < windowSize.width / 2) {
@@ -4573,12 +4650,12 @@ Sources: [live-androidx-menu-lines-1576-source](https://android.googlesource.com
 
         /**
          * Position the menu to the right of its anchor.
-         *
 
-Sources: [live-androidx-menu-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1646–1680)
 
+         *
          * This strategy positions the menu on the right side regardless of the layout direction.
          */
         public val Right: MenuAnchorPosition =
@@ -4613,12 +4690,12 @@ Sources: [live-androidx-menu-lines-1611-source](https://android.googlesource.com
                         ),
                         anchorBounds,
                         windowSize,
-                        menuSize.height,
 
-Sources: [live-androidx-menu-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1681–1715)
 
+                        menuSize.height,
                     )
                 },
             )
@@ -4653,12 +4730,12 @@ Sources: [live-androidx-menu-lines-1646-source](https://android.googlesource.com
                         listOf(
                             topToAnchorTop,
                             bottomToAnchorBottom,
-                            if (anchorBounds.center.y < windowSize.height / 2) {
 
-Sources: [live-androidx-menu-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1716–1750)
 
+                            if (anchorBounds.center.y < windowSize.height / 2) {
                                 topToWindowTop
                             } else {
                                 bottomToWindowBottom
@@ -4693,12 +4770,12 @@ Sources: [live-androidx-menu-lines-1681-source](https://android.googlesource.com
                         anchorBounds,
                         windowSize,
                         menuSize.width,
-                        layoutDirection,
 
-Sources: [live-androidx-menu-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1751–1785)
 
+                        layoutDirection,
                     )
                 },
                 yCandidates = {
@@ -4733,12 +4810,12 @@ Sources: [live-androidx-menu-lines-1716-source](https://android.googlesource.com
             xCandidates: MenuPositionScope.() -> IntList,
             yCandidates: MenuPositionScope.() -> IntList,
         ): MenuAnchorPosition = MenuAnchorPosition(xCandidates, yCandidates)
-    }
 
-Sources: [live-androidx-menu-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 176–210)
 
+    content: @Composable ColumnScope.() -> Unit,
 )
 
 /**
@@ -4773,12 +4850,12 @@ Sources: [live-androidx-menu-lines-1751-source](https://android.googlesource.com
 @Composable
 public fun DropdownMenuPopup(
     expanded: Boolean,
-    onDismissRequest: () -> Unit,
 
-Sources: [live-androidx-menu-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1786–1820)
 
+    }
 }
 
 /**
@@ -4813,12 +4890,12 @@ internal fun DropdownMenuContent(
     expandedState: MutableTransitionState<Boolean>,
     transformOrigin: () -> TransformOrigin,
     scrollState: ScrollState,
-    shape: Shape,
 
-Sources: [live-androidx-menu-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1821–1855)
 
+    shape: Shape,
     containerColor: Color,
     tonalElevation: Dp,
     shadowElevation: Dp,
@@ -4853,12 +4930,12 @@ Sources: [live-androidx-menu-lines-1786-source](https://android.googlesource.com
                 this.alpha =
                     if (!isInspecting) alpha
                     else if (expandedState.targetState) ExpandedAlphaTarget else ClosedAlphaTarget
-                this.transformOrigin = transformOrigin()
 
-Sources: [live-androidx-menu-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1856–1890)
 
+                this.transformOrigin = transformOrigin()
             },
         shape = shape,
         color = containerColor,
@@ -4893,12 +4970,12 @@ internal fun DropdownMenuPopupContent(
         transition.animateFloat(transitionSpec = { scaleAnimationSpec }) { expanded ->
             if (expanded) ExpandedScaleTarget else ClosedScaleTarget
         }
-    val alpha by
 
-Sources: [live-androidx-menu-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1891–1925)
 
+    val alpha by
         transition.animateFloat(transitionSpec = { alphaAnimationSpec }) { expanded ->
             if (expanded) ExpandedAlphaTarget else ClosedAlphaTarget
         }
@@ -4923,7 +5000,7 @@ Sources: [live-androidx-menu-lines-1856-source](https://android.googlesource.com
 
 @Composable
 internal fun DropdownMenuItemContent(
-    selected: Boolean,
+    selected: Boolean?,
     onClick: () -> Unit,
     text: @Composable () -> Unit,
     modifier: Modifier,
@@ -4933,12 +5010,12 @@ internal fun DropdownMenuItemContent(
     trailingContent: @Composable (() -> Unit)?,
     enabled: Boolean,
     colors: MenuItemColors,
-    shapes: MenuItemShapes,
 
-Sources: [live-androidx-menu-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1926–1960)
 
+    shapes: MenuItemShapes,
     horizontalArrangement: Arrangement.Horizontal,
     contentPadding: PaddingValues,
     interactionSource: MutableInteractionSource?,
@@ -4973,12 +5050,12 @@ internal fun DropdownMenuItemContent(
     supportingText: @Composable (() -> Unit)?,
     leadingIcon: @Composable (() -> Unit)?,
     selectedLeadingIcon: @Composable (() -> Unit)?,
-    trailingContent: @Composable (() -> Unit)?,
 
-Sources: [live-androidx-menu-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1961–1995)
 
+    trailingContent: @Composable (() -> Unit)?,
     enabled: Boolean,
     colors: SelectableMenuItemColors,
     shapes: MenuItemShapes,
@@ -5009,16 +5086,16 @@ Sources: [live-androidx-menu-lines-1926-source](https://android.googlesource.com
 
 @Composable
 private fun DropdownMenuItemContent(
-    selected: Boolean,
+    selected: Boolean?,
     onClick: () -> Unit,
     text: @Composable () -> Unit,
     modifier: Modifier,
-    supportingText: @Composable (() -> Unit)?,
 
-Sources: [live-androidx-menu-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1996–2030)
 
+    supportingText: @Composable (() -> Unit)?,
     leadingIcon: @Composable (() -> Unit)?,
     selectedLeadingIcon: @Composable (() -> Unit)?,
     trailingContent: @Composable (() -> Unit)?,
@@ -5034,6 +5111,7 @@ Sources: [live-androidx-menu-lines-1961-source](https://android.googlesource.com
 ) {
     @Suppress("NAME_SHADOWING")
     val interactionSource = interactionSource ?: remember { MutableInteractionSource() }
+    val isSelected = selected == true
 
     // TODO Load the motionScheme tokens from the component tokens file
     val expandAndShrinkSpec = MotionSchemeKeyTokens.FastSpatial.value<IntSize>()
@@ -5041,9 +5119,9 @@ Sources: [live-androidx-menu-lines-1961-source](https://android.googlesource.com
     val morphSpec = MotionSchemeKeyTokens.FastSpatial.value<Float>()
     val colorAnimationSpec = MotionSchemeKeyTokens.FastEffects.value<Color>()
 
-    val animatedContainerColor by
+    val animatedContainerColorState =
         animateColorAsState(targetValue = containerColor, animationSpec = colorAnimationSpec)
-    val itemShape = shapeByInteraction(shapes, selected, morphSpec)
+    val itemShape = shapeByInteraction(shapes, isSelected, morphSpec)
 
     val hasLeadingIcon = leadingIcon != null || selectedLeadingIcon != null
     val hasTrailingContent = trailingContent != null
@@ -5052,40 +5130,57 @@ Sources: [live-androidx-menu-lines-1961-source](https://android.googlesource.com
         if (horizontalArrangement is MenuArrangement) {
             MenuDefaults.itemHorizontalArrangement(
                 hasLeadingIcon = hasLeadingIcon,
-                hasTrailingIcon = hasTrailingContent,
-            )
 
-Sources: [live-androidx-menu-lines-1996-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1996-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 2031–2065)
 
+                hasTrailingIcon = hasTrailingContent,
+            )
         } else {
             horizontalArrangement
         }
 
-    Surface(
-        selected = selected,
-        onClick = onClick,
-        modifier =
-            modifier
-                .fillMaxWidth()
-                .padding(
-                    if (supportingText != null) {
-                        DropdownMenuSelectableItemWithSupportTexPadding
-                    } else {
-                        DropdownMenuSelectableItemPadding
-                    }
-                ),
-        enabled = enabled,
-        shape = itemShape,
-        color = animatedContainerColor,
-        interactionSource = interactionSource,
-    ) {
+    val absoluteElevation = LocalAbsoluteTonalElevation.current
+    val tonalElevationEnabled = LocalTonalElevationEnabled.current
+    val colorScheme = MaterialTheme.colorScheme
+
+    val surfaceModifier =
+        modifier
+            .fillMaxWidth()
+            .padding(
+                if (supportingText != null) {
+                    DropdownMenuSelectableItemWithSupportTexPadding
+                } else {
+                    DropdownMenuSelectableItemPadding
+                }
+            )
+    val content: @Composable () -> Unit = {
         // TODO replace with token
         ProvideTextStyle(MaterialTheme.typography.labelLarge) {
             Row(
                 modifier =
-                    Modifier.sizeIn(
+                    Modifier
+                        // Read in the draw phase, so the selection color transition doesn't
+                        // recompose this item. Surface clips the rect to itemShape.
+                        .drawBehind {
+                            val rawColor = animatedContainerColorState.value
+                            if (rawColor != Color.Unspecified) {
+                                val color =
+                                    if (rawColor == colorScheme.surface && tonalElevationEnabled) {
+                                        colorScheme.surfaceColorAtElevation(absoluteElevation)
+                                    } else {
+
+Sources: [live-androidx-menu-lines-2031-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2066–2100)
+
+                                        rawColor
+                                    }
+                                drawRect(color = color)
+                            }
+                        }
+                        .sizeIn(
                             minWidth = DropdownMenuItemDefaultMinWidth,
                             maxWidth = DropdownMenuItemDefaultMaxWidth,
                             minHeight = SegmentedMenuTokens.Item,
@@ -5094,18 +5189,13 @@ Sources: [live-androidx-menu-lines-1996-source](https://android.googlesource.com
                 horizontalArrangement = horizontalArrangement,
                 verticalAlignment = Alignment.CenterVertically,
             ) {
-
-Sources: [live-androidx-menu-lines-2031-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2066–2100)
-
                 if (hasLeadingIcon) {
                     CompositionLocalProvider(LocalContentColor provides leadingIconColor) {
                         Box(contentAlignment = Alignment.Center) {
                             if (selectedLeadingIcon != null) {
                                 if (leadingIcon == null) {
                                     androidx.compose.animation.AnimatedVisibility(
-                                        visible = selected,
+                                        visible = isSelected,
                                         enter =
                                             expandHorizontally(
                                                 animationSpec = expandAndShrinkSpec
@@ -5117,9 +5207,14 @@ Sources: [live-androidx-menu-lines-2031-source](https://android.googlesource.com
                                     ) {
                                         WrappedLeadingIcon { selectedLeadingIcon() }
                                     }
-                                } else if (selected) {
+                                } else if (isSelected) {
                                     WrappedLeadingIcon { selectedLeadingIcon() }
                                 } else {
+
+Sources: [live-androidx-menu-lines-2066-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2101–2135)
+
                                     WrappedLeadingIcon { leadingIcon() }
                                 }
                             } else {
@@ -5134,11 +5229,6 @@ Sources: [live-androidx-menu-lines-2031-source](https://android.googlesource.com
                     // content, and is constrained to the space they leave. `fill = false` keeps the
                     // text at its natural width when it fits, so custom [horizontalArrangement]s
                     // still have free space to distribute.
-
-Sources: [live-androidx-menu-lines-2066-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2101–2135)
-
                     Box(
                         modifier = Modifier.weight(1f, fill = false),
                         contentAlignment = Alignment.CenterStart,
@@ -5160,25 +5250,12 @@ Sources: [live-androidx-menu-lines-2066-source](https://android.googlesource.com
                         Box(
                             modifier =
                                 Modifier.defaultMinSize(
-                                    minWidth = SegmentedMenuTokens.ItemTrailingIconSize
-                                ),
-                            contentAlignment = Alignment.Center,
-                        ) {
-                            trailingContent()
-                        }
-                    }
-                }
-            }
-        }
-    }
-}
 
-internal val MenuItemShapes.hasRoundedCornerShapes: Boolean
-
-Sources: [live-androidx-menu-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 211–245)
 
+    onDismissRequest: () -> Unit,
     modifier: Modifier = Modifier,
     popupPositionProvider: DropdownMenuPopupPositionProvider =
         MenuDefaults.rememberDropdownMenuPopupPositionProvider(MenuAnchorPosition.Below),
@@ -5213,12 +5290,55 @@ Sources: [live-androidx-menu-lines-2101-source](https://android.googlesource.com
  *
  * ![Dropdown menu
  * image](https://developer.android.com/images/reference/androidx/compose/material3/exposed-dropdown-menu-selectable-items.png)
- *
 
-Sources: [live-androidx-menu-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 2136–2170)
 
+                                    minWidth = SegmentedMenuTokens.ItemTrailingIconSize
+                                ),
+                            contentAlignment = Alignment.Center,
+                        ) {
+                            trailingContent()
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    if (selected != null) {
+        Surface(
+            selected = selected,
+            onClick = onClick,
+            modifier = surfaceModifier,
+            enabled = enabled,
+            shape = itemShape,
+            color = Color.Transparent,
+            contentColor = contentColorFor(containerColor),
+            interactionSource = interactionSource,
+            content = content,
+        )
+    } else {
+        Surface(
+            onClick = onClick,
+            modifier = surfaceModifier,
+            enabled = enabled,
+            shape = itemShape,
+            color = Color.Transparent,
+            contentColor = contentColorFor(containerColor),
+            interactionSource = interactionSource,
+            content = content,
+        )
+
+Sources: [live-androidx-menu-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2171–2205)
+
+    }
+}
+
+internal val MenuItemShapes.hasRoundedCornerShapes: Boolean
     get() = shape is RoundedCornerShape && selectedShape is RoundedCornerShape
 
 internal val MenuGroupShapes.hasRoundedCornerShapes: Boolean
@@ -5250,15 +5370,15 @@ internal fun DropdownMenuItemContent(
                     onClick = onClick,
                     interactionSource = interactionSource,
                     indication = ripple(true),
+
+Sources: [live-androidx-menu-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2206–2240)
+
                 )
                 .fillMaxWidth()
                 // Preferred min and max width used during the intrinsic measurement.
                 .sizeIn(
-
-Sources: [live-androidx-menu-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2171–2205)
-
                     minWidth = DropdownMenuItemDefaultMinWidth,
                     maxWidth = DropdownMenuItemDefaultMaxWidth,
                     minHeight = MenuListItemContainerHeight,
@@ -5290,15 +5410,15 @@ Sources: [live-androidx-menu-lines-2136-source](https://android.googlesource.com
                             end =
                                 if (trailingIcon != null) {
                                     DropdownMenuItemHorizontalPadding
+
+Sources: [live-androidx-menu-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2241–2275)
+
                                 } else {
                                     0.dp
                                 },
                         )
-
-Sources: [live-androidx-menu-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2206–2240)
-
                 ) {
                     text()
                 }
@@ -5330,15 +5450,15 @@ internal fun calculateTransformOrigin(anchorBounds: IntRect, menuBounds: IntRect
             }
         }
     val pivotY =
+
+Sources: [live-androidx-menu-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2276–2310)
+
         when {
             menuBounds.top >= anchorBounds.bottom -> 0f
             menuBounds.bottom <= anchorBounds.top -> 1f
             menuBounds.height == 0 -> 0f
-
-Sources: [live-androidx-menu-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2241–2275)
-
             else -> {
                 val intersectionCenter =
                     (max(anchorBounds.top, menuBounds.top) +
@@ -5370,15 +5490,15 @@ private fun LabelWithSupportingText(
 }
 
 @Composable
+
+Sources: [live-androidx-menu-lines-2276-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2311–2345)
+
 private fun shapeByInteraction(
     shapes: MenuItemShapes,
     selected: Boolean,
     animationSpec: FiniteAnimationSpec<Float>,
-
-Sources: [live-androidx-menu-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2276–2310)
-
 ): Shape {
     val shape =
         if (selected) {
@@ -5410,15 +5530,15 @@ private fun shapeByInteraction(
         if (hasBeenHovered && !hovered) {
             shapes.inactiveShape
         } else {
+
+Sources: [live-androidx-menu-lines-2311-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2346–2380)
+
             shapes.shape
         }
 
     if (shapes.hasRoundedCornerShapes)
-
-Sources: [live-androidx-menu-lines-2276-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2311–2345)
-
         return key(shapes.shape, shapes.inactiveShape) {
             rememberAnimatedShape(shape as RoundedCornerShape, animationSpec)
         }
@@ -5450,15 +5570,15 @@ internal class MenuArrangement(
 ) : Arrangement.Horizontal {
     override val spacing = (leadingSpacing + trailingSpacing) / 2
 
+
+Sources: [live-androidx-menu-lines-2346-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2381–2415)
+
     constructor(spacing: Dp) : this(spacing, spacing)
 
     constructor(
         spacing: Dp,
-
-Sources: [live-androidx-menu-lines-2311-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2346–2380)
-
         hasLeadingIcon: Boolean,
         hasTrailingIcon: Boolean,
     ) : this(spacing, spacing, hasLeadingIcon, hasTrailingIcon)
@@ -5490,15 +5610,15 @@ Sources: [live-androidx-menu-lines-2311-source](https://android.googlesource.com
                 }
         }
     }
+
+Sources: [live-androidx-menu-lines-2381-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2416–2450)
+
 }
 
 internal val MenuHorizontalMargin
     get() = 8.dp
-
-Sources: [live-androidx-menu-lines-2346-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
-
-## Material 3 Menu source (lines 2381–2413)
-
 private val MenuListItemContainerHeight
     get() = 48.dp
 internal val DropdownMenuItemHorizontalPadding
@@ -5530,13 +5650,19 @@ private const val GhostLeadingIconLayoutId = "ghostLeadingIcon"
 internal const val ExpandedScaleTarget = 1f
 internal const val ClosedScaleTarget = 0.8f
 internal const val ExpandedAlphaTarget = 1f
+
+Sources: [live-androidx-menu-lines-2416-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+
+## Material 3 Menu source (lines 2451–2452)
+
 internal const val ClosedAlphaTarget = 0f
 
 
-Sources: [live-androidx-menu-lines-2381-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-2451-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 246–280)
 
+ *
  * Example usage:
  *
  * @sample androidx.compose.material3.samples.GroupedMenuSample
@@ -5571,12 +5697,12 @@ public fun DropdownMenuGroup(
     modifier: Modifier = Modifier,
     containerColor: Color = MenuDefaults.groupStandardContainerColor,
     tonalElevation: Dp = MenuDefaults.TonalElevation,
-    shadowElevation: Dp = MenuDefaults.ShadowElevation,
 
-Sources: [live-androidx-menu-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 281–315)
 
+    shadowElevation: Dp = MenuDefaults.ShadowElevation,
     border: BorderStroke? = null,
     contentPadding: PaddingValues = MenuDefaults.DropdownMenuGroupContentPadding,
     interactionSource: MutableInteractionSource? = null,
@@ -5611,12 +5737,12 @@ Sources: [live-androidx-menu-lines-246-source](https://android.googlesource.com/
  * Menus display a list of choices on a temporary surface. They appear when users interact with a
  * button, action, or other control.
  *
- * ![Dropdown menu
 
-Sources: [live-androidx-menu-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 316–350)
 
+ * ![Dropdown menu
  * image](https://developer.android.com/images/reference/androidx/compose/material3/menu.png)
  *
  * Example usage:
@@ -5652,10 +5778,10 @@ public expect fun DropdownMenuItem(
     interactionSource: MutableInteractionSource? = null,
 )
 
-
-Sources: [live-androidx-menu-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 351–385)
+
 
 /**
  * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
@@ -5691,9 +5817,8 @@ Sources: [live-androidx-menu-lines-316-source](https://android.googlesource.com/
  *
  * @material3expressive
  */
-@Composable
 
-Sources: [live-androidx-menu-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 36–70)
 
@@ -5737,6 +5862,7 @@ Sources: [live-androidx-menu-lines-36-source](https://android.googlesource.com/p
 
 ## Material 3 Menu source (lines 386–420)
 
+@Composable
 public fun DropdownMenuItem(
     onClick: () -> Unit,
     text: @Composable () -> Unit,
@@ -5754,7 +5880,7 @@ public fun DropdownMenuItem(
 ) {
     DropdownMenuItemContent(
         text = text,
-        selected = false,
+        selected = null,
         onClick = onClick,
         modifier = modifier.semantics { role = Role.Button },
         supportingText = supportingText,
@@ -5771,12 +5897,12 @@ public fun DropdownMenuItem(
 }
 
 /**
- * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
 
-Sources: [live-androidx-menu-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 421–455)
 
+ * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
  *
  * Menus display a list of choices on a temporary surface. They appear when users interact with a
  * button, action, or other control.
@@ -5811,12 +5937,12 @@ Sources: [live-androidx-menu-lines-386-source](https://android.googlesource.com/
  *   item. There are two predefined [SelectableMenuItemColors] at
  *   [MenuDefaults.selectableItemColors] and [MenuDefaults.selectableItemVibrantColors] which you
  *   can use or modify.
- * @param horizontalArrangement the horizontal arrangement of the menu item's children.
 
-Sources: [live-androidx-menu-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 456–490)
 
+ * @param horizontalArrangement the horizontal arrangement of the menu item's children.
  * @param contentPadding the padding applied to the content of this menu item.
  * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
  *   emitting [Interaction]s for this menu item.
@@ -5851,12 +5977,12 @@ public fun CheckableDropdownMenuItem(
         trailingContent = trailingContent,
         selectedLeadingIcon = checkedLeadingIcon,
         enabled = enabled,
-        colors = colors,
 
-Sources: [live-androidx-menu-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 491–525)
 
+        colors = colors,
         shapes = shapes,
         horizontalArrangement = horizontalArrangement,
         contentPadding = contentPadding,
@@ -5891,12 +6017,12 @@ Sources: [live-androidx-menu-lines-456-source](https://android.googlesource.com/
  *   [MenuDefaults.middleItemShape] for the middle items in a list, and
  *   [MenuDefaults.trailingItemShape] for the last item in a list.
  * @param modifier the [Modifier] to be applied to this menu item.
- * @param leadingIcon optional leading icon to be displayed when the item is unchecked.
 
-Sources: [live-androidx-menu-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 526–560)
 
+ * @param leadingIcon optional leading icon to be displayed when the item is unchecked.
  * @param checkedLeadingIcon optional leading icon to be displayed when the item is checked.
  * @param trailingContent optional trailing content to be displayed at the end of the item's text.
  * @param supportingText optional supporting text of the menu item.
@@ -5931,12 +6057,12 @@ public fun DropdownMenuItem(
     shapes: MenuItemShapes,
     modifier: Modifier = Modifier,
     leadingIcon: @Composable (() -> Unit)? = null,
-    checkedLeadingIcon: @Composable (() -> Unit)? = null,
 
-Sources: [live-androidx-menu-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 561–595)
 
+    checkedLeadingIcon: @Composable (() -> Unit)? = null,
     trailingContent: @Composable (() -> Unit)? = null,
     supportingText: @Composable (() -> Unit)? = null,
     enabled: Boolean = true,
@@ -5971,12 +6097,12 @@ Sources: [live-androidx-menu-lines-526-source](https://android.googlesource.com/
  * button, action, or other control.
  *
  * A menu item that changes its styling depending on the [checked] state.
- *
 
-Sources: [live-androidx-menu-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 596–630)
 
+ *
  * This composable is suitable for menu items that represent an on/off setting, behaving like a
  * checkbox or switch within the menu.
  *
@@ -6011,12 +6137,12 @@ public fun DropdownMenuItemLegacy(
     checked: Boolean,
     onCheckedChange: (Boolean) -> Unit,
     text: @Composable () -> Unit,
-    shapes: MenuItemShapes,
 
-Sources: [live-androidx-menu-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-596-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 631–665)
 
+    shapes: MenuItemShapes,
     modifier: Modifier = Modifier,
     leadingIcon: @Composable (() -> Unit)? = null,
     checkedLeadingIcon: @Composable (() -> Unit)? = null,
@@ -6051,12 +6177,12 @@ Sources: [live-androidx-menu-lines-596-source](https://android.googlesource.com/
  * [Material Design dropdown menu](https://m3.material.io/components/menus/overview)
  *
  * Menus display a list of choices on a temporary surface. They appear when users interact with a
- * button, action, or other control.
 
-Sources: [live-androidx-menu-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-631-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 666–700)
 
+ * button, action, or other control.
  *
  * A menu item that changes its styling depending on the [selected] state.
  *
@@ -6091,12 +6217,12 @@ Sources: [live-androidx-menu-lines-631-source](https://android.googlesource.com/
  * @param horizontalArrangement the horizontal arrangement of the menu item's children.
  * @param contentPadding the padding applied to the content of this menu item.
  * @param interactionSource an optional hoisted [MutableInteractionSource] for observing and
- *   emitting [Interaction]s for this menu item.
 
-Sources: [live-androidx-menu-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 701–735)
 
+ *   emitting [Interaction]s for this menu item.
  *
  * @material3expressive
  */
@@ -6131,9 +6257,8 @@ public fun SelectableDropdownMenuItem(
         colors = colors,
         shapes = shapes,
         horizontalArrangement = horizontalArrangement,
-        contentPadding = contentPadding,
 
-Sources: [live-androidx-menu-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-701-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 71–105)
 
@@ -6149,6 +6274,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.graphics.TransformOrigin
@@ -6172,11 +6298,11 @@ import kotlin.jvm.JvmName
 import kotlin.math.max
 import kotlin.math.min
 
-
-Sources: [live-androidx-menu-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 736–770)
 
+        contentPadding = contentPadding,
         interactionSource = interactionSource,
     )
 }
@@ -6211,12 +6337,12 @@ Sources: [live-androidx-menu-lines-71-source](https://android.googlesource.com/p
  * @param leadingIcon optional leading icon to be displayed when the item is unselected.
  * @param selectedLeadingIcon optional leading icon to be displayed when the item is selected.
  * @param trailingContent optional trailing content to be displayed at the end of the item's text.
- * @param supportingText optional supporting text of the menu item.
 
-Sources: [live-androidx-menu-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-736-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 771–805)
 
+ * @param supportingText optional supporting text of the menu item.
  * @param enabled controls the enabled state of this menu item. When `false`, this component will
  *   not respond to user input.
  * @param colors [SelectableMenuItemColors] that will be used to resolve the colors for this menu
@@ -6251,12 +6377,12 @@ public fun DropdownMenuItem(
     selectedLeadingIcon: @Composable (() -> Unit)? = null,
     trailingContent: @Composable (() -> Unit)? = null,
     supportingText: @Composable (() -> Unit)? = null,
-    enabled: Boolean = true,
 
-Sources: [live-androidx-menu-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 806–840)
 
+    enabled: Boolean = true,
     colors: SelectableMenuItemColors = MenuDefaults.selectableItemColors(),
     horizontalArrangement: Arrangement.Horizontal =
         MenuDefaults.DropdownMenuItemHorizontalArrangement,
@@ -6291,12 +6417,12 @@ Sources: [live-androidx-menu-lines-771-source](https://android.googlesource.com/
  *
  * This composable is suitable for menu items that represent an on/off setting, behaving like a
  * radio button within the menu.
- *
 
-Sources: [live-androidx-menu-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 841–875)
 
+ *
  * ![Dropdown menu
  * image](https://developer.android.com/images/reference/androidx/compose/material3/exposed-dropdown-menu-selectable-items.png)
  *
@@ -6331,12 +6457,12 @@ public fun DropdownMenuItemLegacy(
     shapes: MenuItemShapes,
     modifier: Modifier = Modifier,
     leadingIcon: @Composable (() -> Unit)? = null,
-    selectedLeadingIcon: @Composable (() -> Unit)? = null,
 
-Sources: [live-androidx-menu-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-841-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 876–910)
 
+    selectedLeadingIcon: @Composable (() -> Unit)? = null,
     trailingIcon: @Composable (() -> Unit)? = null,
     supportingText: @Composable (() -> Unit)? = null,
     enabled: Boolean = true,
@@ -6371,12 +6497,12 @@ Sources: [live-androidx-menu-lines-841-source](https://android.googlesource.com/
  *   unchecked.
  * @param leadingIconColor the leading icon color of this [DropdownMenuItem] when enabled and
  *   unselected / unchecked.
- * @param trailingIconColor the trailing icon color of this [DropdownMenuItem] when enabled and
 
-Sources: [live-androidx-menu-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-876-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 911–945)
 
+ * @param trailingIconColor the trailing icon color of this [DropdownMenuItem] when enabled and
  *   unselected / unchecked.
  * @param disabledTextColor the text color of this [DropdownMenuItem] when not enabled
  * @param disabledLeadingIconColor the leading icon color of this [DropdownMenuItem] when not
@@ -6411,12 +6537,12 @@ public class MenuItemColors(
 
     /** The text color of this menu item when enabled and selected. */
     @Deprecated("Use SelectableMenuItemColors instead.")
-    public val selectedTextColor: Color
 
-Sources: [live-androidx-menu-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-911-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 946–980)
 
+    public val selectedTextColor: Color
         get() = textColor
 
     /** The leading icon color of this menu item when enabled and selected. */
@@ -6451,12 +6577,12 @@ Sources: [live-androidx-menu-lines-911-source](https://android.googlesource.com/
         disabledTextColor = disabledTextColor,
         disabledLeadingIconColor = disabledLeadingIconColor,
         disabledTrailingIconColor = disabledTrailingIconColor,
-    ) {
 
-Sources: [live-androidx-menu-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 981–1015)
 
+    ) {
         this.containerColor = containerColor
         this.disabledContainerColor = disabledContainerColor
     }
@@ -6491,6 +6617,5 @@ Sources: [live-androidx-menu-lines-946-source](https://android.googlesource.com/
         textColor: Color,
         leadingIconColor: Color,
         trailingIconColor: Color,
-        disabledTextColor: Color,
 
-Sources: [live-androidx-menu-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-981-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)

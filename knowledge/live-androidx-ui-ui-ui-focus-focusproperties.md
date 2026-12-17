@@ -53,12 +53,12 @@ sources:
            * take focus. If the [focusTarget] is currently focused, setting this property to false will
   - id: live-androidx-ui-ui-ui-focus-focusproperties-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
     startLine: 106
     endLine: 140
-    sha256: 35c5d8c11130ea9d5dc8b27a9fdcefb774484ebec6dfcad1696f4f37d2e49850
+    sha256: 7640978a4c16c32acf5dc0f4434a670c9b3aede240cfe4d2fe855d9944af27c3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
            * "left" in RTL mode.
@@ -75,7 +75,7 @@ sources:
            * we move focus to a focus group that is not itself focusable. In this case, users can use the
            * the focus direction that triggered the move in to determine the next item to be focused on.
            *
-           * When you set the [enter] property, provide a lambda that takes the FocusDirection that
+           * When you set the [enter] property, provide a lambda that takes the [FocusDirection] that
            * triggered the enter as an input, and provides a [FocusRequester] as an output. You can return
            * a custom destination by providing a [FocusRequester] attached to that destination, a
            * [Cancel][FocusRequester.Cancel] to cancel the focus enter or
@@ -98,12 +98,12 @@ sources:
            * the focus direction that triggered the move in to determine the next item to be focused on.
   - id: live-androidx-ui-ui-ui-focus-focusproperties-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt
     startLine: 141
     endLine: 175
-    sha256: 87b8f428181020ec82d5c31fd3cc13977bafe42fafcb6f51706effef07029fbe
+    sha256: 0681211cef3a410abbc53a5c00de1b186ac5c884e758836eaa250c382dfdd824
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
            *
@@ -124,7 +124,7 @@ sources:
            * a parent. In this case, users can use the focus direction that triggered the move out to
            * determine the next focus destination.
            *
-           * When you set the [exit] property, provide a lambda that takes the FocusDirection that
+           * When you set the [exit] property, provide a lambda that takes the [FocusDirection] that
            * triggered the exit as an input, and provides a [FocusRequester] as an output. You can return
            * a custom destination by providing a [FocusRequester] attached to that destination, a
            * [Cancel][FocusRequester.Cancel] to cancel the focus exit or [Default][FocusRequester.Default]
@@ -558,7 +558,7 @@ Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-1-source](https://a
      * we move focus to a focus group that is not itself focusable. In this case, users can use the
      * the focus direction that triggered the move in to determine the next item to be focused on.
      *
-     * When you set the [enter] property, provide a lambda that takes the FocusDirection that
+     * When you set the [enter] property, provide a lambda that takes the [FocusDirection] that
      * triggered the enter as an input, and provides a [FocusRequester] as an output. You can return
      * a custom destination by providing a [FocusRequester] attached to that destination, a
      * [Cancel][FocusRequester.Cancel] to cancel the focus enter or
@@ -580,7 +580,7 @@ Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-1-source](https://a
      * we move focus to a focus group that is not itself focusable. In this case, users can use the
      * the focus direction that triggered the move in to determine the next item to be focused on.
 
-Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt)
+Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt)
 
 ## androidx.compose.ui.focus FocusProperties.kt source (lines 141–175)
 
@@ -602,7 +602,7 @@ Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-106-source](https:/
      * a parent. In this case, users can use the focus direction that triggered the move out to
      * determine the next focus destination.
      *
-     * When you set the [exit] property, provide a lambda that takes the FocusDirection that
+     * When you set the [exit] property, provide a lambda that takes the [FocusDirection] that
      * triggered the exit as an input, and provides a [FocusRequester] as an output. You can return
      * a custom destination by providing a [FocusRequester] attached to that destination, a
      * [Cancel][FocusRequester.Cancel] to cancel the focus exit or [Default][FocusRequester.Default]
@@ -620,7 +620,7 @@ Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-106-source](https:/
 
     /**
 
-Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt)
+Sources: [live-androidx-ui-ui-ui-focus-focusproperties-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/focus/FocusProperties.kt)
 
 ## androidx.compose.ui.focus FocusProperties.kt source (lines 176–210)
 

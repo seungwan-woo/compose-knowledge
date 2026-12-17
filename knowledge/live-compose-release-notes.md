@@ -111,13 +111,13 @@ sources:
   - id: live-compose-release-notes-versions-source
     kind: guide
     resource: https://developer.android.com/jetpack/androidx/releases/compose#versions
-    revision: web:compose-release-notes:content@sha256:f5df866e1fa272591fdc112d27e04204883e27cde306d26f0f3b29e750b6e8c0
-    sha256: f9870dbb0a9506dd7c2506bd6f78d6947df235048d1f8b83097bb50ed2a1afa9
+    revision: web:compose-release-notes:content@sha256:9b561b3322cb7c37807bbdf25f24f5784b513c19106dafe58b3d86aa087758e6
+    sha256: 6bc21fe5892c79ff58d5159e2c90abcab8f181c5275b8b01e66819835d958de9
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       This table lists the current versions of each group.
 
-      Maven Group ID Latest Update Stable Release Release Candidate Beta Release Alpha Release compose.animation December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.compiler August 7, 2024 1.5.15 - - - compose.foundation December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.material December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.material3 December 02, 2026 1.5.0 - - 1.6.0-alpha02 compose.runtime December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.ui December 02, 2026 1.13.1 - - 1.14.0-alpha02
+      Maven Group ID Latest Update Stable Release Release Candidate Beta Release Alpha Release compose.animation December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.compiler August 7, 2024 1.5.15 - - - compose.foundation December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.material December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.material3 December 16, 2026 1.5.0 - - 1.6.0-alpha03 compose.runtime December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.ui December 16, 2026 1.13.1 - - 1.14.0-alpha03
 compose:
   id: live-compose-release-notes
   artifact: androidx.compose.ui:ui
@@ -295,6 +295,6 @@ Sources: [live-compose-release-notes-kts-source](https://developer.android.com/j
 
 This table lists the current versions of each group.
 
-Maven Group ID Latest Update Stable Release Release Candidate Beta Release Alpha Release compose.animation December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.compiler August 7, 2024 1.5.15 - - - compose.foundation December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.material December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.material3 December 02, 2026 1.5.0 - - 1.6.0-alpha02 compose.runtime December 02, 2026 1.13.1 - - 1.14.0-alpha02 compose.ui December 02, 2026 1.13.1 - - 1.14.0-alpha02
+Maven Group ID Latest Update Stable Release Release Candidate Beta Release Alpha Release compose.animation December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.compiler August 7, 2024 1.5.15 - - - compose.foundation December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.material December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.material3 December 16, 2026 1.5.0 - - 1.6.0-alpha03 compose.runtime December 16, 2026 1.13.1 - - 1.14.0-alpha03 compose.ui December 16, 2026 1.13.1 - - 1.14.0-alpha03
 
 Sources: [live-compose-release-notes-versions-source](https://developer.android.com/jetpack/androidx/releases/compose#versions)

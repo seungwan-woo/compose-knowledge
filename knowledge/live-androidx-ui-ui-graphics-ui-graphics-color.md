@@ -98,18 +98,18 @@ sources:
            * Returns the value of the red component in the range defined by this color's color space (see
   - id: live-androidx-ui-ui-graphics-ui-graphics-color-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
     startLine: 141
     endLine: 175
-    sha256: 66b52da6dd75d14b60a9a3014580119e0ba80792f24e4685021c4ebb7eb0e123
+    sha256: 1726e78047064400c5c1ffdd667b80131a7a5e18701e967b72420ad2acf7531a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
            * [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
            *
            * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the first component
-           * of the ColorSpace.
+           * of the [ColorSpace].
            *
            * @see alpha
            * @see blue
@@ -130,7 +130,7 @@ sources:
            * (see [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
            *
            * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the second
-           * component of the ColorSpace.
+           * component of the [ColorSpace].
            *
            * @see alpha
            * @see red
@@ -143,12 +143,12 @@ sources:
                       ((value shr 40) and 0xffUL).toFloat() / 255.0f
   - id: live-androidx-ui-ui-graphics-ui-graphics-color-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
     startLine: 176
     endLine: 210
-    sha256: 232824573f1fcb466d3979421513bdaf74b94f9305b85035657e61350246e2c9
+    sha256: 5a224c6dedf89cd73ea1eb87fddbc89b84ea0f6d64ce7adafe0f1e57ba22fcf5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   } else {
@@ -161,7 +161,7 @@ sources:
            * [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
            *
            * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the third component
-           * of the ColorSpace.
+           * of the [ColorSpace].
            *
            * @see alpha
            * @see red
@@ -593,16 +593,16 @@ sources:
        *
   - id: live-androidx-ui-ui-graphics-ui-graphics-color-lines-491-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
     startLine: 491
     endLine: 525
-    sha256: e2b065c72c6d68d58053d86ecf7756c27608d483d5fd42f7bbda84222778c5f9
+    sha256: 4e7d204a079c39376322a68c1956752868d9f3609fc2fa04757fb2392aeeedc9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param color The ARGB color int to create a <code>Color</code> from.
-       * @return A non-null instance of {@link Color}
+       * @return A non-null instance of [Color]
        */
       @Stable
       public fun Color(@ColorInt color: Int): Color {
@@ -617,7 +617,7 @@ sources:
        *     val color = Color(0xFF000080)
        *
        * @param color The 32-bit ARGB color int to create a <code>Color</code> from
-       * @return A non-null instance of {@link Color}
+       * @return A non-null instance of [Color]
        */
       @Stable
       public fun Color(color: Long): Color {
@@ -632,7 +632,7 @@ sources:
        * @param green The green component of the color, between 0 and 255.
        * @param blue The blue component of the color, between 0 and 255.
        * @param alpha The alpha component of the color, between 0 and 255.
-       * @return A non-null instance of {@link Color}
+       * @return A non-null instance of [Color]
        */
       @Stable
       public fun Color(
@@ -817,12 +817,12 @@ sources:
       @Stable
   - id: live-androidx-ui-ui-graphics-ui-graphics-color-lines-666-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt
     startLine: 666
     endLine: 691
-    sha256: 9a17db1d746fc7b802befc02a02460d4f28e21102a89bc742a06ce3ccf157cf0
+    sha256: 94cc4eea60982111c6ee070b3e93a65e437dee547c9ffbb3b936ac9375d294e3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |
       public inline val Color.isSpecified: Boolean
@@ -844,7 +844,7 @@ sources:
        *
        * Can be used as:
        *
-       * fun nonBoxedArgs(color: ColorProducer?)
+       * fun nonBoxedArgs(color: [ColorProducer]?)
        */
       public fun interface ColorProducer {
           /** Return the color */
@@ -1200,7 +1200,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-106-source](https
      * [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
      *
      * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the first component
-     * of the ColorSpace.
+     * of the [ColorSpace].
      *
      * @see alpha
      * @see blue
@@ -1221,7 +1221,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-106-source](https
      * (see [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
      *
      * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the second
-     * component of the ColorSpace.
+     * component of the [ColorSpace].
      *
      * @see alpha
      * @see red
@@ -1233,7 +1233,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-106-source](https
             return if ((value and 0x3fUL) == 0UL) {
                 ((value shr 40) and 0xffUL).toFloat() / 255.0f
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
 
 ## androidx.compose.ui.graphics Color.kt source (lines 176–210)
 
@@ -1247,7 +1247,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-141-source](https
      * [ColorSpace.getMinValue] and [ColorSpace.getMaxValue]).
      *
      * If this color's color model is not [RGB][ColorModel.Rgb], calling this is the third component
-     * of the ColorSpace.
+     * of the [ColorSpace].
      *
      * @see alpha
      * @see red
@@ -1273,7 +1273,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-141-source](https
     @Stable
     public val alpha: Float
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
 
 ## androidx.compose.ui.graphics Color.kt source (lines 211–245)
 
@@ -1638,7 +1638,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-456-source](https
 ## androidx.compose.ui.graphics Color.kt source (lines 491–525)
 
  * @param color The ARGB color int to create a <code>Color</code> from.
- * @return A non-null instance of {@link Color}
+ * @return A non-null instance of [Color]
  */
 @Stable
 public fun Color(@ColorInt color: Int): Color {
@@ -1653,7 +1653,7 @@ public fun Color(@ColorInt color: Int): Color {
  *     val color = Color(0xFF000080)
  *
  * @param color The 32-bit ARGB color int to create a <code>Color</code> from
- * @return A non-null instance of {@link Color}
+ * @return A non-null instance of [Color]
  */
 @Stable
 public fun Color(color: Long): Color {
@@ -1668,12 +1668,12 @@ public fun Color(color: Long): Color {
  * @param green The green component of the color, between 0 and 255.
  * @param blue The blue component of the color, between 0 and 255.
  * @param alpha The alpha component of the color, between 0 and 255.
- * @return A non-null instance of {@link Color}
+ * @return A non-null instance of [Color]
  */
 @Stable
 public fun Color(
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-491-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
 
 ## androidx.compose.ui.graphics Color.kt source (lines 526–560)
 
@@ -1856,7 +1856,7 @@ public inline fun Color.takeOrElse(block: () -> Color): Color = if (isSpecified)
  *
  * Can be used as:
  *
- * fun nonBoxedArgs(color: ColorProducer?)
+ * fun nonBoxedArgs(color: [ColorProducer]?)
  */
 public fun interface ColorProducer {
     /** Return the color */
@@ -1864,7 +1864,7 @@ public fun interface ColorProducer {
 }
 
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-color-lines-666-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Color.kt)
 
 ## androidx.compose.ui.graphics Color.kt source (lines 71–105)
 

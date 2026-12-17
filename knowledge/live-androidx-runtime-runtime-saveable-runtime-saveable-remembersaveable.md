@@ -53,12 +53,12 @@ sources:
        *
   - id: live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
     startLine: 106
     endLine: 140
-    sha256: fac5d4dfb87ea063ac3ba69b39595ecfb353a052bc018713128c4a8785990124
+    sha256: f9901037ae72e04d63dccbad10bc8681fca843ca6dfea93706ef4791b7fbaf40
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |
       /**
@@ -80,7 +80,7 @@ sources:
        *
        * @sample androidx.compose.runtime.saveable.samples.RememberSaveableWithMutableState
        *
-       * If the value inside the MutableState can be stored inside the Bundle it would be saved and
+       * If the value inside the [MutableState] can be stored inside the Bundle it would be saved and
        * restored automatically, otherwise you will need to provide a custom [Saver] implementation via an
        * overload with which has `stateSaver` param.
        *
@@ -97,12 +97,12 @@ sources:
       }
   - id: live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt
     startLine: 141
     endLine: 175
-    sha256: b338307d61b9f1afe69b94f157446ec060fb174088a98d6a731a9712ac199b60
+    sha256: ce076897f22db81c26f1da157f120e69942c91c62a8aa3b9b3d05e6ad9b18142
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       /**
@@ -124,7 +124,7 @@ sources:
        *
        * @sample androidx.compose.runtime.saveable.samples.RememberSaveableWithMutableState
        *
-       * If the value inside the MutableState can be stored inside the Bundle it would be saved and
+       * If the value inside the [MutableState] can be stored inside the Bundle it would be saved and
        * restored automatically, otherwise you will need to provide a custom [Saver] implementation via an
        * overload with which has `stateSaver` param.
        *
@@ -679,7 +679,7 @@ Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveab
  *
  * @sample androidx.compose.runtime.saveable.samples.RememberSaveableWithMutableState
  *
- * If the value inside the MutableState can be stored inside the Bundle it would be saved and
+ * If the value inside the [MutableState] can be stored inside the Bundle it would be saved and
  * restored automatically, otherwise you will need to provide a custom [Saver] implementation via an
  * overload with which has `stateSaver` param.
  *
@@ -696,7 +696,7 @@ public fun <T : Any> rememberSaveable(vararg inputs: Any?, init: () -> T): T {
 }
 
 
-Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt)
+Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt)
 
 ## androidx.compose.runtime.saveable RememberSaveable.kt source (lines 141–175)
 
@@ -719,7 +719,7 @@ Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveab
  *
  * @sample androidx.compose.runtime.saveable.samples.RememberSaveableWithMutableState
  *
- * If the value inside the MutableState can be stored inside the Bundle it would be saved and
+ * If the value inside the [MutableState] can be stored inside the Bundle it would be saved and
  * restored automatically, otherwise you will need to provide a custom [Saver] implementation via an
  * overload with which has `stateSaver` param.
  *
@@ -736,7 +736,7 @@ public fun <T : Any> rememberSaveable(
     saver: Saver<T, out Any>,
     init: () -> T,
 
-Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt)
+Sources: [live-androidx-runtime-runtime-saveable-runtime-saveable-remembersaveable-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/runtime/runtime-saveable/src/commonMain/kotlin/androidx/compose/runtime/saveable/RememberSaveable.kt)
 
 ## androidx.compose.runtime.saveable RememberSaveable.kt source (lines 176–210)
 

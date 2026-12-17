@@ -6,34 +6,6 @@ tags:
   - Compose
   - Android
 sources:
-  - id: contract-modifier-node-attachment-scope-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    startLine: 175
-    endLine: 192
-    sha256: 25be7062a22789ebe958467c9cd79217fce5ccc142c078e5a32a33ad721b0b8d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              /**
-               * A [CoroutineScope] that can be used to launch tasks that should run while the node is
-               * attached.
-               *
-               * The scope is accessible between [onAttach] and [onDetach] calls, and will be cancelled
-               * after the node is detached (after [onDetach] returns).
-               *
-               * @sample androidx.compose.ui.samples.ModifierNodeCoroutineScopeSample
-               * @throws IllegalStateException If called while the node is not attached.
-               */
-              public val coroutineScope: CoroutineScope
-                  get() =
-                      scope
-                          ?: CoroutineScope(
-                                  requireOwner().coroutineContext +
-                                      Job(parent = requireOwner().coroutineContext[Job])
-                              )
-                              .also { scope = it }
   - id: live-androidx-ui-ui-ui-modifier-lines-1-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
@@ -306,12 +278,12 @@ sources:
                   onDetachRunExpected = false
   - id: live-androidx-ui-ui-ui-modifier-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
     startLine: 281
     endLine: 315
-    sha256: c16a18254ec1de5373b0bfd05b43ca55af34be38f01fb6b458db57ad21bc3440
+    sha256: 6f7e32878e51642ecf7acec790a2cedcafc30293b29e1acfb1c540383e7e3b76
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   detachedListener?.invoke()
@@ -342,21 +314,21 @@ sources:
               /**
                * Called when the node is attached to a [androidx.compose.ui.layout.Layout] which is part
                * of the UI tree. When called, `node` is guaranteed to be non-null. You can call
-               * sideEffect, coroutineScope, etc. This is not guaranteed to get called at a time where the
-               * rest of the Modifier.Nodes in the hierarchy are "up to date". For instance, at the time
-               * of calling onAttach for this node, another node may be in the tree that will be detached
-               * by the time Compose has finished applying changes. As a result, if you need to guarantee
-               * that the state of the tree is "final" for this round of changes, you should use the
-               * [sideEffect] API to schedule the calculation to be done at that time.
+               * [sideEffect], [coroutineScope], etc. This is not guaranteed to get called at a time where
+               * the rest of the Modifier.Nodes in the hierarchy are "up to date". For instance, at the
+               * time of calling `onAttach` for this node, another node may be in the tree that will be
+               * detached by the time Compose has finished applying changes. As a result, if you need to
+               * guarantee that the state of the tree is "final" for this round of changes, you should use
+               * the [sideEffect] API to schedule the calculation to be done at that time.
                */
   - id: live-androidx-ui-ui-ui-modifier-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
     startLine: 316
     endLine: 350
-    sha256: d2ddf995acd19935ee5611b21e1ea374c0c28c80b58feb07133cbdc3fa985599
+    sha256: 919781f4f5dbe0e776bfedd6920b34e1c2af8c1315c360889c84c85f8f7418e6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               @EmptySuper public open fun onAttach() {}
@@ -373,7 +345,7 @@ sources:
 
               /**
                * Called when the node is about to be moved to a pool of layouts ready to be reused. For
-               * example it happens when the node is part of the item of LazyColumn after this item is
+               * example it happens when the node is part of the item of `LazyColumn` after this item is
                * scrolled out of the viewport. This means this node could be in future reused for a
                * [androidx.compose.ui.layout.Layout] displaying a semantically different content when the
                * list will be populating a new item.
@@ -486,18 +458,18 @@ sources:
        * @sample androidx.compose.ui.samples.SubcomponentModifierSample
   - id: live-androidx-ui-ui-ui-modifier-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
     startLine: 386
     endLine: 420
-    sha256: 227861ce817f8ced36414877771adc16791365e71d8237ae50ade49b3f807ed9
+    sha256: 77654b3076f3f99364408e7d2eea3fb12f51105b59f576c0d010bdee9a99a942
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       }
 
       /**
-       * A node in a [Modifier] chain. A CombinedModifier always contains at least two elements; a
+       * A node in a [Modifier] chain. A [CombinedModifier] always contains at least two elements; a
        * Modifier [outer] that wraps around the Modifier [inner].
        */
       public class CombinedModifier(internal val outer: Modifier, internal val inner: Modifier) :
@@ -590,15 +562,6 @@ compose:
   artifact: androidx.compose.ui:ui
   fqn: androidx.compose.ui
   sections:
-    - id: contract-modifier-node-attachment-scope
-      title: Modifier.Node attachment-bound coroutine scope lifecycle
-      aliases: []
-      requires:
-        - artifact: androidx.compose.ui:ui
-          version: null
-      sourceIds:
-        - contract-modifier-node-attachment-scope-source
-      relatedIds: []
     - id: live-androidx-ui-ui-ui-modifier-lines-1
       title: androidx.compose.ui Modifier.kt source (lines 1–35)
       aliases:
@@ -731,29 +694,6 @@ compose:
 # androidx.compose.ui Modifier.kt source
 
 Public source: https://android.googlesource.com/platform/frameworks/support/+/androidx-main/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt
-
-## Modifier.Node attachment-bound coroutine scope lifecycle
-
-        /**
-         * A [CoroutineScope] that can be used to launch tasks that should run while the node is
-         * attached.
-         *
-         * The scope is accessible between [onAttach] and [onDetach] calls, and will be cancelled
-         * after the node is detached (after [onDetach] returns).
-         *
-         * @sample androidx.compose.ui.samples.ModifierNodeCoroutineScopeSample
-         * @throws IllegalStateException If called while the node is not attached.
-         */
-        public val coroutineScope: CoroutineScope
-            get() =
-                scope
-                    ?: CoroutineScope(
-                            requireOwner().coroutineContext +
-                                Job(parent = requireOwner().coroutineContext[Job])
-                        )
-                        .also { scope = it }
-
-Sources: [contract-modifier-node-attachment-scope-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
 
 ## androidx.compose.ui Modifier.kt source (lines 1–35)
 
@@ -1025,15 +965,15 @@ Sources: [live-androidx-ui-ui-ui-modifier-lines-246-source](https://android.goog
         /**
          * Called when the node is attached to a [androidx.compose.ui.layout.Layout] which is part
          * of the UI tree. When called, `node` is guaranteed to be non-null. You can call
-         * sideEffect, coroutineScope, etc. This is not guaranteed to get called at a time where the
-         * rest of the Modifier.Nodes in the hierarchy are "up to date". For instance, at the time
-         * of calling onAttach for this node, another node may be in the tree that will be detached
-         * by the time Compose has finished applying changes. As a result, if you need to guarantee
-         * that the state of the tree is "final" for this round of changes, you should use the
-         * [sideEffect] API to schedule the calculation to be done at that time.
+         * [sideEffect], [coroutineScope], etc. This is not guaranteed to get called at a time where
+         * the rest of the Modifier.Nodes in the hierarchy are "up to date". For instance, at the
+         * time of calling `onAttach` for this node, another node may be in the tree that will be
+         * detached by the time Compose has finished applying changes. As a result, if you need to
+         * guarantee that the state of the tree is "final" for this round of changes, you should use
+         * the [sideEffect] API to schedule the calculation to be done at that time.
          */
 
-Sources: [live-androidx-ui-ui-ui-modifier-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
+Sources: [live-androidx-ui-ui-ui-modifier-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
 
 ## androidx.compose.ui Modifier.kt source (lines 316–350)
 
@@ -1051,7 +991,7 @@ Sources: [live-androidx-ui-ui-ui-modifier-lines-281-source](https://android.goog
 
         /**
          * Called when the node is about to be moved to a pool of layouts ready to be reused. For
-         * example it happens when the node is part of the item of LazyColumn after this item is
+         * example it happens when the node is part of the item of `LazyColumn` after this item is
          * scrolled out of the viewport. This means this node could be in future reused for a
          * [androidx.compose.ui.layout.Layout] displaying a semantically different content when the
          * list will be populating a new item.
@@ -1073,7 +1013,7 @@ Sources: [live-androidx-ui-ui-ui-modifier-lines-281-source](https://android.goog
          * This API can only be called if the node [isAttached].
          */
 
-Sources: [live-androidx-ui-ui-ui-modifier-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
+Sources: [live-androidx-ui-ui-ui-modifier-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
 
 ## androidx.compose.ui Modifier.kt source (lines 351–385)
 
@@ -1160,7 +1100,7 @@ Sources: [live-androidx-ui-ui-ui-modifier-lines-36-source](https://android.googl
 }
 
 /**
- * A node in a [Modifier] chain. A CombinedModifier always contains at least two elements; a
+ * A node in a [Modifier] chain. A [CombinedModifier] always contains at least two elements; a
  * Modifier [outer] that wraps around the Modifier [inner].
  */
 public class CombinedModifier(internal val outer: Modifier, internal val inner: Modifier) :
@@ -1193,7 +1133,7 @@ public class CombinedModifier(internal val outer: Modifier, internal val inner: 
             .append("]")
             .toString()
 
-Sources: [live-androidx-ui-ui-ui-modifier-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
+Sources: [live-androidx-ui-ui-ui-modifier-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/Modifier.kt)
 
 ## androidx.compose.ui Modifier.kt source (lines 421–422)
 

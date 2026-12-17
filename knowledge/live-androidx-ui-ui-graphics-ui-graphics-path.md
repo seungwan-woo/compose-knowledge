@@ -97,12 +97,12 @@ sources:
           )
   - id: live-androidx-ui-ui-graphics-ui-graphics-path-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
     startLine: 141
     endLine: 175
-    sha256: 78d01de4768b840982f633866048559fe052f1c4c6bbab7958f77c6d27cb9d66
+    sha256: b5eb19a1a7b5a51838344f7d3671123f2c4350dee77e7956d5f1b4c0b658ba24
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           /**
@@ -111,10 +111,10 @@ sources:
            * If the [forceMoveTo] argument is true, starts a new subpath consisting of an arc segment.
            *
            * In either case, the arc segment consists of the arc that follows the edge of the oval bounded
-           * by the given rectangle, from startAngle radians around the oval up to startAngle + sweepAngle
-           * radians around the oval, with zero radians being the point on the right hand side of the oval
-           * that crosses the horizontal line that intersects the center of the rectangle and with
-           * positive angles going clockwise around the oval.
+           * by the given rectangle, from `startAngle` radians around the oval up to `startAngle +
+           * sweepAngle` radians around the oval, with zero radians being the point on the right hand side
+           * of the oval that crosses the horizontal line that intersects the center of the rectangle and
+           * with positive angles going clockwise around the oval.
            *
            * The line segment added if `forceMoveTo` is false starts at the current point and ends at the
            * start of the arc.
@@ -134,10 +134,10 @@ sources:
            * If the [forceMoveTo] argument is true, starts a new subpath consisting of an arc segment.
            *
            * In either case, the arc segment consists of the arc that follows the edge of the oval bounded
-           * by the given rectangle, from startAngle degrees around the oval up to startAngle + sweepAngle
-           * degrees around the oval, with zero degrees being the point on the right hand side of the oval
-           * that crosses the horizontal line that intersects the center of the rectangle and with
-           * positive angles going clockwise around the oval.
+           * by the given rectangle, from `startAngle` degrees around the oval up to `startAngle +
+           * sweepAngle` degrees around the oval, with zero degrees being the point on the right hand side
+           * of the oval that crosses the horizontal line that intersects the center of the rectangle and
+           * with positive angles going clockwise around the oval.
            *
            * The line segment added if `forceMoveTo` is false starts at the current point and ends at the
   - id: live-androidx-ui-ui-graphics-ui-graphics-path-lines-176-source
@@ -231,18 +231,18 @@ sources:
           public fun addRoundRect(roundRect: RoundRect, direction: Direction = Direction.CounterClockwise)
   - id: live-androidx-ui-ui-graphics-ui-graphics-path-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt
     startLine: 246
     endLine: 280
-    sha256: 0db779643dc0faad97876a990c2e28aabcc06b4be57f23f042dec40d3b37be65
+    sha256: 71922fb67105b0e061b3bc65718c6efa434befdc5d682c0a2c38dfd4a7275321
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           /**
            * Adds a new subpath with one arc segment that consists of the arc that follows the edge of the
-           * oval bounded by the given rectangle, from startAngle radians around the oval up to
-           * startAngle + sweepAngle radians around the oval, with zero radians being the point on the
+           * oval bounded by the given rectangle, from `startAngle` radians around the oval up to
+           * `startAngle + sweepAngle` radians around the oval, with zero radians being the point on the
            * right hand side of the oval that crosses the horizontal line that intersects the center of
            * the rectangle and with positive angles going clockwise around the oval.
            */
@@ -250,8 +250,8 @@ sources:
 
           /**
            * Adds a new subpath with one arc segment that consists of the arc that follows the edge of the
-           * oval bounded by the given rectangle, from startAngle degrees around the oval up to
-           * startAngle + sweepAngle degrees around the oval, with zero degrees being the point on the
+           * oval bounded by the given rectangle, from `startAngle` degrees around the oval up to
+           * `startAngle + sweepAngle` degrees around the oval, with zero degrees being the point on the
            * right hand side of the oval that crosses the horizontal line that intersects the center of
            * the rectangle and with positive angles going clockwise around the oval.
            */
@@ -698,10 +698,10 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-106-source](https:
      * If the [forceMoveTo] argument is true, starts a new subpath consisting of an arc segment.
      *
      * In either case, the arc segment consists of the arc that follows the edge of the oval bounded
-     * by the given rectangle, from startAngle radians around the oval up to startAngle + sweepAngle
-     * radians around the oval, with zero radians being the point on the right hand side of the oval
-     * that crosses the horizontal line that intersects the center of the rectangle and with
-     * positive angles going clockwise around the oval.
+     * by the given rectangle, from `startAngle` radians around the oval up to `startAngle +
+     * sweepAngle` radians around the oval, with zero radians being the point on the right hand side
+     * of the oval that crosses the horizontal line that intersects the center of the rectangle and
+     * with positive angles going clockwise around the oval.
      *
      * The line segment added if `forceMoveTo` is false starts at the current point and ends at the
      * start of the arc.
@@ -721,14 +721,14 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-106-source](https:
      * If the [forceMoveTo] argument is true, starts a new subpath consisting of an arc segment.
      *
      * In either case, the arc segment consists of the arc that follows the edge of the oval bounded
-     * by the given rectangle, from startAngle degrees around the oval up to startAngle + sweepAngle
-     * degrees around the oval, with zero degrees being the point on the right hand side of the oval
-     * that crosses the horizontal line that intersects the center of the rectangle and with
-     * positive angles going clockwise around the oval.
+     * by the given rectangle, from `startAngle` degrees around the oval up to `startAngle +
+     * sweepAngle` degrees around the oval, with zero degrees being the point on the right hand side
+     * of the oval that crosses the horizontal line that intersects the center of the rectangle and
+     * with positive angles going clockwise around the oval.
      *
      * The line segment added if `forceMoveTo` is false starts at the current point and ends at the
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt)
 
 ## androidx.compose.ui.graphics Path.kt source (lines 176–210)
 
@@ -814,8 +814,8 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-211-source](https:
 
     /**
      * Adds a new subpath with one arc segment that consists of the arc that follows the edge of the
-     * oval bounded by the given rectangle, from startAngle radians around the oval up to
-     * startAngle + sweepAngle radians around the oval, with zero radians being the point on the
+     * oval bounded by the given rectangle, from `startAngle` radians around the oval up to
+     * `startAngle + sweepAngle` radians around the oval, with zero radians being the point on the
      * right hand side of the oval that crosses the horizontal line that intersects the center of
      * the rectangle and with positive angles going clockwise around the oval.
      */
@@ -823,8 +823,8 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-211-source](https:
 
     /**
      * Adds a new subpath with one arc segment that consists of the arc that follows the edge of the
-     * oval bounded by the given rectangle, from startAngle degrees around the oval up to
-     * startAngle + sweepAngle degrees around the oval, with zero degrees being the point on the
+     * oval bounded by the given rectangle, from `startAngle` degrees around the oval up to
+     * `startAngle + sweepAngle` degrees around the oval, with zero degrees being the point on the
      * right hand side of the oval that crosses the horizontal line that intersects the center of
      * the rectangle and with positive angles going clockwise around the oval.
      */
@@ -848,7 +848,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-211-source](https:
 
     /**
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-path-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Path.kt)
 
 ## androidx.compose.ui.graphics Path.kt source (lines 281–315)
 

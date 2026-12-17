@@ -188,12 +188,12 @@ sources:
                * A special [TextUnit] instance for representing inheriting from parent value.
   - id: live-androidx-ui-ui-unit-ui-unit-textunit-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
     startLine: 211
     endLine: 245
-    sha256: 7ee60533f4f740907026edcd1835af32ae9debaa0dec4c922b95e4ccb2ff08cb
+    sha256: 18f0122a7771b716bba05226cf45431310b0e65593caa201d6f321569e358502
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                *
@@ -214,7 +214,7 @@ sources:
           internal val rawType: Long
               get() = packedValue and UNIT_MASK
 
-          /** A type information of this TextUnit. */
+          /** A type information of this [TextUnit]. */
           public val type: TextUnitType
               get() = TextUnitTypes[(rawType ushr 32).toInt()]
 
@@ -405,12 +405,12 @@ sources:
       }
   - id: live-androidx-ui-ui-unit-ui-unit-textunit-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
     startLine: 36
     endLine: 70
-    sha256: 4b31425f6670ae0fa62c9cfae91f2b1ec3e876090cb4efdeb5588485a2e90d6e
+    sha256: 933bcbff34056fdc2bda86b8218f5a85d864d16354076dceeb7d8d27b5d942e6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *                          UUUUUUUU                                : Unit Information
@@ -447,7 +447,7 @@ sources:
       }
 
       /**
-       * Construct a new TextUnit.
+       * Construct a new [TextUnit].
   - id: live-androidx-ui-ui-unit-ui-unit-textunit-lines-71-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt
@@ -820,7 +820,7 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-176-source](https://an
     internal val rawType: Long
         get() = packedValue and UNIT_MASK
 
-    /** A type information of this TextUnit. */
+    /** A type information of this [TextUnit]. */
     public val type: TextUnitType
         get() = TextUnitTypes[(rawType ushr 32).toInt()]
 
@@ -838,7 +838,7 @@ Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-176-source](https://an
      * For example, the value of 3.sp equals to 3, and value of 5.em equals to 5. The value of
      * [TextUnit]s whose [TextUnitType] is [TextUnitType.Unspecified] is undefined.
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt)
+Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt)
 
 ## androidx.compose.ui.unit TextUnit.kt source (lines 246–280)
 
@@ -1030,9 +1030,9 @@ public value class TextUnitType(internal val type: Long) {
 }
 
 /**
- * Construct a new TextUnit.
+ * Construct a new [TextUnit].
 
-Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt)
+Sources: [live-androidx-ui-ui-unit-ui-unit-textunit-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-unit/src/commonMain/kotlin/androidx/compose/ui/unit/TextUnit.kt)
 
 ## androidx.compose.ui.unit TextUnit.kt source (lines 71–105)
 

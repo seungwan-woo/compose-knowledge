@@ -458,12 +458,12 @@ sources:
                * @param tileMode Determines the behavior for how the shader is to fill a region outside
   - id: live-androidx-ui-ui-graphics-ui-graphics-brush-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
     startLine: 386
     endLine: 420
-    sha256: 4dad0a5dfdfb15fe159bd0fd9090f813dbf56503f29951376aa1f04c44c6893c
+    sha256: 55f490d8760be6c47105158c07e6f7daa082ebf2b720211b207f682b27e50e84
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
                * ```
@@ -485,14 +485,14 @@ sources:
                   SweepGradient(colors = colors, stops = null, center = center)
 
               /**
-               * Creates a composited result between 2 [Brush] instances and the specified BlendMode. The
-               * specified destination and source [Brush] inputs will be consumed as the source and
+               * Creates a composited result between 2 [Brush] instances and the specified [BlendMode].
+               * The specified destination and source [Brush] inputs will be consumed as the source and
                * destination images for the corresponding blending algorithm.
                *
                * @sample androidx.compose.ui.graphics.samples.CompositeShaderSample
                * @param dstBrush ShaderBrush used as the destination content
                * @param srcBrush ShaderBrush used as the source content
-               * @param blendMode BlendMode used to composite the source against the destination shader
+               * @param blendMode [BlendMode] used to composite the source against the destination shader
                * @see BlendMode
                */
               @Stable
@@ -1041,12 +1041,12 @@ sources:
                       colors = lerpColorList(colors, other.colors, t),
   - id: live-androidx-ui-ui-graphics-ui-graphics-brush-lines-806-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt
     startLine: 806
     endLine: 840
-    sha256: 2a7248c238fb376985ee903c6aed9ebcbff1a68ce51db86a076438ac7f173862
+    sha256: 1843b1c008580ad6497aec6931af7ac63f7a700b5015ff7e4594ba8cb96fa8c2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
                       stops = lerpNullableFloatList(stops, other.stops, t),
@@ -1057,7 +1057,7 @@ sources:
       }
 
       /**
-       * Convenience method to create a ShaderBrush that always returns the same shader instance
+       * Convenience method to create a [ShaderBrush] that always returns the same shader instance
        * regardless of size
        */
       public fun ShaderBrush(shader: Shader): ShaderBrush =
@@ -1824,14 +1824,14 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-36-source](https:
             SweepGradient(colors = colors, stops = null, center = center)
 
         /**
-         * Creates a composited result between 2 [Brush] instances and the specified BlendMode. The
-         * specified destination and source [Brush] inputs will be consumed as the source and
+         * Creates a composited result between 2 [Brush] instances and the specified [BlendMode].
+         * The specified destination and source [Brush] inputs will be consumed as the source and
          * destination images for the corresponding blending algorithm.
          *
          * @sample androidx.compose.ui.graphics.samples.CompositeShaderSample
          * @param dstBrush ShaderBrush used as the destination content
          * @param srcBrush ShaderBrush used as the source content
-         * @param blendMode BlendMode used to composite the source against the destination shader
+         * @param blendMode [BlendMode] used to composite the source against the destination shader
          * @see BlendMode
          */
         @Stable
@@ -1841,7 +1841,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-36-source](https:
 }
 
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt)
 
 ## androidx.compose.ui.graphics Brush.kt source (lines 421–455)
 
@@ -2333,7 +2333,7 @@ Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-771-source](https
 }
 
 /**
- * Convenience method to create a ShaderBrush that always returns the same shader instance
+ * Convenience method to create a [ShaderBrush] that always returns the same shader instance
  * regardless of size
  */
 public fun ShaderBrush(shader: Shader): ShaderBrush =
@@ -2361,7 +2361,7 @@ public abstract class ShaderBrush() : Brush() {
         }
 
 
-Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt)
+Sources: [live-androidx-ui-ui-graphics-ui-graphics-brush-lines-806-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-graphics/src/commonMain/kotlin/androidx/compose/ui/graphics/Brush.kt)
 
 ## androidx.compose.ui.graphics Brush.kt source (lines 841–872)
 

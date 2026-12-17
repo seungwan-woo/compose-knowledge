@@ -502,12 +502,12 @@ sources:
        * suspending pointer input as part of the implementation of a complex [Modifier.Node].
   - id: live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt
     startLine: 421
     endLine: 455
-    sha256: a4339a6d4996d30d466de14afbc0b85fc8bb1cf049ab2b70955e61f8519b1022
+    sha256: e534b6ebdc975102bf5d738dcb4597468efe84171f3834d74a9f4103724c765f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        */
@@ -542,7 +542,7 @@ sources:
 
           /**
            * Handler for pointer input events. When changed, any previously executing
-           * pointerInputEventHandler will be canceled.
+           * [pointerInputEventHandler] will be canceled.
            */
           // Supports more dynamic use cases than previous functional type version.
   - id: live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-456-source
@@ -1978,11 +1978,11 @@ public sealed interface SuspendingPointerInputModifierNode : PointerInputModifie
 
     /**
      * Handler for pointer input events. When changed, any previously executing
-     * pointerInputEventHandler will be canceled.
+     * [pointerInputEventHandler] will be canceled.
      */
     // Supports more dynamic use cases than previous functional type version.
 
-Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
+Sources: [live-androidx-ui-ui-ui-input-pointer-suspendingpointerinputfilter-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/input/pointer/SuspendingPointerInputFilter.kt)
 
 ## androidx.compose.ui.input.pointer SuspendingPointerInputFilter.kt source (lines 456–490)
 

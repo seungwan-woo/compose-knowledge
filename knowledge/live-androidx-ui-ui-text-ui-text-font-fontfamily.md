@@ -97,12 +97,12 @@ sources:
               public val Cursive: GenericFontFamily = GenericFontFamily("cursive", "FontFamily.Cursive")
   - id: live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
     startLine: 141
     endLine: 175
-    sha256: 02c51aa0e247d03dbc609e923e3e5d9dd41d73dd79e34827eba40eb840b91a94
+    sha256: 48309846afb80156404c22d29c7d73ebe4930407130cf254c6d60c9c91925218
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           }
@@ -130,7 +130,7 @@ sources:
       @Immutable
       public class FontListFontFamily
       internal constructor(
-          /** The fallback list of fonts used for resolving typefaces for this FontFamily. */
+          /** The fallback list of fonts used for resolving typefaces for this [FontFamily]. */
           public val fonts: List<Font>
       ) : FileBasedFontFamily(), List<Font> by fonts {
           init {
@@ -252,19 +252,19 @@ sources:
       @Stable public fun FontFamily(typeface: Typeface): FontFamily = LoadedFontFamily(typeface)
   - id: live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt
     startLine: 36
     endLine: 70
-    sha256: 6548ea71535226fbbee75dd44d1d575c29c0709b13abcd337ecf673fba7b9c56
+    sha256: 45529680e318e27c5c2196448abe6d034e671cf46dca7c9f6dbd9b9f94123b5c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           /**
            * Main interface for resolving [FontFamily] into a platform-specific typeface for use in
            * Compose-based applications.
            *
-           * Fonts are loaded via [Resolver.resolve] from a FontFamily and a type request, and return a
+           * Fonts are loaded via [Resolver.resolve] from a [FontFamily] and a type request, and return a
            * platform-specific typeface.
            *
            * Fonts may be preloaded by calling [Resolver.preload] to avoid text reflow when async fonts
@@ -553,7 +553,7 @@ public sealed class SystemFontFamily protected constructor() : FontFamily(true)
 @Immutable
 public class FontListFontFamily
 internal constructor(
-    /** The fallback list of fonts used for resolving typefaces for this FontFamily. */
+    /** The fallback list of fonts used for resolving typefaces for this [FontFamily]. */
     public val fonts: List<Font>
 ) : FileBasedFontFamily(), List<Font> by fonts {
     init {
@@ -564,7 +564,7 @@ internal constructor(
         if (this === other) return true
         if (other !is FontListFontFamily) return false
 
-Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt)
 
 ## androidx.compose.ui.text.font FontFamily.kt source (lines 176–210)
 
@@ -668,7 +668,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-246-source](htt
      * Main interface for resolving [FontFamily] into a platform-specific typeface for use in
      * Compose-based applications.
      *
-     * Fonts are loaded via [Resolver.resolve] from a FontFamily and a type request, and return a
+     * Fonts are loaded via [Resolver.resolve] from a [FontFamily] and a type request, and return a
      * platform-specific typeface.
      *
      * Fonts may be preloaded by calling [Resolver.preload] to avoid text reflow when async fonts
@@ -700,7 +700,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-246-source](htt
          * @throws IllegalStateException if any reachable font fails to load
          */
 
-Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-font-fontfamily-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/font/FontFamily.kt)
 
 ## androidx.compose.ui.text.font FontFamily.kt source (lines 71–105)
 

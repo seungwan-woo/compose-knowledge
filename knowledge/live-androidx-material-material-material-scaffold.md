@@ -53,19 +53,59 @@ sources:
       import androidx.compose.runtime.mutableStateOf
   - id: live-androidx-material-material-material-scaffold-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
     startLine: 106
     endLine: 140
-    sha256: bf572b204d01b8cd14b8fc19e97dca4959ffaf465d553b5bbb7887bdbda79e17
+    sha256: 08ee0506a10f125639f01644029351db83f22e14b24988eee61255e2c1539876
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.FabPosition. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+          replaceWith = ReplaceWith("FabPosition", imports = ["androidx.compose.material3.FabPosition"]),
+      )
+      @JvmInline
+      public value class FabPosition internal constructor(@Suppress("unused") private val value: Int) {
+          public companion object {
+              /**
+               * Position FAB at the bottom of the screen at the start, above the [BottomAppBar] (if it
+               * exists)
+               */
+              public val Start: FabPosition
+                  get() = FabPosition(0)
+
+              /**
+               * Position FAB at the bottom of the screen in the center, above the [BottomAppBar] (if it
+               * exists)
+               */
+              public val Center: FabPosition
+                  get() = FabPosition(1)
+
+              /**
+               * Position FAB at the bottom of the screen at the end, above the [BottomAppBar] (if it
+               * exists)
+               */
+              public val End: FabPosition
+                  get() = FabPosition(2)
           }
 
           override fun toString(): String {
               return when (this) {
                   Start -> "FabPosition.Start"
+  - id: live-androidx-material-material-material-scaffold-lines-141-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 141
+    endLine: 175
+    sha256: 43c0796630657cc2521b1498879bf3e8697ad6ea1ad91f246f37b18c3381edde
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   Center -> "FabPosition.Center"
                   else -> "FabPosition.End"
               }
@@ -96,21 +136,21 @@ sources:
        * animates its shape when clicked:
        *
        * @sample androidx.compose.material.samples.ScaffoldWithBottomBarAndCutout
-  - id: live-androidx-material-material-material-scaffold-lines-141-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 141
-    endLine: 171
-    sha256: 7f78c3346b4a41b1718969ecd97c9334920b6dbd4352de6f5f07147d1f67508d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *
        * To show a [Snackbar], use [SnackbarHostState.showSnackbar]. Scaffold state already have
        * [ScaffoldState.snackbarHostState] when created.
        *
        * @sample androidx.compose.material.samples.ScaffoldWithSimpleSnackbar
+  - id: live-androidx-material-material-material-scaffold-lines-176-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 176
+    endLine: 203
+    sha256: 21e08814cf667ea10c4ccb7e6a4b021e7d7abc689ead7ea1eb94b63bc20425ee
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param contentWindowInsets window insets to be passed to [content] slot via [PaddingValues]
        *   params. Scaffold will take the insets into account from the top/bottom only if the [topBar]/
        *   [bottomBar] are not present, as the scaffold expect [topBar]/[bottomBar] to handle insets
@@ -137,18 +177,18 @@ sources:
        * @param drawerElevation drawer sheet elevation. This controls the size of the shadow below the
        *   drawer sheet (if set)
        * @param drawerBackgroundColor background color to be used for the drawer sheet
-  - id: live-androidx-material-material-material-scaffold-lines-172-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 172
-    endLine: 206
-    sha256: c1df244e161655ce98bf17463789941172bef3cbf7467702c2b6464efbf21036
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * @param drawerContentColor color of the content to use inside the drawer sheet. Defaults to either
        *   the matching content color for [drawerBackgroundColor], or, if it is not a color from the
+  - id: live-androidx-material-material-material-scaffold-lines-204-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 204
+    endLine: 238
+    sha256: bcfcca71adb7baae0ea4bf153a7a96ddb8a0cbfa78175c784e48471c579205e5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *   theme, this will keep the same value set above this Surface.
        * @param drawerScrimColor color of the scrim that obscures content when the drawer is open
        * @param backgroundColor background of the scaffold body
@@ -161,6 +201,14 @@ sources:
        *   bars. If using [androidx.compose.foundation.verticalScroll], apply this modifier to the child
        *   of the scroll, and not on the scroll itself.
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.Scaffold. In Material 3, use ModalNavigationDrawer for " +
+                  "drawers and SnackbarHostState for snackbars; isFloatingActionButtonDocked is removed. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Composable
       public fun Scaffold(
           contentWindowInsets: WindowInsets,
@@ -176,22 +224,22 @@ sources:
           drawerGesturesEnabled: Boolean = true,
           drawerShape: Shape = MaterialTheme.shapes.large,
           drawerElevation: Dp = DrawerDefaults.Elevation,
+  - id: live-androidx-material-material-material-scaffold-lines-239-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 239
+    endLine: 273
+    sha256: bc3e24acbaa400b7c035ca3a99ce92907129a70d03a5650ef387940d4bbfed17
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           drawerBackgroundColor: Color = MaterialTheme.colors.surface,
           drawerContentColor: Color = contentColorFor(drawerBackgroundColor),
           drawerScrimColor: Color = DrawerDefaults.scrimColor,
           backgroundColor: Color = MaterialTheme.colors.background,
           contentColor: Color = contentColorFor(backgroundColor),
           content: @Composable (PaddingValues) -> Unit,
-  - id: live-androidx-material-material-material-scaffold-lines-207-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 207
-    endLine: 241
-    sha256: 2cad23ac49bac8c609f6ae69ebd388e277d493da88ab9cc97778a3137ca6b0a4
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       ) {
           val safeInsets = remember(contentWindowInsets) { MutableWindowInsets(contentWindowInsets) }
           val child =
@@ -221,22 +269,22 @@ sources:
 
           if (drawerContent != null) {
               ModalDrawer(
+  - id: live-androidx-material-material-material-scaffold-lines-274-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 274
+    endLine: 308
+    sha256: 205bdde2940b777ccfadc308452c60494d7e7e3faa537ddba570422664bdf202
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   modifier = modifier,
                   drawerState = scaffoldState.drawerState,
                   gesturesEnabled = drawerGesturesEnabled,
                   drawerContent = drawerContent,
                   drawerShape = drawerShape,
                   drawerElevation = drawerElevation,
-  - id: live-androidx-material-material-material-scaffold-lines-242-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 242
-    endLine: 276
-    sha256: f93fb1ad7d5523c51fe66b913208e2058ac8fb7daef8ef5296e5568772f62084
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   drawerBackgroundColor = drawerBackgroundColor,
                   drawerContentColor = drawerContentColor,
                   scrimColor = drawerScrimColor,
@@ -266,22 +314,22 @@ sources:
        *
        * More fancy usage with [BottomAppBar] with cutout and docked [FloatingActionButton], which
        * animates its shape when clicked:
+  - id: live-androidx-material-material-material-scaffold-lines-309-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 309
+    endLine: 340
+    sha256: ec145a1cd55d2c6d0854dc852d36512052ef818cde39553f111a2725860f14ed
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * @sample androidx.compose.material.samples.ScaffoldWithBottomBarAndCutout
        *
        * To show a [Snackbar], use [SnackbarHostState.showSnackbar]. Scaffold state already have
        * [ScaffoldState.snackbarHostState] when created
        *
-  - id: live-androidx-material-material-material-scaffold-lines-277-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 277
-    endLine: 305
-    sha256: acc135afc66e0418ddc094354270b13c0c55899338ec5825d261147681f924c6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * @sample androidx.compose.material.samples.ScaffoldWithSimpleSnackbar
        * @param modifier optional Modifier for the root of the [Scaffold]
        * @param scaffoldState state of this scaffold widget. It contains the state of the screen, e.g.
@@ -308,19 +356,19 @@ sources:
        *   the matching content color for [drawerBackgroundColor], or, if it is not a color from the
        *   theme, this will keep the same value set above this Surface.
        * @param drawerScrimColor color of the scrim that obscures content when the drawer is open
+  - id: live-androidx-material-material-material-scaffold-lines-341-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 341
+    endLine: 375
+    sha256: a0c6643f24c5a363bae1e116b20bbc09795c0089dea7255a77eed263bf3de5df
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * @param backgroundColor background of the scaffold body
        * @param contentColor color of the content in scaffold body. Defaults to either the matching
        *   content color for [backgroundColor], or, if it is not a color from the theme, this will keep
-  - id: live-androidx-material-material-material-scaffold-lines-306-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 306
-    endLine: 340
-    sha256: 52d50c26cf6b4679f69726abe8acd8e76fc682cda7432d6c2fc2889efa0511d1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   the same value set above this Surface.
        * @param content content of your screen. The lambda receives an [PaddingValues] that should be
        *   applied to the content root via [androidx.compose.foundation.layout.padding] and
@@ -328,6 +376,15 @@ sources:
        *   bars. If using [androidx.compose.foundation.verticalScroll], apply this modifier to the child
        *   of the scroll, and not on the scroll itself.
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.Scaffold. In Material 3, use ModalNavigationDrawer for " +
+                  "drawers and SnackbarHostState for snackbars; isFloatingActionButtonDocked is removed " +
+                  "and contentWindowInsets defaults to system bars instead of 0.dp. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Composable
       public fun Scaffold(
           modifier: Modifier = Modifier,
@@ -344,71 +401,14 @@ sources:
           drawerElevation: Dp = DrawerDefaults.Elevation,
           drawerBackgroundColor: Color = MaterialTheme.colors.surface,
           drawerContentColor: Color = contentColorFor(drawerBackgroundColor),
-          drawerScrimColor: Color = DrawerDefaults.scrimColor,
-          backgroundColor: Color = MaterialTheme.colors.background,
-          contentColor: Color = contentColorFor(backgroundColor),
-          content: @Composable (PaddingValues) -> Unit,
-      ) {
-          Scaffold(
-              WindowInsets(0.dp),
-              modifier,
-              scaffoldState,
-              topBar,
-              bottomBar,
-              snackbarHost,
-  - id: live-androidx-material-material-material-scaffold-lines-341-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 341
-    endLine: 375
-    sha256: 4ef39edb245ac42d971f9bc7ce01da113c919457467255c98865e603e3d3284f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              floatingActionButton,
-              floatingActionButtonPosition,
-              isFloatingActionButtonDocked,
-              drawerContent,
-              drawerGesturesEnabled,
-              drawerShape,
-              drawerElevation,
-              drawerBackgroundColor,
-              drawerContentColor,
-              drawerScrimColor,
-              backgroundColor,
-              contentColor,
-              content,
-          )
-      }
-
-      /** Object containing various default values for [Scaffold] component. */
-      public object ScaffoldDefaults {
-          /** Recommended insets to be used and consumed by the scaffold content slot */
-          public val contentWindowInsets: WindowInsets
-              @Composable get() = WindowInsets.systemBarsForVisualComponents
-      }
-
-      /**
-       * Layout for a [Scaffold]'s content.
-       *
-       * @param isFabDocked whether the FAB (if present) is docked to the bottom bar or not
-       * @param fabPosition [FabPosition] for the FAB (if present)
-       * @param topBar the content to place at the top of the [Scaffold], typically a [TopAppBar]
-       * @param content the main 'body' of the [Scaffold]
-       * @param snackbar the [Snackbar] displayed on top of the [content]
-       * @param fab the [FloatingActionButton] displayed on top of the [content], below the [snackbar] and
-       *   above the [bottomBar]
-       * @param bottomBar the content to place at the bottom of the [Scaffold], on top of the [content],
-       *   typically a [BottomAppBar].
   - id: live-androidx-material-material-material-scaffold-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
     startLine: 36
     endLine: 70
-    sha256: c55d50ab619e196277012f7d4a2ce6c3a1fd73da3278ef1d49f2c84dc9737f73
+    sha256: 8463ca0ad006b8c79840940e5a99237db938b1c6c75ba8f36e66355cba46ad4b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.runtime.remember
@@ -438,24 +438,90 @@ sources:
        * @param snackbarHostState instance of [SnackbarHostState] to be used to show [Snackbar]s inside of
        *   the [Scaffold]
        */
-      @Stable
-      public class ScaffoldState(
-          public val drawerState: DrawerState,
-          public val snackbarHostState: SnackbarHostState,
-      )
-
-      /**
-       * Creates a [ScaffoldState] with the default animation clock and memoizes it.
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. In Material 3, drawers are separate from " +
+                  "Scaffold (not all scaffolds have a drawer): use " +
+                  "androidx.compose.material3.Scaffold with androidx.compose.material3.SnackbarHost " +
+                  "and androidx.compose.material3.SnackbarHostState, and wrap it in " +
+                  "androidx.compose.material3.ModalNavigationDrawer (with " +
   - id: live-androidx-material-material-material-scaffold-lines-376-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
     startLine: 376
     endLine: 410
-    sha256: 2fdf813a2aefbbd5a3a6eeafaee57656c3b8ba940c5b8d1f41a90b0dece5382d
+    sha256: eb94c6113e7811402acd57fefdbe1bf28451f808030ea9f2238082a1e0aa56de
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          drawerScrimColor: Color = DrawerDefaults.scrimColor,
+          backgroundColor: Color = MaterialTheme.colors.background,
+          contentColor: Color = contentColorFor(backgroundColor),
+          content: @Composable (PaddingValues) -> Unit,
+      ) {
+          Scaffold(
+              WindowInsets(0.dp),
+              modifier,
+              scaffoldState,
+              topBar,
+              bottomBar,
+              snackbarHost,
+              floatingActionButton,
+              floatingActionButtonPosition,
+              isFloatingActionButtonDocked,
+              drawerContent,
+              drawerGesturesEnabled,
+              drawerShape,
+              drawerElevation,
+              drawerBackgroundColor,
+              drawerContentColor,
+              drawerScrimColor,
+              backgroundColor,
+              contentColor,
+              content,
+          )
+      }
+
+      /** Object containing various default values for [Scaffold] component. */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. The Material 3 equivalent is " +
+                  "androidx.compose.material3.ScaffoldDefaults. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+  - id: live-androidx-material-material-material-scaffold-lines-411-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 411
+    endLine: 445
+    sha256: efa6fe2057d92948ed4c855d1bf3d7fc6f73a1138ae645b9123036b0da23feb8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+          replaceWith =
+              ReplaceWith("ScaffoldDefaults", imports = ["androidx.compose.material3.ScaffoldDefaults"]),
+      )
+      public object ScaffoldDefaults {
+          /** Recommended insets to be used and consumed by the scaffold content slot */
+          public val contentWindowInsets: WindowInsets
+              @Composable get() = WindowInsets.systemBarsForVisualComponents
+      }
+
+      /**
+       * Layout for a [Scaffold]'s content.
+       *
+       * @param isFabDocked whether the FAB (if present) is docked to the bottom bar or not
+       * @param fabPosition [FabPosition] for the FAB (if present)
+       * @param topBar the content to place at the top of the [Scaffold], typically a [TopAppBar]
+       * @param content the main 'body' of the [Scaffold]
+       * @param snackbar the [Snackbar] displayed on top of the [content]
+       * @param fab the [FloatingActionButton] displayed on top of the [content], below the [snackbar] and
+       *   above the [bottomBar]
+       * @param bottomBar the content to place at the bottom of the [Scaffold], on top of the [content],
+       *   typically a [BottomAppBar].
        */
       @Suppress("ComposableLambdaInMeasurePolicy")
       @Composable
@@ -470,6 +536,16 @@ sources:
           contentWindowInsets: WindowInsets,
           bottomBar: @Composable @UiComposable () -> Unit,
       ) {
+  - id: live-androidx-material-material-material-scaffold-lines-446-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 446
+    endLine: 480
+    sha256: 5371029f3d0e4e7ea43237c6ca25b649ad626404214dab69031b0e4e79fcb614
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           // Create the backing value for the content padding
           // These values will be updated during measurement, but before subcomposing the body content
           // Remembering and updating a single PaddingValues avoids needing to recompose when the values
@@ -491,16 +567,6 @@ sources:
           }
 
           SubcomposeLayout { constraints ->
-  - id: live-androidx-material-material-material-scaffold-lines-411-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 411
-    endLine: 445
-    sha256: 317b7c73c0a1abd2577510dd00fe6dc2b0209cca22b8429e2628938a0f04e915
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
               val layoutWidth = constraints.maxWidth
               val layoutHeight = constraints.maxHeight
 
@@ -515,6 +581,16 @@ sources:
 
               val snackbarPlaceables =
                   subcompose(ScaffoldLayoutContent.Snackbar, snackbar).fastMap {
+  - id: live-androidx-material-material-material-scaffold-lines-481-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 481
+    endLine: 515
+    sha256: 3b3b9ccf37b22670561a67f28b979c22aa925e16c8fff747bc51213e8b3ed063
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       // respect only bottom and horizontal for snackbar and fab
                       val leftInset = contentWindowInsets.getLeft(this@SubcomposeLayout, layoutDirection)
                       val rightInset =
@@ -535,16 +611,7 @@ sources:
                       val bottomInset = contentWindowInsets.getBottom(this@SubcomposeLayout)
                       measurable.measure(looseConstraints.offset(-leftInset - rightInset, -bottomInset))
                   }
-  - id: live-androidx-material-material-material-scaffold-lines-446-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 446
-    endLine: 480
-    sha256: 7cbecab4d2b3ab2603ea1e475e2a98b2e1457fe8cc2913080f3af20fdffb9f3c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+
               val fabPlacement =
                   if (fabPlaceables.isNotEmpty()) {
                       val fabWidth = fabPlaceables.fastMaxBy { it.width }?.width ?: 0
@@ -559,6 +626,16 @@ sources:
                                       } else {
                                           layoutWidth - FabSpacing.roundToPx() - fabWidth
                                       }
+  - id: live-androidx-material-material-material-scaffold-lines-516-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 516
+    endLine: 550
+    sha256: 74095c6eb0663669acd6e3b9b87b4e82487f687d64f9f05d37c76759406a8b99
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                   }
                                   FabPosition.End -> {
                                       if (layoutDirection == LayoutDirection.Ltr) {
@@ -580,16 +657,6 @@ sources:
                           null
                       }
                   } else {
-  - id: live-androidx-material-material-material-scaffold-lines-481-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 481
-    endLine: 515
-    sha256: 738711a0281628d9e2a7257a99189a67fa7a199a09858da2cf39cd067d75112c
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       null
                   }
 
@@ -604,6 +671,16 @@ sources:
 
               val bottomBarHeight = bottomBarPlaceables.fastMaxBy { it.height }?.height
               val fabOffsetFromBottom = fabPlacement?.let {
+  - id: live-androidx-material-material-material-scaffold-lines-551-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 551
+    endLine: 585
+    sha256: ea51d217ab3bd931f59f613782270d534ab745c59ce6711fe702e8e9feacbdbd
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   if (bottomBarHeight == null) {
                       it.height +
                           FabSpacing.roundToPx() +
@@ -625,16 +702,6 @@ sources:
                       snackbarHeight +
                           (fabOffsetFromBottom
                               ?: bottomBarHeight
-  - id: live-androidx-material-material-material-scaffold-lines-516-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 516
-    endLine: 550
-    sha256: b5d849380dcb073c5178eb78b136e063edb2fe892a3efb05adabfee053c49add
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                               ?: contentWindowInsets.getBottom(this@SubcomposeLayout))
                   } else {
                       0
@@ -649,6 +716,16 @@ sources:
                               insets.calculateTopPadding()
                           } else {
                               0.dp
+  - id: live-androidx-material-material-material-scaffold-lines-586-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 586
+    endLine: 620
+    sha256: 773723deb469bc9f1106719871900a9ae02b08ff836ba7238d8f56b53043554e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           },
                       bottom =
                           if (bottomBarPlaceables.isEmpty() || bottomBarHeight == null) {
@@ -670,16 +747,6 @@ sources:
                   // Placing to control drawing order to match default elevation of each placeable
 
                   bodyContentPlaceables.fastForEach { it.place(0, topBarHeight) }
-  - id: live-androidx-material-material-material-scaffold-lines-551-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 551
-    endLine: 585
-    sha256: e6df238ace8557ba74bf1c0b8c060dbb0f423ff100d6d2642d4bf0909b31e0a0
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   topBarPlaceables.fastForEach { it.place(0, 0) }
                   snackbarPlaceables.fastForEach { it.place(0, layoutHeight - snackbarOffsetFromBottom) }
                   // The bottom bar is always at the bottom of the layout
@@ -694,6 +761,16 @@ sources:
 
       /**
        * Placement information for a [FloatingActionButton] inside a [Scaffold].
+  - id: live-androidx-material-material-material-scaffold-lines-621-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    startLine: 621
+    endLine: 648
+    sha256: 0452bc73655699001c6a4e0a796c236402583a33059336080da6909e77463e72
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
        *
        * @property isDocked whether the FAB should be docked with the bottom bar
        * @property left the FAB's offset from the left edge of the bottom bar, already adjusted for RTL
@@ -715,16 +792,6 @@ sources:
           get() = 16.dp
 
       private enum class ScaffoldLayoutContent {
-  - id: live-androidx-material-material-material-scaffold-lines-586-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    startLine: 586
-    endLine: 592
-    sha256: d978eb1e7fe137d96fb599cb975a84ec0a1081df54a5de86f7675b033ca91402
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
           TopBar,
           MainContent,
           Snackbar,
@@ -733,19 +800,41 @@ sources:
       }
   - id: live-androidx-material-material-material-scaffold-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
-    revision: 99ddcf3cc7570a0ebb8c6597747d6bd177e40b86
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt
     startLine: 71
     endLine: 105
-    sha256: 2cf661a2ed624c72d44c08b922295f2c9c212252a60fde2760de9c5a0587e6d3
+    sha256: c1c52ddab23a7eb679baff96f3d428dca185bff76e9e2cd01baf86d0f1b0c44e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  "androidx.compose.material3.DrawerState) if you need a drawer. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
+      @Stable
+      public class ScaffoldState(
+          public val drawerState: DrawerState,
+          public val snackbarHostState: SnackbarHostState,
+      )
+
+      /**
+       * Creates a [ScaffoldState] with the default animation clock and memoizes it.
        *
        * @param drawerState the drawer state
        * @param snackbarHostState instance of [SnackbarHostState] to be used to show [Snackbar]s inside of
        *   the [Scaffold]
        */
+      @Deprecated(
+          message =
+              "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+                  "it has been superseded by Material 3. In Material 3, drawers are separate from " +
+                  "Scaffold (not all scaffolds have a drawer): use " +
+                  "androidx.compose.material3.Scaffold with androidx.compose.material3.SnackbarHost " +
+                  "and androidx.compose.material3.SnackbarHostState, and wrap it in " +
+                  "androidx.compose.material3.ModalNavigationDrawer (with " +
+                  "androidx.compose.material3.DrawerState) if you need a drawer. " +
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+      )
       @Composable
       public fun rememberScaffoldState(
           drawerState: DrawerState = rememberDrawerState(DrawerValue.Closed),
@@ -753,29 +842,7 @@ sources:
       ): ScaffoldState = remember { ScaffoldState(drawerState, snackbarHostState) }
 
       /** The possible positions for a [FloatingActionButton] attached to a [Scaffold]. */
-      @JvmInline
-      public value class FabPosition internal constructor(@Suppress("unused") private val value: Int) {
-          public companion object {
-              /**
-               * Position FAB at the bottom of the screen at the start, above the [BottomAppBar] (if it
-               * exists)
-               */
-              public val Start: FabPosition
-                  get() = FabPosition(0)
-
-              /**
-               * Position FAB at the bottom of the screen in the center, above the [BottomAppBar] (if it
-               * exists)
-               */
-              public val Center: FabPosition
-                  get() = FabPosition(1)
-
-              /**
-               * Position FAB at the bottom of the screen at the end, above the [BottomAppBar] (if it
-               * exists)
-               */
-              public val End: FabPosition
-                  get() = FabPosition(2)
+      @Deprecated(
 compose:
   id: live-androidx-material-material-material-scaffold
   artifact: androidx.compose.material:material
@@ -794,8 +861,6 @@ compose:
       title: androidx.compose.material Scaffold.kt source (lines 106–140)
       aliases:
         - androidx.compose.material.FabPosition
-        - androidx.compose.material.Scaffold
-        - androidx.compose.material.ScaffoldDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -803,19 +868,31 @@ compose:
         - live-androidx-material-material-material-scaffold-lines-106-source
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-141
-      title: androidx.compose.material Scaffold.kt source (lines 141–171)
+      title: androidx.compose.material Scaffold.kt source (lines 141–175)
       aliases:
         - androidx.compose.material.ScaffoldState
         - androidx.compose.material.FabPosition
         - androidx.compose.material.Scaffold
+        - androidx.compose.material.ScaffoldDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
         - live-androidx-material-material-material-scaffold-lines-141-source
       relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-172
-      title: androidx.compose.material Scaffold.kt source (lines 172–206)
+    - id: live-androidx-material-material-material-scaffold-lines-176
+      title: androidx.compose.material Scaffold.kt source (lines 176–203)
+      aliases:
+        - androidx.compose.material.FabPosition
+        - androidx.compose.material.Scaffold
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-scaffold-lines-176-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-scaffold-lines-204
+      title: androidx.compose.material Scaffold.kt source (lines 204–238)
       aliases:
         - androidx.compose.material.ScaffoldState
         - androidx.compose.material.rememberScaffoldState
@@ -825,58 +902,46 @@ compose:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-scaffold-lines-172-source
+        - live-androidx-material-material-material-scaffold-lines-204-source
       relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-207
-      title: androidx.compose.material Scaffold.kt source (lines 207–241)
+    - id: live-androidx-material-material-material-scaffold-lines-239
+      title: androidx.compose.material Scaffold.kt source (lines 239–273)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-scaffold-lines-207-source
+        - live-androidx-material-material-material-scaffold-lines-239-source
       relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-242
-      title: androidx.compose.material Scaffold.kt source (lines 242–276)
+    - id: live-androidx-material-material-material-scaffold-lines-274
+      title: androidx.compose.material Scaffold.kt source (lines 274–308)
       aliases:
-        - androidx.compose.material.ScaffoldState
         - androidx.compose.material.Scaffold
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-scaffold-lines-242-source
+        - live-androidx-material-material-material-scaffold-lines-274-source
       relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-277
-      title: androidx.compose.material Scaffold.kt source (lines 277–305)
+    - id: live-androidx-material-material-material-scaffold-lines-309
+      title: androidx.compose.material Scaffold.kt source (lines 309–340)
       aliases:
+        - androidx.compose.material.ScaffoldState
         - androidx.compose.material.FabPosition
         - androidx.compose.material.Scaffold
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-scaffold-lines-277-source
+        - live-androidx-material-material-material-scaffold-lines-309-source
       relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-306
-      title: androidx.compose.material Scaffold.kt source (lines 306–340)
+    - id: live-androidx-material-material-material-scaffold-lines-341
+      title: androidx.compose.material Scaffold.kt source (lines 341–375)
       aliases:
         - androidx.compose.material.ScaffoldState
         - androidx.compose.material.rememberScaffoldState
         - androidx.compose.material.FabPosition
         - androidx.compose.material.Scaffold
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-scaffold-lines-306-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-scaffold-lines-341
-      title: androidx.compose.material Scaffold.kt source (lines 341–375)
-      aliases:
-        - androidx.compose.material.FabPosition
-        - androidx.compose.material.Scaffold
-        - androidx.compose.material.ScaffoldDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -886,7 +951,6 @@ compose:
     - id: live-androidx-material-material-material-scaffold-lines-36
       title: androidx.compose.material Scaffold.kt source (lines 36–70)
       aliases:
-        - androidx.compose.material.ScaffoldState
         - androidx.compose.material.Scaffold
       requires:
         - artifact: androidx.compose.material:material
@@ -897,7 +961,8 @@ compose:
     - id: live-androidx-material-material-material-scaffold-lines-376
       title: androidx.compose.material Scaffold.kt source (lines 376–410)
       aliases:
-        - androidx.compose.material.FabPosition
+        - androidx.compose.material.Scaffold
+        - androidx.compose.material.ScaffoldDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -906,7 +971,10 @@ compose:
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-411
       title: androidx.compose.material Scaffold.kt source (lines 411–445)
-      aliases: []
+      aliases:
+        - androidx.compose.material.FabPosition
+        - androidx.compose.material.Scaffold
+        - androidx.compose.material.ScaffoldDefaults
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -915,8 +983,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-446
       title: androidx.compose.material Scaffold.kt source (lines 446–480)
-      aliases:
-        - androidx.compose.material.FabPosition
+      aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -925,7 +992,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-481
       title: androidx.compose.material Scaffold.kt source (lines 481–515)
-      aliases: []
+      aliases:
+        - androidx.compose.material.FabPosition
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -934,7 +1002,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-516
       title: androidx.compose.material Scaffold.kt source (lines 516–550)
-      aliases: []
+      aliases:
+        - androidx.compose.material.FabPosition
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -943,8 +1012,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-551
       title: androidx.compose.material Scaffold.kt source (lines 551–585)
-      aliases:
-        - androidx.compose.material.Scaffold
+      aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
@@ -952,20 +1020,30 @@ compose:
         - live-androidx-material-material-material-scaffold-lines-551-source
       relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-586
-      title: androidx.compose.material Scaffold.kt source (lines 586–592)
-      aliases: []
+      title: androidx.compose.material Scaffold.kt source (lines 586–620)
+      aliases:
+        - androidx.compose.material.Scaffold
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
         - live-androidx-material-material-material-scaffold-lines-586-source
       relatedIds: []
+    - id: live-androidx-material-material-material-scaffold-lines-621
+      title: androidx.compose.material Scaffold.kt source (lines 621–648)
+      aliases:
+        - androidx.compose.material.Scaffold
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-scaffold-lines-621-source
+      relatedIds: []
     - id: live-androidx-material-material-material-scaffold-lines-71
       title: androidx.compose.material Scaffold.kt source (lines 71–105)
       aliases:
         - androidx.compose.material.ScaffoldState
         - androidx.compose.material.rememberScaffoldState
-        - androidx.compose.material.FabPosition
         - androidx.compose.material.Scaffold
       requires:
         - artifact: androidx.compose.material:material
@@ -1021,11 +1099,46 @@ Sources: [live-androidx-material-material-material-scaffold-lines-1-source](http
 
 ## androidx.compose.material Scaffold.kt source (lines 106–140)
 
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.FabPosition. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+    replaceWith = ReplaceWith("FabPosition", imports = ["androidx.compose.material3.FabPosition"]),
+)
+@JvmInline
+public value class FabPosition internal constructor(@Suppress("unused") private val value: Int) {
+    public companion object {
+        /**
+         * Position FAB at the bottom of the screen at the start, above the [BottomAppBar] (if it
+         * exists)
+         */
+        public val Start: FabPosition
+            get() = FabPosition(0)
+
+        /**
+         * Position FAB at the bottom of the screen in the center, above the [BottomAppBar] (if it
+         * exists)
+         */
+        public val Center: FabPosition
+            get() = FabPosition(1)
+
+        /**
+         * Position FAB at the bottom of the screen at the end, above the [BottomAppBar] (if it
+         * exists)
+         */
+        public val End: FabPosition
+            get() = FabPosition(2)
     }
 
     override fun toString(): String {
         return when (this) {
             Start -> "FabPosition.Start"
+
+Sources: [live-androidx-material-material-material-scaffold-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 141–175)
+
             Center -> "FabPosition.Center"
             else -> "FabPosition.End"
         }
@@ -1056,16 +1169,16 @@ Sources: [live-androidx-material-material-material-scaffold-lines-1-source](http
  * animates its shape when clicked:
  *
  * @sample androidx.compose.material.samples.ScaffoldWithBottomBarAndCutout
-
-Sources: [live-androidx-material-material-material-scaffold-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 141–171)
-
  *
  * To show a [Snackbar], use [SnackbarHostState.showSnackbar]. Scaffold state already have
  * [ScaffoldState.snackbarHostState] when created.
  *
  * @sample androidx.compose.material.samples.ScaffoldWithSimpleSnackbar
+
+Sources: [live-androidx-material-material-material-scaffold-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 176–203)
+
  * @param contentWindowInsets window insets to be passed to [content] slot via [PaddingValues]
  *   params. Scaffold will take the insets into account from the top/bottom only if the [topBar]/
  *   [bottomBar] are not present, as the scaffold expect [topBar]/[bottomBar] to handle insets
@@ -1092,13 +1205,13 @@ Sources: [live-androidx-material-material-material-scaffold-lines-106-source](ht
  * @param drawerElevation drawer sheet elevation. This controls the size of the shadow below the
  *   drawer sheet (if set)
  * @param drawerBackgroundColor background color to be used for the drawer sheet
-
-Sources: [live-androidx-material-material-material-scaffold-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 172–206)
-
  * @param drawerContentColor color of the content to use inside the drawer sheet. Defaults to either
  *   the matching content color for [drawerBackgroundColor], or, if it is not a color from the
+
+Sources: [live-androidx-material-material-material-scaffold-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 204–238)
+
  *   theme, this will keep the same value set above this Surface.
  * @param drawerScrimColor color of the scrim that obscures content when the drawer is open
  * @param backgroundColor background of the scaffold body
@@ -1111,6 +1224,14 @@ Sources: [live-androidx-material-material-material-scaffold-lines-141-source](ht
  *   bars. If using [androidx.compose.foundation.verticalScroll], apply this modifier to the child
  *   of the scroll, and not on the scroll itself.
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.Scaffold. In Material 3, use ModalNavigationDrawer for " +
+            "drawers and SnackbarHostState for snackbars; isFloatingActionButtonDocked is removed. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Composable
 public fun Scaffold(
     contentWindowInsets: WindowInsets,
@@ -1126,17 +1247,17 @@ public fun Scaffold(
     drawerGesturesEnabled: Boolean = true,
     drawerShape: Shape = MaterialTheme.shapes.large,
     drawerElevation: Dp = DrawerDefaults.Elevation,
+
+Sources: [live-androidx-material-material-material-scaffold-lines-204-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 239–273)
+
     drawerBackgroundColor: Color = MaterialTheme.colors.surface,
     drawerContentColor: Color = contentColorFor(drawerBackgroundColor),
     drawerScrimColor: Color = DrawerDefaults.scrimColor,
     backgroundColor: Color = MaterialTheme.colors.background,
     contentColor: Color = contentColorFor(backgroundColor),
     content: @Composable (PaddingValues) -> Unit,
-
-Sources: [live-androidx-material-material-material-scaffold-lines-172-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 207–241)
-
 ) {
     val safeInsets = remember(contentWindowInsets) { MutableWindowInsets(contentWindowInsets) }
     val child =
@@ -1166,17 +1287,17 @@ Sources: [live-androidx-material-material-material-scaffold-lines-172-source](ht
 
     if (drawerContent != null) {
         ModalDrawer(
+
+Sources: [live-androidx-material-material-material-scaffold-lines-239-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 274–308)
+
             modifier = modifier,
             drawerState = scaffoldState.drawerState,
             gesturesEnabled = drawerGesturesEnabled,
             drawerContent = drawerContent,
             drawerShape = drawerShape,
             drawerElevation = drawerElevation,
-
-Sources: [live-androidx-material-material-material-scaffold-lines-207-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 242–276)
-
             drawerBackgroundColor = drawerBackgroundColor,
             drawerContentColor = drawerContentColor,
             scrimColor = drawerScrimColor,
@@ -1206,17 +1327,17 @@ Sources: [live-androidx-material-material-material-scaffold-lines-207-source](ht
  *
  * More fancy usage with [BottomAppBar] with cutout and docked [FloatingActionButton], which
  * animates its shape when clicked:
+
+Sources: [live-androidx-material-material-material-scaffold-lines-274-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 309–340)
+
  *
  * @sample androidx.compose.material.samples.ScaffoldWithBottomBarAndCutout
  *
  * To show a [Snackbar], use [SnackbarHostState.showSnackbar]. Scaffold state already have
  * [ScaffoldState.snackbarHostState] when created
  *
-
-Sources: [live-androidx-material-material-material-scaffold-lines-242-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 277–305)
-
  * @sample androidx.compose.material.samples.ScaffoldWithSimpleSnackbar
  * @param modifier optional Modifier for the root of the [Scaffold]
  * @param scaffoldState state of this scaffold widget. It contains the state of the screen, e.g.
@@ -1243,14 +1364,14 @@ Sources: [live-androidx-material-material-material-scaffold-lines-242-source](ht
  *   the matching content color for [drawerBackgroundColor], or, if it is not a color from the
  *   theme, this will keep the same value set above this Surface.
  * @param drawerScrimColor color of the scrim that obscures content when the drawer is open
+
+Sources: [live-androidx-material-material-material-scaffold-lines-309-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 341–375)
+
  * @param backgroundColor background of the scaffold body
  * @param contentColor color of the content in scaffold body. Defaults to either the matching
  *   content color for [backgroundColor], or, if it is not a color from the theme, this will keep
-
-Sources: [live-androidx-material-material-material-scaffold-lines-277-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 306–340)
-
  *   the same value set above this Surface.
  * @param content content of your screen. The lambda receives an [PaddingValues] that should be
  *   applied to the content root via [androidx.compose.foundation.layout.padding] and
@@ -1258,6 +1379,15 @@ Sources: [live-androidx-material-material-material-scaffold-lines-277-source](ht
  *   bars. If using [androidx.compose.foundation.verticalScroll], apply this modifier to the child
  *   of the scroll, and not on the scroll itself.
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.Scaffold. In Material 3, use ModalNavigationDrawer for " +
+            "drawers and SnackbarHostState for snackbars; isFloatingActionButtonDocked is removed " +
+            "and contentWindowInsets defaults to system bars instead of 0.dp. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Composable
 public fun Scaffold(
     modifier: Modifier = Modifier,
@@ -1274,60 +1404,8 @@ public fun Scaffold(
     drawerElevation: Dp = DrawerDefaults.Elevation,
     drawerBackgroundColor: Color = MaterialTheme.colors.surface,
     drawerContentColor: Color = contentColorFor(drawerBackgroundColor),
-    drawerScrimColor: Color = DrawerDefaults.scrimColor,
-    backgroundColor: Color = MaterialTheme.colors.background,
-    contentColor: Color = contentColorFor(backgroundColor),
-    content: @Composable (PaddingValues) -> Unit,
-) {
-    Scaffold(
-        WindowInsets(0.dp),
-        modifier,
-        scaffoldState,
-        topBar,
-        bottomBar,
-        snackbarHost,
 
-Sources: [live-androidx-material-material-material-scaffold-lines-306-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 341–375)
-
-        floatingActionButton,
-        floatingActionButtonPosition,
-        isFloatingActionButtonDocked,
-        drawerContent,
-        drawerGesturesEnabled,
-        drawerShape,
-        drawerElevation,
-        drawerBackgroundColor,
-        drawerContentColor,
-        drawerScrimColor,
-        backgroundColor,
-        contentColor,
-        content,
-    )
-}
-
-/** Object containing various default values for [Scaffold] component. */
-public object ScaffoldDefaults {
-    /** Recommended insets to be used and consumed by the scaffold content slot */
-    public val contentWindowInsets: WindowInsets
-        @Composable get() = WindowInsets.systemBarsForVisualComponents
-}
-
-/**
- * Layout for a [Scaffold]'s content.
- *
- * @param isFabDocked whether the FAB (if present) is docked to the bottom bar or not
- * @param fabPosition [FabPosition] for the FAB (if present)
- * @param topBar the content to place at the top of the [Scaffold], typically a [TopAppBar]
- * @param content the main 'body' of the [Scaffold]
- * @param snackbar the [Snackbar] displayed on top of the [content]
- * @param fab the [FloatingActionButton] displayed on top of the [content], below the [snackbar] and
- *   above the [bottomBar]
- * @param bottomBar the content to place at the bottom of the [Scaffold], on top of the [content],
- *   typically a [BottomAppBar].
-
-Sources: [live-androidx-material-material-material-scaffold-lines-341-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+Sources: [live-androidx-material-material-material-scaffold-lines-341-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
 
 ## androidx.compose.material Scaffold.kt source (lines 36–70)
 
@@ -1358,19 +1436,80 @@ import kotlin.jvm.JvmInline
  * @param snackbarHostState instance of [SnackbarHostState] to be used to show [Snackbar]s inside of
  *   the [Scaffold]
  */
-@Stable
-public class ScaffoldState(
-    public val drawerState: DrawerState,
-    public val snackbarHostState: SnackbarHostState,
-)
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. In Material 3, drawers are separate from " +
+            "Scaffold (not all scaffolds have a drawer): use " +
+            "androidx.compose.material3.Scaffold with androidx.compose.material3.SnackbarHost " +
+            "and androidx.compose.material3.SnackbarHostState, and wrap it in " +
+            "androidx.compose.material3.ModalNavigationDrawer (with " +
 
-/**
- * Creates a [ScaffoldState] with the default animation clock and memoizes it.
-
-Sources: [live-androidx-material-material-material-scaffold-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+Sources: [live-androidx-material-material-material-scaffold-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
 
 ## androidx.compose.material Scaffold.kt source (lines 376–410)
 
+    drawerScrimColor: Color = DrawerDefaults.scrimColor,
+    backgroundColor: Color = MaterialTheme.colors.background,
+    contentColor: Color = contentColorFor(backgroundColor),
+    content: @Composable (PaddingValues) -> Unit,
+) {
+    Scaffold(
+        WindowInsets(0.dp),
+        modifier,
+        scaffoldState,
+        topBar,
+        bottomBar,
+        snackbarHost,
+        floatingActionButton,
+        floatingActionButtonPosition,
+        isFloatingActionButtonDocked,
+        drawerContent,
+        drawerGesturesEnabled,
+        drawerShape,
+        drawerElevation,
+        drawerBackgroundColor,
+        drawerContentColor,
+        drawerScrimColor,
+        backgroundColor,
+        contentColor,
+        content,
+    )
+}
+
+/** Object containing various default values for [Scaffold] component. */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. The Material 3 equivalent is " +
+            "androidx.compose.material3.ScaffoldDefaults. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
+
+Sources: [live-androidx-material-material-material-scaffold-lines-376-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 411–445)
+
+    replaceWith =
+        ReplaceWith("ScaffoldDefaults", imports = ["androidx.compose.material3.ScaffoldDefaults"]),
+)
+public object ScaffoldDefaults {
+    /** Recommended insets to be used and consumed by the scaffold content slot */
+    public val contentWindowInsets: WindowInsets
+        @Composable get() = WindowInsets.systemBarsForVisualComponents
+}
+
+/**
+ * Layout for a [Scaffold]'s content.
+ *
+ * @param isFabDocked whether the FAB (if present) is docked to the bottom bar or not
+ * @param fabPosition [FabPosition] for the FAB (if present)
+ * @param topBar the content to place at the top of the [Scaffold], typically a [TopAppBar]
+ * @param content the main 'body' of the [Scaffold]
+ * @param snackbar the [Snackbar] displayed on top of the [content]
+ * @param fab the [FloatingActionButton] displayed on top of the [content], below the [snackbar] and
+ *   above the [bottomBar]
+ * @param bottomBar the content to place at the bottom of the [Scaffold], on top of the [content],
+ *   typically a [BottomAppBar].
  */
 @Suppress("ComposableLambdaInMeasurePolicy")
 @Composable
@@ -1385,6 +1524,11 @@ private fun ScaffoldLayout(
     contentWindowInsets: WindowInsets,
     bottomBar: @Composable @UiComposable () -> Unit,
 ) {
+
+Sources: [live-androidx-material-material-material-scaffold-lines-411-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 446–480)
+
     // Create the backing value for the content padding
     // These values will be updated during measurement, but before subcomposing the body content
     // Remembering and updating a single PaddingValues avoids needing to recompose when the values
@@ -1406,11 +1550,6 @@ private fun ScaffoldLayout(
     }
 
     SubcomposeLayout { constraints ->
-
-Sources: [live-androidx-material-material-material-scaffold-lines-376-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 411–445)
-
         val layoutWidth = constraints.maxWidth
         val layoutHeight = constraints.maxHeight
 
@@ -1425,6 +1564,11 @@ Sources: [live-androidx-material-material-material-scaffold-lines-376-source](ht
 
         val snackbarPlaceables =
             subcompose(ScaffoldLayoutContent.Snackbar, snackbar).fastMap {
+
+Sources: [live-androidx-material-material-material-scaffold-lines-446-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 481–515)
+
                 // respect only bottom and horizontal for snackbar and fab
                 val leftInset = contentWindowInsets.getLeft(this@SubcomposeLayout, layoutDirection)
                 val rightInset =
@@ -1446,11 +1590,6 @@ Sources: [live-androidx-material-material-material-scaffold-lines-376-source](ht
                 measurable.measure(looseConstraints.offset(-leftInset - rightInset, -bottomInset))
             }
 
-
-Sources: [live-androidx-material-material-material-scaffold-lines-411-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 446–480)
-
         val fabPlacement =
             if (fabPlaceables.isNotEmpty()) {
                 val fabWidth = fabPlaceables.fastMaxBy { it.width }?.width ?: 0
@@ -1465,6 +1604,11 @@ Sources: [live-androidx-material-material-material-scaffold-lines-411-source](ht
                                 } else {
                                     layoutWidth - FabSpacing.roundToPx() - fabWidth
                                 }
+
+Sources: [live-androidx-material-material-material-scaffold-lines-481-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 516–550)
+
                             }
                             FabPosition.End -> {
                                 if (layoutDirection == LayoutDirection.Ltr) {
@@ -1486,11 +1630,6 @@ Sources: [live-androidx-material-material-material-scaffold-lines-411-source](ht
                     null
                 }
             } else {
-
-Sources: [live-androidx-material-material-material-scaffold-lines-446-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 481–515)
-
                 null
             }
 
@@ -1505,6 +1644,11 @@ Sources: [live-androidx-material-material-material-scaffold-lines-446-source](ht
 
         val bottomBarHeight = bottomBarPlaceables.fastMaxBy { it.height }?.height
         val fabOffsetFromBottom = fabPlacement?.let {
+
+Sources: [live-androidx-material-material-material-scaffold-lines-516-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 551–585)
+
             if (bottomBarHeight == null) {
                 it.height +
                     FabSpacing.roundToPx() +
@@ -1526,11 +1670,6 @@ Sources: [live-androidx-material-material-material-scaffold-lines-446-source](ht
                 snackbarHeight +
                     (fabOffsetFromBottom
                         ?: bottomBarHeight
-
-Sources: [live-androidx-material-material-material-scaffold-lines-481-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 516–550)
-
                         ?: contentWindowInsets.getBottom(this@SubcomposeLayout))
             } else {
                 0
@@ -1545,6 +1684,11 @@ Sources: [live-androidx-material-material-material-scaffold-lines-481-source](ht
                         insets.calculateTopPadding()
                     } else {
                         0.dp
+
+Sources: [live-androidx-material-material-material-scaffold-lines-551-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 586–620)
+
                     },
                 bottom =
                     if (bottomBarPlaceables.isEmpty() || bottomBarHeight == null) {
@@ -1566,11 +1710,6 @@ Sources: [live-androidx-material-material-material-scaffold-lines-481-source](ht
             // Placing to control drawing order to match default elevation of each placeable
 
             bodyContentPlaceables.fastForEach { it.place(0, topBarHeight) }
-
-Sources: [live-androidx-material-material-material-scaffold-lines-516-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 551–585)
-
             topBarPlaceables.fastForEach { it.place(0, 0) }
             snackbarPlaceables.fastForEach { it.place(0, layoutHeight - snackbarOffsetFromBottom) }
             // The bottom bar is always at the bottom of the layout
@@ -1585,6 +1724,11 @@ Sources: [live-androidx-material-material-material-scaffold-lines-516-source](ht
 
 /**
  * Placement information for a [FloatingActionButton] inside a [Scaffold].
+
+Sources: [live-androidx-material-material-material-scaffold-lines-586-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+
+## androidx.compose.material Scaffold.kt source (lines 621–648)
+
  *
  * @property isDocked whether the FAB should be docked with the bottom bar
  * @property left the FAB's offset from the left edge of the bottom bar, already adjusted for RTL
@@ -1606,11 +1750,6 @@ private val FabSpacing
     get() = 16.dp
 
 private enum class ScaffoldLayoutContent {
-
-Sources: [live-androidx-material-material-material-scaffold-lines-551-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
-
-## androidx.compose.material Scaffold.kt source (lines 586–592)
-
     TopBar,
     MainContent,
     Snackbar,
@@ -1619,15 +1758,37 @@ Sources: [live-androidx-material-material-material-scaffold-lines-551-source](ht
 }
 
 
-Sources: [live-androidx-material-material-material-scaffold-lines-586-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+Sources: [live-androidx-material-material-material-scaffold-lines-621-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
 
 ## androidx.compose.material Scaffold.kt source (lines 71–105)
 
+            "androidx.compose.material3.DrawerState) if you need a drawer. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
+@Stable
+public class ScaffoldState(
+    public val drawerState: DrawerState,
+    public val snackbarHostState: SnackbarHostState,
+)
+
+/**
+ * Creates a [ScaffoldState] with the default animation clock and memoizes it.
  *
  * @param drawerState the drawer state
  * @param snackbarHostState instance of [SnackbarHostState] to be used to show [Snackbar]s inside of
  *   the [Scaffold]
  */
+@Deprecated(
+    message =
+        "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
+            "it has been superseded by Material 3. In Material 3, drawers are separate from " +
+            "Scaffold (not all scaffolds have a drawer): use " +
+            "androidx.compose.material3.Scaffold with androidx.compose.material3.SnackbarHost " +
+            "and androidx.compose.material3.SnackbarHostState, and wrap it in " +
+            "androidx.compose.material3.ModalNavigationDrawer (with " +
+            "androidx.compose.material3.DrawerState) if you need a drawer. " +
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
+)
 @Composable
 public fun rememberScaffoldState(
     drawerState: DrawerState = rememberDrawerState(DrawerValue.Closed),
@@ -1635,28 +1796,6 @@ public fun rememberScaffoldState(
 ): ScaffoldState = remember { ScaffoldState(drawerState, snackbarHostState) }
 
 /** The possible positions for a [FloatingActionButton] attached to a [Scaffold]. */
-@JvmInline
-public value class FabPosition internal constructor(@Suppress("unused") private val value: Int) {
-    public companion object {
-        /**
-         * Position FAB at the bottom of the screen at the start, above the [BottomAppBar] (if it
-         * exists)
-         */
-        public val Start: FabPosition
-            get() = FabPosition(0)
+@Deprecated(
 
-        /**
-         * Position FAB at the bottom of the screen in the center, above the [BottomAppBar] (if it
-         * exists)
-         */
-        public val Center: FabPosition
-            get() = FabPosition(1)
-
-        /**
-         * Position FAB at the bottom of the screen at the end, above the [BottomAppBar] (if it
-         * exists)
-         */
-        public val End: FabPosition
-            get() = FabPosition(2)
-
-Sources: [live-androidx-material-material-material-scaffold-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)
+Sources: [live-androidx-material-material-material-scaffold-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Scaffold.kt)

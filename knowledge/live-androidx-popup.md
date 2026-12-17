@@ -8,12 +8,12 @@ tags:
 sources:
   - id: live-androidx-popup-lines-1-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
     startLine: 1
     endLine: 35
-    sha256: 5b5af7b8f1e89d5f80d84eb368ae75c5bd52b847fa6dc3361cd7f0cd445df4dc
+    sha256: da57aedfe5d5e96318aaf1b18d4e2cef78fb29c9e52ab5f162238a58880fb04f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       /*
@@ -49,8 +49,8 @@ sources:
        *   and key presses, such as when the back button is pressed.
        * @property dismissOnBackPress Whether the popup can be dismissed by pressing the back or escape
        *   buttons on Android or the escape key on desktop. If true, pressing the back button will call
-       *   onDismissRequest. Note that [focusable] must be set to true in order to receive key events such
-       *   as the back button - if the popup is not focusable then this property does nothing.
+       *   `onDismissRequest`. Note that [focusable] must be set to true in order to receive key events
+       *   such as the back button - if the popup is not focusable then this property does nothing.
   - id: live-androidx-popup-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
@@ -131,16 +131,16 @@ sources:
       )
   - id: live-androidx-popup-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
-    revision: 85adb4710d1b88293d5b912df1c6104e6fe38c41
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt
     startLine: 36
     endLine: 70
-    sha256: 485c2405f625824db8fe139271ea4c69b6e99b193fdbff59a99029b5e8d9daad
+    sha256: 1b8b2b9819c26f49488ebbbcf249951d62110f8be7635bf22f97163e1ca23939
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @property dismissOnClickOutside Whether the popup can be dismissed by clicking outside the
-       *   popup's bounds. If true, clicking outside the popup will call onDismissRequest.
+       *   popup's bounds. If true, clicking outside the popup will call `onDismissRequest`.
        * @property clippingEnabled Whether to allow the popup window to extend beyond the bounds of the
        *   screen. By default the window is clipped to the screen boundaries. Setting this to false will
        *   allow windows to be accurately positioned. The default value is true.
@@ -310,10 +310,10 @@ import androidx.compose.ui.unit.LayoutDirection
  *   and key presses, such as when the back button is pressed.
  * @property dismissOnBackPress Whether the popup can be dismissed by pressing the back or escape
  *   buttons on Android or the escape key on desktop. If true, pressing the back button will call
- *   onDismissRequest. Note that [focusable] must be set to true in order to receive key events such
- *   as the back button - if the popup is not focusable then this property does nothing.
+ *   `onDismissRequest`. Note that [focusable] must be set to true in order to receive key events
+ *   such as the back button - if the popup is not focusable then this property does nothing.
 
-Sources: [live-androidx-popup-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt)
+Sources: [live-androidx-popup-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt)
 
 ## Popup source (lines 106–140)
 
@@ -387,7 +387,7 @@ Sources: [live-androidx-popup-lines-141-source](https://android.googlesource.com
 ## Popup source (lines 36–70)
 
  * @property dismissOnClickOutside Whether the popup can be dismissed by clicking outside the
- *   popup's bounds. If true, clicking outside the popup will call onDismissRequest.
+ *   popup's bounds. If true, clicking outside the popup will call `onDismissRequest`.
  * @property clippingEnabled Whether to allow the popup window to extend beyond the bounds of the
  *   screen. By default the window is clipped to the screen boundaries. Setting this to false will
  *   allow windows to be accurately positioned. The default value is true.
@@ -422,7 +422,7 @@ public expect class PopupProperties {
 /** Calculates the position of a [Popup] on screen. */
 @Immutable
 
-Sources: [live-androidx-popup-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/85adb4710d1b88293d5b912df1c6104e6fe38c41/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt)
+Sources: [live-androidx-popup-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt)
 
 ## Popup source (lines 71–105)
 

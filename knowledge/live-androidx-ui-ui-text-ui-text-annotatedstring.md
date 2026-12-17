@@ -547,12 +547,12 @@ sources:
                   transform: (Range<out Annotation>) -> List<Range<out Annotation>>
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1366-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1366
     endLine: 1400
-    sha256: 43eef2c7befb74b092b21504ba41e12ac8541cd94745dd09da5ad3b0fb107b17
+    sha256: 88487628b2dc9c0662bf6dd2a7f05a3720255974c51615998becc4afe0287dc8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               ) {
@@ -573,9 +573,10 @@ sources:
 
           /**
            * Defines annotations that specify additional information to apply to ranges of text within the
-           * given AnnotatedString.
+           * given [AnnotatedString].
            *
-           * The AnnotatedString supports annotations that provide different kind of information, such as
+           * The [AnnotatedString] supports annotations that provide different kind of information, such
+           * as
            * * [SpanStyle] specifies character level styling such as color, font, letter spacing etc.
            * * [ParagraphStyle] for configuring styling on a paragraph level such as line heights, text
            *   aligning, text direction etc.
@@ -589,17 +590,17 @@ sources:
                   /**
                    * Saves and restores [AnnotatedString.Annotation] objects.
                    *
-                   * Supports the following annotation types:
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1401-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1401
     endLine: 1435
-    sha256: 7432278b9380bc3dc86fb5454fcca0806eb5696e17481f74982b13d9d956010a
+    sha256: f9517a3cb80c3d23e544fb18493825ed328666409a730b3de338ac66fdee821c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                   * Supports the following annotation types:
                    * - [ParagraphStyle]
                    * - [SpanStyle]
                    * - [VerbatimTtsAnnotation]
@@ -634,7 +635,6 @@ sources:
                * [BackgroundAnnotation]s, lambda-backed [DrawAnnotation] instances, or [Bullet]
                * annotations. You should handle these cases manually if required (check
                * https://issuetracker.google.com/issues/332901550 for an example).
-               */
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-141-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
@@ -682,14 +682,15 @@ sources:
               var otherAnnotations = false
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1436-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1436
     endLine: 1470
-    sha256: 76883694d43272f7e21fc50cc7383790315553a3305d5a72308c0c75228b1b57
+    sha256: a3b0bd36e839884a2e34bc05820e8b3b42ed1b4bf747d9080f465f6004f39a1b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+               */
               // Use a custom getter with no backing field so `AnnotatedString.<clinit>` does not load
               // `Savers.kt` early. This lets R8 tree-shake unused `Saver`s.
               public val Saver: Saver<AnnotatedString, *>
@@ -724,17 +725,17 @@ sources:
        *
        * [AnnotatedString.Builder.pop] uses it to keep the top 32 `start` bits while writing `text.length`
        * into `end`.
-       */
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1471-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1471
     endLine: 1505
-    sha256: 94c66b06aa059b4d50199af9ef7656822d4df4552177156ceb7f99b664d0408f
+    sha256: c61e4ab10626ffbcbfaf41648e0a2ffc56d2fca73aa21fc212cde843bb23aeb6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2
+       */
       private const val RANGE_START_MASK = -0x100000000L
 
       /**
@@ -768,18 +769,17 @@ sources:
           sorted.sortBy { it.start }
           return sorted
       }
-
-      /**
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1506-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1506
     endLine: 1540
-    sha256: 697d4db303d58bb6880373f22af9f8df8fa652fd9b6cade24f1be68bed4de027
+    sha256: f877630d5b95832bf55e097eb73188a39072232e6796236d6c6c46bbcc47277d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      /**
        * Combines [spanStyles] and [paragraphStyles] into a single list of annotations.
        *
        * When only one style list is provided, reuses that list directly to avoid allocating a new
@@ -814,17 +814,17 @@ sources:
        * World" and "Hi!".
        *
        * **Algorithm implementation**
-       * * Keep a stack of paragraphs that to be *fully* processed yet and a pointer to the end of last
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1541-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1541
     endLine: 1575
-    sha256: f307af1aeaecf295628b600401cfcaca4d287023a77b52e7083cc8e09ca20c8c
+    sha256: 5c272d44f771667f2d0485dd7f04dbda9eac8fa3b1cf3db582f9f6d9d63b70b1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * * Keep a stack of paragraphs that to be *fully* processed yet and a pointer to the end of last
        *   paragraph already added to the result.
        * * Iterate through each paragraph.
        * * Check if there's a gap between last added paragraph and start of current paragraph. If yes, we
@@ -859,17 +859,17 @@ sources:
               val end = singleRange.end
               val textLength = text.length
               if (start < end && end <= textLength) {
-                  val mergedStyle = defaultParagraphStyle.merge(singleRange.item)
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1576-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1576
     endLine: 1610
-    sha256: 4a30ff18513ac2ce44c0426d4d7b485c00e42f6bd5025bc187a5fe0d87623656
+    sha256: 17b1695940fe2f6b2f725ad459fc3cfec9fee83ccd9a2d306272aba5fceb723e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  val mergedStyle = defaultParagraphStyle.merge(singleRange.item)
                   if (start == 0 && end == textLength) {
                       return listOf(Range(mergedStyle, 0, textLength))
                   }
@@ -904,17 +904,17 @@ sources:
                   // ....withStyle(B) { <-- current........
                   // ......append..........................
                   // ....}.................................
-                  // ..}...................................
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1611-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1611
     endLine: 1645
-    sha256: 90a8190e5a529bc2d2a99a625475d0819582b35eb75c184ec62262dc59c1a149
+    sha256: 86650ad2c7b27d728d43c243a05096d7fa96e3d504beba119bfdcbc6049d72aa
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  // ..}...................................
                   if (currentStart < lastInStack.end) {
                       result.add(Range(lastInStack.item, lastAdded, currentStart))
                       lastAdded = currentStart
@@ -949,17 +949,17 @@ sources:
               val lastInStack = stack.lastOrNull()
               if (lastInStack != null) {
                   if (lastInStack.start == currentStart && lastInStack.end == currentEnd) {
-                      // fully overlapped, we'll merge current with the previous one and remove the
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1646-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1646
     endLine: 1680
-    sha256: be6b8535e499907b4731c55d7c9819b9e7814617ddc8cbf8be9806d3fda43cb4
+    sha256: 691087b9835c60b80bdfe9e46f757786cd2fdc6a976505c2ec49a81c49f768d1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      // fully overlapped, we'll merge current with the previous one and remove the
                       // previous one from the stack
                       stack.removeLast()
                       stack.add(Range(lastInStack.item.merge(currentItem), currentStart, currentEnd))
@@ -994,17 +994,17 @@ sources:
               val lastInStack = stack.last()
               result.add(Range(lastInStack.item, lastAdded, lastInStack.end))
               lastAdded = lastInStack.end
-              // We now need to remove it from the stack but also make sure that we remove other stack
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1681-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1681
     endLine: 1715
-    sha256: 3436decf4312089f62727108d948725bd55853516d19fc4b1421b0d509eec3ee
+    sha256: ebda34c86ab583495f2ff1089bb89fca08f30702ca5836a935980ae7ed18ddd3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              // We now need to remove it from the stack but also make sure that we remove other stack
               // entrances that have the same ends as the lastAdded
               while (stack.isNotEmpty() && lastAdded == stack.last().end) {
                   stack.removeLast()
@@ -1039,17 +1039,17 @@ sources:
       ): AnnotatedString {
           // When the paragraph covers the whole text (`start == 0 && end >= text.length`):
           // - If there are no non-style annotations (`!hasOtherAnnotations`), `spanStylesOrNull` already
-          //   contains every non-ParagraphStyle annotation for `[0, text.length]` and can be reused
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1716-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1716
     endLine: 1750
-    sha256: 75931003555d026796ae125cba06bf70765822179ab1cf67dc256cb95cba8f07
+    sha256: 9b80dfeae5c99db5d13c715e900bfb42ad91695d7f0c2543f01429680fcaa750
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          //   contains every non-ParagraphStyle annotation for `[0, text.length]` and can be reused
           // as-is.
           // - Otherwise, passing `fullRange = true` to `filterRanges` strips `ParagraphStyle` entries
           //   without re-clamping or dropping trailing point annotations at `[text.length, text.length]`.
@@ -1084,17 +1084,17 @@ sources:
 
       /**
        * Create upper case transformed [AnnotatedString]
-       *
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1751-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1751
     endLine: 1785
-    sha256: dbb5b921e5b7031644b1ea5ae3c734739f9db41c5367d6c09c2a67b979e7f244
+    sha256: 5b7eeaddba087bdd5e8e8d1d77c43be84c2408f3f1a2dcd347bd7cbb2279e380
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
        * The uppercase sometimes maps different number of characters. This function adjusts the text style
        * and paragraph style ranges to transformed offset.
        *
@@ -1129,7 +1129,6 @@ sources:
        * transform the character, e.g. style starts from between base alphabet character and accent
        * character.
        *
-       * @param locale The locale used for upper case mapping.
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-176-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
@@ -1177,14 +1176,15 @@ sources:
                                   )
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1786-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1786
     endLine: 1820
-    sha256: a619cd450876f9c770b3879413ed0461b579ba87a1abb08d0857b0855bde762b
+    sha256: 3198ff0a391b147431edec1870833d00f6a9e0cccdfe50c357629879ce1c2556
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @param locale The locale used for upper case mapping.
        * @return An uppercase transformed [AnnotatedString].
        */
       public fun AnnotatedString.toUpperCase(locale: Locale): AnnotatedString {
@@ -1219,17 +1219,17 @@ sources:
       }
 
       /**
-       * Create lower case transformed [AnnotatedString]
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1821-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1821
     endLine: 1855
-    sha256: 40219be367c0c8f23fc30fbcfa0e53ff5df3769967f1938e16524ff18106abd4
+    sha256: 99b87b8e85e93d7be5e1b7d1c9e8bba4496b202fddb4421fa0ee4aaf9d71b89f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * Create lower case transformed [AnnotatedString]
        *
        * The lowercase sometimes maps different number of characters. This function adjusts the text style
        * and paragraph style ranges to transformed offset.
@@ -1264,17 +1264,17 @@ sources:
           "This method allows passing an empty locale list, which will pull a locale in a way " +
               "that can't be backed by snapshot state. Call capitalize with an explicit locale " +
               "instead. If you have a non-empty locale list, the correct thing to do is use the first " +
-              "locale in the list."
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1856-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1856
     endLine: 1890
-    sha256: 911770bae95a849634e8055235946547b671ec701dd78c74698a182929ee947b
+    sha256: a346b855ff79481710969faadb576d64f946b639a8ff494afaf906a4860dd9f1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+              "locale in the list."
       )
       @Suppress("DEPRECATION")
       public fun AnnotatedString.capitalize(
@@ -1309,17 +1309,17 @@ sources:
               } else {
                   str.substring(start, end)
               }
-          }
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1891-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1891
     endLine: 1925
-    sha256: 8bea623b80ea83f5d6d1f152e5889c04aa71d9004d4d0047fa93145408460b93
+    sha256: c75932dcfe2ddc653c977f349ebca73cd5c8bba73bbb157c16091047e69ea84e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          }
       }
 
       /**
@@ -1354,18 +1354,18 @@ sources:
                   str.substring(start, end)
               }
           }
-      }
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1926-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1926
     endLine: 1960
-    sha256: 352cee5232adf0d3e567562fb8219ae73db7dcded4fadf1238cfdac58516ebab
+    sha256: 37d0e15736dcc5aeb6a94edd9132ac7cf009c1cd4dd3be8b87afdb6ac838a44a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
+    excerpt: |
+      }
+
       /**
        * Create decapitalized [AnnotatedString]
        *
@@ -1398,18 +1398,17 @@ sources:
       internal expect fun AnnotatedString.transform(
           transform: (String, Int, Int) -> String
       ): AnnotatedString
-
-      /**
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1961-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1961
     endLine: 1995
-    sha256: b15e9c224a6e0429b0c51a6749bc8cac77caabb949a2ad9c594fe9bf0cd927a6
+    sha256: 9ed14a421c81f934aac5af5cfe1e37cfdc75e68c8b42e728b83747bf75e08690
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
+    excerpt: |-
+      /**
        * Pushes [style] to the [AnnotatedString.Builder], executes [block] and then pops the [style].
        *
        * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderWithStyleSample
@@ -1444,17 +1443,17 @@ sources:
       ): R {
           val index = pushStyle(style)
           return try {
-              block(this)
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1996-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 1996
     endLine: 2030
-    sha256: ac3c5c44ede4c593d8db37eaee7e3d9619abcf36a6a5ec15b90f2384d49c8a8b
+    sha256: 3bb9d68ae5249df2d94a7b8e8784ceeb614125fbf2187381222a07d0843325e1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              block(this)
           } finally {
               pop(index)
           }
@@ -1489,17 +1488,17 @@ sources:
        * annotation.
        *
        * @param ttsAnnotation an object that stores text to speech metadata that intended for the TTS
-       *   engine.
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2031-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2031
     endLine: 2065
-    sha256: 6a9d783b0c21c6e883c1643d32c53c396492ef540f7a42e674e8e32df93a8ff1
+    sha256: fa335a644bbac258bc4f6242a3d0079804d55b2f2d8959a91782780ae5edd602
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *   engine.
        * @param block function to be executed
        * @return result of the [block]
        * @see AnnotatedString.Builder.pushStringAnnotation
@@ -1534,17 +1533,17 @@ sources:
           urlAnnotation: UrlAnnotation,
           crossinline block: Builder.() -> R,
       ): R {
-          val index = pushUrlAnnotation(urlAnnotation)
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2066-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2066
     endLine: 2100
-    sha256: 7dec148df8e94b27b776481c282861370a675f4492e81dd961376038629cf981
+    sha256: e0f2ae062329a7af87f8e6780c7c5325fb15353c1aeb07359bc16225575803c5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          val index = pushUrlAnnotation(urlAnnotation)
           return try {
               block(this)
           } finally {
@@ -1579,17 +1578,17 @@ sources:
        * @param drawAnnotation annotation that draws behind or over the appended text range
        * @param block function to run while [drawAnnotation] is active
        * @return result of [block]
-       * @see AnnotatedString.Builder.addDrawAnnotation
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2101-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2101
     endLine: 2135
-    sha256: 652dbf8f4f7df505755aa8a50510d6bfbb8286ce379117f69c4b3dadaa8ac7ac
+    sha256: 600962c3d6cbab63a4646af4154a3a051ea121b70395f389a0b90acb15c28494
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @see AnnotatedString.Builder.addDrawAnnotation
        */
       public inline fun <R : Any> Builder.withDrawAnnotation(
           drawAnnotation: DrawAnnotation,
@@ -1624,7 +1623,6 @@ sources:
           start: Int,
           end: Int,
           excludeParagraphStyles: Boolean = false,
-          fullRange: Boolean = false,
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-211-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
@@ -1672,14 +1670,15 @@ sources:
                           val current = sorted[i]
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2136-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2136
     endLine: 2170
-    sha256: 95c8b2c770b243837f7dcb234e7a436359d36f4bd62d0be52ebe15cf4f8de0ce
+    sha256: 01b3cced98c33752278b82cd9aed47324ddf4bc7ed020e262eb28f36da630414
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          fullRange: Boolean = false,
       ): List<Range<out Annotation>>? {
           requirePrecondition(start <= end) {
               "start ($start) should be less than or equal to end ($end)"
@@ -1714,22 +1713,22 @@ sources:
                       )
                   }
               }
-          }
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2171-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2171
     endLine: 2205
-    sha256: 12bcf607dc4aa96459f727ae577eebd427c870a3fd2f1a3799c546425a14df32
+    sha256: fd8131fb0dad0df1cbdf52ae45cb6c7e8adefb8c0531c7cdeea7a6efb80523a7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          }
           return result
       }
 
       /**
-       * Create an AnnotatedString with a [spanStyle] that will apply to the whole text.
+       * Create an [AnnotatedString] with a [spanStyle] that will apply to the whole text.
        *
        * @param text the text to be styled
        * @param spanStyle [SpanStyle] to be applied to whole text
@@ -1747,7 +1746,7 @@ sources:
           )
 
       /**
-       * Create an AnnotatedString with a [paragraphStyle] that will apply to the whole text.
+       * Create an [AnnotatedString] with a [paragraphStyle] that will apply to the whole text.
        *
        * @param text the text to be styled
        * @param paragraphStyle [ParagraphStyle] to be applied to whole text
@@ -1756,20 +1755,20 @@ sources:
           AnnotatedString(text, emptyList(), listOf(Range(paragraphStyle, 0, text.length)))
 
       /**
-       * Build a new AnnotatedString by populating newly created [AnnotatedString.Builder] provided by
+       * Build a new [AnnotatedString] by populating newly created [AnnotatedString.Builder] provided by
        * [builder].
        *
-       * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderLambdaSample
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2206-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2206
     endLine: 2240
-    sha256: 221ad295e975e7dd92f1b5b56a5a0e10d64a6e61f1811bc469d5d5259301c450
+    sha256: a823dc757b752629dba07896523bd077703a400b670852891b0820aef815e314
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderLambdaSample
        * @param builder lambda to modify [AnnotatedString.Builder]
        */
       public inline fun buildAnnotatedString(builder: (Builder).() -> Unit): AnnotatedString =
@@ -1804,17 +1803,17 @@ sources:
           // This means the test above would fail cases like: [1, 4) intersect [1, 1)
           // To address this we check if either one of the ranges is a "point" (empty selection). If
           // that's the case and both ranges share the same start point, then they intersect.
-          //
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2241-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 2241
-    endLine: 2265
-    sha256: 6e83b15a4db3226a14ec5d325e958b5e095e334dcde4f4dfc5f61cd3bdb6be03
+    endLine: 2266
+    sha256: d8fb48777d7a421e2a10d297a95e2b70391f9458c9feb1fa8d16306591dadc92
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+          //
           // In addition, we use bitwise operators (or, and) instead of boolean operators (||, &&) to
           // generate branchless code.
           return ((lStart == lEnd) or (rStart == rEnd) and (lStart == rStart)) or
@@ -1886,12 +1885,12 @@ sources:
               val text = text.substring(startIndex, endIndex)
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 281
     endLine: 315
-    sha256: 17a243a1432bab31653044c038920dcd0dc22cb18af4bdd79ef7b657bccbc17f
+    sha256: 34e897dee4faccfc3e6b8644f604b1166c4c735aff598aac3a5527d388d8493f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               return AnnotatedString(
@@ -1902,7 +1901,7 @@ sources:
           }
 
           /**
-           * Return a substring for the AnnotatedString and include the styles in the given [range].
+           * Return a substring for the [AnnotatedString] and include the styles in the given [range].
            *
            * @param range the text range
            * @see subSequence(start: Int, end: Int)
@@ -1976,12 +1975,12 @@ sources:
                   if (
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 351
     endLine: 385
-    sha256: 89cf6c1258e8d493b95a6f529153fee64d980905363459a10ced67407230646d
+    sha256: 6704d4679485e42c3f3421810eb5f7acc24fa876b1e1cb95f4b496285f153db6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                       item is StringAnnotation &&
@@ -1996,8 +1995,8 @@ sources:
           }
 
           /**
-           * Query the string annotations attached on this AnnotatedString. Annotations are metadata
-           * attached on the AnnotatedString, for example, a URL is a string metadata attached on the a
+           * Query the string annotations attached on this [AnnotatedString]. Annotations are metadata
+           * attached on the [AnnotatedString], for example, a URL is a string metadata attached on the a
            * certain range. Annotations are also store with [Range] like the styles.
            *
            * @param tag the tag of the annotations that is being queried. It's used to distinguish the
@@ -2066,18 +2065,18 @@ sources:
        * - Nested: `\[abc(def)ghi\]` (inner paragraph `(def)` nested inside outer `\[abc...ghi\]`)
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 386
     endLine: 420
-    sha256: ae229f508cd64c2c242400e9389853a69dd5eeb0ff3e82ea76f47d9faa7f5197
+    sha256: bdaed6dcc7a72d5703653c31b5722e743b97a64159d0d310a03e307737c1e8dd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           }
 
           /**
-           * Query all of the string annotations attached on this AnnotatedString.
+           * Query all of the string annotations attached on this [AnnotatedString].
            *
            * @param start the start of the query range, inclusive.
            * @param end the end of the query range, exclusive.
@@ -2246,12 +2245,12 @@ sources:
           public override fun hashCode(): Int {
   - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-526-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt
     startLine: 526
     endLine: 560
-    sha256: 307b96422eea7a86a8b68ae23e7c86054128aded9fec6d9aee4d20b2d8c1713c
+    sha256: 93d8f40fe57f609ab4ea7e0086acff3765467ee50744a44ec9811d84b6448972
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               return 31 * text.hashCode() + (annotations?.hashCode() ?: 0)
@@ -2264,7 +2263,7 @@ sources:
           }
 
           /**
-           * Compare the annotations between this and another AnnotatedString.
+           * Compare the annotations between this and another [AnnotatedString].
            *
            * This may be used for fast partial equality checks.
            *
@@ -3281,6 +3280,7 @@ compose:
     - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2101
       title: androidx.compose.ui.text AnnotatedString.kt source (lines 2101–2135)
       aliases:
+        - androidx.compose.ui.text.AnnotatedString
         - androidx.compose.ui.text.withDrawAnnotation
       requires:
         - artifact: androidx.compose.ui:ui-text
@@ -3328,7 +3328,7 @@ compose:
         - live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2206-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2241
-      title: androidx.compose.ui.text AnnotatedString.kt source (lines 2241–2265)
+      title: androidx.compose.ui.text AnnotatedString.kt source (lines 2241–2266)
       aliases:
         - androidx.compose.ui.text.AnnotatedString
       requires:
@@ -4080,9 +4080,10 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1331-source](ht
 
     /**
      * Defines annotations that specify additional information to apply to ranges of text within the
-     * given AnnotatedString.
+     * given [AnnotatedString].
      *
-     * The AnnotatedString supports annotations that provide different kind of information, such as
+     * The [AnnotatedString] supports annotations that provide different kind of information, such
+     * as
      * * [SpanStyle] specifies character level styling such as color, font, letter spacing etc.
      * * [ParagraphStyle] for configuring styling on a paragraph level such as line heights, text
      *   aligning, text direction etc.
@@ -4096,12 +4097,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1331-source](ht
             /**
              * Saves and restores [AnnotatedString.Annotation] objects.
              *
-             * Supports the following annotation types:
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1366-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1401–1435)
 
+             * Supports the following annotation types:
              * - [ParagraphStyle]
              * - [SpanStyle]
              * - [VerbatimTtsAnnotation]
@@ -4136,9 +4137,8 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1366-source](ht
          * [BackgroundAnnotation]s, lambda-backed [DrawAnnotation] instances, or [Bullet]
          * annotations. You should handle these cases manually if required (check
          * https://issuetracker.google.com/issues/332901550 for an example).
-         */
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 141–175)
 
@@ -4182,6 +4182,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-141-source](htt
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1436–1470)
 
+         */
         // Use a custom getter with no backing field so `AnnotatedString.<clinit>` does not load
         // `Savers.kt` early. This lets R8 tree-shake unused `Saver`s.
         public val Saver: Saver<AnnotatedString, *>
@@ -4216,12 +4217,12 @@ private const val RANGE_END_MASK = 0xFFFF_FFFFL
  *
  * [AnnotatedString.Builder.pop] uses it to keep the top 32 `start` bits while writing `text.length`
  * into `end`.
- */
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1471–1505)
 
+ */
 private const val RANGE_START_MASK = -0x100000000L
 
 /**
@@ -4256,12 +4257,12 @@ private fun sortParagraphStyles(list: List<Range<ParagraphStyle>>?): List<Range<
     return sorted
 }
 
-/**
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1471-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1506–1540)
 
+/**
  * Combines [spanStyles] and [paragraphStyles] into a single list of annotations.
  *
  * When only one style list is provided, reuses that list directly to avoid allocating a new
@@ -4296,12 +4297,12 @@ private fun constructAnnotationsFromSpansAndParagraphs(
  * World" and "Hi!".
  *
  * **Algorithm implementation**
- * * Keep a stack of paragraphs that to be *fully* processed yet and a pointer to the end of last
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1506-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1541–1575)
 
+ * * Keep a stack of paragraphs that to be *fully* processed yet and a pointer to the end of last
  *   paragraph already added to the result.
  * * Iterate through each paragraph.
  * * Check if there's a gap between last added paragraph and start of current paragraph. If yes, we
@@ -4336,12 +4337,12 @@ internal fun AnnotatedString.normalizedParagraphStyles(
         val end = singleRange.end
         val textLength = text.length
         if (start < end && end <= textLength) {
-            val mergedStyle = defaultParagraphStyle.merge(singleRange.item)
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1541-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1576–1610)
 
+            val mergedStyle = defaultParagraphStyle.merge(singleRange.item)
             if (start == 0 && end == textLength) {
                 return listOf(Range(mergedStyle, 0, textLength))
             }
@@ -4376,12 +4377,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1541-source](ht
             // ....withStyle(B) { <-- current........
             // ......append..........................
             // ....}.................................
-            // ..}...................................
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1576-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1611–1645)
 
+            // ..}...................................
             if (currentStart < lastInStack.end) {
                 result.add(Range(lastInStack.item, lastAdded, currentStart))
                 lastAdded = currentStart
@@ -4416,12 +4417,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1576-source](ht
         val lastInStack = stack.lastOrNull()
         if (lastInStack != null) {
             if (lastInStack.start == currentStart && lastInStack.end == currentEnd) {
-                // fully overlapped, we'll merge current with the previous one and remove the
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1611-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1646–1680)
 
+                // fully overlapped, we'll merge current with the previous one and remove the
                 // previous one from the stack
                 stack.removeLast()
                 stack.add(Range(lastInStack.item.merge(currentItem), currentStart, currentEnd))
@@ -4456,12 +4457,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1611-source](ht
         val lastInStack = stack.last()
         result.add(Range(lastInStack.item, lastAdded, lastInStack.end))
         lastAdded = lastInStack.end
-        // We now need to remove it from the stack but also make sure that we remove other stack
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1646-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1681–1715)
 
+        // We now need to remove it from the stack but also make sure that we remove other stack
         // entrances that have the same ends as the lastAdded
         while (stack.isNotEmpty() && lastAdded == stack.last().end) {
             stack.removeLast()
@@ -4496,12 +4497,12 @@ internal fun AnnotatedString.substringWithoutParagraphStyles(
 ): AnnotatedString {
     // When the paragraph covers the whole text (`start == 0 && end >= text.length`):
     // - If there are no non-style annotations (`!hasOtherAnnotations`), `spanStylesOrNull` already
-    //   contains every non-ParagraphStyle annotation for `[0, text.length]` and can be reused
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1681-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1716–1750)
 
+    //   contains every non-ParagraphStyle annotation for `[0, text.length]` and can be reused
     // as-is.
     // - Otherwise, passing `fullRange = true` to `filterRanges` strips `ParagraphStyle` entries
     //   without re-clamping or dropping trailing point annotations at `[text.length, text.length]`.
@@ -4536,12 +4537,12 @@ internal inline fun <T> AnnotatedString.mapEachParagraphStyle(
 
 /**
  * Create upper case transformed [AnnotatedString]
- *
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1716-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1751–1785)
 
+ *
  * The uppercase sometimes maps different number of characters. This function adjusts the text style
  * and paragraph style ranges to transformed offset.
  *
@@ -4576,9 +4577,8 @@ public fun AnnotatedString.toUpperCase(
  * transform the character, e.g. style starts from between base alphabet character and accent
  * character.
  *
- * @param locale The locale used for upper case mapping.
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1751-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 176–210)
 
@@ -4622,6 +4622,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-176-source](htt
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1786–1820)
 
+ * @param locale The locale used for upper case mapping.
  * @return An uppercase transformed [AnnotatedString].
  */
 public fun AnnotatedString.toUpperCase(locale: Locale): AnnotatedString {
@@ -4656,12 +4657,12 @@ public fun AnnotatedString.toLowerCase(
 }
 
 /**
- * Create lower case transformed [AnnotatedString]
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1786-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1821–1855)
 
+ * Create lower case transformed [AnnotatedString]
  *
  * The lowercase sometimes maps different number of characters. This function adjusts the text style
  * and paragraph style ranges to transformed offset.
@@ -4696,12 +4697,12 @@ public fun AnnotatedString.toLowerCase(locale: Locale): AnnotatedString {
     "This method allows passing an empty locale list, which will pull a locale in a way " +
         "that can't be backed by snapshot state. Call capitalize with an explicit locale " +
         "instead. If you have a non-empty locale list, the correct thing to do is use the first " +
-        "locale in the list."
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1821-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1856–1890)
 
+        "locale in the list."
 )
 @Suppress("DEPRECATION")
 public fun AnnotatedString.capitalize(
@@ -4736,12 +4737,12 @@ public fun AnnotatedString.capitalize(locale: Locale): AnnotatedString {
         } else {
             str.substring(start, end)
         }
-    }
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1856-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1891–1925)
 
+    }
 }
 
 /**
@@ -4776,12 +4777,12 @@ public fun AnnotatedString.decapitalize(
             str.substring(start, end)
         }
     }
-}
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1891-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1926–1960)
 
+}
 
 /**
  * Create decapitalized [AnnotatedString]
@@ -4816,12 +4817,12 @@ internal expect fun AnnotatedString.transform(
     transform: (String, Int, Int) -> String
 ): AnnotatedString
 
-/**
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1926-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1961–1995)
 
+/**
  * Pushes [style] to the [AnnotatedString.Builder], executes [block] and then pops the [style].
  *
  * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderWithStyleSample
@@ -4856,12 +4857,12 @@ public inline fun <R : Any> Builder.withStyle(
 ): R {
     val index = pushStyle(style)
     return try {
-        block(this)
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1961-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 1996–2030)
 
+        block(this)
     } finally {
         pop(index)
     }
@@ -4896,12 +4897,12 @@ public inline fun <R : Any> Builder.withAnnotation(
  * annotation.
  *
  * @param ttsAnnotation an object that stores text to speech metadata that intended for the TTS
- *   engine.
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1996-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-1996-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2031–2065)
 
+ *   engine.
  * @param block function to be executed
  * @return result of the [block]
  * @see AnnotatedString.Builder.pushStringAnnotation
@@ -4936,12 +4937,12 @@ public inline fun <R : Any> Builder.withAnnotation(
     urlAnnotation: UrlAnnotation,
     crossinline block: Builder.() -> R,
 ): R {
-    val index = pushUrlAnnotation(urlAnnotation)
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2031-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2031-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2066–2100)
 
+    val index = pushUrlAnnotation(urlAnnotation)
     return try {
         block(this)
     } finally {
@@ -4976,12 +4977,12 @@ public inline fun <R : Any> Builder.withLink(link: LinkAnnotation, block: Builde
  * @param drawAnnotation annotation that draws behind or over the appended text range
  * @param block function to run while [drawAnnotation] is active
  * @return result of [block]
- * @see AnnotatedString.Builder.addDrawAnnotation
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2066-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2066-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2101–2135)
 
+ * @see AnnotatedString.Builder.addDrawAnnotation
  */
 public inline fun <R : Any> Builder.withDrawAnnotation(
     drawAnnotation: DrawAnnotation,
@@ -5016,9 +5017,8 @@ private fun filterRanges(
     start: Int,
     end: Int,
     excludeParagraphStyles: Boolean = false,
-    fullRange: Boolean = false,
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 211–245)
 
@@ -5062,6 +5062,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-211-source](htt
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2136–2170)
 
+    fullRange: Boolean = false,
 ): List<Range<out Annotation>>? {
     requirePrecondition(start <= end) {
         "start ($start) should be less than or equal to end ($end)"
@@ -5096,17 +5097,17 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-211-source](htt
                 )
             }
         }
-    }
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2171–2205)
 
+    }
     return result
 }
 
 /**
- * Create an AnnotatedString with a [spanStyle] that will apply to the whole text.
+ * Create an [AnnotatedString] with a [spanStyle] that will apply to the whole text.
  *
  * @param text the text to be styled
  * @param spanStyle [SpanStyle] to be applied to whole text
@@ -5124,7 +5125,7 @@ public fun AnnotatedString(
     )
 
 /**
- * Create an AnnotatedString with a [paragraphStyle] that will apply to the whole text.
+ * Create an [AnnotatedString] with a [paragraphStyle] that will apply to the whole text.
  *
  * @param text the text to be styled
  * @param paragraphStyle [ParagraphStyle] to be applied to whole text
@@ -5133,15 +5134,15 @@ public fun AnnotatedString(text: String, paragraphStyle: ParagraphStyle): Annota
     AnnotatedString(text, emptyList(), listOf(Range(paragraphStyle, 0, text.length)))
 
 /**
- * Build a new AnnotatedString by populating newly created [AnnotatedString.Builder] provided by
+ * Build a new [AnnotatedString] by populating newly created [AnnotatedString.Builder] provided by
  * [builder].
  *
- * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderLambdaSample
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 2206–2240)
 
+ * @sample androidx.compose.ui.text.samples.AnnotatedStringBuilderLambdaSample
  * @param builder lambda to modify [AnnotatedString.Builder]
  */
 public inline fun buildAnnotatedString(builder: (Builder).() -> Unit): AnnotatedString =
@@ -5176,12 +5177,12 @@ internal fun intersect(lStart: Int, lEnd: Int, rStart: Int, rEnd: Int): Boolean 
     // This means the test above would fail cases like: [1, 4) intersect [1, 1)
     // To address this we check if either one of the ranges is a "point" (empty selection). If
     // that's the case and both ranges share the same start point, then they intersect.
+
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+
+## androidx.compose.ui.text AnnotatedString.kt source (lines 2241–2266)
+
     //
-
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
-
-## androidx.compose.ui.text AnnotatedString.kt source (lines 2241–2265)
-
     // In addition, we use bitwise operators (or, and) instead of boolean operators (||, &&) to
     // generate branchless code.
     return ((lStart == lEnd) or (rStart == rEnd) and (lStart == rStart)) or
@@ -5208,7 +5209,7 @@ private val EmptyAnnotatedString: AnnotatedString = AnnotatedString("")
 internal fun emptyAnnotatedString() = EmptyAnnotatedString
 
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 246–280)
 
@@ -5260,7 +5261,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-246-source](htt
     }
 
     /**
-     * Return a substring for the AnnotatedString and include the styles in the given [range].
+     * Return a substring for the [AnnotatedString] and include the styles in the given [range].
      *
      * @param range the text range
      * @see subSequence(start: Int, end: Int)
@@ -5288,7 +5289,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-246-source](htt
                         }
                     }
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 316–350)
 
@@ -5344,8 +5345,8 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-316-source](htt
     }
 
     /**
-     * Query the string annotations attached on this AnnotatedString. Annotations are metadata
-     * attached on the AnnotatedString, for example, a URL is a string metadata attached on the a
+     * Query the string annotations attached on this [AnnotatedString]. Annotations are metadata
+     * attached on the [AnnotatedString], for example, a URL is a string metadata attached on the a
      * certain range. Annotations are also store with [Range] like the styles.
      *
      * @param tag the tag of the annotations that is being queried. It's used to distinguish the
@@ -5368,7 +5369,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-316-source](htt
             it.item is StringAnnotation && tag == it.tag && intersect(start, end, it.start, it.end)
         } ?: false
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 36–70)
 
@@ -5415,7 +5416,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-36-source](http
     }
 
     /**
-     * Query all of the string annotations attached on this AnnotatedString.
+     * Query all of the string annotations attached on this [AnnotatedString].
      *
      * @param start the start of the query range, inclusive.
      * @param end the end of the query range, exclusive.
@@ -5448,7 +5449,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-36-source](http
         }
         return result ?: emptyList()
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 421–455)
 
@@ -5582,7 +5583,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-491-source](htt
     }
 
     /**
-     * Compare the annotations between this and another AnnotatedString.
+     * Compare the annotations between this and another [AnnotatedString].
      *
      * This may be used for fast partial equality checks.
      *
@@ -5608,7 +5609,7 @@ Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-491-source](htt
      *
      * @param other [AnnotatedString] whose layout-affecting annotations are compared with this
 
-Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-annotatedstring-lines-526-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/AnnotatedString.kt)
 
 ## androidx.compose.ui.text AnnotatedString.kt source (lines 561–595)
 

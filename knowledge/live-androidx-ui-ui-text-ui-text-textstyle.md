@@ -772,30 +772,31 @@ sources:
               if (paragraphStyle != other.paragraphStyle) return false
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1500
     endLine: 1534
-    sha256: 832fa783118b1984e4e333480fabbd6f3270ab35f7ff806723a07bb8f837713c
+    sha256: 4d71720de51be14621acd6e31334d752cef1c9b6584357b430fed6c071895afd
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
       
               return true
           }
 
           /**
-           * Returns true if text layout affecting attributes between this TextStyle and other are the
+           * Returns true if text layout affecting attributes between this [TextStyle] and other are the
            * same.
            *
-           * The attributes that do not require a layout change are color, textDecoration and shadow.
+           * The attributes that do not require a layout change are color, [textDecoration] and shadow.
            *
            * Majority of attributes change text layout, and examples are line height, font properties,
            * font size, locale etc.
            *
-           * This function can be used to identify if a new text layout is required for a given TextStyle.
+           * This function can be used to identify if a new text layout is required for a given
+           * [TextStyle].
            *
-           * @param other The TextStyle to compare to.
+           * @param other The [TextStyle] to compare to.
            */
           public fun hasSameLayoutAffectingAttributes(other: TextStyle): Boolean {
               return (this === other) ||
@@ -816,14 +817,15 @@ sources:
           }
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1535
     endLine: 1569
-    sha256: 4b6fad7992e4a9806738687d8b820b9f2a0884e60fd17468bc429b37c9821a52
+    sha256: 897a15fe59966be7e337a9f8454dd93944b919d9e38623f34b4c62bee6c5444a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
           internal fun hashCodeLayoutAffectingAttributes(): Int {
               var result = spanStyle.hashCodeLayoutAffectingAttributes()
               result = 31 * result + paragraphStyle.hashCode()
@@ -858,17 +860,17 @@ sources:
                   "textDirection=$textDirection, " +
                   "lineHeight=$lineHeight, " +
                   "textIndent=$textIndent, " +
-                  "platformStyle=$platformStyle, " +
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1570
     endLine: 1604
-    sha256: b104137f87367ded16edff31aceea6a717241a3c0cf0127b1f3a8cd3e228d58e
+    sha256: 0f6c579a5923c365fc7a5391de1f42b4ad89d9f0a832cd5753c5f29819dfff7b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  "platformStyle=$platformStyle, " +
                   "lineHeightStyle=$lineHeightStyle, " +
                   "lineBreak=$lineBreak, " +
                   "hyphens=$hyphens, " +
@@ -903,17 +905,17 @@ sources:
               platformStyle =
                   selectOrCreatePlatformStyle(
                       spanStyle = lerpedSpan,
-                      paragraphStyle = lerpedPara,
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1605
     endLine: 1639
-    sha256: 35c9092ab471a2ee5bc6a3c5a412d84d35b7128b5d98c2b2e0a05b10a5cf8edd
+    sha256: 9bc6e9b8f47fcd75f0708e07428b6a8a9faa7da03d105546bbe427850e3c6cec
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      paragraphStyle = lerpedPara,
                       primaryCandidate = if (fraction < 0.5f) start.platformStyle else stop.platformStyle,
                       secondaryCandidate =
                           if (fraction < 0.5f) stop.platformStyle else start.platformStyle,
@@ -938,7 +940,7 @@ sources:
       }
 
       /**
-       * Fills missing values in TextStyle with default values and resolve [TextDirection].
+       * Fills missing values in [TextStyle] with default values and resolve [TextDirection].
        *
        * This function will fill all null or [TextUnit.Unspecified] field with actual values.
        *
@@ -948,17 +950,17 @@ sources:
        */
       public fun resolveDefaults(style: TextStyle, direction: LayoutDirection): TextStyle {
           if (style === TextStyle.Default) {
-              return if (direction == LayoutDirection.Ltr) {
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1640
     endLine: 1674
-    sha256: 2de5d9c95d389c56c393677a4ac458bb8bf9e7bcf1951b0612b29fdcfa22e6bb
+    sha256: 2321ce853db0387429bd92abee71ccb931ecd0a893b7291ff83157a06fa6c6c3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              return if (direction == LayoutDirection.Ltr) {
                   ResolvedDefaultTextStyles.Ltr
               } else {
                   ResolvedDefaultTextStyles.Rtl
@@ -993,17 +995,17 @@ sources:
       /** If [textDirection] is null returns a [TextDirection] based on [layoutDirection]. */
       internal fun resolveTextDirection(
           layoutDirection: LayoutDirection,
-          textDirection: TextDirection,
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1675
     endLine: 1709
-    sha256: 3e57ec2f2a20061419807693df612578f8bab3de62c7d7a9bf7c6a9b0a51e073
+    sha256: 0ce2c4e58524b3445798d5422edc4fe3297c11c63a10d1b47bc7d1e11afd0a20
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
+    excerpt: |2-
+          textDirection: TextDirection,
       ): TextDirection {
           // Each arm uses an inner if-else (single reference compare against LayoutDirection.Ltr) rather
           // than compound `when` conditions, which would emit extra branch targets and repeated loads.
@@ -1038,17 +1040,17 @@ sources:
               primaryCandidate != null &&
                   spanPlatform == primaryCandidate.spanStyle &&
                   paraPlatform == primaryCandidate.paragraphStyle -> primaryCandidate
-              secondaryCandidate != null &&
   - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
-    revision: 601f27cca03041eb8af7099fad8f20e3a0e13e9d
+    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
+    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
     path: compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt
     startLine: 1710
-    endLine: 1726
-    sha256: 20b78b1d44f993b48de2e2249fc1bea5dba46202d867e1048762ec88c8c60f5e
+    endLine: 1727
+    sha256: b2316e8e88b20e638241e0d40ef94787b70387427f94e5acabf389e023e00b4d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+              secondaryCandidate != null &&
                   spanPlatform == secondaryCandidate.spanStyle &&
                   paraPlatform == secondaryCandidate.paragraphStyle -> secondaryCandidate
               else -> createPlatformTextStyleInternal(spanPlatform, paraPlatform)
@@ -2457,7 +2459,7 @@ compose:
         - live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source
       relatedIds: []
     - id: live-androidx-ui-ui-text-ui-text-textstyle-lines-1710
-      title: androidx.compose.ui.text TextStyle.kt source (lines 1710–1726)
+      title: androidx.compose.ui.text TextStyle.kt source (lines 1710–1727)
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-text
@@ -3410,17 +3412,18 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source](https://
     }
 
     /**
-     * Returns true if text layout affecting attributes between this TextStyle and other are the
+     * Returns true if text layout affecting attributes between this [TextStyle] and other are the
      * same.
      *
-     * The attributes that do not require a layout change are color, textDecoration and shadow.
+     * The attributes that do not require a layout change are color, [textDecoration] and shadow.
      *
      * Majority of attributes change text layout, and examples are line height, font properties,
      * font size, locale etc.
      *
-     * This function can be used to identify if a new text layout is required for a given TextStyle.
+     * This function can be used to identify if a new text layout is required for a given
+     * [TextStyle].
      *
-     * @param other The TextStyle to compare to.
+     * @param other The [TextStyle] to compare to.
      */
     public fun hasSameLayoutAffectingAttributes(other: TextStyle): Boolean {
         return (this === other) ||
@@ -3440,10 +3443,10 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1465-source](https://
         return result
     }
 
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 1535–1569)
+
 
     internal fun hashCodeLayoutAffectingAttributes(): Int {
         var result = spanStyle.hashCodeLayoutAffectingAttributes()
@@ -3479,12 +3482,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1500-source](https://
             "textDirection=$textDirection, " +
             "lineHeight=$lineHeight, " +
             "textIndent=$textIndent, " +
-            "platformStyle=$platformStyle, " +
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1535-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 1570–1604)
 
+            "platformStyle=$platformStyle, " +
             "lineHeightStyle=$lineHeightStyle, " +
             "lineBreak=$lineBreak, " +
             "hyphens=$hyphens, " +
@@ -3519,12 +3522,12 @@ public fun lerp(start: TextStyle, stop: TextStyle, fraction: Float): TextStyle {
         platformStyle =
             selectOrCreatePlatformStyle(
                 spanStyle = lerpedSpan,
-                paragraphStyle = lerpedPara,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1570-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 1605–1639)
 
+                paragraphStyle = lerpedPara,
                 primaryCandidate = if (fraction < 0.5f) start.platformStyle else stop.platformStyle,
                 secondaryCandidate =
                     if (fraction < 0.5f) stop.platformStyle else start.platformStyle,
@@ -3549,7 +3552,7 @@ private object ResolvedDefaultTextStyles {
 }
 
 /**
- * Fills missing values in TextStyle with default values and resolve [TextDirection].
+ * Fills missing values in [TextStyle] with default values and resolve [TextDirection].
  *
  * This function will fill all null or [TextUnit.Unspecified] field with actual values.
  *
@@ -3559,12 +3562,12 @@ private object ResolvedDefaultTextStyles {
  */
 public fun resolveDefaults(style: TextStyle, direction: LayoutDirection): TextStyle {
     if (style === TextStyle.Default) {
-        return if (direction == LayoutDirection.Ltr) {
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 1640–1674)
 
+        return if (direction == LayoutDirection.Ltr) {
             ResolvedDefaultTextStyles.Ltr
         } else {
             ResolvedDefaultTextStyles.Rtl
@@ -3599,12 +3602,12 @@ Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1605-source](https://
 /** If [textDirection] is null returns a [TextDirection] based on [layoutDirection]. */
 internal fun resolveTextDirection(
     layoutDirection: LayoutDirection,
-    textDirection: TextDirection,
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1640-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 1675–1709)
 
+    textDirection: TextDirection,
 ): TextDirection {
     // Each arm uses an inner if-else (single reference compare against LayoutDirection.Ltr) rather
     // than compound `when` conditions, which would emit extra branch targets and repeated loads.
@@ -3639,12 +3642,12 @@ private fun selectOrCreatePlatformStyle(
         primaryCandidate != null &&
             spanPlatform == primaryCandidate.spanStyle &&
             paraPlatform == primaryCandidate.paragraphStyle -> primaryCandidate
+
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+
+## androidx.compose.ui.text TextStyle.kt source (lines 1710–1727)
+
         secondaryCandidate != null &&
-
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1675-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
-
-## androidx.compose.ui.text TextStyle.kt source (lines 1710–1726)
-
             spanPlatform == secondaryCandidate.spanStyle &&
             paraPlatform == secondaryCandidate.paragraphStyle -> secondaryCandidate
         else -> createPlatformTextStyleInternal(spanPlatform, paraPlatform)
@@ -3663,7 +3666,7 @@ private fun createPlatformTextStyleInternal(
 }
 
 
-Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source](https://android.googlesource.com/platform/frameworks/support/+/601f27cca03041eb8af7099fad8f20e3a0e13e9d/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
+Sources: [live-androidx-ui-ui-text-ui-text-textstyle-lines-1710-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/ui/ui-text/src/commonMain/kotlin/androidx/compose/ui/text/TextStyle.kt)
 
 ## androidx.compose.ui.text TextStyle.kt source (lines 176–210)
 
