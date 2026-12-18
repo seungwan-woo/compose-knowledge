@@ -23101,6 +23101,62 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261217-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-17.md#L14-L14",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-17.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261217-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-17.md#L16-L33",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-17.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261217-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-17.md#L35-L37",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-17.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261217-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-17.md#L39-L43",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-17.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261218-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-18.md#L14-L14",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-18.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261218-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-18.md#L16-L39",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-18.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261218-03-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-18.md#L41-L43",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-18.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261218-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/31282b994dfd9db87a2699ed9e950535f9eab12d/docs/tips/2026-12-18.md#L45-L49",
+    "revision": "31282b994dfd9db87a2699ed9e950535f9eab12d",
+    "path": "docs/tips/2026-12-18.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "unknown-reference-source",
     "resource": "https://raw.githubusercontent.com/androidx/androidx/07bb66ae1eada12632eb10c75246d7b2c5ba6ede/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt",
     "revision": "07bb66ae1eada12632eb10c75246d7b2c5ba6ede",
