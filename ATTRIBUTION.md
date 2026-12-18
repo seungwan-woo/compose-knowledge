@@ -23031,6 +23031,20 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261214-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/efd243c8018f2d5d84a6addcc5527fb95af90ae4/docs/tips/2026-12-14.md#L14-L35",
+    "revision": "efd243c8018f2d5d84a6addcc5527fb95af90ae4",
+    "path": "docs/tips/2026-12-14.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261214-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/efd243c8018f2d5d84a6addcc5527fb95af90ae4/docs/tips/2026-12-14.md#L37-L43",
+    "revision": "efd243c8018f2d5d84a6addcc5527fb95af90ae4",
+    "path": "docs/tips/2026-12-14.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "tip-20261215-01-source",
     "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L14-L16",
     "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
