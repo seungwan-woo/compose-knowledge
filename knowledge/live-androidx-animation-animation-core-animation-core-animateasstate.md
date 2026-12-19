@@ -457,12 +457,12 @@ sources:
        * @return A [State] object, the value of which is updated by animation.
   - id: live-androidx-animation-animation-core-animation-core-animateasstate-lines-386-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/2cda5a0d3a6aa54cac15f6a0ca1c7ea65b4665ab/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimateAsState.kt
-    revision: 2cda5a0d3a6aa54cac15f6a0ca1c7ea65b4665ab
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimateAsState.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimateAsState.kt
     startLine: 386
     endLine: 420
-    sha256: 561c5cf758d4b4b206db570beb07b1c5fa3d2f562434bfe18fa5f2eff3b6a73e
+    sha256: cd60191e9fae11b176471752aadcd2d48f8b3360cafad1948800adff2fce95f6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * [animateValueAsState] returns a [State] object. The value of the state object will continuously
@@ -473,7 +473,7 @@ sources:
        *
        * @sample androidx.compose.animation.core.samples.ArbitraryValueTypeTransitionSample
        *
-       *   data class MySize(val width: Dp, val height: Dp)
+       *   `data class MySize(val width: Dp, val height: Dp)`
        *
        * @param targetValue Target value of the animation
        * @param typeConverter A [TwoWayConverter] to convert from the animation value from and to an
@@ -1572,7 +1572,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-animateasstate-l
  *
  * @sample androidx.compose.animation.core.samples.ArbitraryValueTypeTransitionSample
  *
- *   data class MySize(val width: Dp, val height: Dp)
+ *   `data class MySize(val width: Dp, val height: Dp)`
  *
  * @param targetValue Target value of the animation
  * @param typeConverter A [TwoWayConverter] to convert from the animation value from and to an
@@ -1600,7 +1600,7 @@ public fun <T, V : AnimationVector> animateValueAsState(
         AnimateAsState(
                 targetValue,
 
-Sources: [live-androidx-animation-animation-core-animation-core-animateasstate-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/2cda5a0d3a6aa54cac15f6a0ca1c7ea65b4665ab/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimateAsState.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animateasstate-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimateAsState.kt)
 
 ## androidx.compose.animation.core AnimateAsState.kt source (lines 421–455)
 

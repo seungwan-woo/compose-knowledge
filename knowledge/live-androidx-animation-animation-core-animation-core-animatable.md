@@ -6,29 +6,6 @@ tags:
   - Compose
   - Android
 sources:
-  - id: contract-animatable-interruption-result-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/3781983dea2647b25766c3e0231b561833a1d5c4/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
-    revision: 3781983dea2647b25766c3e0231b561833a1d5c4
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
-    startLine: 205
-    endLine: 217
-    sha256: 40de289b774953147dc4bb44f8246d004a999ceb85cf954179d40bdb2eca3fcc
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-           * Returns an [AnimationResult] object. It contains: 1) the reason for ending the animation,
-           * and 2) an end state of the animation. The reason for ending the animation can be either of
-           * the following two:
-           * - [Finished], when the animation finishes successfully without any interruption,
-           * - [BoundReached] If the animation reaches the either [lowerBound] or [upperBound] in any
-           *   dimension, the animation will end with [BoundReached] being the end reason.
-           *
-           * If the animation gets interrupted by 1) another call to start an animation (i.e.
-           * [animateTo]/[animateDecay]), 2) [Animatable.stop], or 3)[Animatable.snapTo], the canceled
-           * animation will throw a [CancellationException] as the job gets canceled. As a result, all the
-           * subsequent work in the caller's coroutine will be canceled. This is often the desired
-           * behavior. If there's any cleanup that needs to be done when an animation gets canceled,
-           * consider starting the animation in a `try-catch` block.
   - id: live-androidx-animation-animation-core-animation-core-animatable-lines-1-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/c395005ece1a96fa54b051898031ab98a90323e9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
@@ -526,12 +503,12 @@ sources:
       /**
   - id: live-androidx-animation-animation-core-animation-core-animatable-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c395005ece1a96fa54b051898031ab98a90323e9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
-    revision: c395005ece1a96fa54b051898031ab98a90323e9
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
     startLine: 421
     endLine: 455
-    sha256: 433ab6e1e09d3af317c9d2a09d26c2b6c483aecb1380bcb624dc5251b0fdfc15
+    sha256: 7575d3c04b36491e95d0e77c86ea3044ae5d240a7daaed51bffc15498a2355f9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * This [Animatable] function creates a float value holder that automatically animates its value
@@ -560,7 +537,7 @@ sources:
 
       // TODO: Consider some version of @Composable fun<T, V: AnimationVector> Animatable<T, V>.animateTo
       /**
-       * AnimationResult contains information about an animation at the end of the animation. [endState]
+       * [AnimationResult] contains information about an animation at the end of the animation. [endState]
        * captures the value/velocity/frame time, etc of the animation at its last frame. It can be useful
        * for starting another animation to continue the velocity from the previously interrupted
        * animation. [endReason] describes why the animation ended, it could be either of the following:
@@ -685,15 +662,6 @@ compose:
   artifact: androidx.compose.animation:animation-core
   fqn: androidx.compose.animation.core.Animatable
   sections:
-    - id: contract-animatable-interruption-result
-      title: Animatable return reasons and interruption cancellation
-      aliases: []
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - contract-animatable-interruption-result-source
-      relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-animatable-lines-1
       title: Animatable source (lines 1–35)
       aliases:
@@ -853,24 +821,6 @@ compose:
 # Animatable source
 
 Public source: https://android.googlesource.com/platform/frameworks/support/+/androidx-main/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt
-
-## Animatable return reasons and interruption cancellation
-
-     * Returns an [AnimationResult] object. It contains: 1) the reason for ending the animation,
-     * and 2) an end state of the animation. The reason for ending the animation can be either of
-     * the following two:
-     * - [Finished], when the animation finishes successfully without any interruption,
-     * - [BoundReached] If the animation reaches the either [lowerBound] or [upperBound] in any
-     *   dimension, the animation will end with [BoundReached] being the end reason.
-     *
-     * If the animation gets interrupted by 1) another call to start an animation (i.e.
-     * [animateTo]/[animateDecay]), 2) [Animatable.stop], or 3)[Animatable.snapTo], the canceled
-     * animation will throw a [CancellationException] as the job gets canceled. As a result, all the
-     * subsequent work in the caller's coroutine will be canceled. This is often the desired
-     * behavior. If there's any cleanup that needs to be done when an animation gets canceled,
-     * consider starting the animation in a `try-catch` block.
-
-Sources: [contract-animatable-interruption-result-source](https://android.googlesource.com/platform/frameworks/support/+/3781983dea2647b25766c3e0231b561833a1d5c4/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt)
 
 ## Animatable source (lines 1–35)
 
@@ -1340,7 +1290,7 @@ public fun Animatable(
 
 // TODO: Consider some version of @Composable fun<T, V: AnimationVector> Animatable<T, V>.animateTo
 /**
- * AnimationResult contains information about an animation at the end of the animation. [endState]
+ * [AnimationResult] contains information about an animation at the end of the animation. [endState]
  * captures the value/velocity/frame time, etc of the animation at its last frame. It can be useful
  * for starting another animation to continue the velocity from the previously interrupted
  * animation. [endReason] describes why the animation ended, it could be either of the following:
@@ -1350,7 +1300,7 @@ public fun Animatable(
  *   [BoundReached] being the end reason.
  *
 
-Sources: [live-androidx-animation-animation-core-animation-core-animatable-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/c395005ece1a96fa54b051898031ab98a90323e9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animatable-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Animatable.kt)
 
 ## Animatable source (lines 456–490)
 

@@ -8,9 +8,9 @@ tags:
 sources:
   - id: live-compose-guide-testing-common-patterns-additional-resources-source
     kind: guide
-    resource: https://developer.android.com/develop/ui/compose/testing/common-patterns#additional_resources
-    revision: web:compose-guide-testing-common-patterns:content@sha256:861eaedfc1278a99069fc557a14a9bca68181e5142f478af9840905bbf151197
-    sha256: cf0eb97731b603404aa1be66d9042d2d0bd9a50c31f919d443ed9f1865498c81
+    resource: https://developer.android.com/develop/ui/compose/testing/common-patterns#additional-resources
+    revision: web:compose-guide-testing-common-patterns:content@sha256:c4060edbb465dde7c1202931f8efdc44fbb8aa1e4874c7c768d9e3760ca98f00
+    sha256: bb09e02da3191b7425c2246caa628e424a294ab6199108503fa82a96d74ee6a1
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
@@ -19,13 +19,13 @@ sources:
 
       Local tests: You can run some tests locally, on your own workstation.
 
-      Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+      Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
       Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-      Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+      Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-      Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+      Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
   - id: live-compose-guide-testing-common-patterns-capture-built-in-failure-artifacts-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/common-patterns#capture-built-in-failure-artifacts
@@ -51,8 +51,8 @@ sources:
   - id: live-compose-guide-testing-common-patterns-componentactivity-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/common-patterns#componentactivity
-    revision: web:compose-guide-testing-common-patterns:content@sha256:bc9de8a32647c423459bed5194d29aa0d16fdafa776c0e9392d73c0f99d76896
-    sha256: e4e07d9b7c0e07e60ff366bfdb17568d50dc0b83304366208aed2a97ec7719b8
+    revision: web:compose-guide-testing-common-patterns:content@sha256:c4060edbb465dde7c1202931f8efdc44fbb8aa1e4874c7c768d9e3760ca98f00
+    sha256: 300066e028c4ac6c411fdb112780a8f3e2c46d0f5da5954fc7c69065ae43fd21
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Oftentimes you need to set the content under test using composeTestRule.setContent and you also need to access activity resources, for example to assert that a displayed text matches a string resource. However, you can't call setContent on a rule created with createAndroidComposeRule() if the activity already calls it.
@@ -77,9 +77,9 @@ sources:
           }
       }CommonPatternsSnippets.kt
 
-      Note that ComponentActivity needs to be added to your app's AndroidManifest.xml file. Enable that by adding this dependency to your module:
+      Note that ComponentActivity needs to be added to your app's AndroidManifest.xml file. Enable that by adding this dependency to your module (using the Compose BOM to manage the version):
 
-      debugImplementation("androidx.compose.ui:ui-test-manifest:$compose_version")
+      debugImplementation("androidx.compose.ui:ui-test-manifest")
   - id: live-compose-guide-testing-common-patterns-configuration-precedence-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/common-patterns#configuration-precedence
@@ -289,7 +289,7 @@ compose:
   fqn: androidx.compose.ui.test
   sections:
     - id: live-compose-guide-testing-common-patterns-additional-resources
-      title: Additional Resources
+      title: Additional resources
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-test
@@ -423,7 +423,7 @@ compose:
 
 Public source: https://developer.android.com/develop/ui/compose/testing/common-patterns
 
-## Additional Resources
+## Additional resources
 
 Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
 
@@ -431,15 +431,15 @@ Fundamentals of testing: Learn more about the core concepts behind testing an An
 
 Local tests: You can run some tests locally, on your own workstation.
 
-Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
 Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
 
-Sources: [live-compose-guide-testing-common-patterns-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/common-patterns#additional_resources)
+Sources: [live-compose-guide-testing-common-patterns-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/common-patterns#additional-resources)
 
 ## Capture built-in failure artifacts
 
@@ -485,9 +485,9 @@ class MyComposeTest {
     }
 }CommonPatternsSnippets.kt
 
-Note that ComponentActivity needs to be added to your app's AndroidManifest.xml file. Enable that by adding this dependency to your module:
+Note that ComponentActivity needs to be added to your app's AndroidManifest.xml file. Enable that by adding this dependency to your module (using the Compose BOM to manage the version):
 
-debugImplementation("androidx.compose.ui:ui-test-manifest:$compose_version")
+debugImplementation("androidx.compose.ui:ui-test-manifest")
 
 Sources: [live-compose-guide-testing-common-patterns-componentactivity-source](https://developer.android.com/develop/ui/compose/testing/common-patterns#componentactivity)
 

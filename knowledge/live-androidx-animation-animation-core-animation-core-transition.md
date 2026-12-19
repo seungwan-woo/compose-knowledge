@@ -188,12 +188,12 @@ sources:
            * [targetState]), the animation will continue toward its current [targetState] while
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 1086
     endLine: 1120
-    sha256: 338a0a154116444e7f38c24e1f480f34c026e41cec85931192401bb9fa4c1483
+    sha256: 75a88899dc58af3b9e3e1a2331e1b86a844da9d8fd27f7e7a64463f4f3557769
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           private val _rawLabel: String? = label
@@ -211,9 +211,9 @@ sources:
               }
 
           /**
-           * Current state of the transition. This will always be the initialState of the transition until
-           * the transition is finished. Once the transition is finished, [currentState] will be set to
-           * [targetState]. [currentState] is backed by a [MutableState].
+           * Current state of the transition. This will always be the `initialState` of the transition
+           * until the transition is finished. Once the transition is finished, [currentState] will be set
+           * to [targetState]. [currentState] is backed by a [MutableState].
            */
           public val currentState: S
               get() = transitionState.currentState
@@ -1579,12 +1579,12 @@ sources:
               remember(this) {
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2101-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2101
     endLine: 2135
-    sha256: 205e57daa2a11f663065a57e2867999afa2129baf09d1b37f396893aff2bf96f
+    sha256: 0a191da655205861a791e0a71f429dd38c6a3e79b9ceab90b84c40d97afb988b
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   TransitionInstance(MutableTransitionState(initialState), this, childLabel)
@@ -1616,12 +1616,12 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-211-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
@@ -1669,17 +1669,18 @@ sources:
        * [TransitionState].
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2136-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2136
     endLine: 2170
-    sha256: 4dc9bfdf7d70edd7dcbdd3a8822e3103388f60ffd982eb7f2840bb9febf2ff97
+    sha256: c69925affabfe0b288b6c5a07c8d53acab9373224a284087053ded8235ae564a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
@@ -1711,17 +1712,17 @@ sources:
 
           // `targetState` is changed in composition in rememberTransition before consumed here. Due to
           // b/393642162, this consumption will cause a 2nd recomposition, meaning this read will cause
-          // recomposition for both the first and second frame of the animation. As a temporary
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2171-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2171
     endLine: 2205
-    sha256: df72e2ef5ef6d7fe9a347067c6df83edb1828bee4b1568a333610f0ab50a4f80
+    sha256: 63c7443c484998bdc058e9571a869a2584bc49f3a612a89e82938a4df0aebc61
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          // recomposition for both the first and second frame of the animation. As a temporary
           // workaround, `derivedStateOf` is added here to avoid recomposing when the state value is the
           // same.
           val targetValue = targetValueByState(remember(this) { derivedStateOf { targetState } }.value)
@@ -1756,17 +1757,17 @@ sources:
                           typeConverter,
                           label,
                       )
-                  }
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2206-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2206
     endLine: 2240
-    sha256: f33b34cb9df9df6fc6be8ff69c372ad3fbf267c605f02b07ffdb262963d6dec5
+    sha256: 506ade265a9b4e3426f142b2bebb1ec0c34431a56bea1d41eb225165bb6682fe
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  }
               }
           UpdateInitialAndTargetValues(transitionAnimation, initialValue, targetValue, animationSpec)
 
@@ -1801,27 +1802,28 @@ sources:
        * animation will be managed by the [Transition].
        *
        * [targetValueByState] is used as a mapping from a target state to the target value of this
-       * animation. [Transition] will be using this mapping to determine what value to target this
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2241-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2241
     endLine: 2275
-    sha256: d2c02e8e974cf00580b75889279960c9665b043175e7790bb412fe8ea2c6acf7
+    sha256: a9e907358ca268322ec376d0114da342beeec2bcf49b920cbdf47abc30a626fc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * @sample androidx.compose.animation.core.samples.AnimateFloatSample
        *
@@ -1845,29 +1847,30 @@ sources:
       /**
        * Creates a [Dp] animation as a part of the given [Transition]. This means the states of this
        * animation will be managed by the [Transition].
-       *
-       * [targetValueByState] is used as a mapping from a target state to the target value of this
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-2276-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 2276
-    endLine: 2309
-    sha256: b818eb46fdcdc4b6241de550b6fe0954d0c50336e666b7437a309d5704fbf3c4
+    endLine: 2310
+    sha256: 0daff67a6162787a3f0779a8c01160274f2d98eae4db1ebe58b9c7e6414ac4ac
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+       *
+       * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
@@ -1889,25 +1892,26 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2310-source
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2311-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2310
-    endLine: 2344
-    sha256: 768f3e7178729369f74fab8c4ec829bb491f983200ba278309d0a90b03cc2055
+    startLine: 2311
+    endLine: 2345
+    sha256: e6383486c4481dd2eaac75cc41a5430b9ce383b52f222ab0279c8427650c2e2e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
@@ -1929,25 +1933,26 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
-       *
-       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2345-source
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2346-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2345
-    endLine: 2379
-    sha256: e742b399dec1a5446cdf74e7502a323da7b18088f42e256ca86cfdca56c27f85
+    startLine: 2346
+    endLine: 2380
+    sha256: 871998168be402a4310fdb20ce7e4992c552478ddfa8076ff45f5e7e7b37f927
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       *
+       * An optional [transitionSpec] can be provided to specify (potentially different) animation for
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
@@ -1969,28 +1974,29 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2381-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2381
+    endLine: 2415
+    sha256: 99c28f85f65e621c1efacd1ffa189bf1c96febac4bfd9f6492381402ab2fea31
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2380-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2380
-    endLine: 2414
-    sha256: 775617b575525398e5fac0aad23254ef5591505a59a53513ea26f598865c449f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        * @return A [State] object, the value of which is updated by animation
        */
       @Composable
@@ -2013,29 +2019,30 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2416-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2416
+    endLine: 2450
+    sha256: 14696638159f6cbae34109bb72d869608252af7099bf9496e7eede6997ff4ee8
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
        * @return A [State] object, the value of which is updated by animation
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2415-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2415
-    endLine: 2449
-    sha256: f4d1f1444b0c0624957a95bb36809030c12de29ff8ffebc42c519bb0a8ed4527
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        */
       @Composable
       public inline fun <S> Transition<S>.animateInt(
@@ -2053,17 +2060,28 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2451-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2451
+    endLine: 2485
+    sha256: 57fab9cd7c1dde211b64dbc65626f4583f3a0a4901abc0aa0281a86a8b1f1216
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * @return A [State] object, the value of which is updated by animation
        */
@@ -2071,16 +2089,6 @@ sources:
       public inline fun <S> Transition<S>.animateIntSize(
           noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
               {
-  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2450-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 0966d8638100b9da34418c066c9e4d82ac92d291
-    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    startLine: 2450
-    endLine: 2484
-    sha256: 8aae42e96751a002c7829fb8f81db55777979ddbca39eab97cee63bf597c92ab
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   spring(visibilityThreshold = IntSize(1, 1))
               },
           label: String = "IntSizeAnimation",
@@ -2094,36 +2102,29 @@ sources:
        * [targetValueByState] is used as a mapping from a target state to the target value of this
        * animation. [Transition] will be using this mapping to determine what value to target this
        * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
-       * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
-       * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
-       * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+       * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+       * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+       * reached its [targetState]), the [Transition] will start running again to ensure this animation
+       * reaches its new target smoothly.
        *
        * An optional [transitionSpec] can be provided to specify (potentially different) animation for
-       * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
-       * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-       * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
-       * destinations.
+       * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+       * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+       * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+       * animation for all transition destinations.
        *
        * [label] is used to differentiate from other animations in the same transition in Android Studio.
        *
        * @return A [State] object, the value of which is updated by animation
        */
-      @Composable
-      public inline fun <S> Transition<S>.animateRect(
-          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
-              spring(visibilityThreshold = Rect.VisibilityThreshold)
-          },
-          label: String = "RectAnimation",
-          targetValueByState: @Composable (state: S) -> Rect,
-      ): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 246
     endLine: 280
-    sha256: d81c4cd395ea6081014ba55db8ce60ae8ba4f1fb3ca607f5d3caac02dcf350f8
+    sha256: 3663e7fc3697aeb8358391d2f293c3973cca8d4b4b1674016d68cbf583d32513
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        */
@@ -2142,9 +2143,9 @@ sources:
       }
 
       /**
-       * MutableTransitionState contains two fields: [currentState] and [targetState]. [currentState] is
-       * initialized to the provided initialState, and can only be mutated by a [Transition].
-       * [targetState] is also initialized to initialState. It can be mutated to alter the course of a
+       * [MutableTransitionState] contains two fields: [currentState] and [targetState]. [currentState] is
+       * initialized to the provided [initialState], and can only be mutated by a [Transition].
+       * [targetState] is also initialized to [initialState]. It can be mutated to alter the course of a
        * transition animation that is created with the [MutableTransitionState] using
        * [rememberTransition]. Both [currentState] and [targetState] are backed by a [State] object.
        *
@@ -2161,6 +2162,24 @@ sources:
            */
           override var currentState: S by mutableStateOf(initialState)
               internal set
+  - id: live-androidx-animation-animation-core-animation-core-transition-lines-2486-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
+    path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    startLine: 2486
+    endLine: 2494
+    sha256: 7c25ce585d7b856f22d90bb96b5e2f36b97898a96caebb9d5c5385249e52523f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
+      @Composable
+      public inline fun <S> Transition<S>.animateRect(
+          noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
+              spring(visibilityThreshold = Rect.VisibilityThreshold)
+          },
+          label: String = "RectAnimation",
+          targetValueByState: @Composable (state: S) -> Rect,
+      ): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-281-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
@@ -3106,18 +3125,18 @@ sources:
        *
   - id: live-androidx-animation-animation-core-animation-core-transition-lines-946-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
-    revision: 8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt
     startLine: 946
     endLine: 980
-    sha256: 4d32ba8f073d6d1ef190f1b3196a45c82fd402b3a8a1ac0fe9ab5a3b90fca016
+    sha256: c31a3797921fa8ab88f530fb6330e992387812a009efc52b7fab9b15b4d39f08
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * __Remember__: The provided [transitionState] needs to be [remember]ed.
        *
-       * Compared to [updateTransition] that takes a targetState, this function supports a different
-       * initial state than the first targetState. Here is an example:
+       * Compared to [updateTransition] that takes a `targetState`, this function supports a different
+       * initial state than the first `targetState`. Here is an example:
        *
        * @sample androidx.compose.animation.core.samples.InitialStateSample
        *
@@ -3646,7 +3665,7 @@ compose:
         - live-androidx-animation-animation-core-animation-core-transition-lines-2241-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-2276
-      title: androidx.compose.animation.core Transition.kt source (lines 2276–2309)
+      title: androidx.compose.animation.core Transition.kt source (lines 2276–2310)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3657,8 +3676,8 @@ compose:
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-2276-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2310
-      title: androidx.compose.animation.core Transition.kt source (lines 2310–2344)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2311
+      title: androidx.compose.animation.core Transition.kt source (lines 2311–2345)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3667,10 +3686,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2310-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2311-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2345
-      title: androidx.compose.animation.core Transition.kt source (lines 2345–2379)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2346
+      title: androidx.compose.animation.core Transition.kt source (lines 2346–2380)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3679,10 +3698,10 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2345-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2346-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2380
-      title: androidx.compose.animation.core Transition.kt source (lines 2380–2414)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2381
+      title: androidx.compose.animation.core Transition.kt source (lines 2381–2415)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
@@ -3691,32 +3710,31 @@ compose:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2380-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2381-source
       relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2415
-      title: androidx.compose.animation.core Transition.kt source (lines 2415–2449)
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2416
+      title: androidx.compose.animation.core Transition.kt source (lines 2416–2450)
       aliases:
         - androidx.compose.animation.core.Transition
         - androidx.compose.animation.core.animateValue
         - androidx.compose.animation.core.animateInt
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2416-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2451
+      title: androidx.compose.animation.core Transition.kt source (lines 2451–2485)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
         - androidx.compose.animation.core.animateIntSize
       requires:
         - artifact: androidx.compose.animation:animation-core
           version: null
       sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2415-source
-      relatedIds: []
-    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2450
-      title: androidx.compose.animation.core Transition.kt source (lines 2450–2484)
-      aliases:
-        - androidx.compose.animation.core.Transition
-        - androidx.compose.animation.core.animateValue
-        - androidx.compose.animation.core.animateRect
-      requires:
-        - artifact: androidx.compose.animation:animation-core
-          version: null
-      sourceIds:
-        - live-androidx-animation-animation-core-animation-core-transition-lines-2450-source
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2451-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-246
       title: androidx.compose.animation.core Transition.kt source (lines 246–280)
@@ -3730,6 +3748,18 @@ compose:
           version: null
       sourceIds:
         - live-androidx-animation-animation-core-animation-core-transition-lines-246-source
+      relatedIds: []
+    - id: live-androidx-animation-animation-core-animation-core-transition-lines-2486
+      title: androidx.compose.animation.core Transition.kt source (lines 2486–2494)
+      aliases:
+        - androidx.compose.animation.core.Transition
+        - androidx.compose.animation.core.animateValue
+        - androidx.compose.animation.core.animateRect
+      requires:
+        - artifact: androidx.compose.animation:animation-core
+          version: null
+      sourceIds:
+        - live-androidx-animation-animation-core-animation-core-transition-lines-2486-source
       relatedIds: []
     - id: live-androidx-animation-animation-core-animation-core-transition-lines-281
       title: androidx.compose.animation.core Transition.kt source (lines 281–315)
@@ -4154,9 +4184,9 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
         }
 
     /**
-     * Current state of the transition. This will always be the initialState of the transition until
-     * the transition is finished. Once the transition is finished, [currentState] will be set to
-     * [targetState]. [currentState] is backed by a [MutableState].
+     * Current state of the transition. This will always be the `initialState` of the transition
+     * until the transition is finished. Once the transition is finished, [currentState] will be set
+     * to [targetState]. [currentState] is backed by a [MutableState].
      */
     public val currentState: S
         get() = transitionState.currentState
@@ -4175,7 +4205,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
     public var pendingTargetState: S? by mutableStateOf(null)
         private set
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 1121–1155)
 
@@ -5408,14 +5438,14 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2101-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 211–245)
 
@@ -5459,9 +5489,10 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
 ## androidx.compose.animation.core Transition.kt source (lines 2136–2170)
 
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
@@ -5493,12 +5524,12 @@ public inline fun <S, T, V : AnimationVector> Transition<S>.animateValue(
 
     // `targetState` is changed in composition in rememberTransition before consumed here. Due to
     // b/393642162, this consumption will cause a 2nd recomposition, meaning this read will cause
-    // recomposition for both the first and second frame of the animation. As a temporary
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2136-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 2171–2205)
 
+    // recomposition for both the first and second frame of the animation. As a temporary
     // workaround, `derivedStateOf` is added here to avoid recomposing when the state value is the
     // same.
     val targetValue = targetValueByState(remember(this) { derivedStateOf { targetState } }.value)
@@ -5533,12 +5564,12 @@ internal fun <S, T, V : AnimationVector> Transition<S>.createTransitionAnimation
                     typeConverter,
                     label,
                 )
-            }
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2171-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 2206–2240)
 
+            }
         }
     UpdateInitialAndTargetValues(transitionAnimation, initialValue, targetValue, animationSpec)
 
@@ -5573,22 +5604,23 @@ private fun <S, T, V : AnimationVector> Transition<S>.UpdateInitialAndTargetValu
  * animation will be managed by the [Transition].
  *
  * [targetValueByState] is used as a mapping from a target state to the target value of this
- * animation. [Transition] will be using this mapping to determine what value to target this
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2206-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 2241–2275)
 
+ * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * @sample androidx.compose.animation.core.samples.AnimateFloatSample
  *
@@ -5612,24 +5644,25 @@ public inline fun <S> Transition<S>.animateFloat(
 /**
  * Creates a [Dp] animation as a part of the given [Transition]. This means the states of this
  * animation will be managed by the [Transition].
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2276–2310)
+
  *
  * [targetValueByState] is used as a mapping from a target state to the target value of this
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2241-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2276–2309)
-
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
@@ -5651,20 +5684,21 @@ public inline fun <S> Transition<S>.animateDp(
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2276-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2276-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
-## androidx.compose.animation.core Transition.kt source (lines 2310–2344)
+## androidx.compose.animation.core Transition.kt source (lines 2311–2345)
 
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
@@ -5686,20 +5720,21 @@ public inline fun <S> Transition<S>.animateOffset(
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2311-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2346–2380)
+
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2310-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2345–2379)
-
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
@@ -5721,23 +5756,24 @@ public inline fun <S> Transition<S>.animateSize(
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2346-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2381–2415)
+
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2345-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2380–2414)
-
  * @return A [State] object, the value of which is updated by animation
  */
 @Composable
@@ -5760,24 +5796,25 @@ public inline fun <S> Transition<S>.animateIntOffset(
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2381-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2416–2450)
+
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
  * @return A [State] object, the value of which is updated by animation
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2380-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2415–2449)
-
  */
 @Composable
 public inline fun <S> Transition<S>.animateInt(
@@ -5795,17 +5832,23 @@ public inline fun <S> Transition<S>.animateInt(
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2416-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2451–2485)
+
  *
  * @return A [State] object, the value of which is updated by animation
  */
@@ -5813,11 +5856,6 @@ public inline fun <S> Transition<S>.animateInt(
 public inline fun <S> Transition<S>.animateIntSize(
     noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<IntSize> =
         {
-
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2415-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
-
-## androidx.compose.animation.core Transition.kt source (lines 2450–2484)
-
             spring(visibilityThreshold = IntSize(1, 1))
         },
     label: String = "IntSizeAnimation",
@@ -5831,30 +5869,23 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
  * [targetValueByState] is used as a mapping from a target state to the target value of this
  * animation. [Transition] will be using this mapping to determine what value to target this
  * animation towards. __Note__ that [targetValueByState] is a composable function. This means the
- * mapping function could access states, CompositionLocals, themes, etc. If the targetValue changes
- * outside of a [Transition] run (i.e. when the [Transition] already reached its targetState), the
- * [Transition] will start running again to ensure this animation reaches its new target smoothly.
+ * mapping function could access states, [androidx.compose.runtime.CompositionLocal]s, themes, etc.
+ * If the target value changes outside of a [Transition] run (i.e. when the [Transition] already
+ * reached its [targetState]), the [Transition] will start running again to ensure this animation
+ * reaches its new target smoothly.
  *
  * An optional [transitionSpec] can be provided to specify (potentially different) animation for
- * each pair of initialState and targetState. [FiniteAnimationSpec] includes any non-infinite
- * animation, such as [tween], [spring], [keyframes] and even [repeatable], but not
- * [infiniteRepeatable]. By default, [transitionSpec] uses a [spring] animation for all transition
- * destinations.
+ * each pair of [Transition.Segment.initialState] and [Transition.Segment.targetState].
+ * [FiniteAnimationSpec] includes any non-infinite animation, such as [tween], [spring], [keyframes]
+ * and even [repeatable], but not [infiniteRepeatable]. By default, [transitionSpec] uses a [spring]
+ * animation for all transition destinations.
  *
  * [label] is used to differentiate from other animations in the same transition in Android Studio.
  *
  * @return A [State] object, the value of which is updated by animation
  */
-@Composable
-public inline fun <S> Transition<S>.animateRect(
-    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
-        spring(visibilityThreshold = Rect.VisibilityThreshold)
-    },
-    label: String = "RectAnimation",
-    targetValueByState: @Composable (state: S) -> Rect,
-): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2450-source](https://android.googlesource.com/platform/frameworks/support/+/0966d8638100b9da34418c066c9e4d82ac92d291/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2451-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 246–280)
 
@@ -5874,9 +5905,9 @@ private class PreventExhaustiveWhenTransitionState : TransitionState<Any?>() {
 }
 
 /**
- * MutableTransitionState contains two fields: [currentState] and [targetState]. [currentState] is
- * initialized to the provided initialState, and can only be mutated by a [Transition].
- * [targetState] is also initialized to initialState. It can be mutated to alter the course of a
+ * [MutableTransitionState] contains two fields: [currentState] and [targetState]. [currentState] is
+ * initialized to the provided [initialState], and can only be mutated by a [Transition].
+ * [targetState] is also initialized to [initialState]. It can be mutated to alter the course of a
  * transition animation that is created with the [MutableTransitionState] using
  * [rememberTransition]. Both [currentState] and [targetState] are backed by a [State] object.
  *
@@ -5894,7 +5925,21 @@ public class MutableTransitionState<S>(initialState: S) : TransitionState<S>() {
     override var currentState: S by mutableStateOf(initialState)
         internal set
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+
+## androidx.compose.animation.core Transition.kt source (lines 2486–2494)
+
+@Composable
+public inline fun <S> Transition<S>.animateRect(
+    noinline transitionSpec: @Composable Transition.Segment<S>.() -> FiniteAnimationSpec<Rect> = {
+        spring(visibilityThreshold = Rect.VisibilityThreshold)
+    },
+    label: String = "RectAnimation",
+    targetValueByState: @Composable (state: S) -> Rect,
+): State<Rect> = animateValue(Rect.VectorConverter, transitionSpec, label, targetValueByState)
+
+
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-2486-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 281–315)
 
@@ -6740,8 +6785,8 @@ Sources: [live-androidx-animation-animation-core-animation-core-transition-lines
 
  * __Remember__: The provided [transitionState] needs to be [remember]ed.
  *
- * Compared to [updateTransition] that takes a targetState, this function supports a different
- * initial state than the first targetState. Here is an example:
+ * Compared to [updateTransition] that takes a `targetState`, this function supports a different
+ * initial state than the first `targetState`. Here is an example:
  *
  * @sample androidx.compose.animation.core.samples.InitialStateSample
  *
@@ -6774,7 +6819,7 @@ public fun <T> rememberTransition(
         }
     if (transitionState is SeekableTransitionState) {
 
-Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/8f90afe9739d35df4ffb08fa78b21c8d0d4e95d9/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-transition-lines-946-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/Transition.kt)
 
 ## androidx.compose.animation.core Transition.kt source (lines 981–1015)
 

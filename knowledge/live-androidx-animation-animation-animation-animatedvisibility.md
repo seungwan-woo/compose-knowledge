@@ -92,12 +92,12 @@ sources:
        * [enter] and [exit]. In cases where the enter/exit animation needs to be completely customized,
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-163-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 163
     endLine: 197
-    sha256: 692fffe9f2d9e6120b1b8e01c006cf85a58528cc6a3ff0a066f775505a97facd
+    sha256: da17e68d09baffbe8c1744c402dacc610ee3af56cf4fa24614aaf759ac3411b2
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * [enter] and/or [exit] can be specified as [EnterTransition.None] and/or [ExitTransition.None] as
@@ -112,16 +112,16 @@ sources:
        * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
        * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
        * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
-       * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+       * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
        *
        * Here's an example of using [RowScope.AnimatedVisibility] in a [Row]:
        *
        * @sample androidx.compose.animation.samples.AnimatedFloatingActionButton
        * @param visible defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
        *   horizontally by default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
        *   horizontally by default
        * @param label A label to differentiate from other animations in Android Studio animation preview.
        * @param content Content to appear or disappear based on the value of [visible]
@@ -182,12 +182,12 @@ sources:
        * animations on shape, scale, color, etc. Custom enter/exit animations can be created using the
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-233-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 233
     endLine: 267
-    sha256: dae9221704b1df8983c3e7b6d122ed4da615853cc927044e7d1768b2d6110e02
+    sha256: e827f0b1b7829ab688f3551c193f9b7bf1539b13311863f2a6a41254910ad032
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * `Transition<EnterExitState>` object from the [AnimatedVisibilityScope] (i.e.
@@ -206,16 +206,16 @@ sources:
        * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
        * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
        * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
-       * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+       * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
        *
        * Here's an example of using [ColumnScope.AnimatedVisibility] in a [Column]:
        *
        * @sample androidx.compose.animation.samples.ColumnAnimatedVisibilitySample
        * @param visible defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
        *   vertically by default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
        *   vertically by default
        * @param label A label to differentiate from other animations in Android Studio animation preview.
        * @param content Content to appear or disappear based on the value of [visible]
@@ -316,12 +316,12 @@ sources:
        * [AnimatedVisibility] creates a custom [Layout] for its content. The size of the custom layout is
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-337-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 337
     endLine: 371
-    sha256: 4074fc23d442d0f645fbbab4f7929b58a21e3244d4e9a3d146aadfa86bbf5927
+    sha256: e4fed0b5cb78b57364a0d49314c4b94fa92b7a01deb9475ee2312e892ba19470
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * determined by the largest width and largest height of the children. All children will be aligned
@@ -341,9 +341,9 @@ sources:
        * @sample androidx.compose.animation.samples.AnimatedVisibilityLazyColumnSample
        * @param visibleState defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding by
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding by
        *   default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking by
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking by
        *   default
        * @param label A label to differentiate from other animations in Android Studio animation preview.
        * @param content Content to appear or disappear based on the value of [visibleState]
@@ -449,12 +449,12 @@ sources:
        *
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-405-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 405
     endLine: 439
-    sha256: 4942e0bbeaf789e6b3bc42e44001b4c133c3cb859a489ad76d3cd98a18165db3
+    sha256: f78705d68cdc4c97afc62be20e6eaa9c7c71ffdd4db8ba41ad5c4b460f863b54
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * Aside from these three types of [EnterTransition] and [ExitTransition], [AnimatedVisibility] also
@@ -478,9 +478,9 @@ sources:
        *
        * @param visibleState defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
        *   vertically by default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
        *   vertically by default
        * @param label A label to differentiate from other animations in Android Studio animation preview.
        * @param content Content to appear or disappear based on the value of [visibleState]
@@ -539,12 +539,12 @@ sources:
        * And the [exit] defaults to shrinking the content vertically with the bottom of the content being
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-475-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 475
     endLine: 503
-    sha256: 69380d0f6cc510b1fa557369d1ad192a40f2b83185495910ac02a615dfb0d9c7
+    sha256: 7defbd023cf50633a623e52a0cb269ba707870a37a783bfd91a95f1e17a64522
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * the leading edge while fading out. The expanding and shrinking will likely also animate the
@@ -572,18 +572,18 @@ sources:
        * @sample androidx.compose.animation.samples.AVColumnScopeWithMutableTransitionState
        * @param visibleState defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
        *   vertically by default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
        *   vertically by default
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-504-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 504
     endLine: 538
-    sha256: 1c9a26135bb63ee88cd64ec2e9d7fee6bbc08b70f9075f5786b7579aee0d6793
+    sha256: 2ecbf7df64cb4c8a905b1a8b559a5159bf1e9b13d7a1c9204233fe2770061d35
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param label A label to differentiate from other animations in Android Studio animation preview.
@@ -614,7 +614,7 @@ sources:
       /**
        * This extension function creates an [AnimatedVisibility] composable as a child Transition of the
        * given Transition. This means: 1) the enter/exit transition is now triggered by the provided
-       * [Transition]'s [targetState][Transition.targetState] change. When the targetState changes, the
+       * [Transition]'s [targetState][Transition.targetState] change. When the `targetState` changes, the
        * visibility will be derived using the [visible] lambda and [Transition.targetState]. 2) The
        * enter/exit transitions, as well as any custom enter/exit animations defined in
        * [AnimatedVisibility] are now hoisted to the parent Transition. The parent Transition will wait
@@ -662,12 +662,12 @@ sources:
        * while fading out (i.e. [fadeOut] + [shrinkOut]). The expanding and shrinking will likely also
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-568-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 568
     endLine: 602
-    sha256: aa852335e830fde2bee45f200c7cdb6bcc5eeb443ff409601d534263b3880b2a
+    sha256: fc9e5e82c551aef94d71b2f6d99609484bee764385d9d62960b5ff9fdecb0863
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * animate the parent and siblings if they rely on the size of appearing/disappearing content.
@@ -675,9 +675,9 @@ sources:
        * @sample androidx.compose.animation.samples.AddAnimatedVisibilityToGenericTransitionSample
        * @param visible defines whether the content should be visible based on transition state T
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
        *   vertically by default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
        *   vertically by default
        * @param content Content to appear or disappear based on the visibility derived from the
        *   [Transition.targetState] and the provided [visible] lambda
@@ -707,12 +707,12 @@ sources:
               mutableTransform = null,
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-603-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 603
     endLine: 635
-    sha256: 18d70a22cc9c38aa06b1323656e196e247b1a88dad6d8090a87175794c396124
+    sha256: 1abeb14571c12f4b08cd1bcd57ee8badc72678b7da5288a9bdc3b92e540b04ec
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               content = content,
@@ -726,10 +726,10 @@ sources:
        *
        * [modifier] modifier for the [Layout] created to contain the [content]
        *
-       * [enter] EnterTransition(s) used for the appearing animation, fading in while expanding vertically
+       * [enter] [EnterTransition]s used for the appearing animation, fading in while expanding vertically
        * by default
        *
-       * [exit] ExitTransition(s) used for the disappearing animation, fading out while shrinking
+       * [exit] [ExitTransition]s used for the disappearing animation, fading out while shrinking
        * vertically by default
        *
        * [mutableTransform] A block to control the visual transformations during the deferred phase (e.g.,
@@ -884,12 +884,12 @@ sources:
       }
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 71
     endLine: 98
-    sha256: 6f02d7f8a92154b54977530cfaa6ee35db75eb9b1973fe6625c8e4a01c754277
+    sha256: a3b35fb137652b4233834b57b146eeee86ab5078193df57fb376cc2017fb145c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * animations on shape, scale, color, etc. Custom enter/exit animations can be created using the
@@ -909,7 +909,7 @@ sources:
        * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
        * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
        * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
-       * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+       * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
        *
        * By default, the enter transition will be a combination of [fadeIn] and [expandIn] of the content
        * from the bottom end. And the exit transition will be shrinking the content towards the bottom end
@@ -1210,12 +1210,12 @@ sources:
           }
   - id: live-androidx-animation-animation-animation-animatedvisibility-lines-99-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt
     startLine: 99
     endLine: 133
-    sha256: 311087f2bbe5a26afb090084e13ae648fb099fa758282c9f7a4110b6d6fef70e
+    sha256: 3ca818b084bd769f5d38d75cf5c68feec5102c30f0f2d7cdeda251bafea78266
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * other using a custom enter/exit animation.
@@ -1228,9 +1228,9 @@ sources:
        * @sample androidx.compose.animation.samples.AnimatedVisibilityWithBooleanVisibleParamNoReceiver
        * @param visible defines whether the content should be visible
        * @param modifier modifier for the [Layout] created to contain the [content]
-       * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding by
+       * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding by
        *   default
-       * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking by
+       * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking by
        *   default
        * @param label A label to differentiate from other animations in Android Studio animation preview.
        * @param content Content to appear or disappear based on the value of [visible]
@@ -1671,16 +1671,16 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-1
  * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
  * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
  * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
- * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+ * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
  *
  * Here's an example of using [RowScope.AnimatedVisibility] in a [Row]:
  *
  * @sample androidx.compose.animation.samples.AnimatedFloatingActionButton
  * @param visible defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
  *   horizontally by default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
  *   horizontally by default
  * @param label A label to differentiate from other animations in Android Studio animation preview.
  * @param content Content to appear or disappear based on the value of [visible]
@@ -1695,7 +1695,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-1
  * @see AnimatedVisibilityScope
  */
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-163-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-163-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 198–232)
 
@@ -1755,16 +1755,16 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-1
  * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
  * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
  * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
- * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+ * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
  *
  * Here's an example of using [ColumnScope.AnimatedVisibility] in a [Column]:
  *
  * @sample androidx.compose.animation.samples.ColumnAnimatedVisibilitySample
  * @param visible defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
  *   vertically by default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
  *   vertically by default
  * @param label A label to differentiate from other animations in Android Studio animation preview.
  * @param content Content to appear or disappear based on the value of [visible]
@@ -1775,7 +1775,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-1
  * @see fadeOut
  * @see shrinkOut
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-233-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-233-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 268–302)
 
@@ -1875,9 +1875,9 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-3
  * @sample androidx.compose.animation.samples.AnimatedVisibilityLazyColumnSample
  * @param visibleState defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding by
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding by
  *   default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking by
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking by
  *   default
  * @param label A label to differentiate from other animations in Android Studio animation preview.
  * @param content Content to appear or disappear based on the value of [visibleState]
@@ -1894,7 +1894,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-3
 @Composable
 public fun AnimatedVisibility(
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-337-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-337-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 36–70)
 
@@ -1997,9 +1997,9 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-3
  *
  * @param visibleState defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
  *   vertically by default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
  *   vertically by default
  * @param label A label to differentiate from other animations in Android Studio animation preview.
  * @param content Content to appear or disappear based on the value of [visibleState]
@@ -2012,7 +2012,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-3
  * @see AnimatedVisibility
  * @see Transition.AnimatedVisibility
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-405-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-405-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 440–474)
 
@@ -2081,12 +2081,12 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-4
  * @sample androidx.compose.animation.samples.AVColumnScopeWithMutableTransitionState
  * @param visibleState defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
  *   vertically by default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
  *   vertically by default
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-475-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-475-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 504–538)
 
@@ -2118,7 +2118,7 @@ public fun ColumnScope.AnimatedVisibility(
 /**
  * This extension function creates an [AnimatedVisibility] composable as a child Transition of the
  * given Transition. This means: 1) the enter/exit transition is now triggered by the provided
- * [Transition]'s [targetState][Transition.targetState] change. When the targetState changes, the
+ * [Transition]'s [targetState][Transition.targetState] change. When the `targetState` changes, the
  * visibility will be derived using the [visible] lambda and [Transition.targetState]. 2) The
  * enter/exit transitions, as well as any custom enter/exit animations defined in
  * [AnimatedVisibility] are now hoisted to the parent Transition. The parent Transition will wait
@@ -2126,7 +2126,7 @@ public fun ColumnScope.AnimatedVisibility(
  * [Transition.targetState]), and subsequently removes the content in the exit case.
  *
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-504-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-504-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 539–567)
 
@@ -2169,9 +2169,9 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-5
  * @sample androidx.compose.animation.samples.AddAnimatedVisibilityToGenericTransitionSample
  * @param visible defines whether the content should be visible based on transition state T
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding
  *   vertically by default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking
  *   vertically by default
  * @param content Content to appear or disappear based on the visibility derived from the
  *   [Transition.targetState] and the provided [visible] lambda
@@ -2200,7 +2200,7 @@ public fun <T> Transition<T>.AnimatedVisibility(
         exit = exit,
         mutableTransform = null,
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-568-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-568-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 603–635)
 
@@ -2215,10 +2215,10 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-5
  *
  * [modifier] modifier for the [Layout] created to contain the [content]
  *
- * [enter] EnterTransition(s) used for the appearing animation, fading in while expanding vertically
+ * [enter] [EnterTransition]s used for the appearing animation, fading in while expanding vertically
  * by default
  *
- * [exit] ExitTransition(s) used for the disappearing animation, fading out while shrinking
+ * [exit] [ExitTransition]s used for the disappearing animation, fading out while shrinking
  * vertically by default
  *
  * [mutableTransform] A block to control the visual transformations during the deferred phase (e.g.,
@@ -2238,7 +2238,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-5
  * property (e.g. `slideOut` is missing), that property will sustain its last manual value until the
  * entire transition completes. While in the deferred phase, entering content remains in the
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-603-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-603-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 636–670)
 
@@ -2379,7 +2379,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-7
  * __Note__: Once the exit transition is finished, the [content] composable will be removed from the
  * tree, and disposed. If there's a need to observe the state change of the enter/exit transition
  * and follow up additional action (e.g. remove data, sequential animation, etc), consider the
- * AnimatedVisibility API variant that takes a [MutableTransitionState] parameter.
+ * [AnimatedVisibility] API variant that takes a [MutableTransitionState] parameter.
  *
  * By default, the enter transition will be a combination of [fadeIn] and [expandIn] of the content
  * from the bottom end. And the exit transition will be shrinking the content towards the bottom end
@@ -2391,7 +2391,7 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-7
  *
  * Here are two examples of [AnimatedVisibility]: one using the built-in enter/exit transition, the
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
 
 ## androidx.compose.animation AnimatedVisibility.kt source (lines 741–775)
 
@@ -2659,9 +2659,9 @@ Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-9
  * @sample androidx.compose.animation.samples.AnimatedVisibilityWithBooleanVisibleParamNoReceiver
  * @param visible defines whether the content should be visible
  * @param modifier modifier for the [Layout] created to contain the [content]
- * @param enter EnterTransition(s) used for the appearing animation, fading in while expanding by
+ * @param enter [EnterTransition]s used for the appearing animation, fading in while expanding by
  *   default
- * @param exit ExitTransition(s) used for the disappearing animation, fading out while shrinking by
+ * @param exit [ExitTransition]s used for the disappearing animation, fading out while shrinking by
  *   default
  * @param label A label to differentiate from other animations in Android Studio animation preview.
  * @param content Content to appear or disappear based on the value of [visible]
@@ -2685,4 +2685,4 @@ public fun AnimatedVisibility(
 ) {
     val transition = updateTransition(visible, label)
 
-Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-99-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)
+Sources: [live-androidx-animation-animation-animation-animatedvisibility-lines-99-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedVisibility.kt)

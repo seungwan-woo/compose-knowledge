@@ -8,9 +8,9 @@ tags:
 sources:
   - id: live-compose-guide-testing-semantics-additional-resources-source
     kind: guide
-    resource: https://developer.android.com/develop/ui/compose/testing/semantics#additional_resources
-    revision: web:compose-guide-testing-semantics:content@sha256:b5f1beff7fab85aea6460957c30969e66b4b481204779c44fd93905039c26131
-    sha256: cf0eb97731b603404aa1be66d9042d2d0bd9a50c31f919d443ed9f1865498c81
+    resource: https://developer.android.com/develop/ui/compose/testing/semantics#additional-resources
+    revision: web:compose-guide-testing-semantics:content@sha256:0a97a534cb3795dff1a79e86c8d227f1d8013c9060feb6702078c02a263e29f0
+    sha256: bb09e02da3191b7425c2246caa628e424a294ab6199108503fa82a96d74ee6a1
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
@@ -19,13 +19,13 @@ sources:
 
       Local tests: You can run some tests locally, on your own workstation.
 
-      Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+      Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
       Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-      Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+      Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-      Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+      Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
   - id: live-compose-guide-testing-semantics-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/semantics#main-content
@@ -54,7 +54,7 @@ compose:
   fqn: androidx.compose.ui.test
   sections:
     - id: live-compose-guide-testing-semantics-additional-resources
-      title: Additional Resources
+      title: Additional resources
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-test
@@ -77,7 +77,7 @@ compose:
 
 Public source: https://developer.android.com/develop/ui/compose/testing/semantics
 
-## Additional Resources
+## Additional resources
 
 Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
 
@@ -85,15 +85,15 @@ Fundamentals of testing: Learn more about the core concepts behind testing an An
 
 Local tests: You can run some tests locally, on your own workstation.
 
-Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
 Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
 
-Sources: [live-compose-guide-testing-semantics-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/semantics#additional_resources)
+Sources: [live-compose-guide-testing-semantics-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/semantics#additional-resources)
 
 ## Introduction
 

@@ -849,12 +849,12 @@ sources:
           }
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 561
     endLine: 595
-    sha256: 6cba94dde38a93173cda7758300aab49de3e4531ebe1bea0efa0e55f8eca8c48
+    sha256: 707ad4b8d7baf17b28ff0b34fa70d415fb9a9fe15bdbe26121d1b06cb40e91e3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           /**
@@ -873,7 +873,7 @@ sources:
 
           /**
            * Adds an [Easing] for the interval started with the just provided timestamp. For example: 0f
-           * at 50 using LinearEasing
+           * at 50 using [LinearEasing]
            *
            * @sample androidx.compose.animation.core.samples.KeyframesBuilderWithEasing
            * @param easing [Easing] to be used for the next interval.
@@ -1074,12 +1074,12 @@ sources:
                   durationMillis = config.durationMillis,
   - id: live-androidx-animation-animation-core-animation-core-animationspec-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt
     startLine: 71
     endLine: 105
-    sha256: bbecd8ebc5d998ba6b76da067742487a519fa8cd3e9040a674adc01944617bb4
+    sha256: 50e59538f209d8d8328214cf69ba1c33d3978ea447bb686656600df05f7b4cc6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           public fun <V : AnimationVector> vectorize(
@@ -1101,7 +1101,7 @@ sources:
       }
 
       /**
-       * Creates a TweenSpec configured with the given duration, delay, and easing curve.
+       * Creates a [TweenSpec] configured with the given duration, delay, and easing curve.
        *
        * @param durationMillis duration of the [VectorizedTweenSpec] animation.
        * @param delay the number of milliseconds the animation waits before starting, 0 by default.
@@ -2695,7 +2695,7 @@ Sources: [live-androidx-animation-animation-core-animation-core-animationspec-li
 
     /**
      * Adds an [Easing] for the interval started with the just provided timestamp. For example: 0f
-     * at 50 using LinearEasing
+     * at 50 using [LinearEasing]
      *
      * @sample androidx.compose.animation.core.samples.KeyframesBuilderWithEasing
      * @param easing [Easing] to be used for the next interval.
@@ -2715,7 +2715,7 @@ public sealed class KeyframeBaseEntity<T>(internal val value: T, internal var ea
 
 /**
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-561-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 596–630)
 
@@ -2898,7 +2898,7 @@ public interface FiniteAnimationSpec<T> : AnimationSpec<T> {
 }
 
 /**
- * Creates a TweenSpec configured with the given duration, delay, and easing curve.
+ * Creates a [TweenSpec] configured with the given duration, delay, and easing curve.
  *
  * @param durationMillis duration of the [VectorizedTweenSpec] animation.
  * @param delay the number of milliseconds the animation waits before starting, 0 by default.
@@ -2915,7 +2915,7 @@ public class TweenSpec<T>(
         converter: TwoWayConverter<T, V>
     ): VectorizedTweenSpec<V> = VectorizedTweenSpec<V>(durationMillis, delay, easing)
 
-Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
+Sources: [live-androidx-animation-animation-core-animation-core-animationspec-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation-core/src/commonMain/kotlin/androidx/compose/animation/core/AnimationSpec.kt)
 
 ## androidx.compose.animation.core AnimationSpec.kt source (lines 736–770)
 

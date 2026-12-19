@@ -451,14 +451,14 @@ sources:
               while (true) {
   - id: live-kotlin-coroutines-cancellation-guide-lines-414-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: docs/topics/coroutines-cancellation.md
     startLine: 414
     endLine: 448
-    sha256: 0ebc3bc99291d4a09ee04f21d43b0e62b97183096b7aa7ca1e2efcfbde9c03eb
+    sha256: c0ad8c40bcf2a7c388934607ba992e262a499bf7c76062a3982ff7cc15f530f7
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2
+    excerpt: |2-
                   val line = withContext(Dispatchers.IO) {
                       reader.readLine()
                   }
@@ -484,31 +484,27 @@ sources:
 
       ### Run non-cancelable blocks
 
-      You can prevent cancellation from affecting certain parts of a coroutine.
-      To do so, pass [`NonCancellable`](https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-non-cancellable/) as an argument to the `withContext()` coroutine builder function.
+      You can prevent cancellation from affecting certain parts of a coroutine using the [`nonCancellable`](https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/non-cancellable.html) function.
 
-      > Avoid using `NonCancellable` with other coroutine builders like `.launch()` or `.async()`. Doing so disrupts structured concurrency by breaking the parent-child relationship.
-      >
-      {style="warning"}
-
-      `NonCancellable` is useful when you need to ensure that certain operations, such as closing resources with a suspending `close()` function,
+      `nonCancellable` is useful when you need to ensure that certain operations, such as closing resources with a suspending `close()` function,
       complete even if the coroutine is canceled before they finish.
-  - id: live-kotlin-coroutines-cancellation-guide-lines-449-source
-    kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
-    path: docs/topics/coroutines-cancellation.md
-    startLine: 449
-    endLine: 483
-    sha256: d58ba3350dfa5564936bf38c4f0e7eac47318e2e7d1c5c66746dfcb3b55373b5
-    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |-
+
       Here's an example:
 
       ```kotlin
       import kotlinx.coroutines.*
       import kotlin.time.Duration.Companion.milliseconds
-
+  - id: live-kotlin-coroutines-cancellation-guide-lines-449-source
+    kind: code
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
+    path: docs/topics/coroutines-cancellation.md
+    startLine: 449
+    endLine: 483
+    sha256: 9a88c22552f1f93a0c343e89a4cc92c127446fc0e6591ce569bc0bce3935a8d8
+    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
+    excerpt: |-
+      
       //sampleStart
       val serviceStarted = CompletableDeferred<Unit>()
 
@@ -530,29 +526,29 @@ sources:
                   try {
                       awaitCancellation()
                   } finally {
-                      withContext(NonCancellable) {
-                          // Without withContext(NonCancellable),
+                      nonCancellable {
+                          // Without nonCancellable,
                           // this function doesn't complete because the coroutine is canceled
                           shutdownServiceAndWait()
                       }
                   }
               }
               serviceStarted.await()
-  - id: live-kotlin-coroutines-cancellation-guide-lines-484-source
-    kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
-    path: docs/topics/coroutines-cancellation.md
-    startLine: 484
-    endLine: 518
-    sha256: 45f1985f424ab81320b5398961c167a65510447c7422ad56cacd268f2ad6c39a
-    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2-
               childJob.cancel()
           }
           println("Exiting the program")
       }
       //sampleEnd
+  - id: live-kotlin-coroutines-cancellation-guide-lines-484-source
+    kind: code
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
+    path: docs/topics/coroutines-cancellation.md
+    startLine: 484
+    endLine: 518
+    sha256: 3df267986ecd0036fc700ae8d2d8a5952c225d12576550bd041be60ed289a0ad
+    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
+    excerpt: |-
       ```
       {kotlin-runnable="true" id="noncancellable-blocks-example"}
 
@@ -583,21 +579,21 @@ sources:
       suspend fun fastOperation(): String {
           try {
               delay(15.milliseconds)
-  - id: live-kotlin-coroutines-cancellation-guide-lines-519-source
-    kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
-    path: docs/topics/coroutines-cancellation.md
-    startLine: 519
-    endLine: 543
-    sha256: 6023380b0660d3ea8f1b6844edce9f9cdd6eda2b15c98a614e2d99ffbaaf7ae6
-    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2
               return "B"
           } catch (e: CancellationException) {
               println("The fast operation has been canceled: $e")
               throw e
           }
+  - id: live-kotlin-coroutines-cancellation-guide-lines-519-source
+    kind: code
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
+    path: docs/topics/coroutines-cancellation.md
+    startLine: 519
+    endLine: 538
+    sha256: 1cf5f0e157c611009b2fef5ce196545468541a6b676ebb34ab2c6dd8cb3c6c8d
+    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
+    excerpt: |
       }
 
       suspend fun main() {
@@ -839,9 +835,8 @@ compose:
         - live-kotlin-coroutines-cancellation-guide-lines-484-source
       relatedIds: []
     - id: live-kotlin-coroutines-cancellation-guide-lines-519
-      title: Kotlin coroutine cancellation (lines 519–543)
-      aliases:
-        - kotlinx.coroutines.CancellationException
+      title: Kotlin coroutine cancellation (lines 519–538)
+      aliases: []
       requires:
         - artifact: org.jetbrains.kotlinx:kotlinx-coroutines-core
           version: null
@@ -1294,26 +1289,21 @@ In this example, storing the `BufferedReader` in a variable and closing it in th
 
 ### Run non-cancelable blocks
 
-You can prevent cancellation from affecting certain parts of a coroutine.
-To do so, pass [`NonCancellable`](https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/-non-cancellable/) as an argument to the `withContext()` coroutine builder function.
+You can prevent cancellation from affecting certain parts of a coroutine using the [`nonCancellable`](https://kotlinlang.org/api/kotlinx.coroutines/kotlinx-coroutines-core/kotlinx.coroutines/non-cancellable.html) function.
 
-> Avoid using `NonCancellable` with other coroutine builders like `.launch()` or `.async()`. Doing so disrupts structured concurrency by breaking the parent-child relationship.
->
-{style="warning"}
-
-`NonCancellable` is useful when you need to ensure that certain operations, such as closing resources with a suspending `close()` function,
+`nonCancellable` is useful when you need to ensure that certain operations, such as closing resources with a suspending `close()` function,
 complete even if the coroutine is canceled before they finish.
-
-
-Sources: [live-kotlin-coroutines-cancellation-guide-lines-414-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md)
-
-## Kotlin coroutine cancellation (lines 449–483)
 
 Here's an example:
 
 ```kotlin
 import kotlinx.coroutines.*
 import kotlin.time.Duration.Companion.milliseconds
+
+Sources: [live-kotlin-coroutines-cancellation-guide-lines-414-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md)
+
+## Kotlin coroutine cancellation (lines 449–483)
+
 
 //sampleStart
 val serviceStarted = CompletableDeferred<Unit>()
@@ -1336,24 +1326,24 @@ suspend fun main() {
             try {
                 awaitCancellation()
             } finally {
-                withContext(NonCancellable) {
-                    // Without withContext(NonCancellable),
+                nonCancellable {
+                    // Without nonCancellable,
                     // this function doesn't complete because the coroutine is canceled
                     shutdownServiceAndWait()
                 }
             }
         }
         serviceStarted.await()
-
-Sources: [live-kotlin-coroutines-cancellation-guide-lines-449-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md)
-
-## Kotlin coroutine cancellation (lines 484–518)
-
         childJob.cancel()
     }
     println("Exiting the program")
 }
 //sampleEnd
+
+Sources: [live-kotlin-coroutines-cancellation-guide-lines-449-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md)
+
+## Kotlin coroutine cancellation (lines 484–518)
+
 ```
 {kotlin-runnable="true" id="noncancellable-blocks-example"}
 
@@ -1384,16 +1374,16 @@ suspend fun slowOperation(): String {
 suspend fun fastOperation(): String {
     try {
         delay(15.milliseconds)
-
-Sources: [live-kotlin-coroutines-cancellation-guide-lines-484-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md)
-
-## Kotlin coroutine cancellation (lines 519–543)
-
         return "B"
     } catch (e: CancellationException) {
         println("The fast operation has been canceled: $e")
         throw e
     }
+
+Sources: [live-kotlin-coroutines-cancellation-guide-lines-484-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md)
+
+## Kotlin coroutine cancellation (lines 519–538)
+
 }
 
 suspend fun main() {
@@ -1415,7 +1405,7 @@ suspend fun main() {
 If the timeout exceeds the specified `Duration`, `withTimeoutOrNull()` returns `null`.
 
 
-Sources: [live-kotlin-coroutines-cancellation-guide-lines-519-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/docs/topics/coroutines-cancellation.md)
+Sources: [live-kotlin-coroutines-cancellation-guide-lines-519-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/docs/topics/coroutines-cancellation.md)
 
 ## Kotlin coroutine cancellation (lines 64–98)
 

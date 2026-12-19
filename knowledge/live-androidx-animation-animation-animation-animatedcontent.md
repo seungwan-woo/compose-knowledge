@@ -53,12 +53,12 @@ sources:
       import androidx.compose.animation.core.VisibilityThreshold
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-1000-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 1000
     endLine: 1034
-    sha256: 4cc405bcf284d4c2c641f05484597c702e1eb213caa1f00c22ac1d77f386034c
+    sha256: e0b4fcc64bf06f0ab38d2ecaa3d35b7f4b631cf2d46bd644798f579882011d46
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           content: @Composable() AnimatedContentScope.(targetState: S) -> Unit,
@@ -78,12 +78,12 @@ sources:
        * [Transition.targetState] changes. Its [content] for different target states is defined in a
        * mapping between a target state and a composable function.
        *
-       * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+       * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
        * account in deciding what composable function to return as the content for that state. This is
        * critical to ensure a successful lookup of all the incoming and outgoing content during content
        * transform.
        *
-       * When [Transition.targetState] changes, content for both new and previous targetState will be
+       * When [Transition.targetState] changes, content for both new and previous [targetState] will be
        * looked up through the [content] lambda. They will go through a [ContentTransform] so that the new
        * target content can be animated in while the initial content animates out. Meanwhile the container
        * will animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -93,7 +93,7 @@ sources:
        * treated as target state change, consider defining a mapping between [Transition.targetState] and
        * a key in [contentKey]. As a result, transitions will be triggered when the resulting key changes.
        * In other words, there will be no animation when switching between [Transition.targetState]s that
-       * share the same key. By default, the key will be the same as the targetState object.
+       * share the same key. By default, the key will be the same as the [targetState] object.
        *
        * @param modifier is applied to the Layout created by [AnimatedContent], which houses all the
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-1035-source
@@ -137,17 +137,17 @@ sources:
        *
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 106
     endLine: 140
-    sha256: 9d7d4d8b61743f96c995f14e19d22882876838b93b9398c7ed01af1007c54eac
+    sha256: fd990fef73d3d64b05c6466cb1a6f373d93167196fb3e4757aff27f4636b51d6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * As a result, transitions will be triggered when the resulting key changes. In other words, there
        * will be no animation when switching between [targetState]s that share the same key. By default,
-       * the key will be the same as the targetState object.
+       * the key will be the same as the [targetState] object.
        *
        * By default, the [ContentTransform] will be a delayed [fadeIn] of the target content and a delayed
        * [scaleIn] [togetherWith] a [fadeOut] of the initial content, using a [SizeTransform] to animate
@@ -162,7 +162,7 @@ sources:
        * and [zOrder][ContentTransform.targetContentZIndex]. By default, [contentAlignment] aligns all
        * content to [Alignment.TopStart], and the `zIndex` for all the content is 0f. __Note__: The target
        * content will always be placed last, therefore it will be on top of all the other content unless
-       * zIndex is specified.
+       * `zIndex` is specified.
        *
        * Different content in [AnimatedContent] will have access to their own [AnimatedContentScope]. This
        * allows content to define more local enter/exit transitions via
@@ -903,12 +903,12 @@ sources:
        *   clipped to the animated size. Both can be customized by supplying a different [SizeTransform].
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-202-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 202
     endLine: 236
-    sha256: 086673d1eec53d068e9335a882b7d9d39db8828686bb3cff37792e87a5bafa79
+    sha256: d8d9ed714dc2147b6e21077848057cc234c6f22977666edef0c4881d8366e6e5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        *   If no size animation is desired, [sizeTransform] can be set to `null`.
@@ -925,9 +925,9 @@ sources:
           sizeTransform: SizeTransform? = AnimatedContentDefaults.SizeTransform,
       ) {
           /**
-           * This describes the zIndex of the new target content as it enters the container. It defaults
-           * to 0f. Content with higher zIndex will be drawn over lower `zIndex`ed content. Among content
-           * with the same index, the target content will be placed on top.
+           * This describes the `zIndex` of the new target content as it enters the container. It defaults
+           * to 0f. Content with higher `zIndex` will be drawn over lower `zIndex`ed content. Among
+           * content with the same index, the target content will be placed on top.
            */
           public var targetContentZIndex: Float by mutableFloatStateOf(targetContentZIndex)
 
@@ -1623,12 +1623,12 @@ sources:
                   val placeable = lookaheadPlaceable!!
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 71
     endLine: 105
-    sha256: 50f1b1dc7cf92882a21e385838e701ba6f56945fefa95ac738483f03d257f60f
+    sha256: 786b7fdb32ab181b6eb5d58a8dcd7a8d5f25e7edfe2bfa85413af4a63f4097ad
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       import androidx.compose.ui.unit.Constraints
@@ -1653,12 +1653,12 @@ sources:
        * changes. Its [content] for different target states is defined in a mapping between a target state
        * and a composable function.
        *
-       * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+       * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
        * account in deciding what composable function to return as the content for that state. This is
        * critical to ensure a successful lookup of all the incoming and outgoing content during content
        * transform.
        *
-       * When [targetState] changes, content for both new and previous targetState will be looked up
+       * When [targetState] changes, content for both new and previous [targetState] will be looked up
        * through the [content] lambda. They will go through a [ContentTransform] so that the new target
        * content can be animated in while the initial content animates out. Meanwhile the container will
        * animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -1938,24 +1938,24 @@ sources:
       /**
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-937-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 937
     endLine: 965
-    sha256: 5d6463eadac2b34fcd94caff831e7c1e799f6ab209166c7243a5c5592181185c
+    sha256: 9455266086281aa9e972f785a8b564f43d985d39c8a2546aea4d15bd60733f6d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * [AnimatedContent] is a container that automatically animates its content when
        * [Transition.targetState] changes. Its [content] for different target states is defined in a
        * mapping between a target state and a composable function.
        *
-       * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+       * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
        * account in deciding what composable function to return as the content for that state. This is
        * critical to ensure a successful lookup of all the incoming and outgoing content during content
        * transform.
        *
-       * When [Transition.targetState] changes, content for both new and previous targetState will be
+       * When [Transition.targetState] changes, content for both new and previous [targetState] will be
        * looked up through the [content] lambda. They will go through a [ContentTransform] so that the new
        * target content can be animated in while the initial content animates out. Meanwhile the container
        * will animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -1965,7 +1965,7 @@ sources:
        * treated as target state change, consider defining a mapping between [Transition.targetState] and
        * a key in [contentKey]. As a result, transitions will be triggered when the resulting key changes.
        * In other words, there will be no animation when switching between [Transition.targetState]s that
-       * share the same key. By default, the key will be the same as the targetState object.
+       * share the same key. By default, the key will be the same as the [targetState] object.
        *
        * By default, the [ContentTransform] will be a delayed [fadeIn] of the target content and a delayed
        * [scaleIn] [togetherWith] a [fadeOut] of the initial content, using a [SizeTransform] to animate
@@ -1977,12 +1977,12 @@ sources:
        * However, during the transient content transform, there will be more than one sets of content
   - id: live-androidx-animation-animation-animation-animatedcontent-lines-966-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
-    revision: d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b
+    resource: https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
+    revision: 2a557f0e20dbad3033b81022a291279effeead1d
     path: compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt
     startLine: 966
     endLine: 999
-    sha256: eb5e24f2fc526a4fd41a37663e270f10d0798bbc0dce75655a66bdfda6efd2d1
+    sha256: 842d5a7f67e2ef34686cec8bb9176632f39493c3addbf61e20a04ac380b75ba3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * present in the [AnimatedContent] container. It may be sometimes desired to define the positional
@@ -1990,7 +1990,7 @@ sources:
        * [contentAlignment] and [zOrder][ContentTransform.targetContentZIndex]. By default,
        * [contentAlignment] aligns all content to [Alignment.TopStart], and the `zIndex` for all the
        * content is 0f. __Note__: The target content will always be placed last, therefore it will be on
-       * top of all the other content unless zIndex is specified.
+       * top of all the other content unless `zIndex` is specified.
        *
        * Different content in [AnimatedContent] will have access to their own [AnimatedContentScope]. This
        * allows content to define more local enter/exit transitions via
@@ -2605,12 +2605,12 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1-so
  * [Transition.targetState] changes. Its [content] for different target states is defined in a
  * mapping between a target state and a composable function.
  *
- * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+ * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
  * account in deciding what composable function to return as the content for that state. This is
  * critical to ensure a successful lookup of all the incoming and outgoing content during content
  * transform.
  *
- * When [Transition.targetState] changes, content for both new and previous targetState will be
+ * When [Transition.targetState] changes, content for both new and previous [targetState] will be
  * looked up through the [content] lambda. They will go through a [ContentTransform] so that the new
  * target content can be animated in while the initial content animates out. Meanwhile the container
  * will animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -2620,11 +2620,11 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1-so
  * treated as target state change, consider defining a mapping between [Transition.targetState] and
  * a key in [contentKey]. As a result, transitions will be triggered when the resulting key changes.
  * In other words, there will be no animation when switching between [Transition.targetState]s that
- * share the same key. By default, the key will be the same as the targetState object.
+ * share the same key. By default, the key will be the same as the [targetState] object.
  *
  * @param modifier is applied to the Layout created by [AnimatedContent], which houses all the
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1000-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1000-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 1035–1063)
 
@@ -2664,7 +2664,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1035
 
  * As a result, transitions will be triggered when the resulting key changes. In other words, there
  * will be no animation when switching between [targetState]s that share the same key. By default,
- * the key will be the same as the targetState object.
+ * the key will be the same as the [targetState] object.
  *
  * By default, the [ContentTransform] will be a delayed [fadeIn] of the target content and a delayed
  * [scaleIn] [togetherWith] a [fadeOut] of the initial content, using a [SizeTransform] to animate
@@ -2679,7 +2679,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1035
  * and [zOrder][ContentTransform.targetContentZIndex]. By default, [contentAlignment] aligns all
  * content to [Alignment.TopStart], and the `zIndex` for all the content is 0f. __Note__: The target
  * content will always be placed last, therefore it will be on top of all the other content unless
- * zIndex is specified.
+ * `zIndex` is specified.
  *
  * Different content in [AnimatedContent] will have access to their own [AnimatedContentScope]. This
  * allows content to define more local enter/exit transitions via
@@ -2698,7 +2698,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-1035
  * @see AnimatedContentScope
  */
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 1064–1098)
 
@@ -3355,9 +3355,9 @@ public class ContentTransform(
     sizeTransform: SizeTransform? = AnimatedContentDefaults.SizeTransform,
 ) {
     /**
-     * This describes the zIndex of the new target content as it enters the container. It defaults
-     * to 0f. Content with higher zIndex will be drawn over lower `zIndex`ed content. Among content
-     * with the same index, the target content will be placed on top.
+     * This describes the `zIndex` of the new target content as it enters the container. It defaults
+     * to 0f. Content with higher `zIndex` will be drawn over lower `zIndex`ed content. Among
+     * content with the same index, the target content will be placed on top.
      */
     public var targetContentZIndex: Float by mutableFloatStateOf(targetContentZIndex)
 
@@ -3377,7 +3377,7 @@ internal fun ContentTransform.toDebugString(): String {
         "initialContentExit=$initialContentExit, " +
         "targetContentZIndex=$targetContentZIndex, " +
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-202-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-202-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 237–271)
 
@@ -4003,12 +4003,12 @@ private inline fun animatedContentDebug(message: () -> String) {
  * changes. Its [content] for different target states is defined in a mapping between a target state
  * and a composable function.
  *
- * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+ * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
  * account in deciding what composable function to return as the content for that state. This is
  * critical to ensure a successful lookup of all the incoming and outgoing content during content
  * transform.
  *
- * When [targetState] changes, content for both new and previous targetState will be looked up
+ * When [targetState] changes, content for both new and previous [targetState] will be looked up
  * through the [content] lambda. They will go through a [ContentTransform] so that the new target
  * content can be animated in while the initial content animates out. Meanwhile the container will
  * animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -4017,7 +4017,7 @@ private inline fun animatedContentDebug(message: () -> String) {
  * If [targetState] is expected to mutate frequently and not all mutations should be treated as
  * target state change, consider defining a mapping between [targetState] and a key in [contentKey].
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 727–761)
 
@@ -4265,12 +4265,12 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-902-
  * [Transition.targetState] changes. Its [content] for different target states is defined in a
  * mapping between a target state and a composable function.
  *
- * **IMPORTANT**: The targetState parameter for the [content] lambda should *always* be taken into
+ * **IMPORTANT**: The `targetState` parameter for the [content] lambda should *always* be taken into
  * account in deciding what composable function to return as the content for that state. This is
  * critical to ensure a successful lookup of all the incoming and outgoing content during content
  * transform.
  *
- * When [Transition.targetState] changes, content for both new and previous targetState will be
+ * When [Transition.targetState] changes, content for both new and previous [targetState] will be
  * looked up through the [content] lambda. They will go through a [ContentTransform] so that the new
  * target content can be animated in while the initial content animates out. Meanwhile the container
  * will animate its size as needed to accommodate the new content, unless [SizeTransform] is set to
@@ -4280,7 +4280,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-902-
  * treated as target state change, consider defining a mapping between [Transition.targetState] and
  * a key in [contentKey]. As a result, transitions will be triggered when the resulting key changes.
  * In other words, there will be no animation when switching between [Transition.targetState]s that
- * share the same key. By default, the key will be the same as the targetState object.
+ * share the same key. By default, the key will be the same as the [targetState] object.
  *
  * By default, the [ContentTransform] will be a delayed [fadeIn] of the target content and a delayed
  * [scaleIn] [togetherWith] a [fadeOut] of the initial content, using a [SizeTransform] to animate
@@ -4291,7 +4291,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-902-
  * [AnimatedContent] displays only the content for [Transition.targetState] when not animating.
  * However, during the transient content transform, there will be more than one sets of content
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-937-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-937-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
 
 ## androidx.compose.animation AnimatedContent.kt source (lines 966–999)
 
@@ -4300,7 +4300,7 @@ Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-937-
  * [contentAlignment] and [zOrder][ContentTransform.targetContentZIndex]. By default,
  * [contentAlignment] aligns all content to [Alignment.TopStart], and the `zIndex` for all the
  * content is 0f. __Note__: The target content will always be placed last, therefore it will be on
- * top of all the other content unless zIndex is specified.
+ * top of all the other content unless `zIndex` is specified.
  *
  * Different content in [AnimatedContent] will have access to their own [AnimatedContentScope]. This
  * allows content to define more local enter/exit transitions via
@@ -4330,4 +4330,4 @@ public fun <S> Transition<S>.AnimatedContent(
     contentAlignment: Alignment = Alignment.TopStart,
     contentKey: (targetState: S) -> Any? = { it },
 
-Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-966-source](https://android.googlesource.com/platform/frameworks/support/+/d605d9e9fa4c9f80b2c06ebdfcaf7bd2a74b003b/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)
+Sources: [live-androidx-animation-animation-animation-animatedcontent-lines-966-source](https://android.googlesource.com/platform/frameworks/support/+/2a557f0e20dbad3033b81022a291279effeead1d/compose/animation/animation/src/commonMain/kotlin/androidx/compose/animation/AnimatedContent.kt)

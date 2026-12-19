@@ -6,37 +6,6 @@ tags:
   - Compose
   - Android
 sources:
-  - id: contract-coroutine-normal-child-cancellation-source
-    kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: 8de702c6c9d4767607f43e6228825c60ae1c6841
-    path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    startLine: 378
-    endLine: 383
-    sha256: 1cf39772b10fa72022f267e3be476ce5d5cae71fcad8f96fb39db46b482296ab
-    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2-
-       * If several coroutines fail with non-[CancellationException] exceptions,
-       * the first observed failure will be propagated, and the rest will be attached to it as
-       * [suppressed exceptions][Throwable.suppressedExceptions].
-       *
-       * Failing with a [CancellationException] only cancels the coroutine itself and its children.
-       * It does not affect the parent or sibling coroutines and is not considered a failure.
-  - id: contract-coroutine-parent-scope-lifetime-source
-    kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: 8de702c6c9d4767607f43e6228825c60ae1c6841
-    path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    startLine: 22
-    endLine: 26
-    sha256: 2ec8ca69296b20fe7fc0523db3074dd89320f3831efc42eca5e098deeb1b552a
-    license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2-
-       * A set of rules called "structured concurrency" ensures that the lifecycles of children
-       * are nested inside the lifecycles of their parent scopes.
-       * For example, if a scope is cancelled, all coroutines in it are cancelled too, and the scope itself
-       * cannot be completed until all its children are completed.
-       * See a more detailed explanation of structured concurrency in a separate section below.
   - id: live-kotlin-coroutines-coroutine-scope-lines-1-source
     kind: code
     resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
@@ -219,19 +188,18 @@ sources:
        *
   - id: live-kotlin-coroutines-coroutine-scope-lines-1086-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1086
     endLine: 1120
-    sha256: ba71c44cbcc165d84a361cedf1af9a2cb6f7aaff3e40a5ccea87b5370e512527
+    sha256: 9cbfaf915816e3111e16c65dabab99740d503893539578971eccf2688da7c9d8
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
        *     }
        * }
        * ```
        */
-      @Suppress("FunctionName")
       public fun CoroutineScope(context: CoroutineContext): CoroutineScope =
           ContextScope(if (context[Job] != null) context else context + Job())
 
@@ -262,17 +230,17 @@ sources:
        *
        *     override fun close() {
        *         // the computations should all stop running
+       *         scope.cancel()
   - id: live-kotlin-coroutines-coroutine-scope-lines-1121-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1121
     endLine: 1155
-    sha256: f9833c001630a6c19f4fd3e299a0f69c8b3314170faf5cd3369441fdaaddcc89
+    sha256: 4ed5968e95138cc4e5ff62e0a324d80dabeb1c047a819c3298aadff0076f8dbb
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *         scope.cancel()
        *     }
        * ```
        *
@@ -307,17 +275,17 @@ sources:
        *         val userRequest = getUserRequest()
        *         if (userRequest == TERMINATE) {
        *             parentScope.cancel()
+       *         }
   - id: live-kotlin-coroutines-coroutine-scope-lines-1156-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1156
     endLine: 1190
-    sha256: 3302e27cdd4b51c49bbf7795229bb492e2458d9780c0313460ad1cdf90223751
+    sha256: 67256ef9f9bdb04c4bf0acd28ee4a46f69ffcd421e953ccd1dd050543dd3b0f5
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *         }
        *         // Do something with the request
        *         // ...
        *     }
@@ -352,17 +320,17 @@ sources:
        * will output
        *
        * ```
+       * Will be printed anyway!
   - id: live-kotlin-coroutines-coroutine-scope-lines-1191-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1191
     endLine: 1225
-    sha256: b68b4110b14ef7ca7ae972b652e2c44200db2763b5fd1bd23e09303b8e2b8314
+    sha256: 86d55fa183dde3b29dca8dd23255b222a2d95127ecb0e9ae7b35a17a509d4d14
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       * Will be printed anyway!
        * The scope was cancelled (the parent coroutine is still active: true)
        * ```
        *
@@ -397,17 +365,17 @@ sources:
        * when trying to [await][Deferred.await] a [Deferred][kotlinx.coroutines.Deferred] that has not yet completed.
        *
        * Sometimes, a coroutine does not need to perform suspending operations but still wants to be cooperative
+       * and respect cancellation.
   - id: live-kotlin-coroutines-coroutine-scope-lines-1226-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1226
     endLine: 1260
-    sha256: df4706249ffb83731a3cf2b3c2cdbe4d354b01cde71da9d3a6f244e946d732a3
+    sha256: 128af5b70103610fd47b64a02f58e5b72eee6332b320e3bd8652a04cfab8ce54
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       * and respect cancellation.
        *
        * [ensureActive] function is intended to be used for these scenarios and immediately bubble up the cancellation exception:
        * ```
@@ -442,17 +410,17 @@ sources:
        * Alternatively, [yield] can be used to both ensure that [currentCoroutineContext] is active
        * and give other coroutines a chance to run on this thread:
        *
+       * ```
   - id: live-kotlin-coroutines-coroutine-scope-lines-1261-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1261
     endLine: 1295
-    sha256: eee4a83188961e85d01adbd91c97432c9f18c547a9093615f7a0db53a7c95d42
+    sha256: b2c38b0736464512a73fa6db67a679949b8bf119c6545bdba22ce4cea0b6d596
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       * ```
        * suspend fun doSomething() {
        *     // yield the thread to other coroutines
        *     yield()
@@ -487,17 +455,17 @@ sources:
        *
        * This function should always be preferred over [kotlin.coroutines.coroutineContext] property
        * even when there is no explicit clash.
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-1296-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 1296
-    endLine: 1308
-    sha256: 81857c724c60eb837725dfa6dd0538885bb80ef05efff840a73d182ae3232595
+    endLine: 1307
+    sha256: 9babc197f4b66eb5954f2bded66fdfe405677171c740af3d88b89c58217b87bc
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2
-       *
        * Usage example:
        *
        * ```
@@ -916,12 +884,12 @@ sources:
        *
   - id: live-kotlin-coroutines-coroutine-scope-lines-421-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 421
     endLine: 455
-    sha256: aa8df75231083707d38383d05459db866d11c8f90584002fa28d9ec7e25e1402
+    sha256: e49da290808ad8a532c75245dac6fd2780af245c989c27ef975c7f446d3364e2
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
        * Sometimes, you may want to run a coroutine even if the parent coroutine is cancelled.
@@ -929,15 +897,14 @@ sources:
        *
        * ```
        * scope.launch(start = CoroutineStart.ATOMIC) {
-       *     // Do not move `NonCancellable` to the `context` argument of `launch`!
-       *     withContext(NonCancellable) {
+       *     nonCancellable {
        *         // This code will run even if the parent coroutine is cancelled
        *     }
        * }
        * ```
        *
        * [CoroutineStart.ATOMIC] ensures that the new coroutine is not cancelled until it at least started to execute.
-       * [NonCancellable] in [withContext] ensures that the code inside the block is executed even if the coroutine
+       * [nonCancellable] ensures that the code inside the block is executed even if the coroutine
        * created by [launch] is cancelled.
        */
       public interface CoroutineScope {
@@ -959,17 +926,17 @@ sources:
 
       /**
        * Creates a new view of `this` [CoroutineScope], but with the specified [context] added to it.
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-456-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 456
     endLine: 490
-    sha256: 44a8e08f981c3725f8707234b38210b588583a9c21dd90c72ca8d52d9f0b233c
+    sha256: d7e7942e350f118adaa10eedca15ef98d40d0423b635584953a5650f0d3c8dad
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *
        * This is a shorthand for `CoroutineScope(thisScope.coroutineContext + context)` and can be used as
        * a combinator with existing constructors:
        * ```
@@ -1004,17 +971,17 @@ sources:
        *
        *     override fun onDestroy() {
        *         super.onDestroy()
+       *         scope.cancel()
   - id: live-kotlin-coroutines-coroutine-scope-lines-491-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 491
     endLine: 525
-    sha256: e7572dc57e70179c75fbc71f550a770bf132d737bc15cd4c1bb22b4b38efb471
+    sha256: b06a4cb359a7c24f6464f1b5b5409ad553fc2c3c4065ddef678138b10f4e2cbd
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *         scope.cancel()
        *     }
        * }
        * ```
@@ -1049,17 +1016,17 @@ sources:
        * Coroutine cancellation [is cooperative](https://kotlinlang.org/docs/cancellation-and-timeouts.html#cancellation-is-cooperative),
        * and usually, it's checked if a coroutine is cancelled when it *suspends*, for example,
        * when trying to [await][Deferred.await] a [Deferred][kotlinx.coroutines.Deferred] that has not yet completed.
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-526-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 526
     endLine: 560
-    sha256: 4420b0e0c6089884806509887d78a3b29bd9b915c56a99e7ecaa13cc25d62f4d
+    sha256: 2669618d477c4900831272dc71fe2b17ab70b6506deea4d3d29e46f8476d0984
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *
        * Sometimes, a coroutine does not need to perform suspending operations but still wants to be cooperative
        * and respect cancellation.
        *
@@ -1094,17 +1061,17 @@ sources:
        *
        * @see CoroutineScope.ensureActive for a function that throws an exception instead of returning a boolean value.
        */
+      @Suppress("EXTENSION_SHADOWED_BY_MEMBER")
   - id: live-kotlin-coroutines-coroutine-scope-lines-561-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 561
     endLine: 595
-    sha256: d6c85a1f3dd6a5cf217dcbff28cf926bcac3794cfbd2e93d1334d59b54a248d5
+    sha256: ddede7c9f1b3d89d390df7b6ffa568b7c2ddf88bee3c5453f11c166d64b8a00c
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |-
-      @Suppress("EXTENSION_SHADOWED_BY_MEMBER")
       public val CoroutineScope.isActive: Boolean
           get() = coroutineContext[Job]?.isActive ?: true
 
@@ -1139,17 +1106,17 @@ sources:
        *     }
        * }
        * ```
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-596-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 596
     endLine: 630
-    sha256: 37a5612baa71f5fe2bbdcb2b87cae83a1bd0b4827271c0ea27ee3d8c3187e987
+    sha256: 4ab15e2ee80eba12323fea89878c6c06257d55ae24436f83a0c1b58227e9d15d
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *
        * This code is incorrect because it does not take into account the lifecycle of the component:
        * the whole computation should be cancelled if the component is destroyed.
        *
@@ -1184,17 +1151,17 @@ sources:
        * is no longer needed, releasing all resources it holds.
        *
        * ### Crashes
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-631-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 631
     endLine: 665
-    sha256: dba99324f26dbb0d779ccb4b6bde7faddc59f1c62abff1ef314c1735d6774eb0
+    sha256: dcae9e08907ea41ce9df59fda375daa128931cad06ec67b3690073a0411a28c1
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *
        * [GlobalScope] does not have a [CoroutineExceptionHandler] installed.
        * This means that exceptions thrown in coroutines created using [launch] will lead to platform-specific
        * last-resort error propagation behavior, such as crashing the application (on Android, Kotlin/Native, and JS)
@@ -1229,17 +1196,17 @@ sources:
        *     updateConfiguration(config)
        * }
        * ```
+       *
   - id: live-kotlin-coroutines-coroutine-scope-lines-666-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 666
     endLine: 700
-    sha256: 6e474206ffcde42f7d5ebdb064011e5533ab788fd50b92674c6c6580d7d77296
+    sha256: edf52d9deb68ae3207e54d07c59a989674956b9e96e64cc54575f7731b0b757c
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *
        * This requires that `loadConfiguration` is a `suspend` function, which is not always the case.
        * Many coroutine-aware frameworks manage coroutine scopes for you and provide a way to call `suspend` functions
        * (for example, by requiring you to provide a `suspend` lambda).
@@ -1274,17 +1241,17 @@ sources:
        * In top-level code, when launching a concurrent operation from a non-suspending context, an appropriately
        * confined instance of [CoroutineScope] shall be used instead of `GlobalScope`.
        *
+       * See docs for the [CoroutineScope] interface
   - id: live-kotlin-coroutines-coroutine-scope-lines-701-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 701
     endLine: 735
-    sha256: 90961d5d666a2b9f059f21c3f23518fcdfb513a77b476c0ec4500b5bf55fb4fb
+    sha256: 1f8b24f50ff873fd157cc94718819c60063245ced1d18c21e981af05073ecaad
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       * See docs for the [CoroutineScope] interface
        * for details on structured concurrency and an extensive list of ways to obtain a [CoroutineScope].
        *
        * ### GlobalScope vs. Custom CoroutineScope
@@ -1319,6 +1286,7 @@ sources:
            * Returns [EmptyCoroutineContext].
            *
            * Note that, unlike other [CoroutineScope] implementations, this scope does not have a [Job] in its context.
+           */
   - id: live-kotlin-coroutines-coroutine-scope-lines-71-source
     kind: code
     resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
@@ -1366,15 +1334,14 @@ sources:
        *        while (true) {
   - id: live-kotlin-coroutines-coroutine-scope-lines-736-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 736
     endLine: 770
-    sha256: 2c323480508df3ef27dd01116ad1b891e96d3d13db58f2090f91465474330be7
+    sha256: 04542bd7acf082eed7d6d72bec71df88d9d6802da7a9fd3a199a039d0ff92d7e
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-           */
           override val coroutineContext: CoroutineContext
               get() = EmptyCoroutineContext
       }
@@ -1409,17 +1376,17 @@ sources:
        * suspend fun downloadAndCompareTwoFiles() = coroutineScope {
        *     val firstFile = async {
        *         // If this fails, `secondFile` and `await()` get cancelled,
+       *         // and `downloadAndCompareTwoFiles` rethrows the exception,
   - id: live-kotlin-coroutines-coroutine-scope-lines-771-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 771
     endLine: 805
-    sha256: fab5c65bc9fcb79160eeac5e7f6ebfe2308d4492bb5e74560964d4563db02115
+    sha256: d259a66a7dd6b4a9b1bc1277b55307ded03dedbf87f43b9b95a3c409ca9f5159
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       *         // and `downloadAndCompareTwoFiles` rethrows the exception,
        *         // but does not cancel the calling coroutine,
        *         // giving it a chance to recover
        *         downloadFile("1.txt")
@@ -1454,17 +1421,17 @@ sources:
        * [coroutineScope] will throw [CancellationException] instead of returning any value.
        *
        * This pitfall applies to all [coroutineScope]-like functions, like [withContext], [withTimeout], or [supervisorScope].
+       * For this discussion, we call them collectively `myLexicalScope`.
   - id: live-kotlin-coroutines-coroutine-scope-lines-806-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 806
     endLine: 840
-    sha256: 9ddb8c0d8d2b17c690102dcfefbb409eff6ddc657865c7096adca628d64f7264
+    sha256: af313177f0fb019720c547f9d01ed626c571854b94972c9d6939eb78990c8109
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
     excerpt: |2-
-       * For this discussion, we call them collectively `myLexicalScope`.
        *
        * If it is necessary to process a value returned from a lexical coroutine scope, the following pattern should be used:
        *
@@ -1484,7 +1451,7 @@ sources:
        * If cancellation during the acquisition of the resource is also undesired, the following pattern can be used:
        *
        * ```
-       * withContext(NonCancellable) {
+       * nonCancellable {
        *     myLexicalScope {
        *         obtainResource()
        *     }
@@ -1492,24 +1459,25 @@ sources:
        * }
        * ```
        *
-       * See [NonCancellable] for details.
+       * See [nonCancellable] for details.
        *
-       * Be aware, however, that like any [NonCancellable] usage, this creates the risk of accessing values past the point
+       * Be aware, however, that like any [nonCancellable] usage, this creates the risk of accessing values past the point
        * where they are valid.
        * For example, if the caller coroutine scope is tied to the lifecycle of a UI element, with cancellation meaning
        * that the UI element was already disposed of, accessing the UI during the acquisition of a resource or
        * before the first suspension point in [use] is not allowed and may lead to crashes.
+       */
   - id: live-kotlin-coroutines-coroutine-scope-lines-841-source
     kind: code
-    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt
-    revision: ead082131ceb45b8e4fda027c74471103c1cd09f
+    resource: https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt
+    revision: c4b492a719ab8e944c183cb7f00d8ba494fc2715
     path: kotlinx-coroutines-core/common/src/CoroutineScope.kt
     startLine: 841
     endLine: 875
-    sha256: 9bd31783c1e3b3c3ed06c14d03daea678e796f31b39d6d01fca92665f58ab79f
+    sha256: 725bedeae9d4bcc65e07c7cd8fe6ad34066f0d3ab86a1132c83d14f7793c1e54
     license: Apache-2.0 (https://github.com/Kotlin/kotlinx.coroutines/blob/master/LICENSE.txt)
-    excerpt: |2-
-       */
+    excerpt: |-
+      @IgnorableReturnValue // TODO: replace with the `returnsResultOf` contract after upgrading to Kotlin 2.4
       public suspend fun <R> coroutineScope(block: suspend CoroutineScope.() -> R): R {
           contract {
               callsInPlace(block, InvocationKind.EXACTLY_ONCE)
@@ -1729,24 +1697,6 @@ compose:
   artifact: org.jetbrains.kotlinx:kotlinx-coroutines-core
   fqn: kotlinx.coroutines.CoroutineScope
   sections:
-    - id: contract-coroutine-normal-child-cancellation
-      title: CancellationException does not cancel parent or siblings
-      aliases: []
-      requires:
-        - artifact: org.jetbrains.kotlinx:kotlinx-coroutines-core
-          version: null
-      sourceIds:
-        - contract-coroutine-normal-child-cancellation-source
-      relatedIds: []
-    - id: contract-coroutine-parent-scope-lifetime
-      title: Scope cancellation and child completion
-      aliases: []
-      requires:
-        - artifact: org.jetbrains.kotlinx:kotlinx-coroutines-core
-          version: null
-      sourceIds:
-        - contract-coroutine-parent-scope-lifetime-source
-      relatedIds: []
     - id: live-kotlin-coroutines-coroutine-scope-lines-1
       title: Kotlin structured coroutine scope source (lines 1–35)
       aliases:
@@ -1847,7 +1797,7 @@ compose:
         - live-kotlin-coroutines-coroutine-scope-lines-1261-source
       relatedIds: []
     - id: live-kotlin-coroutines-coroutine-scope-lines-1296
-      title: Kotlin structured coroutine scope source (lines 1296–1308)
+      title: Kotlin structured coroutine scope source (lines 1296–1307)
       aliases:
         - kotlinx.coroutines.CoroutineScope
       requires:
@@ -2127,27 +2077,6 @@ compose:
 
 Public source: https://github.com/Kotlin/kotlinx.coroutines/blob/master/kotlinx-coroutines-core/common/src/CoroutineScope.kt
 
-## CancellationException does not cancel parent or siblings
-
- * If several coroutines fail with non-[CancellationException] exceptions,
- * the first observed failure will be propagated, and the rest will be attached to it as
- * [suppressed exceptions][Throwable.suppressedExceptions].
- *
- * Failing with a [CancellationException] only cancels the coroutine itself and its children.
- * It does not affect the parent or sibling coroutines and is not considered a failure.
-
-Sources: [contract-coroutine-normal-child-cancellation-source](https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
-
-## Scope cancellation and child completion
-
- * A set of rules called "structured concurrency" ensures that the lifecycles of children
- * are nested inside the lifecycles of their parent scopes.
- * For example, if a scope is cancelled, all coroutines in it are cancelled too, and the scope itself
- * cannot be completed until all its children are completed.
- * See a more detailed explanation of structured concurrency in a separate section below.
-
-Sources: [contract-coroutine-parent-scope-lifetime-source](https://github.com/Kotlin/kotlinx.coroutines/blob/8de702c6c9d4767607f43e6228825c60ae1c6841/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
-
 ## Kotlin structured coroutine scope source (lines 1–35)
 
 @file:OptIn(ExperimentalContracts::class)
@@ -2314,7 +2243,6 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-106-source](https://githu
  * }
  * ```
  */
-@Suppress("FunctionName")
 public fun CoroutineScope(context: CoroutineContext): CoroutineScope =
     ContextScope(if (context[Job] != null) context else context + Job())
 
@@ -2345,12 +2273,12 @@ public fun CoroutineScope(context: CoroutineContext): CoroutineScope =
  *
  *     override fun close() {
  *         // the computations should all stop running
+ *         scope.cancel()
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1086-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1086-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 1121–1155)
 
- *         scope.cancel()
  *     }
  * ```
  *
@@ -2385,12 +2313,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-1086-source](https://gith
  *         val userRequest = getUserRequest()
  *         if (userRequest == TERMINATE) {
  *             parentScope.cancel()
+ *         }
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1121-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1121-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 1156–1190)
 
- *         }
  *         // Do something with the request
  *         // ...
  *     }
@@ -2425,12 +2353,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-1121-source](https://gith
  * will output
  *
  * ```
+ * Will be printed anyway!
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1156-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1156-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 1191–1225)
 
- * Will be printed anyway!
  * The scope was cancelled (the parent coroutine is still active: true)
  * ```
  *
@@ -2465,12 +2393,12 @@ public fun CoroutineScope.cancel(message: String, cause: Throwable? = null): Uni
  * when trying to [await][Deferred.await] a [Deferred][kotlinx.coroutines.Deferred] that has not yet completed.
  *
  * Sometimes, a coroutine does not need to perform suspending operations but still wants to be cooperative
+ * and respect cancellation.
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1191-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1191-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 1226–1260)
 
- * and respect cancellation.
  *
  * [ensureActive] function is intended to be used for these scenarios and immediately bubble up the cancellation exception:
  * ```
@@ -2505,12 +2433,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-1191-source](https://gith
  * Alternatively, [yield] can be used to both ensure that [currentCoroutineContext] is active
  * and give other coroutines a chance to run on this thread:
  *
+ * ```
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1226-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1226-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 1261–1295)
 
- * ```
  * suspend fun doSomething() {
  *     // yield the thread to other coroutines
  *     yield()
@@ -2545,12 +2473,12 @@ public fun CoroutineScope.ensureActive(): Unit = coroutineContext.ensureActive()
  *
  * This function should always be preferred over [kotlin.coroutines.coroutineContext] property
  * even when there is no explicit clash.
-
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1261-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
-
-## Kotlin structured coroutine scope source (lines 1296–1308)
-
  *
+
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1261-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+
+## Kotlin structured coroutine scope source (lines 1296–1307)
+
  * Usage example:
  *
  * ```
@@ -2564,7 +2492,7 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-1261-source](https://gith
 public suspend inline fun currentCoroutineContext(): CoroutineContext = coroutineContext
 
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-1296-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-1296-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 141–175)
 
@@ -2933,15 +2861,14 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-386-source](https://githu
  *
  * ```
  * scope.launch(start = CoroutineStart.ATOMIC) {
- *     // Do not move `NonCancellable` to the `context` argument of `launch`!
- *     withContext(NonCancellable) {
+ *     nonCancellable {
  *         // This code will run even if the parent coroutine is cancelled
  *     }
  * }
  * ```
  *
  * [CoroutineStart.ATOMIC] ensures that the new coroutine is not cancelled until it at least started to execute.
- * [NonCancellable] in [withContext] ensures that the code inside the block is executed even if the coroutine
+ * [nonCancellable] ensures that the code inside the block is executed even if the coroutine
  * created by [launch] is cancelled.
  */
 public interface CoroutineScope {
@@ -2963,12 +2890,12 @@ public interface CoroutineScope {
 
 /**
  * Creates a new view of `this` [CoroutineScope], but with the specified [context] added to it.
+ *
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-421-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-421-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 456–490)
 
- *
  * This is a shorthand for `CoroutineScope(thisScope.coroutineContext + context)` and can be used as
  * a combinator with existing constructors:
  * ```
@@ -3003,12 +2930,12 @@ public operator fun CoroutineScope.plus(context: CoroutineContext): CoroutineSco
  *
  *     override fun onDestroy() {
  *         super.onDestroy()
+ *         scope.cancel()
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-456-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-456-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 491–525)
 
- *         scope.cancel()
  *     }
  * }
  * ```
@@ -3043,12 +2970,12 @@ public fun MainScope(): CoroutineScope = ContextScope(SupervisorJob() + Dispatch
  * Coroutine cancellation [is cooperative](https://kotlinlang.org/docs/cancellation-and-timeouts.html#cancellation-is-cooperative),
  * and usually, it's checked if a coroutine is cancelled when it *suspends*, for example,
  * when trying to [await][Deferred.await] a [Deferred][kotlinx.coroutines.Deferred] that has not yet completed.
+ *
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-491-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-491-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 526–560)
 
- *
  * Sometimes, a coroutine does not need to perform suspending operations but still wants to be cooperative
  * and respect cancellation.
  *
@@ -3083,12 +3010,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-491-source](https://githu
  *
  * @see CoroutineScope.ensureActive for a function that throws an exception instead of returning a boolean value.
  */
+@Suppress("EXTENSION_SHADOWED_BY_MEMBER")
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-526-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-526-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 561–595)
 
-@Suppress("EXTENSION_SHADOWED_BY_MEMBER")
 public val CoroutineScope.isActive: Boolean
     get() = coroutineContext[Job]?.isActive ?: true
 
@@ -3123,12 +3050,12 @@ public val CoroutineScope.isActive: Boolean
  *     }
  * }
  * ```
+ *
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-561-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-561-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 596–630)
 
- *
  * This code is incorrect because it does not take into account the lifecycle of the component:
  * the whole computation should be cancelled if the component is destroyed.
  *
@@ -3163,12 +3090,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-561-source](https://githu
  * is no longer needed, releasing all resources it holds.
  *
  * ### Crashes
+ *
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-596-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-596-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 631–665)
 
- *
  * [GlobalScope] does not have a [CoroutineExceptionHandler] installed.
  * This means that exceptions thrown in coroutines created using [launch] will lead to platform-specific
  * last-resort error propagation behavior, such as crashing the application (on Android, Kotlin/Native, and JS)
@@ -3203,12 +3130,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-596-source](https://githu
  *     updateConfiguration(config)
  * }
  * ```
+ *
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-631-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-631-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 666–700)
 
- *
  * This requires that `loadConfiguration` is a `suspend` function, which is not always the case.
  * Many coroutine-aware frameworks manage coroutine scopes for you and provide a way to call `suspend` functions
  * (for example, by requiring you to provide a `suspend` lambda).
@@ -3243,12 +3170,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-631-source](https://githu
  * In top-level code, when launching a concurrent operation from a non-suspending context, an appropriately
  * confined instance of [CoroutineScope] shall be used instead of `GlobalScope`.
  *
+ * See docs for the [CoroutineScope] interface
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-666-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-666-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 701–735)
 
- * See docs for the [CoroutineScope] interface
  * for details on structured concurrency and an extensive list of ways to obtain a [CoroutineScope].
  *
  * ### GlobalScope vs. Custom CoroutineScope
@@ -3283,8 +3210,9 @@ public object GlobalScope : CoroutineScope {
      * Returns [EmptyCoroutineContext].
      *
      * Note that, unlike other [CoroutineScope] implementations, this scope does not have a [Job] in its context.
+     */
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-701-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-701-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 71–105)
 
@@ -3328,7 +3256,6 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-71-source](https://github
 
 ## Kotlin structured coroutine scope source (lines 736–770)
 
-     */
     override val coroutineContext: CoroutineContext
         get() = EmptyCoroutineContext
 }
@@ -3363,12 +3290,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-71-source](https://github
  * suspend fun downloadAndCompareTwoFiles() = coroutineScope {
  *     val firstFile = async {
  *         // If this fails, `secondFile` and `await()` get cancelled,
+ *         // and `downloadAndCompareTwoFiles` rethrows the exception,
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-736-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-736-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 771–805)
 
- *         // and `downloadAndCompareTwoFiles` rethrows the exception,
  *         // but does not cancel the calling coroutine,
  *         // giving it a chance to recover
  *         downloadFile("1.txt")
@@ -3403,12 +3330,12 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-736-source](https://githu
  * [coroutineScope] will throw [CancellationException] instead of returning any value.
  *
  * This pitfall applies to all [coroutineScope]-like functions, like [withContext], [withTimeout], or [supervisorScope].
+ * For this discussion, we call them collectively `myLexicalScope`.
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-771-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-771-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 806–840)
 
- * For this discussion, we call them collectively `myLexicalScope`.
  *
  * If it is necessary to process a value returned from a lexical coroutine scope, the following pattern should be used:
  *
@@ -3428,7 +3355,7 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-771-source](https://githu
  * If cancellation during the acquisition of the resource is also undesired, the following pattern can be used:
  *
  * ```
- * withContext(NonCancellable) {
+ * nonCancellable {
  *     myLexicalScope {
  *         obtainResource()
  *     }
@@ -3436,19 +3363,20 @@ Sources: [live-kotlin-coroutines-coroutine-scope-lines-771-source](https://githu
  * }
  * ```
  *
- * See [NonCancellable] for details.
+ * See [nonCancellable] for details.
  *
- * Be aware, however, that like any [NonCancellable] usage, this creates the risk of accessing values past the point
+ * Be aware, however, that like any [nonCancellable] usage, this creates the risk of accessing values past the point
  * where they are valid.
  * For example, if the caller coroutine scope is tied to the lifecycle of a UI element, with cancellation meaning
  * that the UI element was already disposed of, accessing the UI during the acquisition of a resource or
  * before the first suspension point in [use] is not allowed and may lead to crashes.
+ */
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-806-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-806-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 841–875)
 
- */
+@IgnorableReturnValue // TODO: replace with the `returnsResultOf` contract after upgrading to Kotlin 2.4
 public suspend fun <R> coroutineScope(block: suspend CoroutineScope.() -> R): R {
     contract {
         callsInPlace(block, InvocationKind.EXACTLY_ONCE)
@@ -3484,7 +3412,7 @@ public suspend fun <R> coroutineScope(block: suspend CoroutineScope.() -> R): R 
  *         CoroutineExceptionHandler { _, e ->
  *             // handle uncaught coroutine exceptions appropriately
 
-Sources: [live-kotlin-coroutines-coroutine-scope-lines-841-source](https://github.com/Kotlin/kotlinx.coroutines/blob/ead082131ceb45b8e4fda027c74471103c1cd09f/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
+Sources: [live-kotlin-coroutines-coroutine-scope-lines-841-source](https://github.com/Kotlin/kotlinx.coroutines/blob/c4b492a719ab8e944c183cb7f00d8ba494fc2715/kotlinx-coroutines-core/common/src/CoroutineScope.kt)
 
 ## Kotlin structured coroutine scope source (lines 876–910)
 

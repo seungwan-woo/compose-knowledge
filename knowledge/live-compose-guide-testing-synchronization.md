@@ -8,9 +8,9 @@ tags:
 sources:
   - id: live-compose-guide-testing-synchronization-additional-resources-source
     kind: guide
-    resource: https://developer.android.com/develop/ui/compose/testing/synchronization#additional_resources
-    revision: web:compose-guide-testing-synchronization:content@sha256:fea0b7c82793985b7de3a01b8d402da6fc160c7500fe75a49ff7d1f7b3c787ba
-    sha256: cf0eb97731b603404aa1be66d9042d2d0bd9a50c31f919d443ed9f1865498c81
+    resource: https://developer.android.com/develop/ui/compose/testing/synchronization#additional-resources
+    revision: web:compose-guide-testing-synchronization:content@sha256:aadaf17d5af6bab6244105c3c274f6b061b0e02f60cb95f12178c4f016b8161d
+    sha256: bb09e02da3191b7425c2246caa628e424a294ab6199108503fa82a96d74ee6a1
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
@@ -19,13 +19,13 @@ sources:
 
       Local tests: You can run some tests locally, on your own workstation.
 
-      Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+      Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
       Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-      Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+      Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-      Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+      Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
   - id: live-compose-guide-testing-synchronization-disable-autosync-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/synchronization#disable-autosync
@@ -168,11 +168,11 @@ sources:
   - id: live-compose-guide-testing-synchronization-main-thread-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/synchronization#main-thread
-    revision: web:compose-guide-testing-synchronization:content@sha256:fea0b7c82793985b7de3a01b8d402da6fc160c7500fe75a49ff7d1f7b3c787ba
-    sha256: b35371d00bf5e7208576562094cf911a0e7ccf23d90c7f89c1ec0e341b0375fd
+    revision: web:compose-guide-testing-synchronization:content@sha256:aadaf17d5af6bab6244105c3c274f6b061b0e02f60cb95f12178c4f016b8161d
+    sha256: 07a5cb894502ad1862d01e5550aa487443d1824f40b36295c39d3815aa3471ef
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      Compose testing now supports main thread synchronization, allowing you to safely call waitForIdle— and by extension, Compose UI actions and assertions — directly from the main thread.
+      Compose testing now supports main thread synchronization, allowing you to safely call waitForIdle—and by extension, Compose UI actions and assertions—directly from the main thread.
 
       Previously, Compose testing strictly enforced a two-thread model: test execution occurred on a background test thread, while UI updates happened on the main thread. Calling synchronization methods like waitForIdle or runOnIdle from the main thread (for example, inside a runOnUiThread block) would throw an IllegalStateException because the framework enforced strict thread checks to prevent main-thread synchronization.
 
@@ -260,7 +260,7 @@ compose:
   fqn: androidx.compose.ui.test
   sections:
     - id: live-compose-guide-testing-synchronization-additional-resources
-      title: Additional Resources
+      title: Additional resources
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-test
@@ -376,7 +376,7 @@ compose:
 
 Public source: https://developer.android.com/develop/ui/compose/testing/synchronization
 
-## Additional Resources
+## Additional resources
 
 Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
 
@@ -384,15 +384,15 @@ Fundamentals of testing: Learn more about the core concepts behind testing an An
 
 Local tests: You can run some tests locally, on your own workstation.
 
-Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
 Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
 
-Sources: [live-compose-guide-testing-synchronization-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/synchronization#additional_resources)
+Sources: [live-compose-guide-testing-synchronization-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/synchronization#additional-resources)
 
 ## Disable automatic synchronization
 
@@ -525,7 +525,7 @@ Sources: [live-compose-guide-testing-synchronization-main-content-source](https:
 
 ## Main thread synchronization
 
-Compose testing now supports main thread synchronization, allowing you to safely call waitForIdle— and by extension, Compose UI actions and assertions — directly from the main thread.
+Compose testing now supports main thread synchronization, allowing you to safely call waitForIdle—and by extension, Compose UI actions and assertions—directly from the main thread.
 
 Previously, Compose testing strictly enforced a two-thread model: test execution occurred on a background test thread, while UI updates happened on the main thread. Calling synchronization methods like waitForIdle or runOnIdle from the main thread (for example, inside a runOnUiThread block) would throw an IllegalStateException because the framework enforced strict thread checks to prevent main-thread synchronization.
 

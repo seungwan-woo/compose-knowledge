@@ -9,8 +9,8 @@ sources:
   - id: live-compose-guide-testing-apis-actions-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/apis#actions
-    revision: web:compose-guide-testing-apis:content@sha256:ee822fd20d95c653147c8221503470414af356fed67318ac6e35616dc44f395f
-    sha256: d928349cf0810dc8cc059d8fb79ed358a67e9fb52863801e0cd7da005f58e546
+    revision: web:compose-guide-testing-apis:content@sha256:f7dd319fa2205a81681c30f71cabc36d9eb99185842d3155d430fcfc6428d312
+    sha256: 31ca0396b5efe7a2788fd322d51a11bdefb21a8b7f59213f467dfbc81b6c4899
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To inject an action on a node, call a perform…() function:
@@ -22,14 +22,14 @@ sources:
       performClick(),
       performSemanticsAction(key),
       performKeyPress(keyEvent),
-      performGesture { swipeLeft() }
+      performTouchInput { swipeLeft() }
 
       You can browse the complete list in the Compose Testing cheat sheet.
   - id: live-compose-guide-testing-apis-additional-resources-source
     kind: guide
-    resource: https://developer.android.com/develop/ui/compose/testing/apis#additional_resources
-    revision: web:compose-guide-testing-apis:content@sha256:ee822fd20d95c653147c8221503470414af356fed67318ac6e35616dc44f395f
-    sha256: cf0eb97731b603404aa1be66d9042d2d0bd9a50c31f919d443ed9f1865498c81
+    resource: https://developer.android.com/develop/ui/compose/testing/apis#additional-resources
+    revision: web:compose-guide-testing-apis:content@sha256:f7dd319fa2205a81681c30f71cabc36d9eb99185842d3155d430fcfc6428d312
+    sha256: bb09e02da3191b7425c2246caa628e424a294ab6199108503fa82a96d74ee6a1
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
@@ -38,13 +38,13 @@ sources:
 
       Local tests: You can run some tests locally, on your own workstation.
 
-      Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+      Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
       Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-      Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+      Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-      Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+      Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
   - id: live-compose-guide-testing-apis-assertions-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/apis#assertions
@@ -86,8 +86,8 @@ sources:
   - id: live-compose-guide-testing-apis-hierarchical-matchers-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/testing/apis#hierarchical-matchers
-    revision: web:compose-guide-testing-apis:content@sha256:bbf9dd792dd87dfbcea33452a548decf1aeea813bd2b1dfdf2327250687c0884
-    sha256: c050eae0cd9f390497f337e37ba47cadf5e1bc427598abc9188ed27102118c97
+    revision: web:compose-guide-testing-apis:content@sha256:f7dd319fa2205a81681c30f71cabc36d9eb99185842d3155d430fcfc6428d312
+    sha256: fbbd0a6eb13f4a0ee2316a010db209c3bf666129b7d3932d01833f0691f25777
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       Hierarchical matchers let you go up or down the semantics tree and perform matching.
@@ -95,7 +95,7 @@ sources:
       fun hasParent(matcher: SemanticsMatcher): SemanticsMatcher
       fun hasAnySibling(matcher: SemanticsMatcher): SemanticsMatcher
       fun hasAnyAncestor(matcher: SemanticsMatcher): SemanticsMatcher
-      fun hasAnyDescendant(matcher: SemanticsMatcher):  SemanticsMatcher
+      fun hasAnyDescendant(matcher: SemanticsMatcher): SemanticsMatcher
 
       Here are some examples of these matchers being used:
 
@@ -227,7 +227,7 @@ compose:
         - live-compose-guide-testing-apis-actions-source
       relatedIds: []
     - id: live-compose-guide-testing-apis-additional-resources
-      title: Additional Resources
+      title: Additional resources
       aliases: []
       requires:
         - artifact: androidx.compose.ui:ui-test
@@ -340,13 +340,13 @@ Here are some examples of actions:
 performClick(),
 performSemanticsAction(key),
 performKeyPress(keyEvent),
-performGesture { swipeLeft() }
+performTouchInput { swipeLeft() }
 
 You can browse the complete list in the Compose Testing cheat sheet.
 
 Sources: [live-compose-guide-testing-apis-actions-source](https://developer.android.com/develop/ui/compose/testing/apis#actions)
 
-## Additional Resources
+## Additional resources
 
 Test apps on Android: The main Android testing landing page provides a broader view of testing fundamentals and techniques.
 
@@ -354,15 +354,15 @@ Fundamentals of testing: Learn more about the core concepts behind testing an An
 
 Local tests: You can run some tests locally, on your own workstation.
 
-Instrumented tests: It is good practice to also run instrumented tests. That is, tests that run directly on-device.
+Instrumented tests: It's good practice to also run instrumented tests, which run directly on-device.
 
 Continuous integration: Continuous integration lets you integrate your tests into your deployment pipeline.
 
-Test different screen sizes: With some many devices available to users, you should test for different screen sizes.
+Test different screen sizes: With so many devices available to users, you should test for different screen sizes.
 
-Espresso: While intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
+Espresso: Although intended for View-based UIs, Espresso knowledge can still be helpful for some aspects of Compose testing.
 
-Sources: [live-compose-guide-testing-apis-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/apis#additional_resources)
+Sources: [live-compose-guide-testing-apis-additional-resources-source](https://developer.android.com/develop/ui/compose/testing/apis#additional-resources)
 
 ## Assertions
 
@@ -406,7 +406,7 @@ Hierarchical matchers let you go up or down the semantics tree and perform match
 fun hasParent(matcher: SemanticsMatcher): SemanticsMatcher
 fun hasAnySibling(matcher: SemanticsMatcher): SemanticsMatcher
 fun hasAnyAncestor(matcher: SemanticsMatcher): SemanticsMatcher
-fun hasAnyDescendant(matcher: SemanticsMatcher):  SemanticsMatcher
+fun hasAnyDescendant(matcher: SemanticsMatcher): SemanticsMatcher
 
 Here are some examples of these matchers being used:
 
