@@ -141,8 +141,8 @@ sources:
   - id: live-compose-handling-interactions-build-advanced-4-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: baf3fa865644d6073f9f34f02a0182905816ee092823acd1a48fb2c6973a0160
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: fc0dec2c406a12bf56c511ed46adff223f4d72277ffe1e3b44f32cc40a0dae8a
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       add(adjustedProgress * MaxPurpleStop to Purple)
@@ -201,14 +201,14 @@ sources:
           }
       }Interactions.kt
 
-      The main difference here is that there is now a minimum duration for the animation with the animateToResting() function, so even if the press is immediately
+      The main difference here is that there is now a minimum duration for the animation with the animateToResting function, so even if the press is immediately released,
   - id: live-compose-handling-interactions-build-advanced-5-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: b871e7ed93f576f2ddf1975b6183b29b0065071b497e8da14a7e1d7bbcefb32e
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: 13809defaec2a28e1d6b728624e040fbf1cb43706e03064c6441c7edd560cf58
     license: Apache-2.0 (https://developer.android.com/license)
-    excerpt: released, the press animation will continue. There is also handling for multiple quick presses at the start of animateToPressed — if a press happens during an existing press or resting animation, the previous animation is canceled, and the press animation starts from the beginning. To support multiple concurrent effects (such as with ripples, where a new ripple animation will draw on top of other ripples), you can track the animations in a list, instead of canceling existing animations and starting new ones.
+    excerpt: the press animation will continue. There is also handling for multiple quick presses at the start of animateToPressed — if a press happens during an existing press or resting animation, the previous animation is canceled, and the press animation starts from the beginning. To support multiple concurrent effects (such as with ripples, where a new ripple animation will draw on top of other ripples), you can track the animations in a list, instead of canceling existing animations and starting new ones.
   - id: live-compose-handling-interactions-build-advanced-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced
@@ -264,8 +264,8 @@ sources:
   - id: live-compose-handling-interactions-build-component-handling-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-component-handling
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: 81ab7ed60769d1b6a76352d91936eff29284f3343ee717ddd67b7b06366f8840
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: ce9954dce27ee07d14bae07e340a12035cb2fa11f75d33adfe27b8a3fa379e95
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       To see how you can build components with a custom response to input, here's an example of a modified button. In this case, suppose you want a button that responds to presses by changing its appearance:
@@ -274,7 +274,7 @@ sources:
 
       A button that dynamically adds an icon when clicked.
 
-      To do this, build a custom composable based on Button, and have it take an additional icon parameter to draw the icon (in this case, a shopping cart). You call collectIsPressedAsState() to track whether the user is hovering over the button; when they are, you add the icon. Here's what the code looks like:
+      To do this, build a custom composable based on Button, and have it take an additional icon parameter to draw the icon (in this case, a shopping cart). You call collectIsPressedAsState to track whether the user is pressing the button; when they are, you add the icon. Here's what the code looks like:
 
       @Composable
       fun PressIconButton(
@@ -315,11 +315,11 @@ sources:
   - id: live-compose-handling-interactions-build-components-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-components
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: 515daba30c5ec1df7181e38893a739a632d19577478d6a8ff0d472d1b176d555
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: e55a453ce33c615c42ab9662d67d77160537f6833a83bd57ed795f5bc3a35685
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      InteractionSource will emit hover interactions
+      interactions
       val interactionSource = remember { MutableInteractionSource() }
 
       Box(
@@ -367,8 +367,8 @@ sources:
   - id: live-compose-handling-interactions-build-components-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-components
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: 344577c23f5b7c9959d0e9bd2e6eea843bff9cdae1b088a7a29197e0d9ede78c
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: a726cb598890fdbf084296bf6a2c55fc6f834a9e1c67d2a06ae8fbdc32b714e9
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       High-level components such as a Material Button act as both producers and consumers. They handle input and focus events, and also change their appearance in response to these events, such as showing a ripple or animating their elevation. As a result, they directly expose MutableInteractionSource as a parameter, so that you can provide your own remembered instance:
@@ -392,13 +392,13 @@ sources:
 
       This allows hoisting the MutableInteractionSource out of the component and observing all the Interactions produced by the component. You can use this to control the appearance of that component, or any other component in your UI.
 
-      If you are building your own interactive high level components, we recommend that you expose MutableInteractionSource as a parameter in this way. Besides following state hoisting best practices, this also makes it easy to read and control the visual state of a component in the same way that any other sort of state (such as enabled state) can be read and controlled.
+      When building custom interactive high-level components, expose MutableInteractionSource as a parameter in this way. Besides following state hoisting best practices, this also makes it easy to read and control the visual state of a component in the same way that any other sort of state (such as enabled state) can be read and controlled.
 
       Compose follows a layered architectural approach, so high-level Material components are built on top of foundational building blocks that produce the Interactions they need to control ripples and other visual effects. The foundation library provides high-level interaction modifiers such as Modifier.hoverable, Modifier.focusable, and Modifier.draggable.
 
       To build a component that responds to hover events, you can simply use Modifier.hoverable and pass a MutableInteractionSource as a parameter. Whenever the component is hovered, it emits HoverInteractions, and you can use this to change how the component appears.
 
-      // This
+      // This InteractionSource will emit hover
   - id: live-compose-handling-interactions-consume-emit-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#consume-emit
@@ -426,11 +426,11 @@ sources:
   - id: live-compose-handling-interactions-interaction-state-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#interaction-state
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: 7ed31380ab6723f7afffaefcf1c2d65bd151de39f3e134a499aee189fc81e36d
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: 6f39203a3cd25c49b1d67970943b66d303d158b9f1483e3932e9ecbdc6ebab77
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      You might want to extend the built-in functionality of your components by also tracking the interactions yourself. For example, perhaps you want a button to change color when it's pressed. The simplest way to track the interactions is to observe the appropriate interaction state. InteractionSource offers a number of methods that reveal various interaction statuses as state. For example, if you want to see whether a particular button is pressed, you can call its InteractionSource.collectIsPressedAsState() method:
+      You might want to extend the built-in functionality of your components by also tracking the interactions yourself. For example, perhaps you want a button to change color when it's pressed. The simplest way to track the interactions is to observe the appropriate interaction state. InteractionSource offers a number of methods that reveal various interaction statuses as state. For example, if you want to see whether a particular button is pressed, you can call its InteractionSource.collectIsPressedAsState method:
 
       val interactionSource = remember { MutableInteractionSource() }
       val isPressed by interactionSource.collectIsPressedAsState()
@@ -442,9 +442,9 @@ sources:
           Text(if (isPressed) "Pressed!" else "Not pressed")
       }Interactions.kt
 
-      Besides collectIsPressedAsState(), Compose also provides collectIsFocusedAsState(), collectIsDraggedAsState(), and collectIsHoveredAsState(). These methods are actually convenience methods built on top of lower-level InteractionSource APIs. In some cases, you may want to use those lower-level functions directly.
+      Besides collectIsPressedAsState, Compose also provides collectIsFocusedAsState, collectIsDraggedAsState, and collectIsHoveredAsState. These methods are actually convenience methods built on top of lower-level InteractionSource APIs. In some cases, you may want to use those lower-level functions directly.
 
-      For example, suppose you need to know whether a button is being pressed, and also whether it's being dragged. If you use both collectIsPressedAsState() and collectIsDraggedAsState(), Compose does a lot of duplicate work, and there's no guarantee you'll get all the interactions in the right order. For situations like this, you might want to work directly with the InteractionSource. For more information about tracking the interactions yourself with InteractionSource, see Work with InteractionSource.
+      For example, suppose you need to know whether a button is being pressed, and also whether it's being dragged. If you use both collectIsPressedAsState and collectIsDraggedAsState, Compose does a lot of duplicate work, and there's no guarantee you'll get all the interactions in the right order. For situations like this, you might want to work directly with the InteractionSource. For more information about tracking the interactions yourself with InteractionSource, see Work with InteractionSource.
 
       The following section describes how to consume and emit interactions with InteractionSource and MutableInteractionSource, respectively.
   - id: live-compose-handling-interactions-interactions-2-source
@@ -475,8 +475,8 @@ sources:
   - id: live-compose-handling-interactions-main-content-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#main-content
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: 91d01935e4a24ff88dc74c4799b6b120b78fbb64e4be0c2807f080d1ad35a852
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: 19b43e419ac1e05fac3a979e292d7956115b64e2af7b112be9b09e5cd7162191
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       User interface components give feedback to the device user by the way they respond to user interactions. Every component has its own way of responding to interactions, which helps the user know what their interactions are doing. For example, if a user touches a button on a device's touchscreen, the button is likely to change in some way, perhaps by adding a highlight color. This change lets the user know that they touched the button. If the user didn't want to do that, they'll know to drag their finger away from the button before releasing--otherwise, the button will activate.
@@ -489,7 +489,7 @@ sources:
 
       Buttons with press ripples that reflect their enabled state accordingly.
 
-      The Compose Gestures documentation covers how Compose components handle low-level pointer event, such as pointer moves and clicks. Out of the box, Compose abstracts those low-level events into higher-level interactions–for example, a series of pointer events might add up to a button press-and-release. Understanding those higher-level abstractions can help you customize how your UI responds to the user. For example, you might want to customize how a component's appearance changes when the user interacts with it, or maybe you just want to maintain a log of those user actions. This document gives you the information you need to modify the standard UI elements, or design your own.
+      The Compose Gestures documentation covers how Compose components handle low-level pointer events, such as pointer moves and clicks. Out of the box, Compose abstracts those low-level events into higher-level interactions–for example, a series of pointer events might add up to a button press-and-release. Understanding those higher-level abstractions can help you customize how your UI responds to the user. For example, you might want to customize how a component's appearance changes when the user interacts with it, or maybe you just want to maintain a log of those user actions. This document gives you the information you need to modify the standard UI elements, or design your own.
   - id: live-compose-handling-interactions-producing-modifier-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#producing-modifier
@@ -557,8 +557,8 @@ sources:
   - id: live-compose-handling-interactions-replace-effect-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#replace-effect
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: ab812e10844eff39d1e8e408290fbe39cc2721a81a25c532b359fa8a21aa246b
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: 94f940ecaff2f7a07920f3e6bb20f2c72746852233278220e604cd577a0213a6
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       This section describes how to replace a manual scale effect applied to one specific button with an indication equivalent that can be reused across multiple components.
@@ -579,7 +579,7 @@ sources:
 
       To convert the scale effect in the snippet above to an Indication, follow these steps:
 
-      Create the Modifier.Node responsible for applying the scale effect. When attached, the node observes the interaction source, similar to previous examples. The only difference here is that it directly launches animations instead of converting the incoming Interactions to state. The node needs to implement DrawModifierNode so it can override ContentDrawScope#draw(), and render a scale effect using the same drawing commands as with any other graphics API in Compose. Calling drawContent() available from the ContentDrawScope receiver will draw the actual component that the Indication should be applied to, so you just need to call this function within a scale transformation. Make sure your Indication implementations always call drawContent() at some point; otherwise, the component you are applying the Indication to will not be drawn. private class ScaleNode(private val interactionSource: InteractionSource) : Modifier.Node(), DrawModifierNode { var currentPressPosition: Offset = Offset.Zero val animatedScalePercent = Animatable(1f) private suspend fun animateToPressed(pressPosition: Offset) { currentPressPosition = pressPosition animatedScalePercent.animateTo(0.9f, spring()) } private suspend fun animateToResting() { animatedScalePercent.animateTo(1f, spring()) } override fun onAttach() { coroutineScope.launch { interactionSource.interactions.collectLatest { interaction -> when (interaction) { is PressInteraction.Press ->
+      Create the Modifier.Node responsible for applying the scale effect. When attached, the node observes the interaction source, similar to previous examples. The only difference here is that it directly launches animations instead of converting the incoming Interactions to state. The node needs to implement DrawModifierNode so it can override ContentDrawScope#draw, and render a scale effect using the same drawing commands as with any other graphics API in Compose. Calling drawContent available from the ContentDrawScope receiver draws the actual component that the Indication should be applied to, so you just need to call this function within a scale transformation. Make sure your Indication implementations always call drawContent at some point; otherwise, the component you are applying the Indication to will not be drawn. private class ScaleNode(private val interactionSource: InteractionSource) : Modifier.Node(), DrawModifierNode { var currentPressPosition: Offset = Offset.Zero val animatedScalePercent = Animatable(1f) private suspend fun animateToPressed(pressPosition: Offset) { currentPressPosition = pressPosition animatedScalePercent.animateTo(0.9f, spring()) } private suspend fun animateToResting() { animatedScalePercent.animateTo(1f, spring()) } override fun onAttach() { coroutineScope.launch { interactionSource.interactions.collectLatest { interaction -> when (interaction) { is PressInteraction.Press ->
   - id: live-compose-handling-interactions-reusable-custom-effect-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#reusable-custom-effect
@@ -605,8 +605,8 @@ sources:
   - id: live-compose-handling-interactions-work-with-interactionsource-2-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#work-with-interactionsource
-    revision: web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62
-    sha256: a2e26192a7c9c539e9d7fa531334aa79a41507bf39eb8c7364fce8f727833c97
+    revision: web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910
+    sha256: 154fa6c7b7eb6bf3a6df7b1ec09f212118cdebb627907f0515e27e9077f396fc
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
       you have to do is check whether interactions is empty:
@@ -623,7 +623,7 @@ sources:
 
       Because all Interactions follow the same structure, there is not much of a difference in code when working with different types of user interactions — the overall pattern is the same.
 
-      Note that the previous examples in this section represent the Flow of interactions using State — this makes it easy to observe updated values, as reading the state value will automatically cause recompositions. However, composition is batched pre-frame. This means that if the state changes, and then changes back within the same frame, components observing the state won't see the change.
+      Note that the previous examples in this section represent the Flow of interactions using State — this makes it easy to observe updated values, as reading the state value will automatically cause recompositions. However, composition is batched per frame. This means that if the state changes, and then changes back within the same frame, components observing the state won't see the change.
 
       This is important for interactions, as interactions can regularly start and end within the same frame. For example, using the previous example with Button:
 
@@ -1181,13 +1181,13 @@ add(adjustedProgress * MaxPurpleStop to Purple)
     }
 }Interactions.kt
 
-The main difference here is that there is now a minimum duration for the animation with the animateToResting() function, so even if the press is immediately
+The main difference here is that there is now a minimum duration for the animation with the animateToResting function, so even if the press is immediately released,
 
 Sources: [live-compose-handling-interactions-build-advanced-4-source](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced)
 
 ## Build an advanced Indication with animated border
 
-released, the press animation will continue. There is also handling for multiple quick presses at the start of animateToPressed — if a press happens during an existing press or resting animation, the previous animation is canceled, and the press animation starts from the beginning. To support multiple concurrent effects (such as with ripples, where a new ripple animation will draw on top of other ripples), you can track the animations in a list, instead of canceling existing animations and starting new ones.
+the press animation will continue. There is also handling for multiple quick presses at the start of animateToPressed — if a press happens during an existing press or resting animation, the previous animation is canceled, and the press animation starts from the beginning. To support multiple concurrent effects (such as with ripples, where a new ripple animation will draw on top of other ripples), you can track the animations in a list, instead of canceling existing animations and starting new ones.
 
 Sources: [live-compose-handling-interactions-build-advanced-5-source](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced)
 
@@ -1199,7 +1199,7 @@ Figure 3.
 
 A button that dynamically adds an icon when clicked.
 
-To do this, build a custom composable based on Button, and have it take an additional icon parameter to draw the icon (in this case, a shopping cart). You call collectIsPressedAsState() to track whether the user is hovering over the button; when they are, you add the icon. Here's what the code looks like:
+To do this, build a custom composable based on Button, and have it take an additional icon parameter to draw the icon (in this case, a shopping cart). You call collectIsPressedAsState to track whether the user is pressing the button; when they are, you add the icon. Here's what the code looks like:
 
 @Composable
 fun PressIconButton(
@@ -1263,19 +1263,19 @@ fun Button(
 
 This allows hoisting the MutableInteractionSource out of the component and observing all the Interactions produced by the component. You can use this to control the appearance of that component, or any other component in your UI.
 
-If you are building your own interactive high level components, we recommend that you expose MutableInteractionSource as a parameter in this way. Besides following state hoisting best practices, this also makes it easy to read and control the visual state of a component in the same way that any other sort of state (such as enabled state) can be read and controlled.
+When building custom interactive high-level components, expose MutableInteractionSource as a parameter in this way. Besides following state hoisting best practices, this also makes it easy to read and control the visual state of a component in the same way that any other sort of state (such as enabled state) can be read and controlled.
 
 Compose follows a layered architectural approach, so high-level Material components are built on top of foundational building blocks that produce the Interactions they need to control ripples and other visual effects. The foundation library provides high-level interaction modifiers such as Modifier.hoverable, Modifier.focusable, and Modifier.draggable.
 
 To build a component that responds to hover events, you can simply use Modifier.hoverable and pass a MutableInteractionSource as a parameter. Whenever the component is hovered, it emits HoverInteractions, and you can use this to change how the component appears.
 
-// This
+// This InteractionSource will emit hover
 
 Sources: [live-compose-handling-interactions-build-components-source](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-components)
 
 ## Build components that consume and produce
 
-InteractionSource will emit hover interactions
+interactions
 val interactionSource = remember { MutableInteractionSource() }
 
 Box(
@@ -1345,7 +1345,7 @@ Sources: [live-compose-handling-interactions-consuming-modifier-source](https://
 
 ## Interaction state
 
-You might want to extend the built-in functionality of your components by also tracking the interactions yourself. For example, perhaps you want a button to change color when it's pressed. The simplest way to track the interactions is to observe the appropriate interaction state. InteractionSource offers a number of methods that reveal various interaction statuses as state. For example, if you want to see whether a particular button is pressed, you can call its InteractionSource.collectIsPressedAsState() method:
+You might want to extend the built-in functionality of your components by also tracking the interactions yourself. For example, perhaps you want a button to change color when it's pressed. The simplest way to track the interactions is to observe the appropriate interaction state. InteractionSource offers a number of methods that reveal various interaction statuses as state. For example, if you want to see whether a particular button is pressed, you can call its InteractionSource.collectIsPressedAsState method:
 
 val interactionSource = remember { MutableInteractionSource() }
 val isPressed by interactionSource.collectIsPressedAsState()
@@ -1357,9 +1357,9 @@ Button(
     Text(if (isPressed) "Pressed!" else "Not pressed")
 }Interactions.kt
 
-Besides collectIsPressedAsState(), Compose also provides collectIsFocusedAsState(), collectIsDraggedAsState(), and collectIsHoveredAsState(). These methods are actually convenience methods built on top of lower-level InteractionSource APIs. In some cases, you may want to use those lower-level functions directly.
+Besides collectIsPressedAsState, Compose also provides collectIsFocusedAsState, collectIsDraggedAsState, and collectIsHoveredAsState. These methods are actually convenience methods built on top of lower-level InteractionSource APIs. In some cases, you may want to use those lower-level functions directly.
 
-For example, suppose you need to know whether a button is being pressed, and also whether it's being dragged. If you use both collectIsPressedAsState() and collectIsDraggedAsState(), Compose does a lot of duplicate work, and there's no guarantee you'll get all the interactions in the right order. For situations like this, you might want to work directly with the InteractionSource. For more information about tracking the interactions yourself with InteractionSource, see Work with InteractionSource.
+For example, suppose you need to know whether a button is being pressed, and also whether it's being dragged. If you use both collectIsPressedAsState and collectIsDraggedAsState, Compose does a lot of duplicate work, and there's no guarantee you'll get all the interactions in the right order. For situations like this, you might want to work directly with the InteractionSource. For more information about tracking the interactions yourself with InteractionSource, see Work with InteractionSource.
 
 The following section describes how to consume and emit interactions with InteractionSource and MutableInteractionSource, respectively.
 
@@ -1399,7 +1399,7 @@ Figure 2.
 
 Buttons with press ripples that reflect their enabled state accordingly.
 
-The Compose Gestures documentation covers how Compose components handle low-level pointer event, such as pointer moves and clicks. Out of the box, Compose abstracts those low-level events into higher-level interactions–for example, a series of pointer events might add up to a button press-and-release. Understanding those higher-level abstractions can help you customize how your UI responds to the user. For example, you might want to customize how a component's appearance changes when the user interacts with it, or maybe you just want to maintain a log of those user actions. This document gives you the information you need to modify the standard UI elements, or design your own.
+The Compose Gestures documentation covers how Compose components handle low-level pointer events, such as pointer moves and clicks. Out of the box, Compose abstracts those low-level events into higher-level interactions–for example, a series of pointer events might add up to a button press-and-release. Understanding those higher-level abstractions can help you customize how your UI responds to the user. For example, you might want to customize how a component's appearance changes when the user interacts with it, or maybe you just want to maintain a log of those user actions. This document gives you the information you need to modify the standard UI elements, or design your own.
 
 Sources: [live-compose-handling-interactions-main-content-source](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#main-content)
 
@@ -1447,7 +1447,7 @@ Button(
 
 To convert the scale effect in the snippet above to an Indication, follow these steps:
 
-Create the Modifier.Node responsible for applying the scale effect. When attached, the node observes the interaction source, similar to previous examples. The only difference here is that it directly launches animations instead of converting the incoming Interactions to state. The node needs to implement DrawModifierNode so it can override ContentDrawScope#draw(), and render a scale effect using the same drawing commands as with any other graphics API in Compose. Calling drawContent() available from the ContentDrawScope receiver will draw the actual component that the Indication should be applied to, so you just need to call this function within a scale transformation. Make sure your Indication implementations always call drawContent() at some point; otherwise, the component you are applying the Indication to will not be drawn. private class ScaleNode(private val interactionSource: InteractionSource) : Modifier.Node(), DrawModifierNode { var currentPressPosition: Offset = Offset.Zero val animatedScalePercent = Animatable(1f) private suspend fun animateToPressed(pressPosition: Offset) { currentPressPosition = pressPosition animatedScalePercent.animateTo(0.9f, spring()) } private suspend fun animateToResting() { animatedScalePercent.animateTo(1f, spring()) } override fun onAttach() { coroutineScope.launch { interactionSource.interactions.collectLatest { interaction -> when (interaction) { is PressInteraction.Press ->
+Create the Modifier.Node responsible for applying the scale effect. When attached, the node observes the interaction source, similar to previous examples. The only difference here is that it directly launches animations instead of converting the incoming Interactions to state. The node needs to implement DrawModifierNode so it can override ContentDrawScope#draw, and render a scale effect using the same drawing commands as with any other graphics API in Compose. Calling drawContent available from the ContentDrawScope receiver draws the actual component that the Indication should be applied to, so you just need to call this function within a scale transformation. Make sure your Indication implementations always call drawContent at some point; otherwise, the component you are applying the Indication to will not be drawn. private class ScaleNode(private val interactionSource: InteractionSource) : Modifier.Node(), DrawModifierNode { var currentPressPosition: Offset = Offset.Zero val animatedScalePercent = Animatable(1f) private suspend fun animateToPressed(pressPosition: Offset) { currentPressPosition = pressPosition animatedScalePercent.animateTo(0.9f, spring()) } private suspend fun animateToResting() { animatedScalePercent.animateTo(1f, spring()) } override fun onAttach() { coroutineScope.launch { interactionSource.interactions.collectLatest { interaction -> when (interaction) { is PressInteraction.Press ->
 
 Sources: [live-compose-handling-interactions-replace-effect-source](https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#replace-effect)
 
@@ -1573,7 +1573,7 @@ val lastInteraction = when (interactions.lastOrNull()) {
 
 Because all Interactions follow the same structure, there is not much of a difference in code when working with different types of user interactions — the overall pattern is the same.
 
-Note that the previous examples in this section represent the Flow of interactions using State — this makes it easy to observe updated values, as reading the state value will automatically cause recompositions. However, composition is batched pre-frame. This means that if the state changes, and then changes back within the same frame, components observing the state won't see the change.
+Note that the previous examples in this section represent the Flow of interactions using State — this makes it easy to observe updated values, as reading the state value will automatically cause recompositions. However, composition is batched per frame. This means that if the state changes, and then changes back within the same frame, components observing the state won't see the change.
 
 This is important for interactions, as interactions can regularly start and end within the same frame. For example, using the previous example with Button:
 

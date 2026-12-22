@@ -26,11 +26,11 @@ sources:
   - id: live-compose-guide-text-fonts-debug-implementation-source
     kind: guide
     resource: https://developer.android.com/develop/ui/compose/text/fonts#debug-implementation
-    revision: web:compose-guide-text-fonts:content@sha256:eb6864b02f1f8a2c75516d66625285ca6460db8d7994d68a8d804269c05cdb43
-    sha256: c8140b017972e20d314b466d76b05b930086e9bc13c870f073003563d7b64ddc
+    revision: web:compose-guide-text-fonts:content@sha256:3fb1cbc6f37681acd4fac79c35b9e3e3fd146dd18653d1f87acb2ec2897da381
+    sha256: 8b3c08160a5b97cb0c0ad13d8a4c232b479ba010539d23894ec37ccc09d29d06
     license: Apache-2.0 (https://developer.android.com/license)
     excerpt: |-
-      To help you verify if the font is being downloaded correctly, you can define a debug coroutine handler. Your handle provides the behavior of what to do in case the font fails to load asynchronously.
+      To help you verify if the font is being downloaded correctly, you can define a debug coroutine handler. Your handler provides the behavior of what to do in case the font fails to load asynchronously.
 
       Start by creating a CoroutineExceptionHandler:
 
@@ -483,7 +483,7 @@ Sources: [live-compose-guide-text-fonts-caveats-source](https://developer.androi
 
 ## Debug your implementation
 
-To help you verify if the font is being downloaded correctly, you can define a debug coroutine handler. Your handle provides the behavior of what to do in case the font fails to load asynchronously.
+To help you verify if the font is being downloaded correctly, you can define a debug coroutine handler. Your handler provides the behavior of what to do in case the font fails to load asynchronously.
 
 Start by creating a CoroutineExceptionHandler:
 

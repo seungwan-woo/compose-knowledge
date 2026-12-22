@@ -53,24 +53,18 @@ sources:
       import androidx.compose.ui.text.SpanStyle
   - id: live-androidx-material-material-material-text-lines-101-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
     startLine: 101
     endLine: 135
-    sha256: b3949eaacb0b077300e15dd8c8a12b63d41b3937cf26b7a799720c8cc75906b0
+    sha256: d99fcc17443f54fe41280cdfdb2cbbe3e16c39178ef4182e7ad71f75b34427ae
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
                   "it has been superseded by Material 3. The Material 3 equivalent is " +
                   "androidx.compose.material3.Text. " +
-                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-          replaceWith =
-              ReplaceWith(
-                  expression =
-                      "Text(text = text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = fontStyle, fontWeight = fontWeight, fontFamily = fontFamily, letterSpacing = letterSpacing, textDecoration = textDecoration, textAlign = textAlign, lineHeight = lineHeight, overflow = overflow, softWrap = softWrap, maxLines = maxLines, minLines = minLines, onTextLayout = onTextLayout, style = style)",
-                  imports = ["androidx.compose.material3.Text"],
-              ),
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       @Composable
       public fun Text(
@@ -96,22 +90,22 @@ sources:
           //
           // The call to LocalContentAlpha.current looks like it can be avoided by only calling it in the
           // last else block but, in 1.5, this causes a control flow group to be created because it would
-  - id: live-androidx-material-material-material-text-lines-136-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 136
-    endLine: 170
-    sha256: a80ad6299df1ebd1775506c5e2d178c72c6038955378b772c5350e2e7bc97d8f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           // be a conditional call to a composable function. The call is currently made unconditionally
           // since the call to LocalContentAlpha.current does not create a group (it is a read-only
           // composable) and looking up the value in the composition locals map is currently faster than
           // creating a group to avoid it.
           //
           // Similar notes regarding lambda allocations. It appears there's a path to optimize for
+  - id: live-androidx-material-material-material-text-lines-136-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 136
+    endLine: 170
+    sha256: fdcbc4c60f28b0f7e319eac22f74c56766dbe34fd09c2c7397e16df3710c8027
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           // zero-allocations in the style-provided color route, but this either introduces a group or a
           // box depending on how it's coded. It's also possible that allocating a final ColorProducer
           // subclass with no capture may be a successful optimization, but it appeared slower in initial
@@ -141,22 +135,22 @@ sources:
                       lineHeight = lineHeight,
                       fontFamily = fontFamily,
                       textDecoration = textDecoration,
-  - id: live-androidx-material-material-material-text-lines-171-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 171
-    endLine: 205
-    sha256: d86e9955d9b1de194836264728895cad0e19b6915ba2bdbb1be10bc256e493ca
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       fontStyle = fontStyle,
                       letterSpacing = letterSpacing,
                   ),
               onTextLayout = onTextLayout,
               overflow = overflow,
               softWrap = softWrap,
+  - id: live-androidx-material-material-material-text-lines-171-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 171
+    endLine: 205
+    sha256: 3a47ff542e6bbc0853d8b2107bada3a69bd7435bf494a94737dbfa686befb7b4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               maxLines = maxLines,
               minLines = minLines,
               color = { overrideColorOrUnspecified },
@@ -186,22 +180,22 @@ sources:
           onTextLayout: (TextLayoutResult) -> Unit = {},
           style: TextStyle = LocalTextStyle.current,
       ) {
-  - id: live-androidx-material-material-material-text-lines-206-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 206
-    endLine: 240
-    sha256: ed92a2b87cbb7e5a0196a0f8436094540621dd10a3bd0df5c826484ae4fc4f37
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           Text(
               text,
               modifier,
               color,
               fontSize,
               fontStyle,
+  - id: live-androidx-material-material-material-text-lines-206-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 206
+    endLine: 240
+    sha256: e1c6be3cae01a5d3cf341ce2fd613ccf2765fa69fea9e8326bcd8acbdc9c452d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               fontWeight,
               fontFamily,
               letterSpacing,
@@ -231,22 +225,22 @@ sources:
        *   this parameter will always be used.
        * - If a parameter is _not_ set, (`null` or [TextUnit.Unspecified]), then the corresponding value
        *   from [style] will be used instead.
-  - id: live-androidx-material-material-material-text-lines-241-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 241
-    endLine: 272
-    sha256: dd7736337d076b6eaa80175f5df01e004aaa6361cb3ceeb810502566bb0ee753
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *
        * Additionally, for [color], if [color] is not set, and [style] does not have a color, then
        * [LocalContentColor] will be used with an alpha of [LocalContentAlpha]- this allows this [Text] or
        * element containing this [Text] to adapt to different background colors and still maintain
        * contrast and accessibility.
        *
+  - id: live-androidx-material-material-material-text-lines-241-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 241
+    endLine: 270
+    sha256: 6f03085eb414b4b500690cc410ce85d5107809cc727209a974f1ea64cf87a3a6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        * See an example of displaying text with links where links apply the styling from the theme:
        *
        * @sample androidx.compose.material.samples.TextWithLinks
@@ -273,20 +267,20 @@ sources:
        *   space, which may cause it to clip or overflow according to [overflow].
        * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
        *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
-  - id: live-androidx-material-material-material-text-lines-273-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 273
-    endLine: 307
-    sha256: 18534539835a2dafb357c552759d02eb4a0730c9a1d53fc6a2d18a26200aa62a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
        * @param minLines The minimum height in terms of minimum number of visible lines. It is required
        *   that 1 <= [minLines] <= [maxLines].
        * @param inlineContent A map store composables that replaces certain ranges of the text. It's used
+  - id: live-androidx-material-material-material-text-lines-271-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 271
+    endLine: 305
+    sha256: fc01d3b079bb4d46b32780cb30750f9ee668b9773fdce6d365153f3abb77732e
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *   to insert composables into text layout. Check [InlineTextContent] for more information.
        * @param onTextLayout Callback that is executed when a new text layout is calculated. A
        *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
@@ -299,13 +293,7 @@ sources:
               "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
                   "it has been superseded by Material 3. The Material 3 equivalent is " +
                   "androidx.compose.material3.Text. " +
-                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-          replaceWith =
-              ReplaceWith(
-                  expression =
-                      "Text(text = text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = fontStyle, fontWeight = fontWeight, fontFamily = fontFamily, letterSpacing = letterSpacing, textDecoration = textDecoration, textAlign = textAlign, lineHeight = lineHeight, overflow = overflow, softWrap = softWrap, maxLines = maxLines, minLines = minLines, inlineContent = inlineContent, onTextLayout = onTextLayout, style = style)",
-                  imports = ["androidx.compose.material3.Text"],
-              ),
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       @Composable
       public fun Text(
@@ -318,16 +306,6 @@ sources:
           fontFamily: FontFamily? = null,
           letterSpacing: TextUnit = TextUnit.Unspecified,
           textDecoration: TextDecoration? = null,
-  - id: live-androidx-material-material-material-text-lines-308-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 308
-    endLine: 342
-    sha256: 0ff2281358b1bfd013f386e7225c4f0c6c8aac24de9558f8648828e9040c1450
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           textAlign: TextAlign? = null,
           lineHeight: TextUnit = TextUnit.Unspecified,
           overflow: TextOverflow = TextOverflow.Clip,
@@ -338,6 +316,16 @@ sources:
           onTextLayout: (TextLayoutResult) -> Unit = {},
           style: TextStyle = LocalTextStyle.current,
       ) {
+  - id: live-androidx-material-material-material-text-lines-306-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 306
+    endLine: 340
+    sha256: fe471d4f061e08663efb0466df44f69916e8141db497ea36ea233897c7d10a02
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           // TL:DR: profile before you change any line of code in this method
           //
           // The call to LocalContentAlpha.current looks like it can be avoided by only calling it in the
@@ -363,16 +351,6 @@ sources:
               } else if (style.color.isSpecified) {
                   style.color
               } else {
-  - id: live-androidx-material-material-material-text-lines-343-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 343
-    endLine: 377
-    sha256: a4295c8cbefb0b5b446cc59ecec83cd5074e1e8157c6ff309f4ecd99cf9cb95b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   localContentColor.copy(localContentAlpha)
               }
 
@@ -383,6 +361,16 @@ sources:
           BasicText(
               text = textWithMaterialLinkStyles,
               modifier = modifier,
+  - id: live-androidx-material-material-material-text-lines-341-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 341
+    endLine: 375
+    sha256: 4f34a24b77f8e05849ccc656cf3c2911dd9ff6a39dbe3db9b70adc02e25e5c0a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               style =
                   style.merge(
                       fontSize = fontSize,
@@ -408,6 +396,16 @@ sources:
           "Maintained for binary compatibility. Use version with minLines instead",
           level = DeprecationLevel.HIDDEN,
       )
+      @Composable
+      public fun Text(
+          text: AnnotatedString,
+          modifier: Modifier = Modifier,
+          color: Color = Color.Unspecified,
+          fontSize: TextUnit = TextUnit.Unspecified,
+          fontStyle: FontStyle? = null,
+          fontWeight: FontWeight? = null,
+          fontFamily: FontFamily? = null,
+          letterSpacing: TextUnit = TextUnit.Unspecified,
   - id: live-androidx-material-material-material-text-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
@@ -453,26 +451,16 @@ sources:
        * @param modifier [Modifier] to apply to this layout node.
        * @param color [Color] to apply to the text. If [Color.Unspecified], and [style] has no color set,
        *   this will be [LocalContentColor].
-  - id: live-androidx-material-material-material-text-lines-378-source
+  - id: live-androidx-material-material-material-text-lines-376-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 378
-    endLine: 412
-    sha256: 33c9b73bf483c33c5ebf05f041a08bb3c4e00de84f43388148b2ce36cc2c17ab
+    startLine: 376
+    endLine: 410
+    sha256: ff7d4d7808957a07cacc107a7091ac3a314f732de02bc3a82fc6e70ddf25f398
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      @Composable
-      public fun Text(
-          text: AnnotatedString,
-          modifier: Modifier = Modifier,
-          color: Color = Color.Unspecified,
-          fontSize: TextUnit = TextUnit.Unspecified,
-          fontStyle: FontStyle? = null,
-          fontWeight: FontWeight? = null,
-          fontFamily: FontFamily? = null,
-          letterSpacing: TextUnit = TextUnit.Unspecified,
+    excerpt: |2-
           textDecoration: TextDecoration? = null,
           textAlign: TextAlign? = null,
           lineHeight: TextUnit = TextUnit.Unspecified,
@@ -498,16 +486,6 @@ sources:
               overflow,
               softWrap,
               maxLines,
-  - id: live-androidx-material-material-material-text-lines-413-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 413
-    endLine: 447
-    sha256: caa0267d3c6519536f9475ac25d54979198ce67675d90a2d22f8e0531c008913
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               1,
               inlineContent,
               onTextLayout,
@@ -518,6 +496,16 @@ sources:
       /**
        * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
        * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
+  - id: live-androidx-material-material-material-text-lines-411-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 411
+    endLine: 445
+    sha256: b86d5d6c083fcc980d134dcaf49a998e6ebbb8d8fbf9795bf4b08308b37014f1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
        * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
        *
        * @see ProvideTextStyle
@@ -527,12 +515,7 @@ sources:
               "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
                   "it has been superseded by Material 3. The Material 3 equivalent is " +
                   "androidx.compose.material3.LocalTextStyle. " +
-                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-          replaceWith =
-              ReplaceWith(
-                  expression = "LocalTextStyle",
-                  imports = ["androidx.compose.material3.LocalTextStyle"],
-              ),
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       public val LocalTextStyle: androidx.compose.runtime.ProvidableCompositionLocal<TextStyle> =
           compositionLocalOf(structuralEqualityPolicy()) { DefaultTextStyle }
@@ -543,16 +526,6 @@ sources:
        * the current style values for any missing attributes. Any [Text] components included in this
        * component's [content] will be styled with this style unless styled explicitly.
        *
-  - id: live-androidx-material-material-material-text-lines-448-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 448
-    endLine: 482
-    sha256: c8de7a490fefe066aacde6fe8f90fdd86b5bf3fef69f50c17db69ffa45e23f2f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
        * @see LocalTextStyle
        */
       @Deprecated(
@@ -560,19 +533,23 @@ sources:
               "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
                   "it has been superseded by Material 3. The Material 3 equivalent is " +
                   "androidx.compose.material3.ProvideTextStyle. " +
-                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-          replaceWith =
-              ReplaceWith(
-                  expression = "ProvideTextStyle(value = value, content = content)",
-                  imports = ["androidx.compose.material3.ProvideTextStyle"],
-              ),
+                  "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
       )
       @Composable
       public fun ProvideTextStyle(value: TextStyle, content: @Composable () -> Unit) {
           val mergedStyle = LocalTextStyle.current.merge(value)
           CompositionLocalProvider(LocalTextStyle provides mergedStyle, content = content)
       }
-
+  - id: live-androidx-material-material-material-text-lines-446-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    startLine: 446
+    endLine: 470
+    sha256: 7993f41bed8f9248b6398f6bfd6635535a93cf159dac61ef9063fa31306f0764
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
       @Suppress("UNCHECKED_CAST")
       private fun createTextWithLinkStyles(
           text: AnnotatedString,
@@ -587,16 +564,7 @@ sources:
               else -> range
           }
       }
-  - id: live-androidx-material-material-material-text-lines-483-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: fb131fc567757a3361c53b093a78c1e757eca97f
-    path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    startLine: 483
-    endLine: 492
-    sha256: 4b2d7ce697cdb41c6669d11c6f5be5a94a4b26f1f305e56910938cec3e931a96
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
+
       @Composable
       private fun rememberTextLinkStyles(): TextLinkStyles {
           val primaryColor = MaterialTheme.colors.primary
@@ -703,43 +671,43 @@ compose:
         - live-androidx-material-material-material-text-lines-206-source
       relatedIds: []
     - id: live-androidx-material-material-material-text-lines-241
-      title: androidx.compose.material Text.kt source (lines 241–272)
-      aliases:
-        - androidx.compose.material.Text
+      title: androidx.compose.material Text.kt source (lines 241–270)
+      aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
         - live-androidx-material-material-material-text-lines-241-source
       relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-273
-      title: androidx.compose.material Text.kt source (lines 273–307)
+    - id: live-androidx-material-material-material-text-lines-271
+      title: androidx.compose.material Text.kt source (lines 271–305)
+      aliases:
+        - androidx.compose.material.Text
+        - androidx.compose.material.LocalTextStyle
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-text-lines-271-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-text-lines-306
+      title: androidx.compose.material Text.kt source (lines 306–340)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material:material
+          version: null
+      sourceIds:
+        - live-androidx-material-material-material-text-lines-306-source
+      relatedIds: []
+    - id: live-androidx-material-material-material-text-lines-341
+      title: androidx.compose.material Text.kt source (lines 341–375)
       aliases:
         - androidx.compose.material.Text
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-text-lines-273-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-308
-      title: androidx.compose.material Text.kt source (lines 308–342)
-      aliases:
-        - androidx.compose.material.LocalTextStyle
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-text-lines-308-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-343
-      title: androidx.compose.material Text.kt source (lines 343–377)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-text-lines-343-source
+        - live-androidx-material-material-material-text-lines-341-source
       relatedIds: []
     - id: live-androidx-material-material-material-text-lines-36
       title: androidx.compose.material Text.kt source (lines 36–70)
@@ -752,19 +720,8 @@ compose:
       sourceIds:
         - live-androidx-material-material-material-text-lines-36-source
       relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-378
-      title: androidx.compose.material Text.kt source (lines 378–412)
-      aliases:
-        - androidx.compose.material.Text
-        - androidx.compose.material.LocalTextStyle
-      requires:
-        - artifact: androidx.compose.material:material
-          version: null
-      sourceIds:
-        - live-androidx-material-material-material-text-lines-378-source
-      relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-413
-      title: androidx.compose.material Text.kt source (lines 413–447)
+    - id: live-androidx-material-material-material-text-lines-376
+      title: androidx.compose.material Text.kt source (lines 376–410)
       aliases:
         - androidx.compose.material.Text
         - androidx.compose.material.LocalTextStyle
@@ -773,27 +730,28 @@ compose:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-text-lines-413-source
+        - live-androidx-material-material-material-text-lines-376-source
       relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-448
-      title: androidx.compose.material Text.kt source (lines 448–482)
+    - id: live-androidx-material-material-material-text-lines-411
+      title: androidx.compose.material Text.kt source (lines 411–445)
       aliases:
+        - androidx.compose.material.Text
         - androidx.compose.material.LocalTextStyle
         - androidx.compose.material.ProvideTextStyle
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-text-lines-448-source
+        - live-androidx-material-material-material-text-lines-411-source
       relatedIds: []
-    - id: live-androidx-material-material-material-text-lines-483
-      title: androidx.compose.material Text.kt source (lines 483–492)
+    - id: live-androidx-material-material-material-text-lines-446
+      title: androidx.compose.material Text.kt source (lines 446–470)
       aliases: []
       requires:
         - artifact: androidx.compose.material:material
           version: null
       sourceIds:
-        - live-androidx-material-material-material-text-lines-483-source
+        - live-androidx-material-material-material-text-lines-446-source
       relatedIds: []
     - id: live-androidx-material-material-material-text-lines-71
       title: androidx.compose.material Text.kt source (lines 71–100)
@@ -855,13 +813,7 @@ Sources: [live-androidx-material-material-material-text-lines-1-source](https://
         "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
             "it has been superseded by Material 3. The Material 3 equivalent is " +
             "androidx.compose.material3.Text. " +
-            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-    replaceWith =
-        ReplaceWith(
-            expression =
-                "Text(text = text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = fontStyle, fontWeight = fontWeight, fontFamily = fontFamily, letterSpacing = letterSpacing, textDecoration = textDecoration, textAlign = textAlign, lineHeight = lineHeight, overflow = overflow, softWrap = softWrap, maxLines = maxLines, minLines = minLines, onTextLayout = onTextLayout, style = style)",
-            imports = ["androidx.compose.material3.Text"],
-        ),
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 @Composable
 public fun Text(
@@ -887,17 +839,17 @@ public fun Text(
     //
     // The call to LocalContentAlpha.current looks like it can be avoided by only calling it in the
     // last else block but, in 1.5, this causes a control flow group to be created because it would
-
-Sources: [live-androidx-material-material-material-text-lines-101-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 136–170)
-
     // be a conditional call to a composable function. The call is currently made unconditionally
     // since the call to LocalContentAlpha.current does not create a group (it is a read-only
     // composable) and looking up the value in the composition locals map is currently faster than
     // creating a group to avoid it.
     //
     // Similar notes regarding lambda allocations. It appears there's a path to optimize for
+
+Sources: [live-androidx-material-material-material-text-lines-101-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 136–170)
+
     // zero-allocations in the style-provided color route, but this either introduces a group or a
     // box depending on how it's coded. It's also possible that allocating a final ColorProducer
     // subclass with no capture may be a successful optimization, but it appeared slower in initial
@@ -927,17 +879,17 @@ Sources: [live-androidx-material-material-material-text-lines-101-source](https:
                 lineHeight = lineHeight,
                 fontFamily = fontFamily,
                 textDecoration = textDecoration,
-
-Sources: [live-androidx-material-material-material-text-lines-136-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 171–205)
-
                 fontStyle = fontStyle,
                 letterSpacing = letterSpacing,
             ),
         onTextLayout = onTextLayout,
         overflow = overflow,
         softWrap = softWrap,
+
+Sources: [live-androidx-material-material-material-text-lines-136-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 171–205)
+
         maxLines = maxLines,
         minLines = minLines,
         color = { overrideColorOrUnspecified },
@@ -967,17 +919,17 @@ public fun Text(
     onTextLayout: (TextLayoutResult) -> Unit = {},
     style: TextStyle = LocalTextStyle.current,
 ) {
-
-Sources: [live-androidx-material-material-material-text-lines-171-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 206–240)
-
     Text(
         text,
         modifier,
         color,
         fontSize,
         fontStyle,
+
+Sources: [live-androidx-material-material-material-text-lines-171-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 206–240)
+
         fontWeight,
         fontFamily,
         letterSpacing,
@@ -1007,17 +959,17 @@ Sources: [live-androidx-material-material-material-text-lines-171-source](https:
  *   this parameter will always be used.
  * - If a parameter is _not_ set, (`null` or [TextUnit.Unspecified]), then the corresponding value
  *   from [style] will be used instead.
-
-Sources: [live-androidx-material-material-material-text-lines-206-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 241–272)
-
  *
  * Additionally, for [color], if [color] is not set, and [style] does not have a color, then
  * [LocalContentColor] will be used with an alpha of [LocalContentAlpha]- this allows this [Text] or
  * element containing this [Text] to adapt to different background colors and still maintain
  * contrast and accessibility.
  *
+
+Sources: [live-androidx-material-material-material-text-lines-206-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 241–270)
+
  * See an example of displaying text with links where links apply the styling from the theme:
  *
  * @sample androidx.compose.material.samples.TextWithLinks
@@ -1044,15 +996,15 @@ Sources: [live-androidx-material-material-material-text-lines-206-source](https:
  *   space, which may cause it to clip or overflow according to [overflow].
  * @param maxLines An optional maximum number of lines for the text to span, wrapping if necessary.
  *   If the text exceeds the given number of lines, it will be truncated according to [overflow] and
-
-Sources: [live-androidx-material-material-material-text-lines-241-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 273–307)
-
  *   [softWrap]. It is required that 1 <= [minLines] <= [maxLines].
  * @param minLines The minimum height in terms of minimum number of visible lines. It is required
  *   that 1 <= [minLines] <= [maxLines].
  * @param inlineContent A map store composables that replaces certain ranges of the text. It's used
+
+Sources: [live-androidx-material-material-material-text-lines-241-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 271–305)
+
  *   to insert composables into text layout. Check [InlineTextContent] for more information.
  * @param onTextLayout Callback that is executed when a new text layout is calculated. A
  *   [TextLayoutResult] object that callback provides contains paragraph information, size of the
@@ -1065,13 +1017,7 @@ Sources: [live-androidx-material-material-material-text-lines-241-source](https:
         "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
             "it has been superseded by Material 3. The Material 3 equivalent is " +
             "androidx.compose.material3.Text. " +
-            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-    replaceWith =
-        ReplaceWith(
-            expression =
-                "Text(text = text, modifier = modifier, color = color, fontSize = fontSize, fontStyle = fontStyle, fontWeight = fontWeight, fontFamily = fontFamily, letterSpacing = letterSpacing, textDecoration = textDecoration, textAlign = textAlign, lineHeight = lineHeight, overflow = overflow, softWrap = softWrap, maxLines = maxLines, minLines = minLines, inlineContent = inlineContent, onTextLayout = onTextLayout, style = style)",
-            imports = ["androidx.compose.material3.Text"],
-        ),
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 @Composable
 public fun Text(
@@ -1084,11 +1030,6 @@ public fun Text(
     fontFamily: FontFamily? = null,
     letterSpacing: TextUnit = TextUnit.Unspecified,
     textDecoration: TextDecoration? = null,
-
-Sources: [live-androidx-material-material-material-text-lines-273-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 308–342)
-
     textAlign: TextAlign? = null,
     lineHeight: TextUnit = TextUnit.Unspecified,
     overflow: TextOverflow = TextOverflow.Clip,
@@ -1099,6 +1040,11 @@ Sources: [live-androidx-material-material-material-text-lines-273-source](https:
     onTextLayout: (TextLayoutResult) -> Unit = {},
     style: TextStyle = LocalTextStyle.current,
 ) {
+
+Sources: [live-androidx-material-material-material-text-lines-271-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 306–340)
+
     // TL:DR: profile before you change any line of code in this method
     //
     // The call to LocalContentAlpha.current looks like it can be avoided by only calling it in the
@@ -1124,11 +1070,6 @@ Sources: [live-androidx-material-material-material-text-lines-273-source](https:
         } else if (style.color.isSpecified) {
             style.color
         } else {
-
-Sources: [live-androidx-material-material-material-text-lines-308-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 343–377)
-
             localContentColor.copy(localContentAlpha)
         }
 
@@ -1139,6 +1080,11 @@ Sources: [live-androidx-material-material-material-text-lines-308-source](https:
     BasicText(
         text = textWithMaterialLinkStyles,
         modifier = modifier,
+
+Sources: [live-androidx-material-material-material-text-lines-306-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 341–375)
+
         style =
             style.merge(
                 fontSize = fontSize,
@@ -1164,8 +1110,18 @@ Sources: [live-androidx-material-material-material-text-lines-308-source](https:
     "Maintained for binary compatibility. Use version with minLines instead",
     level = DeprecationLevel.HIDDEN,
 )
+@Composable
+public fun Text(
+    text: AnnotatedString,
+    modifier: Modifier = Modifier,
+    color: Color = Color.Unspecified,
+    fontSize: TextUnit = TextUnit.Unspecified,
+    fontStyle: FontStyle? = null,
+    fontWeight: FontWeight? = null,
+    fontFamily: FontFamily? = null,
+    letterSpacing: TextUnit = TextUnit.Unspecified,
 
-Sources: [live-androidx-material-material-material-text-lines-343-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+Sources: [live-androidx-material-material-material-text-lines-341-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
 
 ## androidx.compose.material Text.kt source (lines 36–70)
 
@@ -1207,18 +1163,8 @@ import androidx.compose.ui.unit.TextUnit
 
 Sources: [live-androidx-material-material-material-text-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/99ddcf3cc7570a0ebb8c6597747d6bd177e40b86/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
 
-## androidx.compose.material Text.kt source (lines 378–412)
+## androidx.compose.material Text.kt source (lines 376–410)
 
-@Composable
-public fun Text(
-    text: AnnotatedString,
-    modifier: Modifier = Modifier,
-    color: Color = Color.Unspecified,
-    fontSize: TextUnit = TextUnit.Unspecified,
-    fontStyle: FontStyle? = null,
-    fontWeight: FontWeight? = null,
-    fontFamily: FontFamily? = null,
-    letterSpacing: TextUnit = TextUnit.Unspecified,
     textDecoration: TextDecoration? = null,
     textAlign: TextAlign? = null,
     lineHeight: TextUnit = TextUnit.Unspecified,
@@ -1244,11 +1190,6 @@ public fun Text(
         overflow,
         softWrap,
         maxLines,
-
-Sources: [live-androidx-material-material-material-text-lines-378-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 413–447)
-
         1,
         inlineContent,
         onTextLayout,
@@ -1259,6 +1200,11 @@ Sources: [live-androidx-material-material-material-text-lines-378-source](https:
 /**
  * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
  * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
+
+Sources: [live-androidx-material-material-material-text-lines-376-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 411–445)
+
  * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
  *
  * @see ProvideTextStyle
@@ -1268,12 +1214,7 @@ Sources: [live-androidx-material-material-material-text-lines-378-source](https:
         "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
             "it has been superseded by Material 3. The Material 3 equivalent is " +
             "androidx.compose.material3.LocalTextStyle. " +
-            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-    replaceWith =
-        ReplaceWith(
-            expression = "LocalTextStyle",
-            imports = ["androidx.compose.material3.LocalTextStyle"],
-        ),
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 public val LocalTextStyle: androidx.compose.runtime.ProvidableCompositionLocal<TextStyle> =
     compositionLocalOf(structuralEqualityPolicy()) { DefaultTextStyle }
@@ -1284,11 +1225,6 @@ public val LocalTextStyle: androidx.compose.runtime.ProvidableCompositionLocal<T
  * the current style values for any missing attributes. Any [Text] components included in this
  * component's [content] will be styled with this style unless styled explicitly.
  *
-
-Sources: [live-androidx-material-material-material-text-lines-413-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 448–482)
-
  * @see LocalTextStyle
  */
 @Deprecated(
@@ -1296,18 +1232,18 @@ Sources: [live-androidx-material-material-material-text-lines-413-source](https:
         "Compose Material 2 (androidx.compose.material) is deprecated and no longer recommended; " +
             "it has been superseded by Material 3. The Material 3 equivalent is " +
             "androidx.compose.material3.ProvideTextStyle. " +
-            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3",
-    replaceWith =
-        ReplaceWith(
-            expression = "ProvideTextStyle(value = value, content = content)",
-            imports = ["androidx.compose.material3.ProvideTextStyle"],
-        ),
+            "See https://developer.android.com/develop/ui/compose/designsystems/material2-material3"
 )
 @Composable
 public fun ProvideTextStyle(value: TextStyle, content: @Composable () -> Unit) {
     val mergedStyle = LocalTextStyle.current.merge(value)
     CompositionLocalProvider(LocalTextStyle provides mergedStyle, content = content)
 }
+
+
+Sources: [live-androidx-material-material-material-text-lines-411-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+
+## androidx.compose.material Text.kt source (lines 446–470)
 
 @Suppress("UNCHECKED_CAST")
 private fun createTextWithLinkStyles(
@@ -1324,11 +1260,6 @@ private fun createTextWithLinkStyles(
     }
 }
 
-
-Sources: [live-androidx-material-material-material-text-lines-448-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
-
-## androidx.compose.material Text.kt source (lines 483–492)
-
 @Composable
 private fun rememberTextLinkStyles(): TextLinkStyles {
     val primaryColor = MaterialTheme.colors.primary
@@ -1340,7 +1271,7 @@ private fun rememberTextLinkStyles(): TextLinkStyles {
 }
 
 
-Sources: [live-androidx-material-material-material-text-lines-483-source](https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+Sources: [live-androidx-material-material-material-text-lines-446-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
 
 ## androidx.compose.material Text.kt source (lines 71–100)
 

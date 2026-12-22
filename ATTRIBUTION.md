@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9ca0b820a58815a9780e676aff48e9aa268174fa/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "9ca0b820a58815a9780e676aff48e9aa268174fa",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9ca0b820a58815a9780e676aff48e9aa268174fa/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "9ca0b820a58815a9780e676aff48e9aa268174fa",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/9ca0b820a58815a9780e676aff48e9aa268174fa/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "9ca0b820a58815a9780e676aff48e9aa268174fa",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -5438,58 +5438,58 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-105-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-106-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-140-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-141-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-175-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-176-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-210-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-211-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-245-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-246-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-280-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-281-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-315-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-316-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-350-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-351-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -5501,72 +5501,65 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-385-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-386-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-420-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-421-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-455-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-456-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-490-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-491-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-525-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-526-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-560-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-561-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-595-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-596-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-button-lines-630-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
-    "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-material-material-material-button-lines-665-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-button-lines-631-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material-material-material-button-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -5712,57 +5705,57 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material-material-material-text-lines-101-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material-material-material-text-lines-136-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material-material-material-text-lines-171-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material-material-material-text-lines-206-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material-material-material-text-lines-241-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-273-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-271-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-308-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-306-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-343-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-341-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -5774,30 +5767,23 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-378-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-376-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-413-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-411-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material-material-material-text-lines-448-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
-    "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
-  },
-  {
-    "id": "live-androidx-material-material-material-text-lines-483-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/fb131fc567757a3361c53b093a78c1e757eca97f/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
-    "revision": "fb131fc567757a3361c53b093a78c1e757eca97f",
+    "id": "live-androidx-material-material-material-text-lines-446-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
+    "revision": "1808193f1efccc5ac3cb81019749770a45d19474",
     "path": "compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -20170,7 +20156,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-guide-text-fonts-debug-implementation-source",
     "resource": "https://developer.android.com/develop/ui/compose/text/fonts#debug-implementation",
-    "revision": "web:compose-guide-text-fonts:content@sha256:eb6864b02f1f8a2c75516d66625285ca6460db8d7994d68a8d804269c05cdb43",
+    "revision": "web:compose-guide-text-fonts:content@sha256:3fb1cbc6f37681acd4fac79c35b9e3e3fd146dd18653d1f87acb2ec2897da381",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20866,13 +20852,13 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-build-advanced-4-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
     "id": "live-compose-handling-interactions-build-advanced-5-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-advanced",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20884,19 +20870,19 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-build-component-handling-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-component-handling",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
     "id": "live-compose-handling-interactions-build-components-2-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-components",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
     "id": "live-compose-handling-interactions-build-components-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#build-components",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20914,7 +20900,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-interaction-state-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#interaction-state",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20932,7 +20918,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-main-content-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#main-content",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20962,7 +20948,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-replace-effect-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#replace-effect",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
@@ -20974,7 +20960,7 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   {
     "id": "live-compose-handling-interactions-work-with-interactionsource-2-source",
     "resource": "https://developer.android.com/develop/ui/compose/touch-input/user-interactions/handling-interactions#work-with-interactionsource",
-    "revision": "web:compose-handling-interactions:content@sha256:0994b90dd16a438f6b4bb4b54ed7213abd471da80f0bafb9ca79e115d25e4b62",
+    "revision": "web:compose-handling-interactions:content@sha256:5e174b3a5bcfa21625f4cfacf5451052fe6d61a9bda64b48d777d1e15aa35910",
     "license": "Apache-2.0 (https://developer.android.com/license)"
   },
   {
