@@ -8,12 +8,12 @@ tags:
 sources:
   - id: live-androidx-material3-exposed-dropdown-menu-lines-1-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 1
     endLine: 35
-    sha256: d202db470e8a0990eeeebbd4c63bf55812137902b9b3100298d0992b9aa6561a
+    sha256: 8059ef3531ec669fccd513be180ad03387f7cedfaee9bbfd2a3b36b0b6ef4785
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       /*
@@ -48,60 +48,16 @@ sources:
       import androidx.compose.foundation.rememberScrollState
       import androidx.compose.foundation.text.selection.LocalTextSelectionColors
       import androidx.compose.foundation.text.selection.TextSelectionColors
-      import androidx.compose.material3.ExposedDropdownMenu as ExposedDropdownMenuExtension
       import androidx.compose.material3.internal.BackHandler
       import androidx.compose.material3.internal.Icons
+      import androidx.compose.material3.internal.MenuPosition
   - id: live-androidx-material3-exposed-dropdown-menu-lines-1015-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 1015
-    endLine: 1049
-    sha256: 78cdfbbcfeda7e334c544ff987d9c84894017abe580758271916fc3722674f6f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |
-      
-      private val KeyEvent.isEnterMinusSpacebar: Boolean
-          get() =
-              when (key) {
-                  Key.DirectionCenter,
-                  Key.Enter,
-                  Key.NumPadEnter -> true
-                  else -> false
-              }
-
-      private fun calculateMaxHeight(
-          windowBounds: IntRect,
-          anchorBounds: Rect?,
-          verticalMargin: Int,
-      ): Int {
-          anchorBounds ?: return 0
-
-          val marginedWindowTop = windowBounds.top + verticalMargin
-          val marginedWindowBottom = windowBounds.bottom - verticalMargin
-          val availableHeight =
-              if (anchorBounds.top > windowBounds.bottom || anchorBounds.bottom < windowBounds.top) {
-                  marginedWindowBottom - marginedWindowTop
-              } else {
-                  val heightAbove = anchorBounds.top - marginedWindowTop
-                  val heightBelow = marginedWindowBottom - anchorBounds.bottom
-                  max(heightAbove, heightBelow).roundToInt()
-              }
-
-          return max(availableHeight, 0)
-      }
-
-      // Don't use `boundsInWindow()` because it can report 0 when the window is animating/resizing
-      private fun LayoutCoordinates?.getAnchorBounds(): Rect =
-          if (this == null || !this.isAttached) Rect.Zero else Rect(positionInWindow(), size.toSize())
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-1050-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 1050
-    endLine: 1072
+    endLine: 1037
     sha256: 673fd34b9812daf5ec6109b34b1b5f060a6866abd91403040457069f92d072a3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |
@@ -129,15 +85,14 @@ sources:
           get() = 16.dp
   - id: live-androidx-material3-exposed-dropdown-menu-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 106
     endLine: 140
-    sha256: 5a16ce64047e588d98e37de9ca8b116862f7b95fd61db07c34e9a612f78698b9
+    sha256: 692ab90c73decccc62c69e97e2ea30a056db75122fc4909f2c64875238469b43
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * Exposed dropdown menus, sometimes also called "spinners" or "combo boxes", display the currently
        * selected item in a text field to which the menu is anchored. In some cases, it can accept and
        * display user input (whether or not it’s listed as a menu choice), in which case it may be used to
        * implement autocomplete.
@@ -172,17 +127,17 @@ sources:
           expanded: Boolean,
           onExpandedChange: (Boolean) -> Unit,
           modifier: Modifier = Modifier,
+          content: @Composable ExposedDropdownMenuBoxScope.() -> Unit,
   - id: live-androidx-material3-exposed-dropdown-menu-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 141
     endLine: 175
-    sha256: 370e06ba14bc8ae9f0f18499906572cde7643bda7f2c9a7f6dd402b64a5c2d5f
+    sha256: 327a062abdc36c9cd0ebd2f59b60d9b9fdc84071bb95ea70cc6ba2457b872dbe
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          content: @Composable ExposedDropdownMenuBoxScope.() -> Unit,
+    excerpt: |-
       ) {
           val windowBoundsCalculator = platformWindowBoundsCalculator()
           val density = LocalDensity.current
@@ -217,17 +172,17 @@ sources:
                                           anchorTypeState.value = type
                                       }
                                   }
+                              )
   - id: live-androidx-material3-exposed-dropdown-menu-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 176
     endLine: 210
-    sha256: 2118c2f53cfb5fb254ab1827f92ef552db951c46eb532e8f871d26fb6acc7e99
+    sha256: 1c56502e1fdb89eb9e6bf2396f907f6a4b0347a5ab9cbd8ef3a03d0ea982db3e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-                              )
                               .then(
                                   if (!enabled) Modifier
                                   else
@@ -262,17 +217,17 @@ sources:
                                       minWidth =
                                           if (matchAnchorWidth) menuWidth else constraints.minWidth,
                                       maxWidth =
+                                          if (matchAnchorWidth) menuWidth else constraints.maxWidth,
   - id: live-androidx-material3-exposed-dropdown-menu-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 211
     endLine: 245
-    sha256: 3e06a67c416e29d370d33e15fca9b13f217e69aff9a5b17d18f50bd1a1ce0395
+    sha256: 5062ccaa956567ab6686289d7b92407fbb4fa7fb9bccf62bc9e875e488b1b6db
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                                          if (matchAnchorWidth) menuWidth else constraints.maxWidth,
+    excerpt: |2
                                   )
                               val placeable = measurable.measure(menuConstraints)
                               layout(placeable.width, placeable.height) { placeable.place(0, 0) }
@@ -309,15 +264,14 @@ sources:
           SideEffect { if (expanded) focusRequester.requestFocus() }
   - id: live-androidx-material3-exposed-dropdown-menu-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 246
     endLine: 280
-    sha256: 77fc0f474d05a5be5d9568dbd6afb33ae410c8be2e46509280d0580c24190292
+    sha256: bd106691c253ee6d526e5b861fac3bdddc1e26d1fb433fa2de325d321bb0582e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-      
           // Back events are handled in the Popup layer if the menu is focusable.
           // If it's not focusable, we handle them here.
           BackHandler(enabled = expanded) { onExpandedChange(false) }
@@ -352,67 +306,23 @@ sources:
            * custom menu components.
            *
            * @param matchAnchorWidth whether the menu's width should be forcefully constrained to match
+           *   the width of the text field to which it's attached.
   - id: live-androidx-material3-exposed-dropdown-menu-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 281
     endLine: 315
-    sha256: 76244431b0b5dd7f129ca7c26430d34f42cbd470fa797dace0b0fe06b44587c1
+    sha256: dd4cd4cfd9c8de285e015d0dff14c19073e9550d2f58996bd6eeb6dd70a21688
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-           *   the width of the text field to which it's attached.
            */
           public abstract fun Modifier.exposedDropdownSize(matchAnchorWidth: Boolean = true): Modifier
 
           internal abstract val anchorType: ExposedDropdownMenuAnchorType
 
           internal abstract val alwaysFocusable: Boolean
-
-          @ExperimentalMaterial3Api
-          @Deprecated(
-              message = "Use the version of ExposedDropdownMenu defined as an extension method",
-              level = DeprecationLevel.HIDDEN,
-          )
-          @Composable
-          public fun ExposedDropdownMenu(
-              expanded: Boolean,
-              onDismissRequest: () -> Unit,
-              modifier: Modifier = Modifier,
-              scrollState: ScrollState = rememberScrollState(),
-              matchAnchorWidth: Boolean = true,
-              shape: Shape = MenuDefaults.shape,
-              containerColor: Color = MenuDefaults.containerColor,
-              tonalElevation: Dp = MenuDefaults.TonalElevation,
-              shadowElevation: Dp = MenuDefaults.ShadowElevation,
-              border: BorderStroke? = null,
-              content: @Composable ColumnScope.() -> Unit,
-          ) {
-              ExposedDropdownMenuExtension(
-                  expanded = expanded,
-                  onDismissRequest = onDismissRequest,
-                  modifier = modifier,
-                  scrollState = scrollState,
-                  matchAnchorWidth = matchAnchorWidth,
-                  shape = shape,
-                  containerColor = containerColor,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-316-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 316
-    endLine: 350
-    sha256: 4d928c92972f1f1f18b8e53fe5ec9caf1b764117ab5dfcc5c1e88d583280e2f7
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  tonalElevation = tonalElevation,
-                  shadowElevation = shadowElevation,
-                  border = border,
-                  content = content,
-              )
-          }
       }
 
       /**
@@ -442,13 +352,13 @@ sources:
           modifier: Modifier = Modifier,
           scrollState: ScrollState = rememberScrollState(),
           matchAnchorWidth: Boolean = true,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-351-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-316-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 351
-    endLine: 385
+    startLine: 316
+    endLine: 350
     sha256: 2a68602fd8170e629199c4c18320a514ee05922e7bc694d316276fe5c5b236ea
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -487,58 +397,13 @@ sources:
                   onDismissRequest = onDismissRequest,
                   popupPositionProvider = popupPositionProvider,
                   properties = popupPropertiesForAnchorType(anchorType, alwaysFocusable),
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-36-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 36
-    endLine: 70
-    sha256: d7f8ef88b81e077812ab72fda7dc282e483e313ebca667061e4dd74b15d50208
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      import androidx.compose.material3.internal.MenuPosition
-      import androidx.compose.material3.internal.Strings
-      import androidx.compose.material3.internal.getString
-      import androidx.compose.material3.tokens.FilledAutocompleteTokens
-      import androidx.compose.material3.tokens.OutlinedAutocompleteTokens
-      import androidx.compose.runtime.Composable
-      import androidx.compose.runtime.MutableState
-      import androidx.compose.runtime.SideEffect
-      import androidx.compose.runtime.Stable
-      import androidx.compose.runtime.State
-      import androidx.compose.runtime.getValue
-      import androidx.compose.runtime.mutableIntStateOf
-      import androidx.compose.runtime.mutableStateOf
-      import androidx.compose.runtime.neverEqualPolicy
-      import androidx.compose.runtime.remember
-      import androidx.compose.runtime.setValue
-      import androidx.compose.ui.Alignment
-      import androidx.compose.ui.Modifier
-      import androidx.compose.ui.draw.rotate
-      import androidx.compose.ui.focus.FocusRequester
-      import androidx.compose.ui.focus.focusRequester
-      import androidx.compose.ui.geometry.Rect
-      import androidx.compose.ui.graphics.Color
-      import androidx.compose.ui.graphics.Shape
-      import androidx.compose.ui.graphics.TransformOrigin
-      import androidx.compose.ui.input.key.Key
-      import androidx.compose.ui.input.key.KeyEvent
-      import androidx.compose.ui.input.key.KeyEventType.Companion.KeyUp
-      import androidx.compose.ui.input.key.key
-      import androidx.compose.ui.input.key.onPreviewKeyEvent
-      import androidx.compose.ui.input.key.type
-      import androidx.compose.ui.input.pointer.PointerEventPass
-      import androidx.compose.ui.input.pointer.pointerInput
-      import androidx.compose.ui.layout.LayoutCoordinates
-      import androidx.compose.ui.layout.layout
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-386-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 386
-    endLine: 420
+    startLine: 351
+    endLine: 385
     sha256: 49f327bd6cfc76cde3bef399b53d7d60cb6459624e2a22843d3f66f8343c43af
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -577,13 +442,58 @@ sources:
               /**
                * An editable primary anchor of the dropdown menu, such as a text field that allows user
                * input.
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-421-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-36-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 421
-    endLine: 455
+    startLine: 36
+    endLine: 70
+    sha256: 37aa0ef989e7ac2e49b5771a5870b0beb936450db808099640248f0bc15401ce
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      import androidx.compose.material3.internal.Strings
+      import androidx.compose.material3.internal.getString
+      import androidx.compose.material3.tokens.FilledAutocompleteTokens
+      import androidx.compose.material3.tokens.OutlinedAutocompleteTokens
+      import androidx.compose.runtime.Composable
+      import androidx.compose.runtime.MutableState
+      import androidx.compose.runtime.SideEffect
+      import androidx.compose.runtime.Stable
+      import androidx.compose.runtime.State
+      import androidx.compose.runtime.getValue
+      import androidx.compose.runtime.mutableIntStateOf
+      import androidx.compose.runtime.mutableStateOf
+      import androidx.compose.runtime.neverEqualPolicy
+      import androidx.compose.runtime.remember
+      import androidx.compose.runtime.setValue
+      import androidx.compose.ui.Alignment
+      import androidx.compose.ui.Modifier
+      import androidx.compose.ui.draw.rotate
+      import androidx.compose.ui.focus.FocusRequester
+      import androidx.compose.ui.focus.focusRequester
+      import androidx.compose.ui.geometry.Rect
+      import androidx.compose.ui.graphics.Color
+      import androidx.compose.ui.graphics.Shape
+      import androidx.compose.ui.graphics.TransformOrigin
+      import androidx.compose.ui.input.key.Key
+      import androidx.compose.ui.input.key.KeyEvent
+      import androidx.compose.ui.input.key.KeyEventType.Companion.KeyUp
+      import androidx.compose.ui.input.key.key
+      import androidx.compose.ui.input.key.onPreviewKeyEvent
+      import androidx.compose.ui.input.key.type
+      import androidx.compose.ui.input.pointer.PointerEventPass
+      import androidx.compose.ui.input.pointer.pointerInput
+      import androidx.compose.ui.layout.LayoutCoordinates
+      import androidx.compose.ui.layout.layout
+      import androidx.compose.ui.layout.onGloballyPositioned
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-386-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    startLine: 386
+    endLine: 420
     sha256: b4c7fcda2af095574948fa9a6f7284774ebcf61d7f514ee832fe4d28f28c20d8
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -622,13 +532,13 @@ sources:
       /** Contains default values used by Exposed Dropdown Menu. */
       public object ExposedDropdownMenuDefaults {
           /**
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-456-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 456
-    endLine: 488
+    startLine: 421
+    endLine: 453
     sha256: e57c78f32c39d6304a126653713ab5eb3fa5328282ffda8008d204ac0ea16a65
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -665,13 +575,13 @@ sources:
            * @param disabledIndicatorColor the indicator color for this text field when disabled
            * @param errorIndicatorColor the indicator color for this text field when in error state
            * @param focusedLeadingIconColor the leading icon color for this text field when focused
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-489-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-454-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 489
-    endLine: 515
+    startLine: 454
+    endLine: 480
     sha256: 07a1960acdd5bb8e41066511906cc02e6f1208de5374c8f8e4f8c9e280cc6cfa
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -702,13 +612,13 @@ sources:
            */
           @Composable
           public fun textFieldColors(
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-516-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-481-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 516
-    endLine: 544
+    startLine: 481
+    endLine: 509
     sha256: a8565dcddd96c54c0e013414f048564504f4319192e1c287dab85375e023f3c1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -741,13 +651,13 @@ sources:
                   ),
               errorLeadingIconColor: Color = FilledAutocompleteTokens.ErrorLeadingIconColor.value,
               focusedTrailingIconColor: Color = FilledAutocompleteTokens.FocusTrailingIconColor.value,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-545-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-510-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 545
-    endLine: 575
+    startLine: 510
+    endLine: 540
     sha256: ae1f6fd3f60f34d2d6e39c266febb2dab8099235705b30cc401ed6d6d2f14262
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -782,13 +692,13 @@ sources:
                       alpha = FilledAutocompleteTokens.DisabledSupportingTextOpacity
                   ),
               errorSuffixColor: Color = FilledAutocompleteTokens.SupportingTextColor.value,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-576-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-541-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 576
-    endLine: 610
+    startLine: 541
+    endLine: 575
     sha256: 94a0f5cb92f2b3c7bc33124d987f6394450866a5617a6cad6fac9073fb2b122e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -827,13 +737,13 @@ sources:
                   errorPlaceholderColor = errorPlaceholderColor,
                   focusedPrefixColor = focusedPrefixColor,
                   unfocusedPrefixColor = unfocusedPrefixColor,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-611-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-576-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 611
-    endLine: 642
+    startLine: 576
+    endLine: 607
     sha256: c020d7d8d4948fbbb4945b09e3320c24159575b717ad24d052d73bb8a4a7c3c7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -869,13 +779,13 @@ sources:
            * @param errorBorderColor the border color for this text field when in error state
            * @param focusedLeadingIconColor the leading icon color for this text field when focused
            * @param unfocusedLeadingIconColor the leading icon color for this text field when not focused
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-643-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-608-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 643
-    endLine: 669
+    startLine: 608
+    endLine: 634
     sha256: fa264fb264559875f926873cfa4d14863b32a0f481ec5df3ef8ddb2c647a6bbb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -906,13 +816,13 @@ sources:
           @Composable
           public fun outlinedTextFieldColors(
               focusedTextColor: Color = OutlinedAutocompleteTokens.FocusInputTextColor.value,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-670-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-635-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 670
-    endLine: 701
+    startLine: 635
+    endLine: 666
     sha256: 653656df6a338bd494f850701c484e3010a997f662a90e28560aeeeae3775507
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -948,13 +858,13 @@ sources:
               disabledTrailingIconColor: Color =
                   OutlinedAutocompleteTokens.DisabledTrailingIconColor.value.copy(
                       alpha = OutlinedAutocompleteTokens.DisabledTrailingIconOpacity
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-702-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-667-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 702
-    endLine: 734
+    startLine: 667
+    endLine: 699
     sha256: 47893f5c45a5e1f5d947044bcc34f5982bbbdff6a511b5ffb59de1f69e0a5885
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -991,58 +901,13 @@ sources:
           ): TextFieldColors =
               OutlinedTextFieldDefaults.colors(
                   focusedTextColor = focusedTextColor,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-71-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-700-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: aecce470261af232883b790016ce79fc51c962ca
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 71
-    endLine: 105
-    sha256: 54b28386a6cac71514b69971fbfa2f5b339d47722a20c0bc1e45765d3f8c2f06
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      import androidx.compose.ui.layout.onGloballyPositioned
-      import androidx.compose.ui.layout.positionInWindow
-      import androidx.compose.ui.node.ModifierNodeElement
-      import androidx.compose.ui.platform.InspectorInfo
-      import androidx.compose.ui.platform.LocalDensity
-      import androidx.compose.ui.platform.LocalSoftwareKeyboardController
-      import androidx.compose.ui.platform.SoftwareKeyboardController
-      import androidx.compose.ui.semantics.Role
-      import androidx.compose.ui.semantics.contentDescription
-      import androidx.compose.ui.semantics.onClick
-      import androidx.compose.ui.semantics.role
-      import androidx.compose.ui.semantics.semantics
-      import androidx.compose.ui.semantics.stateDescription
-      import androidx.compose.ui.unit.Density
-      import androidx.compose.ui.unit.Dp
-      import androidx.compose.ui.unit.IntOffset
-      import androidx.compose.ui.unit.IntRect
-      import androidx.compose.ui.unit.IntSize
-      import androidx.compose.ui.unit.LayoutDirection
-      import androidx.compose.ui.unit.constrainHeight
-      import androidx.compose.ui.unit.constrainWidth
-      import androidx.compose.ui.unit.dp
-      import androidx.compose.ui.unit.toSize
-      import androidx.compose.ui.window.Popup
-      import androidx.compose.ui.window.PopupProperties
-      import kotlin.jvm.JvmInline
-      import kotlin.math.max
-      import kotlin.math.roundToInt
-
-      /**
-       * [Material Design exposed dropdown menu](https://m3.material.io/components/menus/overview)
-       *
-       * Menus display a list of choices on a temporary surface. They appear when users interact with a
-       * button, action, or other control.
-       *
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-735-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 735
-    endLine: 769
+    startLine: 700
+    endLine: 734
     sha256: dd8a02c98438e2e7d6731d826a95ae54e0cd2d229e2785573e466ab739589aeb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1081,13 +946,58 @@ sources:
                   disabledPrefixColor = disabledPrefixColor,
                   errorPrefixColor = errorPrefixColor,
                   focusedSuffixColor = focusedSuffixColor,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-770-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-71-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 770
-    endLine: 804
+    startLine: 71
+    endLine: 105
+    sha256: 57eacfb87e130353eebd8ce1894ead6df9308de2e93510aba8b386f11c7708e0
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      import androidx.compose.ui.layout.positionInWindow
+      import androidx.compose.ui.node.ModifierNodeElement
+      import androidx.compose.ui.platform.InspectorInfo
+      import androidx.compose.ui.platform.LocalDensity
+      import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+      import androidx.compose.ui.platform.SoftwareKeyboardController
+      import androidx.compose.ui.semantics.Role
+      import androidx.compose.ui.semantics.contentDescription
+      import androidx.compose.ui.semantics.onClick
+      import androidx.compose.ui.semantics.role
+      import androidx.compose.ui.semantics.semantics
+      import androidx.compose.ui.semantics.stateDescription
+      import androidx.compose.ui.unit.Density
+      import androidx.compose.ui.unit.Dp
+      import androidx.compose.ui.unit.IntOffset
+      import androidx.compose.ui.unit.IntRect
+      import androidx.compose.ui.unit.IntSize
+      import androidx.compose.ui.unit.LayoutDirection
+      import androidx.compose.ui.unit.constrainHeight
+      import androidx.compose.ui.unit.constrainWidth
+      import androidx.compose.ui.unit.dp
+      import androidx.compose.ui.unit.toSize
+      import androidx.compose.ui.window.Popup
+      import androidx.compose.ui.window.PopupProperties
+      import kotlin.jvm.JvmInline
+      import kotlin.math.max
+      import kotlin.math.roundToInt
+
+      /**
+       * [Material Design exposed dropdown menu](https://m3.material.io/components/menus/overview)
+       *
+       * Menus display a list of choices on a temporary surface. They appear when users interact with a
+       * button, action, or other control.
+       *
+       * Exposed dropdown menus, sometimes also called "spinners" or "combo boxes", display the currently
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-735-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    startLine: 735
+    endLine: 769
     sha256: eb4eff87c7b7348a99c03460425ac2031a84a14867e04605942b1efc1fd0f6ea
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1126,13 +1036,13 @@ sources:
           private val bottomToAnchorTop = MenuPosition.bottomToAnchorTop
           private val topToWindowTop = MenuPosition.topToWindowTop
           private val bottomToWindowBottom = MenuPosition.bottomToWindowBottom
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-805-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-770-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 805
-    endLine: 839
+    startLine: 770
+    endLine: 804
     sha256: 4b207f5cd7efcf65214ffcb8b3d0dd6f13d1f53306b0000fb2c29b55cd67a7a7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1171,13 +1081,13 @@ sources:
                           anchorBounds = anchorBounds,
                           windowSize = windowSize,
                           menuWidth = popupContentSize.width,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-840-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-805-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 840
-    endLine: 874
+    startLine: 805
+    endLine: 839
     sha256: 826c1cf75b380b267cfb4895d7ed060e79f769a804e8a15e479d11a8eab5eca3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1216,13 +1126,13 @@ sources:
                               Alignment.CenterVertically.align(
                                   size = popupContentSize.height,
                                   space = windowSize.height,
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-875-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-840-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 875
-    endLine: 909
+    startLine: 840
+    endLine: 874
     sha256: 1cf5c0ead94d5fd642d5b09cadf3d0e5ddd3e5b76f6274ee1fbf7cfec02c6c87
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1261,13 +1171,13 @@ sources:
           override fun update(node: ExposedDropdownMenuAnchorNode) {
               node.updateStateOnAttach = updateStateOnAttach
           }
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-910-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-875-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 910
-    endLine: 944
+    startLine: 875
+    endLine: 909
     sha256: 3323c45adec6512fdde875e87a15a4a236990ed2e1d520d66c2f13737ccccf82
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1306,13 +1216,13 @@ sources:
           keyboardController: SoftwareKeyboardController?,
           focusRequester: FocusRequester,
       ) =
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-945-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-910-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 945
-    endLine: 979
+    startLine: 910
+    endLine: 944
     sha256: 569cec18e8ec263505c41b355270d7707ae9cc1e1a89abfb26effe18897ca63c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1351,13 +1261,13 @@ sources:
                       // reach the menu via keyboard navigation.
                       if (
                           it.key == Key.Tab ||
-  - id: live-androidx-material3-exposed-dropdown-menu-lines-980-source
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-945-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    startLine: 980
-    endLine: 1014
+    startLine: 945
+    endLine: 979
     sha256: 319b04079badae2bdcc1256735d83d8a5220f68f13471115dd58f1159ce4ab4a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
@@ -1396,6 +1306,50 @@ sources:
 
       private val KeyEvent.isClick: Boolean
           get() = type == KeyUp && (isEnterMinusSpacebar || key == Key.Spacebar)
+  - id: live-androidx-material3-exposed-dropdown-menu-lines-980-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    startLine: 980
+    endLine: 1014
+    sha256: 78cdfbbcfeda7e334c544ff987d9c84894017abe580758271916fc3722674f6f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
+      
+      private val KeyEvent.isEnterMinusSpacebar: Boolean
+          get() =
+              when (key) {
+                  Key.DirectionCenter,
+                  Key.Enter,
+                  Key.NumPadEnter -> true
+                  else -> false
+              }
+
+      private fun calculateMaxHeight(
+          windowBounds: IntRect,
+          anchorBounds: Rect?,
+          verticalMargin: Int,
+      ): Int {
+          anchorBounds ?: return 0
+
+          val marginedWindowTop = windowBounds.top + verticalMargin
+          val marginedWindowBottom = windowBounds.bottom - verticalMargin
+          val availableHeight =
+              if (anchorBounds.top > windowBounds.bottom || anchorBounds.bottom < windowBounds.top) {
+                  marginedWindowBottom - marginedWindowTop
+              } else {
+                  val heightAbove = anchorBounds.top - marginedWindowTop
+                  val heightBelow = marginedWindowBottom - anchorBounds.bottom
+                  max(heightAbove, heightBelow).roundToInt()
+              }
+
+          return max(availableHeight, 0)
+      }
+
+      // Don't use `boundsInWindow()` because it can report 0 when the window is animating/resizing
+      private fun LayoutCoordinates?.getAnchorBounds(): Rect =
+          if (this == null || !this.isAttached) Rect.Zero else Rect(positionInWindow(), size.toSize())
 compose:
   id: live-androidx-material3-exposed-dropdown-menu
   artifact: androidx.compose.material3:material3
@@ -1411,16 +1365,7 @@ compose:
         - live-androidx-material3-exposed-dropdown-menu-lines-1-source
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-1015
-      title: Material 3 exposed dropdown menu source (lines 1015–1049)
-      aliases: []
-      requires:
-        - artifact: androidx.compose.material3:material3
-          version: null
-      sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-1015-source
-      relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-1050
-      title: Material 3 exposed dropdown menu source (lines 1050–1072)
+      title: Material 3 exposed dropdown menu source (lines 1015–1037)
       aliases:
         - androidx.compose.material3.ExposedDropdownMenuBoxScope
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
@@ -1428,7 +1373,7 @@ compose:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-1050-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-1015-source
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-106
       title: Material 3 exposed dropdown menu source (lines 106–140)
@@ -1444,7 +1389,6 @@ compose:
     - id: live-androidx-material3-exposed-dropdown-menu-lines-141
       title: Material 3 exposed dropdown menu source (lines 141–175)
       aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBoxScope
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1486,6 +1430,8 @@ compose:
     - id: live-androidx-material3-exposed-dropdown-menu-lines-281
       title: Material 3 exposed dropdown menu source (lines 281–315)
       aliases:
+        - androidx.compose.material3.ExposedDropdownMenuBox
+        - androidx.compose.material3.ExposedDropdownMenuBoxScope
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1495,9 +1441,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-316
       title: Material 3 exposed dropdown menu source (lines 316–350)
-      aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBox
-        - androidx.compose.material3.ExposedDropdownMenuBoxScope
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1506,7 +1450,9 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-351
       title: Material 3 exposed dropdown menu source (lines 351–385)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.ExposedDropdownMenuBoxScope
+        - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1525,7 +1471,6 @@ compose:
     - id: live-androidx-material3-exposed-dropdown-menu-lines-386
       title: Material 3 exposed dropdown menu source (lines 386–420)
       aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBoxScope
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1534,97 +1479,96 @@ compose:
         - live-androidx-material3-exposed-dropdown-menu-lines-386-source
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-421
-      title: Material 3 exposed dropdown menu source (lines 421–455)
+      title: Material 3 exposed dropdown menu source (lines 421–453)
       aliases:
-        - androidx.compose.material3.ExposedDropdownMenuAnchorType
+        - androidx.compose.material3.ExposedDropdownMenuBox
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
         - live-androidx-material3-exposed-dropdown-menu-lines-421-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-456
-      title: Material 3 exposed dropdown menu source (lines 456–488)
-      aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBox
-      requires:
-        - artifact: androidx.compose.material3:material3
-          version: null
-      sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-456-source
-      relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-489
-      title: Material 3 exposed dropdown menu source (lines 489–515)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-454
+      title: Material 3 exposed dropdown menu source (lines 454–480)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-489-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-454-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-516
-      title: Material 3 exposed dropdown menu source (lines 516–544)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-481
+      title: Material 3 exposed dropdown menu source (lines 481–509)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-516-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-481-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-545
-      title: Material 3 exposed dropdown menu source (lines 545–575)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-510
+      title: Material 3 exposed dropdown menu source (lines 510–540)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-545-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-510-source
+      relatedIds: []
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-541
+      title: Material 3 exposed dropdown menu source (lines 541–575)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material3:material3
+          version: null
+      sourceIds:
+        - live-androidx-material3-exposed-dropdown-menu-lines-541-source
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-576
-      title: Material 3 exposed dropdown menu source (lines 576–610)
-      aliases: []
+      title: Material 3 exposed dropdown menu source (lines 576–607)
+      aliases:
+        - androidx.compose.material3.ExposedDropdownMenuBox
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
         - live-androidx-material3-exposed-dropdown-menu-lines-576-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-611
-      title: Material 3 exposed dropdown menu source (lines 611–642)
-      aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBox
-      requires:
-        - artifact: androidx.compose.material3:material3
-          version: null
-      sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-611-source
-      relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-643
-      title: Material 3 exposed dropdown menu source (lines 643–669)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-608
+      title: Material 3 exposed dropdown menu source (lines 608–634)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-643-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-608-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-670
-      title: Material 3 exposed dropdown menu source (lines 670–701)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-635
+      title: Material 3 exposed dropdown menu source (lines 635–666)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-670-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-635-source
       relatedIds: []
-    - id: live-androidx-material3-exposed-dropdown-menu-lines-702
-      title: Material 3 exposed dropdown menu source (lines 702–734)
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-667
+      title: Material 3 exposed dropdown menu source (lines 667–699)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
-        - live-androidx-material3-exposed-dropdown-menu-lines-702-source
+        - live-androidx-material3-exposed-dropdown-menu-lines-667-source
+      relatedIds: []
+    - id: live-androidx-material3-exposed-dropdown-menu-lines-700
+      title: Material 3 exposed dropdown menu source (lines 700–734)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material3:material3
+          version: null
+      sourceIds:
+        - live-androidx-material3-exposed-dropdown-menu-lines-700-source
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-71
       title: Material 3 exposed dropdown menu source (lines 71–105)
@@ -1637,7 +1581,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-735
       title: Material 3 exposed dropdown menu source (lines 735–769)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.ExposedDropdownMenuBoxScope
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1646,8 +1591,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-770
       title: Material 3 exposed dropdown menu source (lines 770–804)
-      aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBoxScope
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1674,7 +1618,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-875
       title: Material 3 exposed dropdown menu source (lines 875–909)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1684,6 +1629,7 @@ compose:
     - id: live-androidx-material3-exposed-dropdown-menu-lines-910
       title: Material 3 exposed dropdown menu source (lines 910–944)
       aliases:
+        - androidx.compose.material3.ExposedDropdownMenuBox
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1694,7 +1640,6 @@ compose:
     - id: live-androidx-material3-exposed-dropdown-menu-lines-945
       title: Material 3 exposed dropdown menu source (lines 945–979)
       aliases:
-        - androidx.compose.material3.ExposedDropdownMenuBox
         - androidx.compose.material3.ExposedDropdownMenuAnchorType
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1704,8 +1649,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-exposed-dropdown-menu-lines-980
       title: Material 3 exposed dropdown menu source (lines 980–1014)
-      aliases:
-        - androidx.compose.material3.ExposedDropdownMenuAnchorType
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -1752,53 +1696,13 @@ import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.text.selection.LocalTextSelectionColors
 import androidx.compose.foundation.text.selection.TextSelectionColors
-import androidx.compose.material3.ExposedDropdownMenu as ExposedDropdownMenuExtension
 import androidx.compose.material3.internal.BackHandler
 import androidx.compose.material3.internal.Icons
+import androidx.compose.material3.internal.MenuPosition
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 1015–1049)
-
-
-private val KeyEvent.isEnterMinusSpacebar: Boolean
-    get() =
-        when (key) {
-            Key.DirectionCenter,
-            Key.Enter,
-            Key.NumPadEnter -> true
-            else -> false
-        }
-
-private fun calculateMaxHeight(
-    windowBounds: IntRect,
-    anchorBounds: Rect?,
-    verticalMargin: Int,
-): Int {
-    anchorBounds ?: return 0
-
-    val marginedWindowTop = windowBounds.top + verticalMargin
-    val marginedWindowBottom = windowBounds.bottom - verticalMargin
-    val availableHeight =
-        if (anchorBounds.top > windowBounds.bottom || anchorBounds.bottom < windowBounds.top) {
-            marginedWindowBottom - marginedWindowTop
-        } else {
-            val heightAbove = anchorBounds.top - marginedWindowTop
-            val heightBelow = marginedWindowBottom - anchorBounds.bottom
-            max(heightAbove, heightBelow).roundToInt()
-        }
-
-    return max(availableHeight, 0)
-}
-
-// Don't use `boundsInWindow()` because it can report 0 when the window is animating/resizing
-private fun LayoutCoordinates?.getAnchorBounds(): Rect =
-    if (this == null || !this.isAttached) Rect.Zero else Rect(positionInWindow(), size.toSize())
-
-
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1015-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
-
-## Material 3 exposed dropdown menu source (lines 1050–1072)
+## Material 3 exposed dropdown menu source (lines 1015–1037)
 
 internal expect class WindowBoundsCalculator {
     fun getVisibleWindowBounds(): IntRect
@@ -1824,11 +1728,10 @@ private val ExposedDropdownMenuItemHorizontalPadding
     get() = 16.dp
 
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1050-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1015-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 106–140)
 
- * Exposed dropdown menus, sometimes also called "spinners" or "combo boxes", display the currently
  * selected item in a text field to which the menu is anchored. In some cases, it can accept and
  * display user input (whether or not it’s listed as a menu choice), in which case it may be used to
  * implement autocomplete.
@@ -1863,12 +1766,12 @@ public fun ExposedDropdownMenuBox(
     expanded: Boolean,
     onExpandedChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
+    content: @Composable ExposedDropdownMenuBoxScope.() -> Unit,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 141–175)
 
-    content: @Composable ExposedDropdownMenuBoxScope.() -> Unit,
 ) {
     val windowBoundsCalculator = platformWindowBoundsCalculator()
     val density = LocalDensity.current
@@ -1903,12 +1806,12 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-106-source](https:
                                     anchorTypeState.value = type
                                 }
                             }
+                        )
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 176–210)
 
-                        )
                         .then(
                             if (!enabled) Modifier
                             else
@@ -1943,12 +1846,12 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-141-source](https:
                                 minWidth =
                                     if (matchAnchorWidth) menuWidth else constraints.minWidth,
                                 maxWidth =
+                                    if (matchAnchorWidth) menuWidth else constraints.maxWidth,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 211–245)
 
-                                    if (matchAnchorWidth) menuWidth else constraints.maxWidth,
                             )
                         val placeable = measurable.measure(menuConstraints)
                         layout(placeable.width, placeable.height) { placeable.place(0, 0) }
@@ -1984,10 +1887,10 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-176-source](https:
 
     SideEffect { if (expanded) focusRequester.requestFocus() }
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 246–280)
-
 
     // Back events are handled in the Popup layer if the menu is focusable.
     // If it's not focusable, we handle them here.
@@ -2023,57 +1926,18 @@ public sealed class ExposedDropdownMenuBoxScope {
      * custom menu components.
      *
      * @param matchAnchorWidth whether the menu's width should be forcefully constrained to match
+     *   the width of the text field to which it's attached.
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 281–315)
 
-     *   the width of the text field to which it's attached.
      */
     public abstract fun Modifier.exposedDropdownSize(matchAnchorWidth: Boolean = true): Modifier
 
     internal abstract val anchorType: ExposedDropdownMenuAnchorType
 
     internal abstract val alwaysFocusable: Boolean
-
-    @ExperimentalMaterial3Api
-    @Deprecated(
-        message = "Use the version of ExposedDropdownMenu defined as an extension method",
-        level = DeprecationLevel.HIDDEN,
-    )
-    @Composable
-    public fun ExposedDropdownMenu(
-        expanded: Boolean,
-        onDismissRequest: () -> Unit,
-        modifier: Modifier = Modifier,
-        scrollState: ScrollState = rememberScrollState(),
-        matchAnchorWidth: Boolean = true,
-        shape: Shape = MenuDefaults.shape,
-        containerColor: Color = MenuDefaults.containerColor,
-        tonalElevation: Dp = MenuDefaults.TonalElevation,
-        shadowElevation: Dp = MenuDefaults.ShadowElevation,
-        border: BorderStroke? = null,
-        content: @Composable ColumnScope.() -> Unit,
-    ) {
-        ExposedDropdownMenuExtension(
-            expanded = expanded,
-            onDismissRequest = onDismissRequest,
-            modifier = modifier,
-            scrollState = scrollState,
-            matchAnchorWidth = matchAnchorWidth,
-            shape = shape,
-            containerColor = containerColor,
-
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
-
-## Material 3 exposed dropdown menu source (lines 316–350)
-
-            tonalElevation = tonalElevation,
-            shadowElevation = shadowElevation,
-            border = border,
-            content = content,
-        )
-    }
 }
 
 /**
@@ -2104,9 +1968,9 @@ public fun ExposedDropdownMenuBoxScope.ExposedDropdownMenu(
     scrollState: ScrollState = rememberScrollState(),
     matchAnchorWidth: Boolean = true,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 351–385)
+## Material 3 exposed dropdown menu source (lines 316–350)
 
     shape: Shape = MenuDefaults.shape,
     containerColor: Color = MenuDefaults.containerColor,
@@ -2144,49 +2008,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-316-source](https:
             popupPositionProvider = popupPositionProvider,
             properties = popupPropertiesForAnchorType(anchorType, alwaysFocusable),
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-316-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 36–70)
-
-import androidx.compose.material3.internal.MenuPosition
-import androidx.compose.material3.internal.Strings
-import androidx.compose.material3.internal.getString
-import androidx.compose.material3.tokens.FilledAutocompleteTokens
-import androidx.compose.material3.tokens.OutlinedAutocompleteTokens
-import androidx.compose.runtime.Composable
-import androidx.compose.runtime.MutableState
-import androidx.compose.runtime.SideEffect
-import androidx.compose.runtime.Stable
-import androidx.compose.runtime.State
-import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.neverEqualPolicy
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.rotate
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
-import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.Shape
-import androidx.compose.ui.graphics.TransformOrigin
-import androidx.compose.ui.input.key.Key
-import androidx.compose.ui.input.key.KeyEvent
-import androidx.compose.ui.input.key.KeyEventType.Companion.KeyUp
-import androidx.compose.ui.input.key.key
-import androidx.compose.ui.input.key.onPreviewKeyEvent
-import androidx.compose.ui.input.key.type
-import androidx.compose.ui.input.pointer.PointerEventPass
-import androidx.compose.ui.input.pointer.pointerInput
-import androidx.compose.ui.layout.LayoutCoordinates
-import androidx.compose.ui.layout.layout
-
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
-
-## Material 3 exposed dropdown menu source (lines 386–420)
+## Material 3 exposed dropdown menu source (lines 351–385)
 
         ) {
             DropdownMenuContent(
@@ -2224,9 +2048,49 @@ public value class ExposedDropdownMenuAnchorType private constructor(private val
          * An editable primary anchor of the dropdown menu, such as a text field that allows user
          * input.
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 421–455)
+## Material 3 exposed dropdown menu source (lines 36–70)
+
+import androidx.compose.material3.internal.Strings
+import androidx.compose.material3.internal.getString
+import androidx.compose.material3.tokens.FilledAutocompleteTokens
+import androidx.compose.material3.tokens.OutlinedAutocompleteTokens
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.MutableState
+import androidx.compose.runtime.SideEffect
+import androidx.compose.runtime.Stable
+import androidx.compose.runtime.State
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.neverEqualPolicy
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.geometry.Rect
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Shape
+import androidx.compose.ui.graphics.TransformOrigin
+import androidx.compose.ui.input.key.Key
+import androidx.compose.ui.input.key.KeyEvent
+import androidx.compose.ui.input.key.KeyEventType.Companion.KeyUp
+import androidx.compose.ui.input.key.key
+import androidx.compose.ui.input.key.onPreviewKeyEvent
+import androidx.compose.ui.input.key.type
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.layout.onGloballyPositioned
+
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-36-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+
+## Material 3 exposed dropdown menu source (lines 386–420)
 
          *
          * When this anchor opens the menu, focus will remain on the text field in order to allow
@@ -2264,9 +2128,9 @@ private fun ExposedDropdownMenuAnchorType.hasGreaterOrEqualPriorityThan(
 public object ExposedDropdownMenuDefaults {
     /**
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-386-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 456–488)
+## Material 3 exposed dropdown menu source (lines 421–453)
 
      * Default trailing icon for Exposed Dropdown Menu.
      *
@@ -2302,9 +2166,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-421-source](https:
      * @param errorIndicatorColor the indicator color for this text field when in error state
      * @param focusedLeadingIconColor the leading icon color for this text field when focused
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-456-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 489–515)
+## Material 3 exposed dropdown menu source (lines 454–480)
 
      * @param unfocusedLeadingIconColor the leading icon color for this text field when not focused
      * @param disabledLeadingIconColor the leading icon color for this text field when disabled
@@ -2334,9 +2198,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-456-source](https:
     @Composable
     public fun textFieldColors(
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-489-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-454-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 516–544)
+## Material 3 exposed dropdown menu source (lines 481–509)
 
         focusedTextColor: Color = FilledAutocompleteTokens.FocusInputTextColor.value,
         unfocusedTextColor: Color = FilledAutocompleteTokens.InputTextColor.value,
@@ -2368,9 +2232,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-489-source](https:
         errorLeadingIconColor: Color = FilledAutocompleteTokens.ErrorLeadingIconColor.value,
         focusedTrailingIconColor: Color = FilledAutocompleteTokens.FocusTrailingIconColor.value,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-516-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-481-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 545–575)
+## Material 3 exposed dropdown menu source (lines 510–540)
 
         unfocusedTrailingIconColor: Color = FilledAutocompleteTokens.TrailingIconColor.value,
         disabledTrailingIconColor: Color =
@@ -2404,9 +2268,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-516-source](https:
             ),
         errorSuffixColor: Color = FilledAutocompleteTokens.SupportingTextColor.value,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-545-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-510-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 576–610)
+## Material 3 exposed dropdown menu source (lines 541–575)
 
     ): TextFieldColors =
         TextFieldDefaults.colors(
@@ -2444,9 +2308,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-545-source](https:
             focusedPrefixColor = focusedPrefixColor,
             unfocusedPrefixColor = unfocusedPrefixColor,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-576-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-541-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 611–642)
+## Material 3 exposed dropdown menu source (lines 576–607)
 
             disabledPrefixColor = disabledPrefixColor,
             errorPrefixColor = errorPrefixColor,
@@ -2481,9 +2345,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-576-source](https:
      * @param focusedLeadingIconColor the leading icon color for this text field when focused
      * @param unfocusedLeadingIconColor the leading icon color for this text field when not focused
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-611-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-576-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 643–669)
+## Material 3 exposed dropdown menu source (lines 608–634)
 
      * @param disabledLeadingIconColor the leading icon color for this text field when disabled
      * @param errorLeadingIconColor the leading icon color for this text field when in error state
@@ -2513,9 +2377,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-611-source](https:
     public fun outlinedTextFieldColors(
         focusedTextColor: Color = OutlinedAutocompleteTokens.FocusInputTextColor.value,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-643-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-608-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 670–701)
+## Material 3 exposed dropdown menu source (lines 635–666)
 
         unfocusedTextColor: Color = OutlinedAutocompleteTokens.InputTextColor.value,
         disabledTextColor: Color =
@@ -2550,9 +2414,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-643-source](https:
             OutlinedAutocompleteTokens.DisabledTrailingIconColor.value.copy(
                 alpha = OutlinedAutocompleteTokens.DisabledTrailingIconOpacity
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-670-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-635-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 702–734)
+## Material 3 exposed dropdown menu source (lines 667–699)
 
             ),
         errorTrailingIconColor: Color = OutlinedAutocompleteTokens.ErrorTrailingIconColor.value,
@@ -2588,49 +2452,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-670-source](https:
         OutlinedTextFieldDefaults.colors(
             focusedTextColor = focusedTextColor,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-702-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-667-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 71–105)
-
-import androidx.compose.ui.layout.onGloballyPositioned
-import androidx.compose.ui.layout.positionInWindow
-import androidx.compose.ui.node.ModifierNodeElement
-import androidx.compose.ui.platform.InspectorInfo
-import androidx.compose.ui.platform.LocalDensity
-import androidx.compose.ui.platform.LocalSoftwareKeyboardController
-import androidx.compose.ui.platform.SoftwareKeyboardController
-import androidx.compose.ui.semantics.Role
-import androidx.compose.ui.semantics.contentDescription
-import androidx.compose.ui.semantics.onClick
-import androidx.compose.ui.semantics.role
-import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.ui.unit.Density
-import androidx.compose.ui.unit.Dp
-import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.IntRect
-import androidx.compose.ui.unit.IntSize
-import androidx.compose.ui.unit.LayoutDirection
-import androidx.compose.ui.unit.constrainHeight
-import androidx.compose.ui.unit.constrainWidth
-import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.toSize
-import androidx.compose.ui.window.Popup
-import androidx.compose.ui.window.PopupProperties
-import kotlin.jvm.JvmInline
-import kotlin.math.max
-import kotlin.math.roundToInt
-
-/**
- * [Material Design exposed dropdown menu](https://m3.material.io/components/menus/overview)
- *
- * Menus display a list of choices on a temporary surface. They appear when users interact with a
- * button, action, or other control.
- *
-
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/aecce470261af232883b790016ce79fc51c962ca/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
-
-## Material 3 exposed dropdown menu source (lines 735–769)
+## Material 3 exposed dropdown menu source (lines 700–734)
 
             unfocusedTextColor = unfocusedTextColor,
             disabledTextColor = disabledTextColor,
@@ -2668,9 +2492,49 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-71-source](https:/
             errorPrefixColor = errorPrefixColor,
             focusedSuffixColor = focusedSuffixColor,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-735-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-700-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 770–804)
+## Material 3 exposed dropdown menu source (lines 71–105)
+
+import androidx.compose.ui.layout.positionInWindow
+import androidx.compose.ui.node.ModifierNodeElement
+import androidx.compose.ui.platform.InspectorInfo
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
+import androidx.compose.ui.platform.SoftwareKeyboardController
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.onClick
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntRect
+import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.constrainHeight
+import androidx.compose.ui.unit.constrainWidth
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.toSize
+import androidx.compose.ui.window.Popup
+import androidx.compose.ui.window.PopupProperties
+import kotlin.jvm.JvmInline
+import kotlin.math.max
+import kotlin.math.roundToInt
+
+/**
+ * [Material Design exposed dropdown menu](https://m3.material.io/components/menus/overview)
+ *
+ * Menus display a list of choices on a temporary surface. They appear when users interact with a
+ * button, action, or other control.
+ *
+ * Exposed dropdown menus, sometimes also called "spinners" or "combo boxes", display the currently
+
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-71-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+
+## Material 3 exposed dropdown menu source (lines 735–769)
 
             unfocusedSuffixColor = unfocusedSuffixColor,
             disabledSuffixColor = disabledSuffixColor,
@@ -2708,9 +2572,9 @@ internal class ExposedDropdownMenuPositionProvider(
     private val topToWindowTop = MenuPosition.topToWindowTop
     private val bottomToWindowBottom = MenuPosition.bottomToWindowBottom
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-770-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-735-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 805–839)
+## Material 3 exposed dropdown menu source (lines 770–804)
 
 
     override fun calculatePosition(
@@ -2748,9 +2612,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-770-source](https:
                     windowSize = windowSize,
                     menuWidth = popupContentSize.width,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-805-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-770-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 840–874)
+## Material 3 exposed dropdown menu source (lines 805–839)
 
                     layoutDirection = layoutDirection,
                 )
@@ -2788,9 +2652,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-805-source](https:
                             size = popupContentSize.height,
                             space = windowSize.height,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-840-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-805-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 875–909)
+## Material 3 exposed dropdown menu source (lines 840–874)
 
                         )
                     } else {
@@ -2828,9 +2692,9 @@ private class ExposedDropdownMenuAnchorElement(val updateStateOnAttach: () -> Un
         node.updateStateOnAttach = updateStateOnAttach
     }
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-840-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 910–944)
+## Material 3 exposed dropdown menu source (lines 875–909)
 
 
     override fun InspectorInfo.inspectableProperties() {
@@ -2868,9 +2732,9 @@ private fun Modifier.expandable(
     focusRequester: FocusRequester,
 ) =
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-910-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 945–979)
+## Material 3 exposed dropdown menu source (lines 910–944)
 
     pointerInput(onExpandedChange) {
             awaitEachGesture {
@@ -2908,9 +2772,9 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-910-source](https:
                 if (
                     it.key == Key.Tab ||
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-945-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-910-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
-## Material 3 exposed dropdown menu source (lines 980–1014)
+## Material 3 exposed dropdown menu source (lines 945–979)
 
                         it.key == Key.DirectionDown ||
                         it.key == Key.NumPadDirectionDown ||
@@ -2948,4 +2812,44 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-945-source](https:
 private val KeyEvent.isClick: Boolean
     get() = type == KeyUp && (isEnterMinusSpacebar || key == Key.Spacebar)
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-980-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-945-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+
+## Material 3 exposed dropdown menu source (lines 980–1014)
+
+
+private val KeyEvent.isEnterMinusSpacebar: Boolean
+    get() =
+        when (key) {
+            Key.DirectionCenter,
+            Key.Enter,
+            Key.NumPadEnter -> true
+            else -> false
+        }
+
+private fun calculateMaxHeight(
+    windowBounds: IntRect,
+    anchorBounds: Rect?,
+    verticalMargin: Int,
+): Int {
+    anchorBounds ?: return 0
+
+    val marginedWindowTop = windowBounds.top + verticalMargin
+    val marginedWindowBottom = windowBounds.bottom - verticalMargin
+    val availableHeight =
+        if (anchorBounds.top > windowBounds.bottom || anchorBounds.bottom < windowBounds.top) {
+            marginedWindowBottom - marginedWindowTop
+        } else {
+            val heightAbove = anchorBounds.top - marginedWindowTop
+            val heightBelow = marginedWindowBottom - anchorBounds.bottom
+            max(heightAbove, heightBelow).roundToInt()
+        }
+
+    return max(availableHeight, 0)
+}
+
+// Don't use `boundsInWindow()` because it can report 0 when the window is animating/resizing
+private fun LayoutCoordinates?.getAnchorBounds(): Rect =
+    if (this == null || !this.isAttached) Rect.Zero else Rect(positionInWindow(), size.toSize())
+
+
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-980-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
