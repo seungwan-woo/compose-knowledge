@@ -8,8 +8,8 @@ tags:
 sources:
   - id: contract-toggleable-input-disabled-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
     startLine: 125
     endLine: 137
@@ -31,8 +31,8 @@ sources:
        */
   - id: contract-toggleable-node-state-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt
     startLine: 309
     endLine: 348
@@ -1159,7 +1159,7 @@ Public source: https://android.googlesource.com/platform/frameworks/support/+/an
  * @see [Modifier.triStateToggleable] if you require support for an indeterminate state.
  */
 
-Sources: [contract-toggleable-input-disabled-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt)
+Sources: [contract-toggleable-input-disabled-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt)
 
 ## Toggleable current value, callback update, and semantics
 
@@ -1204,7 +1204,7 @@ Sources: [contract-toggleable-input-disabled-source](https://android.googlesourc
     }
 }
 
-Sources: [contract-toggleable-node-state-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt)
+Sources: [contract-toggleable-node-state-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt)
 
 ## Toggleable state and input source (lines 1–35)
 

@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -6034,218 +6034,225 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-1-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-1015-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-1050-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-246-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-281-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-316-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-351-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-386-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-421-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-454-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-456-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-481-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-489-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-510-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-516-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-541-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-545-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-576-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-608-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-611-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-635-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-643-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-667-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-670-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-exposed-dropdown-menu-lines-700-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-material3-exposed-dropdown-menu-lines-702-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-735-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-770-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-805-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-840-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-875-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-910-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-945-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-exposed-dropdown-menu-lines-980-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -8757,71 +8764,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1781-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1816-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1851-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1886-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1921-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1956-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-1991-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2026-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2061-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2096-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -8834,71 +8841,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2131-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2166-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2201-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2236-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2271-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2306-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2341-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2376-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2411-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2446-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -8911,71 +8918,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2481-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2516-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2551-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2586-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2621-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2656-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2691-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2726-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2761-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2796-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -8988,71 +8995,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2831-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2866-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2901-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2936-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-2971-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3006-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3041-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3076-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3111-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3146-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -9065,71 +9072,71 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3181-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3216-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3251-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3286-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3321-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3356-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3391-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3426-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3461-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3496-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -9142,15 +9149,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3531-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3566-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -9163,57 +9170,57 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3601-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3636-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3671-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3706-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3741-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3776-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3811-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3846-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -9226,15 +9233,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3881-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-slider-lines-3916-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-slider-lines-3951-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10108,15 +10122,15 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-menu-lines-1016-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-1051-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10128,72 +10142,72 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1084-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1086-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1119-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1121-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1154-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1156-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1189-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1191-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1224-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1226-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1259-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1261-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1294-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1296-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1329-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1331-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1364-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1366-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1399-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1401-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10205,72 +10219,72 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1434-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1436-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1469-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1471-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1504-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1506-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1539-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1541-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1574-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1576-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1609-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1611-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1644-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1646-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1679-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1681-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1714-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1716-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1749-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1751-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10282,72 +10296,72 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1784-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1786-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1819-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1821-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1854-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1856-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1889-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1891-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1924-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1926-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1959-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1961-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-1994-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-1996-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2029-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2031-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2064-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2066-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2099-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2101-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10359,30 +10373,72 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2134-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2136-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2169-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2171-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2204-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2206-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-menu-lines-2239-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "id": "live-androidx-menu-lines-2241-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2276-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2311-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2346-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2381-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2416-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-menu-lines-2451-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10444,50 +10500,50 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-menu-lines-491-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-526-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-561-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-596-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-631-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-666-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-701-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -10500,57 +10556,57 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "live-androidx-menu-lines-736-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-771-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-806-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-841-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-876-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-911-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-946-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-menu-lines-981-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
-    "revision": "c483d3743d6c57198a1f82d242d37b8038d294a2",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
+    "revision": "d319c55594ff1604ca85a1e85cb608a26c34c792",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },

@@ -1175,12 +1175,12 @@ sources:
           @IntRange(from = 0) steps: Int = 0,
   - id: live-androidx-material3-material3-material3-slider-lines-1781-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 1781
     endLine: 1815
-    sha256: ccbef98ec455d735daa5c4395161f13f9a7406de9d11e150efced29ac4c6158c
+    sha256: 5e309301db232433a1fdb184c90297c5656b8acc3161e5b1e5ab27fa65d8f8dc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               Thumb(
@@ -1190,6 +1190,54 @@ sources:
                   enabled = enabled,
                   thumbSize = thumbSize,
                   isVertical = false,
+              )
+
+          /**
+           * The Default thumb for [Slider], [VerticalSlider] and [RangeSlider]
+           *
+           * @param interactionSource the [MutableInteractionSource] representing the stream of
+           *   [Interaction]s for this thumb. You can create and pass in your own `remember`ed instance to
+           *   observe
+           * @param sliderState [SliderState] which is used to obtain the current active track.
+           * @param modifier the [Modifier] to be applied to the thumb.
+           * @param colors [SliderColors] that will be used to resolve the colors used for this thumb in
+           *   different states. See [SliderDefaults.colors].
+           * @param enabled controls the enabled state of this slider. When `false`, this component will
+           *   not respond to user input, and it will appear visually disabled and disabled to
+           *   accessibility services.
+           * @param thumbSize the size of the thumb.
+           */
+          @Deprecated(
+              "Maintained for binary compatibility. Use the overload that takes isVertical instead.",
+              level = DeprecationLevel.HIDDEN,
+          )
+          @ExperimentalMaterial3ExpressiveApi
+          @Composable
+          public fun Thumb(
+              interactionSource: MutableInteractionSource,
+              sliderState: SliderState,
+              modifier: Modifier = Modifier,
+              colors: SliderColors = colors(),
+  - id: live-androidx-material3-material3-material3-slider-lines-1816-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1816
+    endLine: 1850
+    sha256: 77735476910dcb5b134442964424fbe109335eb6eb8206766ecce9e8f6a69953
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+              enabled: Boolean = true,
+              thumbSize: DpSize = ThumbSize,
+          ): Unit =
+              Thumb(
+                  interactionSource = interactionSource,
+                  isVertical = sliderState.orientation == Vertical,
+                  modifier = modifier,
+                  colors = colors,
+                  enabled = enabled,
+                  thumbSize = thumbSize,
               )
 
           /**
@@ -1215,19 +1263,19 @@ sources:
               colors: SliderColors = colors(),
               enabled: Boolean = true,
               thumbSize: DpSize = if (isVertical) VerticalThumbSize else ThumbSize,
+  - id: live-androidx-material3-material3-material3-slider-lines-1851-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1851
+    endLine: 1885
+    sha256: 22723a16e0b4b6927114ea2a932c82d63477cc78ff4a7e4ed0cdb0b302c22d65
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           ): Unit =
               ThumbContent(
                   interactionSource = interactionSource,
-  - id: live-androidx-material3-material3-material3-slider-lines-1816-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1816
-    endLine: 1850
-    sha256: 6659d2bc3175beda57bfb9fba40201eaeac78fae813bf1fc542b79f09d0bdf61
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   modifier = modifier,
                   colors = colors,
                   enabled = enabled,
@@ -1260,19 +1308,19 @@ sources:
               val activeTrackColor = colors.trackColor(enabled, active = true)
               val inactiveTickColor = colors.tickColor(enabled, active = false)
               val activeTickColor = colors.tickColor(enabled, active = true)
+  - id: live-androidx-material3-material3-material3-slider-lines-1886-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1886
+    endLine: 1920
+    sha256: 39f5adce2b2371e3586100195e2b3cf447439739d6f8048817b6f889e6af6e60
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               Canvas(modifier.fillMaxWidth().height(TrackHeight)) {
                   val isRtl = layoutDirection == LayoutDirection.Rtl
                   val sliderLeft = Offset(0f, center.y)
-  - id: live-androidx-material3-material3-material3-slider-lines-1851-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1851
-    endLine: 1885
-    sha256: bf649707996bd097f60bf23abd82d4e290f0a145024b3ceac419da7365039361
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   val sliderRight = Offset(size.width, center.y)
                   val sliderStart = if (isRtl) sliderRight else sliderLeft
                   val sliderEnd = if (isRtl) sliderLeft else sliderRight
@@ -1305,19 +1353,19 @@ sources:
                           it > sliderPositions.activeRange.endInclusive ||
                               it < sliderPositions.activeRange.start
                       }
+  - id: live-androidx-material3-material3-material3-slider-lines-1921-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1921
+    endLine: 1955
+    sha256: 410511cdfc8b14ccc06338699d8f97951d595402d241d86292ce779e4cf015f1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       .forEach { (outsideFraction, list) ->
                           drawPoints(
                               list.fastMap { Offset(lerp(sliderStart, sliderEnd, it).x, center.y) },
-  - id: live-androidx-material3-material3-material3-slider-lines-1886-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1886
-    endLine: 1920
-    sha256: 63b9680613cd045826943f5e079e5097b65fe0f46404c4d732032f1aa06823c8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                               PointMode.Points,
                               (if (outsideFraction) inactiveTickColor else activeTickColor),
                               tickSize,
@@ -1350,19 +1398,19 @@ sources:
               enabled: Boolean = true,
               colors: SliderColors = colors(),
               drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
+  - id: live-androidx-material3-material3-material3-slider-lines-1956-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1956
+    endLine: 1990
+    sha256: 09cf75784e5a13916196b2ae52516d77eb8a93abf1a63980b642e32ab76bd7e7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   drawStopIndicator(
                       offset = it,
                       color = colors.trackColor(enabled, active = true),
-  - id: live-androidx-material3-material3-material3-slider-lines-1921-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1921
-    endLine: 1955
-    sha256: c06b4572c650ace9a607f29a5687deebdbc25aee75f6ea98b9666c474b40879d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       size = TrackStopIndicatorSize,
                   )
               },
@@ -1395,19 +1443,19 @@ sources:
            *
            * @param sliderState [SliderState] which is used to obtain the current active track.
            * @param trackCornerSize size of the external corners.
+  - id: live-androidx-material3-material3-material3-slider-lines-1991-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 1991
+    endLine: 2025
+    sha256: 642c81a59c04f81e26540f1343d4d3335b6c410396e7b8a3f417d3e1f67da4af
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * @param modifier the [Modifier] to be applied to the track.
            * @param enabled controls the enabled state of this slider. When `false`, this component will
            *   not respond to user input, and it will appear visually disabled and disabled to
-  - id: live-androidx-material3-material3-material3-slider-lines-1956-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1956
-    endLine: 1990
-    sha256: d1229c8f9cdb17e40f59301d5a6cd8ede4f0ca90a76212cb109d4f6e6188d0d9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            *   accessibility services.
            * @param colors [SliderColors] that will be used to resolve the colors used for this track in
            *   different states. See [SliderDefaults.colors].
@@ -1440,19 +1488,19 @@ sources:
               TrackImpl(
                   sliderState = sliderState,
                   trackCornerSize = trackCornerSize,
+  - id: live-androidx-material3-material3-material3-slider-lines-2026-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2026
+    endLine: 2060
+    sha256: 899f8c1685348cde1e8f83a65cb3c6bee65b5e2fe9fcd6dabd47fb907e3a4cce
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   modifier = modifier,
                   enabled = enabled,
                   colors = colors,
-  - id: live-androidx-material3-material3-material3-slider-lines-1991-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 1991
-    endLine: 2025
-    sha256: c83dd4be56e553c3a4f1d439d80bb4f88e9f1b3c84466e6e492643d45710bf9d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   drawStopIndicator = drawStopIndicator,
                   drawTick = drawTick,
                   thumbTrackGapSize = thumbTrackGapSize,
@@ -1485,19 +1533,19 @@ sources:
           public fun CenteredTrack(
               sliderState: SliderState,
               modifier: Modifier = Modifier,
+  - id: live-androidx-material3-material3-material3-slider-lines-2061-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2061
+    endLine: 2095
+    sha256: fbf90c92f47090dcb6a62e610b8dade0b7e7018a3916534c82846c58cd343618
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               enabled: Boolean = true,
               colors: SliderColors = colors(),
               drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
-  - id: live-androidx-material3-material3-material3-slider-lines-2026-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2026
-    endLine: 2060
-    sha256: bd125161ba78ef08e8a2f03ac6ffe766da4c30765abd039a184b18e2b873f63e
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   drawStopIndicator(
                       offset = it,
                       color = colors.trackColor(enabled, active = true),
@@ -1530,19 +1578,19 @@ sources:
           private fun TrackImpl(
               sliderState: SliderState,
               trackCornerSize: Dp,
+  - id: live-androidx-material3-material3-material3-slider-lines-2096-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2096
+    endLine: 2130
+    sha256: 21ae931a657c501b992daa647da77709d1bb36bab46a6169e5de17a5a7b74fd5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               modifier: Modifier,
               enabled: Boolean,
               colors: SliderColors,
-  - id: live-androidx-material3-material3-material3-slider-lines-2061-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2061
-    endLine: 2095
-    sha256: b5337fce91a4db9be27617aa14ae3c3023889b3f0fc1e97f99a0786e53967eea
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               drawStopIndicator: (DrawScope.(Offset) -> Unit)?,
               drawTick: DrawScope.(Offset, Color) -> Unit,
               thumbTrackGapSize: Dp,
@@ -1575,54 +1623,6 @@ sources:
                                   if (trackCornerSize == Dp.Unspecified) {
                                       if (orientation == Vertical) {
                                           placeable.width / 2
-                                      } else {
-                                          placeable.height / 2
-                                      }
-  - id: live-androidx-material3-material3-material3-slider-lines-2096-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2096
-    endLine: 2130
-    sha256: 1f7808931507c980c18a8ed867ea1e6eb5771cb892efa9f0f4dc2b1c58d88f85
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                                  } else {
-                                      trackCornerSize.roundToPx()
-                                  }
-                              layout(
-                                  width = placeable.width,
-                                  height = placeable.height,
-                                  alignmentLines = mapOf(CornerSizeAlignmentLine to cornerSize),
-                              ) {
-                                  placeable.place(0, 0)
-                              }
-                          }
-                      )
-              ) {
-                  val cornerSize: Float =
-                      if (trackCornerSize == Dp.Unspecified) {
-                          if (orientation == Vertical) {
-                              size.width / 2
-                          } else {
-                              size.height / 2
-                          }
-                      } else {
-                          trackCornerSize.toPx()
-                      }
-                  val isThumbBeforeCenter = sliderState.coercedValueAsFraction < 0.5f
-                  val isThumbAfterCenter = sliderState.coercedValueAsFraction > 0.5f
-                  val startThumbWidth =
-                      if (isCentered && !isThumbAfterCenter) {
-                          sliderState.thumbWidth.toDp()
-                      } else {
-                          0.dp
-                      }
-                  val startThumbHeight =
-                      if (isCentered && !isThumbAfterCenter) {
-                          sliderState.thumbHeight.toDp()
-                      } else {
   - id: live-androidx-material3-material3-material3-slider-lines-211-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -1670,14 +1670,62 @@ sources:
        * are ideal for adjusting settings such as volume, brightness, or applying image filters.
   - id: live-androidx-material3-material3-material3-slider-lines-2131-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 2131
     endLine: 2165
-    sha256: 8e6fb93aa5a5ce1b5c9547e24ac5eaf3387404961bb772f34f35538f5cf1ee3a
+    sha256: 3c3be59b81020cd695db3fdbe8f79adacbaff15b2b75a863cc7bbb0030f55a18
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                      } else {
+                                          placeable.height / 2
+                                      }
+                                  } else {
+                                      trackCornerSize.roundToPx()
+                                  }
+                              layout(
+                                  width = placeable.width,
+                                  height = placeable.height,
+                                  alignmentLines = mapOf(CornerSizeAlignmentLine to cornerSize),
+                              ) {
+                                  placeable.place(0, 0)
+                              }
+                          }
+                      )
+              ) {
+                  val cornerSize: Float =
+                      if (trackCornerSize == Dp.Unspecified) {
+                          if (orientation == Vertical) {
+                              size.width / 2
+                          } else {
+                              size.height / 2
+                          }
+                      } else {
+                          trackCornerSize.toPx()
+                      }
+                  val isThumbBeforeCenter = sliderState.coercedValueAsFraction < 0.5f
+                  val isThumbAfterCenter = sliderState.coercedValueAsFraction > 0.5f
+                  val startThumbWidth =
+                      if (isCentered && !isThumbAfterCenter) {
+                          sliderState.thumbWidth.toDp()
+                      } else {
+                          0.dp
+                      }
+                  val startThumbHeight =
+  - id: live-androidx-material3-material3-material3-slider-lines-2166-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2166
+    endLine: 2200
+    sha256: 34255dce096ca7d3dfb3e653048da3e715a7d1243703258ab9170a723ff9f24a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      if (isCentered && !isThumbAfterCenter) {
+                          sliderState.thumbHeight.toDp()
+                      } else {
                           0.dp
                       }
                   val endThumbWidth =
@@ -1710,19 +1758,19 @@ sources:
                       trackCornerSize = cornerSize.toDp(),
                       drawStopIndicator = drawStopIndicator,
                       drawTick = drawTick,
+  - id: live-androidx-material3-material3-material3-slider-lines-2201-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2201
+    endLine: 2235
+    sha256: 33c9d29ee8e3b460251d0cd60da74b6513e1fe1b72f465b81e2d2a55a1f65e03
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       isRangeSlider = false,
                       enableCornerShrinking = enableCornerShrinking,
                       orientation = orientation,
-  - id: live-androidx-material3-material3-material3-slider-lines-2166-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2166
-    endLine: 2200
-    sha256: fddf7fdb36849b9000a6bd30590ffc1db4f3da4d5be9946ef281f0bd8e2ae32f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       isCentered = isCentered,
                   )
               }
@@ -1755,19 +1803,19 @@ sources:
           public fun Track(
               rangeSliderState: RangeSliderState,
               modifier: Modifier = Modifier,
+  - id: live-androidx-material3-material3-material3-slider-lines-2236-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2236
+    endLine: 2270
+    sha256: 8ca92472aa334784f91b13089369b71cd5f4b8a203a654a78d90745f4128292f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               colors: SliderColors = colors(),
               enabled: Boolean = true,
           ) {
-  - id: live-androidx-material3-material3-material3-slider-lines-2201-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2201
-    endLine: 2235
-    sha256: 0b5cd9865bbe9b85bcd7ff650b95b9b06604b98563bfcc44576916b14cca77d6
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               Track(
                   rangeSliderState,
                   modifier,
@@ -1800,19 +1848,19 @@ sources:
               modifier: Modifier = Modifier,
               enabled: Boolean = true,
               colors: SliderColors = colors(),
+  - id: live-androidx-material3-material3-material3-slider-lines-2271-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2271
+    endLine: 2305
+    sha256: 1612f92c6854c967e6da5ddd55a9ea203e880e11945688812a97c2b67a3ef359
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
                   drawStopIndicator(
                       offset = it,
-  - id: live-androidx-material3-material3-material3-slider-lines-2236-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2236
-    endLine: 2270
-    sha256: 2ff759036cb08aedb89442bd320bbe9432e5716f4a9a87e429131e2fd67d4714
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       color = colors.trackColor(enabled, active = true),
                       size = TrackStopIndicatorSize,
                   )
@@ -1845,19 +1893,19 @@ sources:
            * @param enabled controls the enabled state of this slider. When `false`, this component will
            *   not respond to user input, and it will appear visually disabled and disabled to
            *   accessibility services.
+  - id: live-androidx-material3-material3-material3-slider-lines-2306-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2306
+    endLine: 2340
+    sha256: 3ed6409c22fb80af0bdab018195a8c147153f4703795c9fab78695e2ebecb86c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
            * @param colors [SliderColors] that will be used to resolve the colors used for this track in
            *   different states. See [SliderDefaults.colors].
            * @param drawStopIndicator lambda that will be called to draw the stop indicator at the
-  - id: live-androidx-material3-material3-material3-slider-lines-2271-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2271
-    endLine: 2305
-    sha256: 4ad70b4805d0682d90ba554fb29e10f257b4f219fc05b2c9b80f47a578f7e40a
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            *   start/end of the track.
            * @param drawTick lambda that will be called to draw the ticks if steps are greater than 0.
            * @param thumbTrackGapSize size of the gap between the thumbs and the track.
@@ -1890,19 +1938,19 @@ sources:
                   enabled = enabled,
                   colors = colors,
                   drawStopIndicator = drawStopIndicator,
+  - id: live-androidx-material3-material3-material3-slider-lines-2341-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2341
+    endLine: 2375
+    sha256: 53f46b00eca9a6ccabbb0c069b5e6ad3e5af08b33e6a8376a3577a89a3d111b5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   drawTick = drawTick,
                   thumbTrackGapSize = thumbTrackGapSize,
                   trackInsideCornerSize = trackInsideCornerSize,
-  - id: live-androidx-material3-material3-material3-slider-lines-2306-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2306
-    endLine: 2340
-    sha256: 9503169e5048607892ff00a13824a6c383d5c0c13493bc4157b5e95f6df2dc9b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               )
           }
 
@@ -1935,19 +1983,19 @@ sources:
                       layout(
                           width = placeable.width,
                           height = placeable.height,
+  - id: live-androidx-material3-material3-material3-slider-lines-2376-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2376
+    endLine: 2410
+    sha256: b7ba80cf23f08b42f3a82a12486f8d81efa6682996a412dc885bde38b5083e9d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
                           alignmentLines = mapOf(CornerSizeAlignmentLine to trackCornerSize),
                       ) {
                           placeable.place(0, 0)
-  - id: live-androidx-material3-material3-material3-slider-lines-2341-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2341
-    endLine: 2375
-    sha256: 89c14ff7ba554a939ca7a459992c0c60d2caea7394a6fe3f862a19bd7e62e2d8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       }
                   }
               ) {
@@ -1979,20 +2027,19 @@ sources:
                   )
               }
           }
-
+  - id: live-androidx-material3-material3-material3-slider-lines-2411-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2411
+    endLine: 2445
+    sha256: 1c1103f5cff3809fd0b79b3a515739ab5ac3cdbe40a5dceef3e1a21456617fb2
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           private fun DrawScope.drawTrack(
               tickFractions: FloatArray,
               activeRangeStart: Float,
-  - id: live-androidx-material3-material3-material3-slider-lines-2376-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2376
-    endLine: 2410
-    sha256: 54ed2dd4793564fa521a71c7e26842f20aef3307d6dd0ed0486205dc69981175
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               activeRangeEnd: Float,
               inactiveTrackColor: Color,
               activeTrackColor: Color,
@@ -2025,19 +2072,19 @@ sources:
                       activeRangeStart == tickFractions.lastOrNull()
               val isEndOnFirstOrLastStep =
                   activeRangeEnd == tickFractions.firstOrNull() ||
+  - id: live-androidx-material3-material3-material3-slider-lines-2446-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2446
+    endLine: 2480
+    sha256: b55284c74553ac3f30a6d80dd6014ce382d590a5695427b1c58dc6552657ddc4
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       activeRangeEnd == tickFractions.lastOrNull()
               val sliderValueEnd =
                   if (tickFractions.isNotEmpty() && !isEndOnFirstOrLastStep) {
-  - id: live-androidx-material3-material3-material3-slider-lines-2411-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2411
-    endLine: 2445
-    sha256: 0800fa1a4086a1669033b5b8149393ada6013416a8266c8ee15335f39c6cce60
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
                       sliderStart +
                           (sliderEnd - sliderStart - cornerSize * 2) * activeRangeEnd +
                           cornerSize
@@ -2070,53 +2117,6 @@ sources:
                   if (endThumbTrackGapSize > 0.dp) {
                       endGap = endThumbWidth.toPx() / 2 + endThumbTrackGapSize.toPx()
                   }
-              }
-              val centerAxis = if (isVertical) center.y else center.x
-  - id: live-androidx-material3-material3-material3-slider-lines-2446-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2446
-    endLine: 2480
-    sha256: c5aa30ce02e65ae9f94fa0a69003ec8140d78c6ce14d0eb1d2e0184cfb33f3ac
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-              // inactive track (centered or range slider)
-              var rangeInactiveTrackThreshold = sliderStart + startGap
-              if (!enableCornerShrinking || tickFractions.isNotEmpty()) {
-                  rangeInactiveTrackThreshold += cornerSize
-              }
-              val adjustedSliderValueEnd =
-                  if (isCentered) {
-                      min(sliderValueEnd, centerAxis)
-                  } else {
-                      sliderValueStart
-                  }
-              if ((isCentered || isRangeSlider) && adjustedSliderValueEnd > rangeInactiveTrackThreshold) {
-                  val startCornerRadius = if (isRtlHorizontal) insideCornerSize else cornerSize
-                  val endCornerRadius = if (isRtlHorizontal) cornerSize else insideCornerSize
-                  val start = sliderStart
-                  val end = adjustedSliderValueEnd - startGap
-                  val trackOffset =
-                      if (isRtlHorizontal) {
-                          Offset(size.width - end, 0f)
-                      } else {
-                          Offset(0f, 0f)
-                      }
-                  val trackSize =
-                      if (isVertical) {
-                          Size(size.width, end - start)
-                      } else {
-                          Size(end - start, size.height)
-                      }
-                  drawTrackPath(
-                      orientation,
-                      trackOffset,
-                      trackSize,
-                      inactiveTrackColor,
-                      startCornerRadius,
-                      endCornerRadius,
   - id: live-androidx-material3-material3-material3-slider-lines-246-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -2164,14 +2164,62 @@ sources:
        *   respond to user input, and it will appear visually disabled and disabled to accessibility
   - id: live-androidx-material3-material3-material3-slider-lines-2481-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 2481
     endLine: 2515
-    sha256: c8f88f4f571f600cece209d0095c966adac1e00b7aeb35652a30036cb13d79c9
+    sha256: c38f5654b46c0e2b3cb0f1ac61fc3baa36b72b1b22801fb3225d2fdcdcf9dd5f
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              }
+              val centerAxis = if (isVertical) center.y else center.x
+
+              // inactive track (centered or range slider)
+              var rangeInactiveTrackThreshold = sliderStart + startGap
+              if (!enableCornerShrinking || tickFractions.isNotEmpty()) {
+                  rangeInactiveTrackThreshold += cornerSize
+              }
+              val adjustedSliderValueEnd =
+                  if (isCentered) {
+                      min(sliderValueEnd, centerAxis)
+                  } else {
+                      sliderValueStart
+                  }
+              if ((isCentered || isRangeSlider) && adjustedSliderValueEnd > rangeInactiveTrackThreshold) {
+                  val startCornerRadius = if (isRtlHorizontal) insideCornerSize else cornerSize
+                  val endCornerRadius = if (isRtlHorizontal) cornerSize else insideCornerSize
+                  val start = sliderStart
+                  val end = adjustedSliderValueEnd - startGap
+                  val trackOffset =
+                      if (isRtlHorizontal) {
+                          Offset(size.width - end, 0f)
+                      } else {
+                          Offset(0f, 0f)
+                      }
+                  val trackSize =
+                      if (isVertical) {
+                          Size(size.width, end - start)
+                      } else {
+                          Size(end - start, size.height)
+                      }
+                  drawTrackPath(
+                      orientation,
+                      trackOffset,
+                      trackSize,
+  - id: live-androidx-material3-material3-material3-slider-lines-2516-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2516
+    endLine: 2550
+    sha256: 3b8b25aa95e28e4e4d19dbbe969d354718d6f7a9ae70bacf9da3dd9269017459
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      inactiveTrackColor,
+                      startCornerRadius,
+                      endCornerRadius,
                   )
                   val stopIndicatorOffset =
                       if (isVertical) {
@@ -2204,19 +2252,19 @@ sources:
                       if (isVertical) {
                           Offset(0f, start)
                       } else if (isRtl) {
+  - id: live-androidx-material3-material3-material3-slider-lines-2551-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2551
+    endLine: 2585
+    sha256: 56d58c1b4801a4fd72ea36aa638c9dff595cef5136cb4c11d44ebdd7535f3f17
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           Offset(0f, 0f)
                       } else {
                           Offset(start, 0f)
-  - id: live-androidx-material3-material3-material3-slider-lines-2516-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2516
-    endLine: 2550
-    sha256: 97f96fdaffa0c298d7041eaa103bd046ef80066d18dec4fe4d8d25f40a7eac99
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       }
                   val size =
                       if (isVertical) {
@@ -2249,19 +2297,19 @@ sources:
                   if (isCentered) {
                       adjustedSliderValueEnd + if (adjustedSliderValueEnd < centerAxis) startGap else 0f
                   } else if (isRangeSlider) {
+  - id: live-androidx-material3-material3-material3-slider-lines-2586-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2586
+    endLine: 2620
+    sha256: 3b2813f81b062ef0ab061c073874205657b48e263fec4301f7a1d5190789482b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       sliderValueStart + startGap
                   } else {
                       0f
-  - id: live-androidx-material3-material3-material3-slider-lines-2551-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2551
-    endLine: 2585
-    sha256: f02dc379230bca4773290af032f3c9b491549b9531290627d3e532c310e02209
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   }
               val activeTrackEnd =
                   if (isCentered) {
@@ -2294,19 +2342,19 @@ sources:
                           Size(size.width, activeTrackWidth)
                       } else if (isRtl && !isCentered && !isRangeSlider) {
                           Size(activeTrackEnd, size.height)
+  - id: live-androidx-material3-material3-material3-slider-lines-2621-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2621
+    endLine: 2655
+    sha256: 76ec3a9cea1da2bbcd25597957165f04ecceaf50e0473b479ac7a2aee9c3aaf5
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       } else {
                           Size(activeTrackWidth, size.height)
                       }
-  - id: live-androidx-material3-material3-material3-slider-lines-2586-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2586
-    endLine: 2620
-    sha256: 527fbb25df6061869731b682f8d7a37244930006b50a5dc9923705d53fd21779
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   drawTrackPath(
                       orientation,
                       trackOffset,
@@ -2339,19 +2387,19 @@ sources:
                   // skip ticks that fall on the stop indicator
                   if (drawStopIndicator != null) {
                       val isStopIndicatorAtStart = (isCentered || isRangeSlider) && index == 0
+  - id: live-androidx-material3-material3-material3-slider-lines-2656-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2656
+    endLine: 2690
+    sha256: 8c3877d808b0c4962f33178b7d8132504ebcab7a6ba93b0f8f1db5da74b40d35
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       if (isStopIndicatorAtStart || index == tickFractions.size - 1) {
                           return@forEachIndexed
                       }
-  - id: live-androidx-material3-material3-material3-slider-lines-2621-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2621
-    endLine: 2655
-    sha256: 33826474b7558198fa1bdaadb64437c1c378eff73ff2074a97f9cacceb96db3b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   }
 
                   val centerTick = lerp(start, end, tick)
@@ -2384,19 +2432,19 @@ sources:
               offset: Offset,
               size: Size,
               color: Color,
+  - id: live-androidx-material3-material3-material3-slider-lines-2691-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2691
+    endLine: 2725
+    sha256: ae3a30fd9a661859a7ea1c5aad0b3f15e197634fd04ab709b9135b1dd63f3562
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               startCornerRadius: Float,
               endCornerRadius: Float,
           ) {
-  - id: live-androidx-material3-material3-material3-slider-lines-2656-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2656
-    endLine: 2690
-    sha256: 794c58380ae8aaf883a4f053a75a0decc1ecd329f1a18145cd35274d0bb6686d
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               val startCorner = CornerRadius(startCornerRadius, startCornerRadius)
               val endCorner = CornerRadius(endCornerRadius, endCornerRadius)
               val track =
@@ -2429,20 +2477,20 @@ sources:
            * @param size the size of the indicator.
            * @param color the color of the indicator.
            */
+  - id: live-androidx-material3-material3-material3-slider-lines-2726-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2726
+    endLine: 2760
+    sha256: 6815bd40ba27ab33f96263473d0458f4a5698cf4a4e4d51f22bc4824b16b3506
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           public fun DrawScope.drawStopIndicator(offset: Offset, size: Dp, color: Color) {
               drawCircle(color = color, center = offset, radius = size.toPx() / 2f)
           }
-  - id: live-androidx-material3-material3-material3-slider-lines-2691-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2691
-    endLine: 2725
-    sha256: c75870b9ff4e8516e3814303483753148496cfea6eb36ec4b303d6a55e6605f9
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
-      
+
           /** The default size for the stop indicator at the end of the track. */
           public val TrackStopIndicatorSize: Dp = SliderTokens.StopIndicatorSize
 
@@ -2474,18 +2522,19 @@ sources:
                       is DragInteraction.Stop -> interactions.remove(interaction.start)
                       is DragInteraction.Cancel -> interactions.remove(interaction.start)
                   }
-              }
-          }
-  - id: live-androidx-material3-material3-material3-slider-lines-2726-source
+  - id: live-androidx-material3-material3-material3-slider-lines-2761-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2726
-    endLine: 2760
-    sha256: 06ed7c0cda776c5586cb6e68cb40dcea2f7e268dd2543733075b6b6d37642350
+    startLine: 2761
+    endLine: 2795
+    sha256: d82c8b37d4c18f9f0976c383be89ff26164ea018f413ea5e59bbc68b186faa8d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+              }
+          }
+
           val size =
               if (interactions.isNotEmpty()) {
                   if (isVertical) {
@@ -2518,19 +2567,19 @@ sources:
       ): Float {
           if (tickFractions.isEmpty()) return current
           val totalSteps = tickFractions.size - 1
+  - id: live-androidx-material3-material3-material3-slider-lines-2796-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2796
+    endLine: 2830
+    sha256: 4fe2b009afdd650847b9b3029da34583706e469debded73ec3f2ac20a1d154ea
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
           var closestValue = current
           var minDistance = Float.POSITIVE_INFINITY
           for (i in tickFractions.indices) {
-  - id: live-androidx-material3-material3-material3-slider-lines-2761-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2761
-    endLine: 2795
-    sha256: 6936787f412a2ed17ac8ce3897ec06923208304a25bf5831e39a286895fe4809
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               val tickValue =
                   (minPx.toDouble() + (maxPx.toDouble() - minPx.toDouble()) * i / totalSteps).toFloat()
               val distance = abs(tickValue - current)
@@ -2562,55 +2611,6 @@ sources:
       // Scale x1 from a1..b1 range to a2..b2 range
       private fun scale(a1: Float, b1: Float, x1: Float, a2: Float, b2: Float) =
           lerp(a2, b2, calcFraction(a1, b1, x1))
-
-      // Calculate the 0..1 fraction that `pos` value represents between `a` and `b`
-      private fun calcFraction(a: Float, b: Float, pos: Float) =
-          (if (b - a == 0f) 0f else (pos - a) / (b - a)).coerceIn(0f, 1f)
-  - id: live-androidx-material3-material3-material3-slider-lines-2796-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2796
-    endLine: 2830
-    sha256: 65b2a9c1c84b08dbc187321b8840f8dd746477c192ffb4f57baae14dcad4831f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
-      private fun Modifier.sliderSemantics(
-          state: SliderState,
-          enabled: Boolean,
-          onValueChange: (Float) -> Unit,
-          onValueChangeFinished: (() -> Unit)?,
-      ): Modifier {
-          return semantics {
-                  if (!enabled) disabled()
-                  if (state.trackRange.start < 0f) {
-                      stateDescription = state.value.formatForSemantics()
-                  }
-                  setProgress(
-                      action = { targetValue ->
-                          var newValue =
-                              targetValue.coerceIn(state.trackRange.start, state.trackRange.endInclusive)
-                          val originalVal = newValue
-                          val resolvedValue =
-                              if (state.steps > 0) {
-                                  var distance: Float = newValue
-                                  for (i in 0..state.steps + 1) {
-                                      val stepValue =
-                                          lerp(
-                                              state.trackRange.start,
-                                              state.trackRange.endInclusive,
-                                              i.toFloat() / (state.steps + 1),
-                                          )
-                                      if (abs(stepValue - originalVal) <= distance) {
-                                          distance = abs(stepValue - originalVal)
-                                          newValue = stepValue
-                                      }
-                                  }
-                                  newValue
-                              } else {
-                                  newValue
   - id: live-androidx-material3-material3-material3-slider-lines-281-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -2658,14 +2658,62 @@ sources:
       ) {
   - id: live-androidx-material3-material3-material3-slider-lines-2831-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 2831
     endLine: 2865
-    sha256: d3c16a2ba0fe2c7e9dc0d378ed2cbeff1c6e86b76f68dd83ae25fabd51e10bbb
+    sha256: 8da729c207667d8917ed7342f4ba4fd9def46744df4dca4e5a79e763a3ef1f63
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |-
+      // Calculate the 0..1 fraction that `pos` value represents between `a` and `b`
+      private fun calcFraction(a: Float, b: Float, pos: Float) =
+          (if (b - a == 0f) 0f else (pos - a) / (b - a)).coerceIn(0f, 1f)
+
+      private fun Modifier.sliderSemantics(
+          state: SliderState,
+          enabled: Boolean,
+          onValueChange: (Float) -> Unit,
+          onValueChangeFinished: (() -> Unit)?,
+      ): Modifier {
+          return semantics {
+                  if (!enabled) disabled()
+                  if (state.trackRange.start < 0f) {
+                      stateDescription = state.value.formatForSemantics()
+                  }
+                  setProgress(
+                      action = { targetValue ->
+                          var newValue =
+                              targetValue.coerceIn(state.trackRange.start, state.trackRange.endInclusive)
+                          val originalVal = newValue
+                          val resolvedValue =
+                              if (state.steps > 0) {
+                                  var distance: Float = newValue
+                                  for (i in 0..state.steps + 1) {
+                                      val stepValue =
+                                          lerp(
+                                              state.trackRange.start,
+                                              state.trackRange.endInclusive,
+                                              i.toFloat() / (state.steps + 1),
+                                          )
+                                      if (abs(stepValue - originalVal) <= distance) {
+                                          distance = abs(stepValue - originalVal)
+                                          newValue = stepValue
+                                      }
+                                  }
+  - id: live-androidx-material3-material3-material3-slider-lines-2866-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2866
+    endLine: 2900
+    sha256: 63d7b7392d3f26667bdf19013f191598d7b83ed627c872a7222dee6e82ce63a5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                  newValue
+                              } else {
+                                  newValue
                               }
 
                           // This is to keep it consistent with AbsSeekbar.java: return false if no
@@ -2698,19 +2746,19 @@ sources:
       private fun Modifier.rangeSliderStartThumbSemantics(
           state: RangeSliderState,
           enabled: Boolean,
+  - id: live-androidx-material3-material3-material3-slider-lines-2901-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2901
+    endLine: 2935
+    sha256: 50be3a89e6afdcbffd43b5f732a058c0237f75bb3d9d4d04b498ae539cba815b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           onValueChange: (SliderRange) -> Unit,
           onValueChangeFinished: (() -> Unit)?,
       ): Modifier {
-  - id: live-androidx-material3-material3-material3-slider-lines-2866-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2866
-    endLine: 2900
-    sha256: ea6b0aa3edf5d9188513f79c30d483153f99b2d329215cab0d901fdeec3a99eb
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
           return semantics {
                   val trackRange = state.trackRange.start..state.endValue
                   if (!enabled) disabled()
@@ -2743,18 +2791,19 @@ sources:
                                   }
                                   newValue
                               } else {
-                                  newValue
-                              }
-  - id: live-androidx-material3-material3-material3-slider-lines-2901-source
+  - id: live-androidx-material3-material3-material3-slider-lines-2936-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2901
-    endLine: 2935
-    sha256: a18fa8e77b39308f3c9753201c3a73b82677088d1025e04ae4db0bef6b5c81ae
+    startLine: 2936
+    endLine: 2970
+    sha256: 93d6a15facfd3175b0fd61a36468893721bfacaf24041de9cea07913f539defc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                  newValue
+                              }
+
                           // This is to keep it consistent with AbsSeekbar.java: return false if no
                           // change from current.
                           if (resolvedValue == state.startValue) {
@@ -2787,19 +2836,19 @@ sources:
           onValueChangeFinished: (() -> Unit)?,
       ): Modifier {
           return semantics {
+  - id: live-androidx-material3-material3-material3-slider-lines-2971-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 2971
+    endLine: 3005
+    sha256: 4e019417741822ddaa58cfd32f82b18fd8d8bea40ebd96ef97b20ee71c83e79d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   val trackRange = state.startValue..state.trackRange.endInclusive
                   if (!enabled) disabled()
                   if (state.trackRange.start < 0f) {
-  - id: live-androidx-material3-material3-material3-slider-lines-2936-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2936
-    endLine: 2970
-    sha256: 2ca1fb76f629788e9d2a48ba03ec3dc33d339b075fc8dd15b62106c7446b52af
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                       stateDescription = state.endValue.formatForSemantics()
                   }
                   setProgress(
@@ -2832,19 +2881,19 @@ sources:
                               }
 
                           // This is to keep it consistent with AbsSeekbar.java: return false if no
+  - id: live-androidx-material3-material3-material3-slider-lines-3006-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3006
+    endLine: 3040
+    sha256: d624b9ca5fbaf9e59341e3259cda7fc53cb3d5d299dc75fb358310930288feeb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           // change from current.
                           if (resolvedValue == state.endValue) {
                               false
-  - id: live-androidx-material3-material3-material3-slider-lines-2971-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 2971
-    endLine: 3005
-    sha256: c655ed67783e2115df698b2e4ee6e8063ccc3d1e7e1ecf642cd71dc0edb8dc34
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           } else {
                               val resolvedRange = SliderRange(state.startValue, resolvedValue)
                               val activeRange = SliderRange(state.startValue, state.endValue)
@@ -2877,19 +2926,19 @@ sources:
           onValueChangeFinished: (() -> Unit)?,
       ): Modifier {
           if (!enabled) return this
+  - id: live-androidx-material3-material3-material3-slider-lines-3041-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3041
+    endLine: 3075
+    sha256: bfeb64bf73eff11e7075cfb6931b0fc4379d712be5328e05927df5d205cbf83f
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           val currentOnValueChange = rememberUpdatedState(onValueChange)
           val currentOnValueChangeFinished = rememberUpdatedState(onValueChangeFinished)
           return this.pointerInput(state, interactionSource) {
-  - id: live-androidx-material3-material3-material3-slider-lines-3006-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3006
-    endLine: 3040
-    sha256: 3e2ec11248635f2a37da8444fbfb531f2e18722fda645bcdba39e015be564318
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               coroutineScope {
                   detectTapGestures(
                       onPress = { offset ->
@@ -2922,19 +2971,19 @@ sources:
               }
           }
       }
-
+  - id: live-androidx-material3-material3-material3-slider-lines-3076-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3076
+    endLine: 3110
+    sha256: fceb1edff627b6e6aa9bed81a10b1a74fb24dc6e98c4009cc8d6bd355fe0f590
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
+      
       @Composable
       private fun Modifier.rangeSliderPressDragModifier(
-  - id: live-androidx-material3-material3-material3-slider-lines-3041-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3041
-    endLine: 3075
-    sha256: 8166087d440056a9b4cccaf8f787308ce6b5c6c53b477c8e71e293cac448cc18
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           state: RangeSliderState,
           startThumbInteractionSource: MutableInteractionSource,
           endThumbInteractionSource: MutableInteractionSource,
@@ -2966,20 +3015,19 @@ sources:
                           val posX =
                               if (state.isRtl) state.totalWidth - down.position.x else down.position.x
                           val compare = rangeSliderLogic.compareOffsets(posX)
-
+  - id: live-androidx-material3-material3-material3-slider-lines-3111-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3111
+    endLine: 3145
+    sha256: 9016c1dd240203f64abd3f8bc1df7219e706c6550ea9fe169ceebd61a5e5c184
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                           draggingStart = if (compare != 0) compare < 0 else state.rawOffsetStart > posX
 
                           val interactionSource = rangeSliderLogic.activeInteraction(draggingStart)
-  - id: live-androidx-material3-material3-material3-slider-lines-3076-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3076
-    endLine: 3110
-    sha256: 29fba1e01e0ed09e5bf685130e64ec141a614bf5a6a6f9e19d925a7cff884097
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           press = PressInteraction.Press(down.position)
                           press?.let { launch { interactionSource.emit(it) } }
 
@@ -3012,19 +3060,19 @@ sources:
 
                               val shouldUpdateCapturedThumb =
                                   abs(state.rawOffsetEnd - posX) < pointerSlop &&
+  - id: live-androidx-material3-material3-material3-slider-lines-3146-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3146
+    endLine: 3180
+    sha256: ed79262c12f9dbe6b5d81637db4fa026604a763d53ea5243c36263a5116fbd0b
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                                       abs(state.rawOffsetStart - posX) < pointerSlop
                               if (shouldUpdateCapturedThumb) {
                                   val dir = overSlop.x
-  - id: live-androidx-material3-material3-material3-slider-lines-3111-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3111
-    endLine: 3145
-    sha256: 0c1f9152bfb7ed22a27f979d612ff9afd8fb4c3a4036490266f1b43e05315485
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                                   draggingStart = if (state.isRtl) dir >= 0f else dir < 0f
                               }
 
@@ -3057,54 +3105,6 @@ sources:
                               state.isDragging = false
 
                               val finishInteraction =
-                                  if (success) {
-                                      DragInteraction.Stop(interaction)
-                                  } else {
-  - id: live-androidx-material3-material3-material3-slider-lines-3146-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3146
-    endLine: 3180
-    sha256: 5565e4ed45dd4a3c365c6f368a0efa05075bb5b69020512569ac7b8e0157330f
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                                      DragInteraction.Cancel(interaction)
-                                  }
-                              currentOnValueChangeFinished.value?.invoke()
-                              launch { dragInteractionSource.emit(finishInteraction) }
-                              activeDragInteraction = null
-                          } else if (drag?.pressed == false) {
-                              // The press is completed, so emit a release.
-                              press?.let {
-                                  launch { interactionSource.emit(PressInteraction.Release(it)) }
-                              }
-
-                              press = null
-
-                              // Perform the tap action to update the slider value
-                              val offset =
-                                  posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd
-                              state.onDrag(draggingStart, offset, currentOnValueChange.value)
-                              currentOnValueChangeFinished.value?.invoke()
-                          } else { // Gesture is not a horizontal drag and pointer is still down
-                              // (e.g.,
-                              // vertical scroll)
-                              // Cancel the press to dismiss the ripple and allow scrolling
-                              press?.let {
-                                  launch { interactionSource.emit(PressInteraction.Cancel(it)) }
-                              }
-                              press = null
-                          }
-                      } finally {
-                          if (state.isDragging) {
-                              // If we were dragging, clean up the state
-                              activeDragInteraction?.let {
-                                  val interactionSource =
-                                      rangeSliderLogic.activeInteraction(draggingStart)
-                                  launch { interactionSource.emit(DragInteraction.Cancel(it)) }
-                              }
   - id: live-androidx-material3-material3-material3-slider-lines-316-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -3152,14 +3152,62 @@ sources:
        * @sample androidx.compose.material3.samples.CenteredSliderSample
   - id: live-androidx-material3-material3-material3-slider-lines-3181-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 3181
     endLine: 3215
-    sha256: 42f953134fd0dfbe1c1e49421cfccaf2f5e30b7fbcbed46a87d7ee2e2d6fa872
+    sha256: 74d1b2bf71f12cc814681091a40512524b30f395c0b2303800224a66fa797ac1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                                  if (success) {
+                                      DragInteraction.Stop(interaction)
+                                  } else {
+                                      DragInteraction.Cancel(interaction)
+                                  }
+                              currentOnValueChangeFinished.value?.invoke()
+                              launch { dragInteractionSource.emit(finishInteraction) }
+                              activeDragInteraction = null
+                          } else if (drag?.pressed == false) {
+                              // The press is completed, so emit a release.
+                              press?.let {
+                                  launch { interactionSource.emit(PressInteraction.Release(it)) }
+                              }
+
+                              press = null
+
+                              // Perform the tap action to update the slider value
+                              val offset =
+                                  posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd
+                              state.onDrag(draggingStart, offset, currentOnValueChange.value)
+                              currentOnValueChangeFinished.value?.invoke()
+                          } else { // Gesture is not a horizontal drag and pointer is still down
+                              // (e.g.,
+                              // vertical scroll)
+                              // Cancel the press to dismiss the ripple and allow scrolling
+                              press?.let {
+                                  launch { interactionSource.emit(PressInteraction.Cancel(it)) }
+                              }
+                              press = null
+                          }
+                      } finally {
+                          if (state.isDragging) {
+                              // If we were dragging, clean up the state
+                              activeDragInteraction?.let {
+                                  val interactionSource =
+  - id: live-androidx-material3-material3-material3-slider-lines-3216-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3216
+    endLine: 3250
+    sha256: 339dc990bd52d505855f9958e07f3ae69ede4ef1f6b295e6b18104629cf485a6
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                                      rangeSliderLogic.activeInteraction(draggingStart)
+                                  launch { interactionSource.emit(DragInteraction.Cancel(it)) }
+                              }
                               currentOnValueChangeFinished.value?.invoke()
                               state.isDragging = false
                           }
@@ -3192,19 +3240,19 @@ sources:
           fun captureThumb(
               draggingStart: Boolean,
               posX: Float,
+  - id: live-androidx-material3-material3-material3-slider-lines-3251-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3251
+    endLine: 3285
+    sha256: bacbfe2fe0385289aca4fe14f52bd8eca59bb35e8a939deb51a834e317356afb
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               interaction: Interaction,
               scope: CoroutineScope,
           ) {
-  - id: live-androidx-material3-material3-material3-slider-lines-3216-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3216
-    endLine: 3250
-    sha256: 2b9efd42b64b0b3e96bfd7002602ef14fadb83fe5ebfe58e00e49a34adcd4dae
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               state.onDrag(
                   draggingStart,
                   posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd,
@@ -3237,19 +3285,19 @@ sources:
        *   track when Slider is disabled and when `steps` are specified on it
        * @constructor create an instance with arbitrary colors. See [SliderDefaults.colors] for the
        *   default implementation that follows Material specifications.
+  - id: live-androidx-material3-material3-material3-slider-lines-3286-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3286
+    endLine: 3320
+    sha256: dacba09bdf7b1653bd9fde75ab866712b344fd81efe791c4a52c144147681f9a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        */
       @Immutable
       public class SliderColors(
-  - id: live-androidx-material3-material3-material3-slider-lines-3251-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3251
-    endLine: 3285
-    sha256: bc15896efd5e83e5882c0ea614e1ebe9dace7e8acb4fdd5fbf0ceecfcff066d8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
           public val thumbColor: Color,
           public val activeTrackColor: Color,
           public val activeTickColor: Color,
@@ -3282,19 +3330,19 @@ sources:
                   thumbColor.takeOrElse { this.thumbColor },
                   activeTrackColor.takeOrElse { this.activeTrackColor },
                   activeTickColor.takeOrElse { this.activeTickColor },
+  - id: live-androidx-material3-material3-material3-slider-lines-3321-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3321
+    endLine: 3355
+    sha256: 8c60cbb5b07822f0169dcf830328d4e98bc7dfb013b9cf9f44b33719d44eaa0d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   inactiveTrackColor.takeOrElse { this.inactiveTrackColor },
                   inactiveTickColor.takeOrElse { this.inactiveTickColor },
                   disabledThumbColor.takeOrElse { this.disabledThumbColor },
-  - id: live-androidx-material3-material3-material3-slider-lines-3286-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3286
-    endLine: 3320
-    sha256: 35cc3f2a321835fe95eca2fd5aa8d1ec30e1a1b74a385573d0407fa4a749c1ec
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                   disabledActiveTrackColor.takeOrElse { this.disabledActiveTrackColor },
                   disabledActiveTickColor.takeOrElse { this.disabledActiveTickColor },
                   disabledInactiveTrackColor.takeOrElse { this.disabledInactiveTrackColor },
@@ -3327,19 +3375,19 @@ sources:
 
               if (thumbColor != other.thumbColor) return false
               if (activeTrackColor != other.activeTrackColor) return false
+  - id: live-androidx-material3-material3-material3-slider-lines-3356-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3356
+    endLine: 3390
+    sha256: 74c2aa795d64d3e9fb04282489239f9d7d9e8ce1acbecbb76ff33b98b0e98aee
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               if (activeTickColor != other.activeTickColor) return false
               if (inactiveTrackColor != other.inactiveTrackColor) return false
               if (inactiveTickColor != other.inactiveTickColor) return false
-  - id: live-androidx-material3-material3-material3-slider-lines-3321-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3321
-    endLine: 3355
-    sha256: 20634d5e47d861b139b9e7c37952fa04577c8704c7ec1824f47a461b8748b6fd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               if (disabledThumbColor != other.disabledThumbColor) return false
               if (disabledActiveTrackColor != other.disabledActiveTrackColor) return false
               if (disabledActiveTickColor != other.disabledActiveTickColor) return false
@@ -3372,19 +3420,19 @@ sources:
       private val ThumbHeight
           get() = SliderTokens.HandleHeight
       private val ThumbSize
+  - id: live-androidx-material3-material3-material3-slider-lines-3391-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3391
+    endLine: 3425
+    sha256: 9e292e0d40ebd6d83f564fa4f7d3a9ee5f0dcc6a5b8d5ee16859028392ef8865
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           get() = DpSize(ThumbWidth, ThumbHeight)
       private val VerticalThumbSize
           get() = DpSize(ThumbHeight, ThumbWidth)
-  - id: live-androidx-material3-material3-material3-slider-lines-3356-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3356
-    endLine: 3390
-    sha256: ac2b52a4309f4822598fe5e7586509edd0c4dfaaeb9073bcea9729b7e202d9e8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
       private val ThumbTrackGapSize: Dp
           get() = SliderTokens.ActiveHandleLeadingSpace
       private val TrackInsideCornerSize: Dp
@@ -3417,19 +3465,19 @@ sources:
            * a [Slider] and start thumb to end thumb for a [RangeSlider].
            */
           public var activeRange: ClosedFloatingPointRange<Float> by mutableStateOf(initialActiveRange)
+  - id: live-androidx-material3-material3-material3-slider-lines-3426-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3426
+    endLine: 3460
+    sha256: 38cd23758ac6f1abd230d815e79d6adfebb50422c2cb0e4e70f8479ff8a8199d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
               internal set
 
           /**
-  - id: live-androidx-material3-material3-material3-slider-lines-3391-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3391
-    endLine: 3425
-    sha256: 2eb12a92bff5b82a36d82c2a7c86b13674f91a16566484c4a81f2b8887c55712
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
            * The discrete points where a tick should be drawn on the track. Each value of tickFractions
            * should be within the range [0f, 1f]. If the track is continuous, then tickFractions will be
            * an empty [FloatArray].
@@ -3462,19 +3510,19 @@ sources:
        * @param steps if positive, specifies the amount of discrete allowable values between the endpoints
        *   of [trackRange]. For example, a range from 0 to 10 with 4 [steps] allows 4 values evenly
        *   distributed between 0 and 10 (i.e., 2, 4, 6, 8). If [steps] is 0, the slider will behave
+  - id: live-androidx-material3-material3-material3-slider-lines-3461-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3461
+    endLine: 3495
+    sha256: 36ffb12b147eb45660bc92104db6425b78a1823f9b9dd2f7153f533e3cb0a7da
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *   continuously and allow any value from the range. Must not be negative.
        * @param trackRange range of values that Slider values can take. [value] will be coerced to this
        *   range.
-  - id: live-androidx-material3-material3-material3-slider-lines-3426-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3426
-    endLine: 3460
-    sha256: ebbc350fc94370226cad48869caf2bd6b2119b4e472a4ab340a5ce5100075af1
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        */
       @Stable
       public class SliderState
@@ -3507,19 +3555,19 @@ sources:
                   trackRange.start,
                   trackRange.endInclusive,
               )
+  - id: live-androidx-material3-material3-material3-slider-lines-3496-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3496
+    endLine: 3530
+    sha256: aa8be9cc2b0e7ce61050b5dfd278a141dbd4042d36395a44a872e430fffaf171
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
           }
 
           override suspend fun drag(
-  - id: live-androidx-material3-material3-material3-slider-lines-3461-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3461
-    endLine: 3495
-    sha256: 35e9a2254864fe505b6462621f47c7b3b06ce73938779695de34f71ac000d2ae
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
               dragPriority: MutatePriority,
               block: suspend DragScope.() -> Unit,
           ): Unit = coroutineScope {
@@ -3552,54 +3600,6 @@ sources:
               pressOffset = 0f
               val offsetInTrack = rawOffset.coerceIn(minPx, maxPx)
               val scaledUserValue = calculateSnappedValue(scaleToUserValue(minPx, maxPx, offsetInTrack))
-              if (scaledUserValue != this.value) {
-                  if (onValueChange != null) {
-                      onValueChange(scaledUserValue)
-  - id: live-androidx-material3-material3-material3-slider-lines-3496-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3496
-    endLine: 3530
-    sha256: 64e735ea61bee9deea39ef25102844c9588635143b8067716810032181f72bc8
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  } else {
-                      this.value = scaledUserValue
-                  }
-              }
-          }
-
-          /**
-           * Controls the auto-snapping mechanism for slider steps.
-           *
-           * When `true` (default), any updates to [value] will automatically snap to the nearest tick
-           * fraction based on the number of [steps].
-           *
-           * Disabling auto-snapping (`false`) allows [value] to be set to any continuous value between
-           * [trackRange] without snapping. This is particularly useful for programmatic animations,
-           * smooth transitions, or custom drag gestures where discrete step snapping is temporarily or
-           * permanently undesired.
-           *
-           * Since this is defined on the state, it can be dynamically toggled during gestures or
-           * animations without triggering a full layout recomposition.
-           */
-          @get:JvmName("shouldAutoSnap") public var shouldAutoSnap: Boolean = true
-
-          internal val tickFractions = stepsToTickFractions(steps)
-          private var totalWidth by mutableIntStateOf(0)
-          private var totalHeight by mutableIntStateOf(0)
-          internal var orientation = Horizontal
-          internal var reverseVerticalDirection = false
-          internal var isRtl = false
-          internal var isFocused by mutableStateOf(false)
-          internal var thumbWidth by mutableIntStateOf(0)
-          internal var thumbHeight by mutableIntStateOf(0)
-
-          /**
-           * The fraction of the track that the thumb currently occupies.
-           *
   - id: live-androidx-material3-material3-material3-slider-lines-351-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -3647,14 +3647,61 @@ sources:
                   enabled = enabled,
   - id: live-androidx-material3-material3-material3-slider-lines-3531-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 3531
     endLine: 3565
-    sha256: 4e177d2015e396ca3309b68ce2231856b81627e0f0a699486936f0c2baca9062
+    sha256: 5f0b54337578befa6a4c643fea043d6a15914d44be9f4769fd0613b11ff623b1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+              if (scaledUserValue != this.value) {
+                  if (onValueChange != null) {
+                      onValueChange(scaledUserValue)
+                  } else {
+                      this.value = scaledUserValue
+                  }
+              }
+          }
+
+          /**
+           * Controls the auto-snapping mechanism for slider steps.
+           *
+           * When `true` (default), any updates to [value] will automatically snap to the nearest tick
+           * fraction based on the number of [steps].
+           *
+           * Disabling auto-snapping (`false`) allows [value] to be set to any continuous value between
+           * [trackRange] without snapping. This is particularly useful for programmatic animations,
+           * smooth transitions, or custom drag gestures where discrete step snapping is temporarily or
+           * permanently undesired.
+           *
+           * Since this is defined on the state, it can be dynamically toggled during gestures or
+           * animations without triggering a full layout recomposition.
+           */
+          @get:JvmName("shouldAutoSnap") public var shouldAutoSnap: Boolean = true
+
+          internal val tickFractions = stepsToTickFractions(steps)
+          private var totalWidth by mutableIntStateOf(0)
+          private var totalHeight by mutableIntStateOf(0)
+          internal var orientation = Horizontal
+          internal var reverseVerticalDirection = false
+          internal var isRtl = false
+          internal var isFocused by mutableStateOf(false)
+          internal var thumbWidth by mutableIntStateOf(0)
+          internal var thumbHeight by mutableIntStateOf(0)
+  - id: live-androidx-material3-material3-material3-slider-lines-3566-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3566
+    endLine: 3600
+    sha256: 7ced2e92a2529f6788b26b992e6c8212c360a4934378bb1c6cb153eff791ff92
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          /**
+           * The fraction of the track that the thumb currently occupies.
+           *
            * The value is coerced (clamped) to the bounds of [trackRange] before calculating its
            * fractional position (from `0f` to `1f`) on the track.
            */
@@ -3687,54 +3734,6 @@ sources:
                   if (orientation == Vertical) {
                       if (reverseVerticalDirection) totalHeight - pos.y else pos.y
                   } else {
-                      if (isRtl) totalWidth - pos.x else pos.x
-                  }
-              pressOffset = to - rawOffset
-  - id: live-androidx-material3-material3-material3-slider-lines-3566-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3566
-    endLine: 3600
-    sha256: 2ed9b5153f8bb38cbf50e7aef2c7f30fa326a65d297ac74a36733b1f7d835372
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-          }
-
-          private var rawOffset by mutableFloatStateOf(scaleToOffset(0f, 0f, value))
-          private var pressOffset by mutableFloatStateOf(0f)
-          private val dragScope: DragScope =
-              object : DragScope {
-                  override fun dragBy(pixels: Float): Unit = dispatchRawDeltaInternal(pixels)
-              }
-
-          private val scrollMutex = MutatorMutex()
-
-          private fun scaleToUserValue(minPx: Float, maxPx: Float, offset: Float) =
-              scale(minPx, maxPx, offset, trackRange.start, trackRange.endInclusive)
-
-          private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
-              scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
-
-          public companion object {
-              /**
-               * The default [Saver] implementation for [SliderState].
-               *
-               * @param steps if positive, specifies the amount of discrete allowable values between the
-               *   endpoints of [trackRange].
-               * @param trackRange range of values that Slider values can take. [value] will be coerced to
-               *   this range.
-               */
-              public fun Saver(
-                  steps: Int,
-                  trackRange: ClosedFloatingPointRange<Float>,
-              ): Saver<SliderState, *> =
-                  listSaver(
-                      save = { listOf(it.value) },
-                      restore = {
-                          SliderState(value = it[0] as Float, steps = steps, trackRange = trackRange)
-                      },
   - id: live-androidx-material3-material3-material3-slider-lines-36-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -3782,14 +3781,62 @@ sources:
       import androidx.compose.runtime.annotation.RememberInComposition
   - id: live-androidx-material3-material3-material3-slider-lines-3601-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 3601
     endLine: 3635
-    sha256: 3f7869d883e969cb1444375eb2bcec3c60b5e3813a68ec06bf87313ca431c38f
+    sha256: 29dca965720bbd69899cc58489b7165f390e42dd54d0cd2efbe1254a6e900fb7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                      if (isRtl) totalWidth - pos.x else pos.x
+                  }
+              pressOffset = to - rawOffset
+          }
+
+          private var rawOffset by mutableFloatStateOf(scaleToOffset(0f, 0f, value))
+          private var pressOffset by mutableFloatStateOf(0f)
+          private val dragScope: DragScope =
+              object : DragScope {
+                  override fun dragBy(pixels: Float): Unit = dispatchRawDeltaInternal(pixels)
+              }
+
+          private val scrollMutex = MutatorMutex()
+
+          private fun scaleToUserValue(minPx: Float, maxPx: Float, offset: Float) =
+              scale(minPx, maxPx, offset, trackRange.start, trackRange.endInclusive)
+
+          private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
+              scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
+
+          public companion object {
+              /**
+               * The default [Saver] implementation for [SliderState].
+               *
+               * @param steps if positive, specifies the amount of discrete allowable values between the
+               *   endpoints of [trackRange].
+               * @param trackRange range of values that Slider values can take. [value] will be coerced to
+               *   this range.
+               */
+              public fun Saver(
+                  steps: Int,
+                  trackRange: ClosedFloatingPointRange<Float>,
+              ): Saver<SliderState, *> =
+                  listSaver(
+                      save = { listOf(it.value) },
+  - id: live-androidx-material3-material3-material3-slider-lines-3636-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3636
+    endLine: 3670
+    sha256: 6eb8c5486cec90c7d7405ff3e14ab3a9e2aebda25721745fe425c380cd74a5ab
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
+                      restore = {
+                          SliderState(value = it[0] as Float, steps = steps, trackRange = trackRange)
+                      },
                   )
           }
       }
@@ -3822,19 +3869,19 @@ sources:
 
       /**
        * Class that holds information about [RangeSlider]'s active range.
+  - id: live-androidx-material3-material3-material3-slider-lines-3671-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3671
+    endLine: 3705
+    sha256: 3b5716c6994eb21c7940aa9d34ce9e78b49358d39b17e0a0aaf9efa9bfc8a472
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
        *
        * @param startValue [Float] that indicates the initial start value of the selected range (for the
        *   start thumb). This represents a specific position on the track and is coerced to the bounds of
-  - id: live-androidx-material3-material3-material3-slider-lines-3636-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3636
-    endLine: 3670
-    sha256: 1aa76e6c82cc65d186016091cdefe7b0b12a518c933a62ed0a3abfb7ce2ddced
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
        *   [trackRange].
        * @param endValue [Float] that indicates the initial end value of the selected range (for the end
        *   thumb). This represents a specific position on the track and is coerced to the bounds of
@@ -3867,19 +3914,19 @@ sources:
               set(newVal) {
                   val coercedValue = newVal.coerceIn(trackRange.start, endValue)
                   val snappedValue =
+  - id: live-androidx-material3-material3-material3-slider-lines-3706-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3706
+    endLine: 3740
+    sha256: 63ebeac5d35afe2b24dfc4950081b35ade1dda9261a459d62a788112a96ddc6a
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                       snapValueToTick(
                           coercedValue,
                           tickFractions,
-  - id: live-androidx-material3-material3-material3-slider-lines-3671-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3671
-    endLine: 3705
-    sha256: 65994f42e8930da5b6a797ca5460ed0662340fc8076a111587c0fdd9a7b79fa5
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           trackRange.start,
                           trackRange.endInclusive,
                       )
@@ -3912,19 +3959,19 @@ sources:
           internal var rawOffsetStart by mutableFloatStateOf(0f)
           internal var rawOffsetEnd by mutableFloatStateOf(0f)
           internal var isDragging by mutableStateOf(false)
-
-          internal var isRtl by mutableStateOf(false)
-          internal var isStartFocused by mutableStateOf(false)
-  - id: live-androidx-material3-material3-material3-slider-lines-3706-source
+  - id: live-androidx-material3-material3-material3-slider-lines-3741-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3706
-    endLine: 3740
-    sha256: 7d8692bf93403a4d3b5d1c6b7c7c315e5482bbb2e83b941c4592bce6eccdfbd2
+    startLine: 3741
+    endLine: 3775
+    sha256: db6e27257ea60120d999ad6a38ccce9eee7d19143d6eb8a0e51b866b0650c5c9
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
+          internal var isRtl by mutableStateOf(false)
+          internal var isStartFocused by mutableStateOf(false)
           internal var isEndFocused by mutableStateOf(false)
 
           private var maxPx by mutableFloatStateOf(0f)
@@ -3957,19 +4004,19 @@ sources:
                       val userEnd =
                           snapValueToTick(
                               scaleToUserValue(minPx, maxPx, offsetEnd),
+  - id: live-androidx-material3-material3-material3-slider-lines-3776-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3776
+    endLine: 3810
+    sha256: aa417f247d85531064128c1129898e9bb49eb1bb0d65eb6a3a0d0cc6a152790d
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                               tickFractions,
                               trackRange.start,
                               trackRange.endInclusive,
-  - id: live-androidx-material3-material3-material3-slider-lines-3741-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3741
-    endLine: 3775
-    sha256: 6b3c15635cefb4b627d0144241afd0fa60a3f05cb2e11474f2954e1a47786194
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
                           )
                       SliderRange(startValue, userEnd.coerceAtLeast(startValue))
                   }
@@ -4002,19 +4049,19 @@ sources:
           // scales float userValue within trackRange.start..trackRange.end to within minPx..maxPx
           private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
               scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
-
-          internal fun updateMinMaxPx() {
-              val newMaxPx = max(totalWidth - endThumbWidth / 2, 0f)
-  - id: live-androidx-material3-material3-material3-slider-lines-3776-source
+  - id: live-androidx-material3-material3-material3-slider-lines-3811-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3776
-    endLine: 3810
-    sha256: 45b507fa064f4322d1022f1abad6176c17fc442b16c1aeba2edac6c2c5ae72a2
+    startLine: 3811
+    endLine: 3845
+    sha256: 0c139dd2c652f139c8aa1a0d03859de8c6dde64d69e34b6460ed86e868afd5c3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+      
+          internal fun updateMinMaxPx() {
+              val newMaxPx = max(totalWidth - endThumbWidth / 2, 0f)
               val newMinPx = min(startThumbWidth / 2, newMaxPx)
               if (!isDragging) {
                   minPx = newMinPx
@@ -4047,20 +4094,20 @@ sources:
                               trackRange = trackRange,
                           )
                       },
+  - id: live-androidx-material3-material3-material3-slider-lines-3846-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3846
+    endLine: 3880
+    sha256: b06a7b989f01ecf821128b138a3d9afe1959f90d3828f7283c2be037536c9ad7
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2-
                   )
           }
       }
-  - id: live-androidx-material3-material3-material3-slider-lines-3811-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3811
-    endLine: 3845
-    sha256: f28499a21dce59f1048740c7fce6529ecc97368c27c535bb17175ad13255ee92
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |-
-      
+
       /**
        * Creates a [RangeSliderState] that is remembered across compositions.
        *
@@ -4092,54 +4139,6 @@ sources:
               saver = RangeSliderState.Saver(steps = steps, trackRange = trackRange)
           ) {
               RangeSliderState(
-                  startValue = startValue,
-                  endValue = endValue,
-                  steps = steps,
-  - id: live-androidx-material3-material3-material3-slider-lines-3846-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3846
-    endLine: 3880
-    sha256: c8b714d44ad8b7863984e2254255a60a7661fc3c0e1e8d0888e291409405d83b
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2-
-                  trackRange = trackRange,
-              )
-          }
-      }
-
-      /**
-       * Immutable float range for [RangeSlider]
-       *
-       * Used in [RangeSlider] to determine the active track range for the component. The range is as
-       * follows: SliderRange.start..SliderRange.endInclusive.
-       */
-      @Immutable
-      @JvmInline
-      internal value class SliderRange(val packedValue: Long) {
-          /** start of the [SliderRange] */
-          @Stable
-          val start: Float
-              get() {
-                  // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
-                  check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
-                  return unpackFloat1(packedValue)
-              }
-
-          /** End (inclusive) of the [SliderRange] */
-          @Stable
-          val endInclusive: Float
-              get() {
-                  // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
-                  check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
-                  return unpackFloat2(packedValue)
-              }
-
-          companion object {
-              /**
-               * Represents an unspecified [SliderRange] value, usually a replacement for `null` when a
   - id: live-androidx-material3-material3-material3-slider-lines-386-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
@@ -4187,14 +4186,61 @@ sources:
        *
   - id: live-androidx-material3-material3-material3-slider-lines-3881-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 3881
     endLine: 3915
-    sha256: 0bef3ace0b18ba2e5e47e56def4e07fa1be286f75d989d0f465e8d7d771b3f12
+    sha256: 8c85009248ca9366adffb6df6580539177bbbd48f5f94f5e005ca5230bbc139c
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |2
+                  startValue = startValue,
+                  endValue = endValue,
+                  steps = steps,
+                  trackRange = trackRange,
+              )
+          }
+      }
+
+      /**
+       * Immutable float range for [RangeSlider]
+       *
+       * Used in [RangeSlider] to determine the active track range for the component. The range is as
+       * follows: SliderRange.start..SliderRange.endInclusive.
+       */
+      @Immutable
+      @JvmInline
+      internal value class SliderRange(val packedValue: Long) {
+          /** start of the [SliderRange] */
+          @Stable
+          val start: Float
+              get() {
+                  // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
+                  check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
+                  return unpackFloat1(packedValue)
+              }
+
+          /** End (inclusive) of the [SliderRange] */
+          @Stable
+          val endInclusive: Float
+              get() {
+                  // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
+                  check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
+                  return unpackFloat2(packedValue)
+              }
+  - id: live-androidx-material3-material3-material3-slider-lines-3916-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3916
+    endLine: 3950
+    sha256: bfa7503d8dc0ef8cf4d73bb99388704a8a247c705932a11dbb7665bbc63343fc
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+          companion object {
+              /**
+               * Represents an unspecified [SliderRange] value, usually a replacement for `null` when a
                * primitive value is desired.
                */
               @Stable
@@ -4227,19 +4273,19 @@ sources:
           }
           return SliderRange(packFloats(start, endInclusive))
       }
-
+  - id: live-androidx-material3-material3-material3-slider-lines-3951-source
+    kind: code
+    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    startLine: 3951
+    endLine: 3979
+    sha256: 9a44cf932c279229e45c8af38e3ea195f4e538fc64b8680721d7004b945dd4d1
+    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
+    excerpt: |
+      
       /**
        * Creates a [SliderRange] from a given [ClosedFloatingPointRange]. It requires
-  - id: live-androidx-material3-material3-material3-slider-lines-3916-source
-    kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: c483d3743d6c57198a1f82d242d37b8038d294a2
-    path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    startLine: 3916
-    endLine: 3941
-    sha256: 932509680f9a1a7cd4efe7a8303dc5d8d55c2c4b45352c53351728466634efbd
-    license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
-    excerpt: |2
        * range.endInclusive >= range.start.
        *
        * @param range the ClosedFloatingPointRange<Float> for the range.
@@ -5336,6 +5382,7 @@ compose:
         - androidx.compose.material3.RangeSlider
         - androidx.compose.material3.SliderDefaults
         - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5346,10 +5393,10 @@ compose:
       title: androidx.compose.material3 Slider.kt source (lines 1816–1850)
       aliases:
         - androidx.compose.material3.Slider
+        - androidx.compose.material3.VerticalSlider
         - androidx.compose.material3.RangeSlider
         - androidx.compose.material3.SliderDefaults
         - androidx.compose.material3.SliderColors
-        - androidx.compose.material3.SliderPositions
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5358,7 +5405,12 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-1851
       title: androidx.compose.material3 Slider.kt source (lines 1851–1885)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.RangeSlider
+        - androidx.compose.material3.SliderDefaults
+        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.SliderPositions
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5367,11 +5419,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-1886
       title: androidx.compose.material3 Slider.kt source (lines 1886–1920)
-      aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.SliderDefaults
-        - androidx.compose.material3.SliderColors
-        - androidx.compose.material3.SliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5382,7 +5430,8 @@ compose:
       title: androidx.compose.material3 Slider.kt source (lines 1921–1955)
       aliases:
         - androidx.compose.material3.Slider
-        - androidx.compose.material3.VerticalSlider
+        - androidx.compose.material3.SliderDefaults
+        - androidx.compose.material3.SliderColors
         - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
@@ -5393,8 +5442,8 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-1956
       title: androidx.compose.material3 Slider.kt source (lines 1956–1990)
       aliases:
-        - androidx.compose.material3.SliderDefaults
-        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.VerticalSlider
         - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
@@ -5405,8 +5454,6 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-1991
       title: androidx.compose.material3 Slider.kt source (lines 1991–2025)
       aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.VerticalSlider
         - androidx.compose.material3.SliderDefaults
         - androidx.compose.material3.SliderColors
         - androidx.compose.material3.SliderState
@@ -5419,6 +5466,9 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-2026
       title: androidx.compose.material3 Slider.kt source (lines 2026–2060)
       aliases:
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.VerticalSlider
+        - androidx.compose.material3.SliderDefaults
         - androidx.compose.material3.SliderColors
         - androidx.compose.material3.SliderState
       requires:
@@ -5429,7 +5479,9 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2061
       title: androidx.compose.material3 Slider.kt source (lines 2061–2095)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5438,7 +5490,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2096
       title: androidx.compose.material3 Slider.kt source (lines 2096–2130)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderColors
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5469,11 +5522,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2166
       title: androidx.compose.material3 Slider.kt source (lines 2166–2200)
-      aliases:
-        - androidx.compose.material3.RangeSlider
-        - androidx.compose.material3.SliderDefaults
-        - androidx.compose.material3.SliderColors
-        - androidx.compose.material3.RangeSliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5509,7 +5558,7 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-2271
       title: androidx.compose.material3 Slider.kt source (lines 2271–2305)
       aliases:
-        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.RangeSlider
         - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
@@ -5520,6 +5569,7 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-2306
       title: androidx.compose.material3 Slider.kt source (lines 2306–2340)
       aliases:
+        - androidx.compose.material3.SliderDefaults
         - androidx.compose.material3.SliderColors
         - androidx.compose.material3.RangeSliderState
       requires:
@@ -5530,7 +5580,9 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2341
       title: androidx.compose.material3 Slider.kt source (lines 2341–2375)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5631,8 +5683,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2691
       title: androidx.compose.material3 Slider.kt source (lines 2691–2725)
-      aliases:
-        - androidx.compose.material3.SliderColors
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5641,7 +5692,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2726
       title: androidx.compose.material3 Slider.kt source (lines 2726–2760)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderColors
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5659,8 +5711,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2796
       title: androidx.compose.material3 Slider.kt source (lines 2796–2830)
-      aliases:
-        - androidx.compose.material3.SliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5683,7 +5734,7 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-2831
       title: androidx.compose.material3 Slider.kt source (lines 2831–2865)
       aliases:
-        - androidx.compose.material3.RangeSliderState
+        - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5692,7 +5743,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2866
       title: androidx.compose.material3 Slider.kt source (lines 2866–2900)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5701,8 +5753,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2901
       title: androidx.compose.material3 Slider.kt source (lines 2901–2935)
-      aliases:
-        - androidx.compose.material3.RangeSliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5711,7 +5762,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2936
       title: androidx.compose.material3 Slider.kt source (lines 2936–2970)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5720,8 +5772,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-2971
       title: androidx.compose.material3 Slider.kt source (lines 2971–3005)
-      aliases:
-        - androidx.compose.material3.SliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5730,7 +5781,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3006
       title: androidx.compose.material3 Slider.kt source (lines 3006–3040)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5739,8 +5791,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3041
       title: androidx.compose.material3 Slider.kt source (lines 3041–3075)
-      aliases:
-        - androidx.compose.material3.RangeSliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5749,7 +5800,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3076
       title: androidx.compose.material3 Slider.kt source (lines 3076–3110)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5786,8 +5838,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3181
       title: androidx.compose.material3 Slider.kt source (lines 3181–3215)
-      aliases:
-        - androidx.compose.material3.RangeSliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5797,9 +5848,7 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-3216
       title: androidx.compose.material3 Slider.kt source (lines 3216–3250)
       aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.SliderDefaults
-        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5809,7 +5858,8 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-3251
       title: androidx.compose.material3 Slider.kt source (lines 3251–3285)
       aliases:
-        - androidx.compose.material3.SliderColors
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.SliderDefaults
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5828,7 +5878,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3321
       title: androidx.compose.material3 Slider.kt source (lines 3321–3355)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.SliderColors
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5837,10 +5888,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3356
       title: androidx.compose.material3 Slider.kt source (lines 3356–3390)
-      aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.RangeSlider
-        - androidx.compose.material3.SliderPositions
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5851,6 +5899,7 @@ compose:
       title: androidx.compose.material3 Slider.kt source (lines 3391–3425)
       aliases:
         - androidx.compose.material3.Slider
+        - androidx.compose.material3.RangeSlider
         - androidx.compose.material3.SliderPositions
       requires:
         - artifact: androidx.compose.material3:material3
@@ -5861,7 +5910,8 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-3426
       title: androidx.compose.material3 Slider.kt source (lines 3426–3460)
       aliases:
-        - androidx.compose.material3.SliderState
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.SliderPositions
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5870,7 +5920,9 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3461
       title: androidx.compose.material3 Slider.kt source (lines 3461–3495)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.SliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5910,9 +5962,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3566
       title: androidx.compose.material3 Slider.kt source (lines 3566–3600)
-      aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.SliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5932,9 +5982,7 @@ compose:
       title: androidx.compose.material3 Slider.kt source (lines 3601–3635)
       aliases:
         - androidx.compose.material3.Slider
-        - androidx.compose.material3.RangeSlider
         - androidx.compose.material3.SliderState
-        - androidx.compose.material3.rememberSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5946,7 +5994,8 @@ compose:
       aliases:
         - androidx.compose.material3.Slider
         - androidx.compose.material3.RangeSlider
-        - androidx.compose.material3.RangeSliderState
+        - androidx.compose.material3.SliderState
+        - androidx.compose.material3.rememberSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5956,7 +6005,9 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-3671
       title: androidx.compose.material3 Slider.kt source (lines 3671–3705)
       aliases:
+        - androidx.compose.material3.Slider
         - androidx.compose.material3.RangeSlider
+        - androidx.compose.material3.RangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5965,7 +6016,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3706
       title: androidx.compose.material3 Slider.kt source (lines 3706–3740)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.RangeSlider
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5983,9 +6035,7 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3776
       title: androidx.compose.material3 Slider.kt source (lines 3776–3810)
-      aliases:
-        - androidx.compose.material3.Slider
-        - androidx.compose.material3.RangeSliderState
+      aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -5997,7 +6047,6 @@ compose:
       aliases:
         - androidx.compose.material3.Slider
         - androidx.compose.material3.RangeSliderState
-        - androidx.compose.material3.rememberRangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -6007,7 +6056,9 @@ compose:
     - id: live-androidx-material3-material3-material3-slider-lines-3846
       title: androidx.compose.material3 Slider.kt source (lines 3846–3880)
       aliases:
-        - androidx.compose.material3.RangeSlider
+        - androidx.compose.material3.Slider
+        - androidx.compose.material3.RangeSliderState
+        - androidx.compose.material3.rememberRangeSliderState
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -6028,7 +6079,8 @@ compose:
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3881
       title: androidx.compose.material3 Slider.kt source (lines 3881–3915)
-      aliases: []
+      aliases:
+        - androidx.compose.material3.RangeSlider
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
@@ -6036,13 +6088,22 @@ compose:
         - live-androidx-material3-material3-material3-slider-lines-3881-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-3916
-      title: androidx.compose.material3 Slider.kt source (lines 3916–3941)
+      title: androidx.compose.material3 Slider.kt source (lines 3916–3950)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
           version: null
       sourceIds:
         - live-androidx-material3-material3-material3-slider-lines-3916-source
+      relatedIds: []
+    - id: live-androidx-material3-material3-material3-slider-lines-3951
+      title: androidx.compose.material3 Slider.kt source (lines 3951–3979)
+      aliases: []
+      requires:
+        - artifact: androidx.compose.material3:material3
+          version: null
+      sourceIds:
+        - live-androidx-material3-material3-material3-slider-lines-3951-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-slider-lines-421
       title: androidx.compose.material3 Slider.kt source (lines 421–454)
@@ -7320,6 +7381,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-176-source](h
      * @param interactionSource the [MutableInteractionSource] representing the stream of
      *   [Interaction]s for this thumb. You can create and pass in your own `remember`ed instance to
      *   observe
+     * @param sliderState [SliderState] which is used to obtain the current active track.
+     * @param modifier the [Modifier] to be applied to the thumb.
+     * @param colors [SliderColors] that will be used to resolve the colors used for this thumb in
+     *   different states. See [SliderDefaults.colors].
+     * @param enabled controls the enabled state of this slider. When `false`, this component will
+     *   not respond to user input, and it will appear visually disabled and disabled to
+     *   accessibility services.
+     * @param thumbSize the size of the thumb.
+     */
+    @Deprecated(
+        "Maintained for binary compatibility. Use the overload that takes isVertical instead.",
+        level = DeprecationLevel.HIDDEN,
+    )
+    @ExperimentalMaterial3ExpressiveApi
+    @Composable
+    public fun Thumb(
+        interactionSource: MutableInteractionSource,
+        sliderState: SliderState,
+        modifier: Modifier = Modifier,
+        colors: SliderColors = colors(),
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1781-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1816–1850)
+
+        enabled: Boolean = true,
+        thumbSize: DpSize = ThumbSize,
+    ): Unit =
+        Thumb(
+            interactionSource = interactionSource,
+            isVertical = sliderState.orientation == Vertical,
+            modifier = modifier,
+            colors = colors,
+            enabled = enabled,
+            thumbSize = thumbSize,
+        )
+
+    /**
+     * The Default thumb for [Slider], [VerticalSlider] and [RangeSlider]
+     *
+     * @param interactionSource the [MutableInteractionSource] representing the stream of
+     *   [Interaction]s for this thumb. You can create and pass in your own `remember`ed instance to
+     *   observe
      * @param isVertical whether the slider that this thumb is being used in is a [VerticalSlider].
      * @param modifier the [Modifier] to be applied to the thumb.
      * @param colors [SliderColors] that will be used to resolve the colors used for this thumb in
@@ -7337,14 +7441,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-176-source](h
         colors: SliderColors = colors(),
         enabled: Boolean = true,
         thumbSize: DpSize = if (isVertical) VerticalThumbSize else ThumbSize,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1816-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1851–1885)
+
     ): Unit =
         ThumbContent(
             interactionSource = interactionSource,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1781-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1816–1850)
-
             modifier = modifier,
             colors = colors,
             enabled = enabled,
@@ -7377,14 +7481,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1781-source](
         val activeTrackColor = colors.trackColor(enabled, active = true)
         val inactiveTickColor = colors.tickColor(enabled, active = false)
         val activeTickColor = colors.tickColor(enabled, active = true)
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1851-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1886–1920)
+
         Canvas(modifier.fillMaxWidth().height(TrackHeight)) {
             val isRtl = layoutDirection == LayoutDirection.Rtl
             val sliderLeft = Offset(0f, center.y)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1816-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1851–1885)
-
             val sliderRight = Offset(size.width, center.y)
             val sliderStart = if (isRtl) sliderRight else sliderLeft
             val sliderEnd = if (isRtl) sliderLeft else sliderRight
@@ -7417,14 +7521,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1816-source](
                     it > sliderPositions.activeRange.endInclusive ||
                         it < sliderPositions.activeRange.start
                 }
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1886-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1921–1955)
+
                 .forEach { (outsideFraction, list) ->
                     drawPoints(
                         list.fastMap { Offset(lerp(sliderStart, sliderEnd, it).x, center.y) },
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1851-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1886–1920)
-
                         PointMode.Points,
                         (if (outsideFraction) inactiveTickColor else activeTickColor),
                         tickSize,
@@ -7457,14 +7561,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1851-source](
         enabled: Boolean = true,
         colors: SliderColors = colors(),
         drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1921-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1956–1990)
+
             drawStopIndicator(
                 offset = it,
                 color = colors.trackColor(enabled, active = true),
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1886-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1921–1955)
-
                 size = TrackStopIndicatorSize,
             )
         },
@@ -7497,14 +7601,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1886-source](
      *
      * @param sliderState [SliderState] which is used to obtain the current active track.
      * @param trackCornerSize size of the external corners.
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1956-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 1991–2025)
+
      * @param modifier the [Modifier] to be applied to the track.
      * @param enabled controls the enabled state of this slider. When `false`, this component will
      *   not respond to user input, and it will appear visually disabled and disabled to
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1921-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1956–1990)
-
      *   accessibility services.
      * @param colors [SliderColors] that will be used to resolve the colors used for this track in
      *   different states. See [SliderDefaults.colors].
@@ -7537,14 +7641,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1921-source](
         TrackImpl(
             sliderState = sliderState,
             trackCornerSize = trackCornerSize,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-1991-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2026–2060)
+
             modifier = modifier,
             enabled = enabled,
             colors = colors,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1956-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 1991–2025)
-
             drawStopIndicator = drawStopIndicator,
             drawTick = drawTick,
             thumbTrackGapSize = thumbTrackGapSize,
@@ -7577,14 +7681,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1956-source](
     public fun CenteredTrack(
         sliderState: SliderState,
         modifier: Modifier = Modifier,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2026-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2061–2095)
+
         enabled: Boolean = true,
         colors: SliderColors = colors(),
         drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-1991-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2026–2060)
-
             drawStopIndicator(
                 offset = it,
                 color = colors.trackColor(enabled, active = true),
@@ -7617,14 +7721,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-1991-source](
     private fun TrackImpl(
         sliderState: SliderState,
         trackCornerSize: Dp,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2061-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2096–2130)
+
         modifier: Modifier,
         enabled: Boolean,
         colors: SliderColors,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2026-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2061–2095)
-
         drawStopIndicator: (DrawScope.(Offset) -> Unit)?,
         drawTick: DrawScope.(Offset, Color) -> Unit,
         thumbTrackGapSize: Dp,
@@ -7657,51 +7761,8 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2026-source](
                             if (trackCornerSize == Dp.Unspecified) {
                                 if (orientation == Vertical) {
                                     placeable.width / 2
-                                } else {
-                                    placeable.height / 2
-                                }
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-2061-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2096–2130)
-
-                            } else {
-                                trackCornerSize.roundToPx()
-                            }
-                        layout(
-                            width = placeable.width,
-                            height = placeable.height,
-                            alignmentLines = mapOf(CornerSizeAlignmentLine to cornerSize),
-                        ) {
-                            placeable.place(0, 0)
-                        }
-                    }
-                )
-        ) {
-            val cornerSize: Float =
-                if (trackCornerSize == Dp.Unspecified) {
-                    if (orientation == Vertical) {
-                        size.width / 2
-                    } else {
-                        size.height / 2
-                    }
-                } else {
-                    trackCornerSize.toPx()
-                }
-            val isThumbBeforeCenter = sliderState.coercedValueAsFraction < 0.5f
-            val isThumbAfterCenter = sliderState.coercedValueAsFraction > 0.5f
-            val startThumbWidth =
-                if (isCentered && !isThumbAfterCenter) {
-                    sliderState.thumbWidth.toDp()
-                } else {
-                    0.dp
-                }
-            val startThumbHeight =
-                if (isCentered && !isThumbAfterCenter) {
-                    sliderState.thumbHeight.toDp()
-                } else {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2096-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-2096-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 211–245)
 
@@ -7745,6 +7806,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-211-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 2131–2165)
 
+                                } else {
+                                    placeable.height / 2
+                                }
+                            } else {
+                                trackCornerSize.roundToPx()
+                            }
+                        layout(
+                            width = placeable.width,
+                            height = placeable.height,
+                            alignmentLines = mapOf(CornerSizeAlignmentLine to cornerSize),
+                        ) {
+                            placeable.place(0, 0)
+                        }
+                    }
+                )
+        ) {
+            val cornerSize: Float =
+                if (trackCornerSize == Dp.Unspecified) {
+                    if (orientation == Vertical) {
+                        size.width / 2
+                    } else {
+                        size.height / 2
+                    }
+                } else {
+                    trackCornerSize.toPx()
+                }
+            val isThumbBeforeCenter = sliderState.coercedValueAsFraction < 0.5f
+            val isThumbAfterCenter = sliderState.coercedValueAsFraction > 0.5f
+            val startThumbWidth =
+                if (isCentered && !isThumbAfterCenter) {
+                    sliderState.thumbWidth.toDp()
+                } else {
+                    0.dp
+                }
+            val startThumbHeight =
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2131-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2166–2200)
+
+                if (isCentered && !isThumbAfterCenter) {
+                    sliderState.thumbHeight.toDp()
+                } else {
                     0.dp
                 }
             val endThumbWidth =
@@ -7777,14 +7881,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-211-source](h
                 trackCornerSize = cornerSize.toDp(),
                 drawStopIndicator = drawStopIndicator,
                 drawTick = drawTick,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2166-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2201–2235)
+
                 isRangeSlider = false,
                 enableCornerShrinking = enableCornerShrinking,
                 orientation = orientation,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2131-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2166–2200)
-
                 isCentered = isCentered,
             )
         }
@@ -7817,14 +7921,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2131-source](
     public fun Track(
         rangeSliderState: RangeSliderState,
         modifier: Modifier = Modifier,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2201-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2236–2270)
+
         colors: SliderColors = colors(),
         enabled: Boolean = true,
     ) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2166-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2201–2235)
-
         Track(
             rangeSliderState,
             modifier,
@@ -7857,14 +7961,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2166-source](
         modifier: Modifier = Modifier,
         enabled: Boolean = true,
         colors: SliderColors = colors(),
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2236-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2271–2305)
+
         drawStopIndicator: (DrawScope.(Offset) -> Unit)? = {
             drawStopIndicator(
                 offset = it,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2201-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2236–2270)
-
                 color = colors.trackColor(enabled, active = true),
                 size = TrackStopIndicatorSize,
             )
@@ -7897,14 +8001,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2201-source](
      * @param enabled controls the enabled state of this slider. When `false`, this component will
      *   not respond to user input, and it will appear visually disabled and disabled to
      *   accessibility services.
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2271-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2306–2340)
+
      * @param colors [SliderColors] that will be used to resolve the colors used for this track in
      *   different states. See [SliderDefaults.colors].
      * @param drawStopIndicator lambda that will be called to draw the stop indicator at the
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2236-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2271–2305)
-
      *   start/end of the track.
      * @param drawTick lambda that will be called to draw the ticks if steps are greater than 0.
      * @param thumbTrackGapSize size of the gap between the thumbs and the track.
@@ -7937,14 +8041,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2236-source](
             enabled = enabled,
             colors = colors,
             drawStopIndicator = drawStopIndicator,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2306-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2341–2375)
+
             drawTick = drawTick,
             thumbTrackGapSize = thumbTrackGapSize,
             trackInsideCornerSize = trackInsideCornerSize,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2271-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2306–2340)
-
         )
     }
 
@@ -7977,14 +8081,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2271-source](
                 layout(
                     width = placeable.width,
                     height = placeable.height,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2341-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2376–2410)
+
                     alignmentLines = mapOf(CornerSizeAlignmentLine to trackCornerSize),
                 ) {
                     placeable.place(0, 0)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2306-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2341–2375)
-
                 }
             }
         ) {
@@ -8017,14 +8121,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2306-source](
         }
     }
 
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2376-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2411–2445)
+
     private fun DrawScope.drawTrack(
         tickFractions: FloatArray,
         activeRangeStart: Float,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2341-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2376–2410)
-
         activeRangeEnd: Float,
         inactiveTrackColor: Color,
         activeTrackColor: Color,
@@ -8057,14 +8161,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2341-source](
                 activeRangeStart == tickFractions.lastOrNull()
         val isEndOnFirstOrLastStep =
             activeRangeEnd == tickFractions.firstOrNull() ||
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2411-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2446–2480)
+
                 activeRangeEnd == tickFractions.lastOrNull()
         val sliderValueEnd =
             if (tickFractions.isNotEmpty() && !isEndOnFirstOrLastStep) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2376-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2411–2445)
-
                 sliderStart +
                     (sliderEnd - sliderStart - cornerSize * 2) * activeRangeEnd +
                     cornerSize
@@ -8097,51 +8201,8 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2376-source](
             if (endThumbTrackGapSize > 0.dp) {
                 endGap = endThumbWidth.toPx() / 2 + endThumbTrackGapSize.toPx()
             }
-        }
-        val centerAxis = if (isVertical) center.y else center.x
 
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2411-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2446–2480)
-
-        // inactive track (centered or range slider)
-        var rangeInactiveTrackThreshold = sliderStart + startGap
-        if (!enableCornerShrinking || tickFractions.isNotEmpty()) {
-            rangeInactiveTrackThreshold += cornerSize
-        }
-        val adjustedSliderValueEnd =
-            if (isCentered) {
-                min(sliderValueEnd, centerAxis)
-            } else {
-                sliderValueStart
-            }
-        if ((isCentered || isRangeSlider) && adjustedSliderValueEnd > rangeInactiveTrackThreshold) {
-            val startCornerRadius = if (isRtlHorizontal) insideCornerSize else cornerSize
-            val endCornerRadius = if (isRtlHorizontal) cornerSize else insideCornerSize
-            val start = sliderStart
-            val end = adjustedSliderValueEnd - startGap
-            val trackOffset =
-                if (isRtlHorizontal) {
-                    Offset(size.width - end, 0f)
-                } else {
-                    Offset(0f, 0f)
-                }
-            val trackSize =
-                if (isVertical) {
-                    Size(size.width, end - start)
-                } else {
-                    Size(end - start, size.height)
-                }
-            drawTrackPath(
-                orientation,
-                trackOffset,
-                trackSize,
-                inactiveTrackColor,
-                startCornerRadius,
-                endCornerRadius,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2446-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-2446-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 246–280)
 
@@ -8185,6 +8246,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-246-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 2481–2515)
 
+        }
+        val centerAxis = if (isVertical) center.y else center.x
+
+        // inactive track (centered or range slider)
+        var rangeInactiveTrackThreshold = sliderStart + startGap
+        if (!enableCornerShrinking || tickFractions.isNotEmpty()) {
+            rangeInactiveTrackThreshold += cornerSize
+        }
+        val adjustedSliderValueEnd =
+            if (isCentered) {
+                min(sliderValueEnd, centerAxis)
+            } else {
+                sliderValueStart
+            }
+        if ((isCentered || isRangeSlider) && adjustedSliderValueEnd > rangeInactiveTrackThreshold) {
+            val startCornerRadius = if (isRtlHorizontal) insideCornerSize else cornerSize
+            val endCornerRadius = if (isRtlHorizontal) cornerSize else insideCornerSize
+            val start = sliderStart
+            val end = adjustedSliderValueEnd - startGap
+            val trackOffset =
+                if (isRtlHorizontal) {
+                    Offset(size.width - end, 0f)
+                } else {
+                    Offset(0f, 0f)
+                }
+            val trackSize =
+                if (isVertical) {
+                    Size(size.width, end - start)
+                } else {
+                    Size(end - start, size.height)
+                }
+            drawTrackPath(
+                orientation,
+                trackOffset,
+                trackSize,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2481-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2516–2550)
+
+                inactiveTrackColor,
+                startCornerRadius,
+                endCornerRadius,
             )
             val stopIndicatorOffset =
                 if (isVertical) {
@@ -8217,14 +8321,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-246-source](h
                 if (isVertical) {
                     Offset(0f, start)
                 } else if (isRtl) {
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2516-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2551–2585)
+
                     Offset(0f, 0f)
                 } else {
                     Offset(start, 0f)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2481-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2516–2550)
-
                 }
             val size =
                 if (isVertical) {
@@ -8257,14 +8361,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2481-source](
             if (isCentered) {
                 adjustedSliderValueEnd + if (adjustedSliderValueEnd < centerAxis) startGap else 0f
             } else if (isRangeSlider) {
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2551-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2586–2620)
+
                 sliderValueStart + startGap
             } else {
                 0f
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2516-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2551–2585)
-
             }
         val activeTrackEnd =
             if (isCentered) {
@@ -8297,14 +8401,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2516-source](
                     Size(size.width, activeTrackWidth)
                 } else if (isRtl && !isCentered && !isRangeSlider) {
                     Size(activeTrackEnd, size.height)
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2586-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2621–2655)
+
                 } else {
                     Size(activeTrackWidth, size.height)
                 }
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2551-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2586–2620)
-
             drawTrackPath(
                 orientation,
                 trackOffset,
@@ -8337,14 +8441,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2551-source](
             // skip ticks that fall on the stop indicator
             if (drawStopIndicator != null) {
                 val isStopIndicatorAtStart = (isCentered || isRangeSlider) && index == 0
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2621-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2656–2690)
+
                 if (isStopIndicatorAtStart || index == tickFractions.size - 1) {
                     return@forEachIndexed
                 }
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2586-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2621–2655)
-
             }
 
             val centerTick = lerp(start, end, tick)
@@ -8377,14 +8481,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2586-source](
         offset: Offset,
         size: Size,
         color: Color,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2656-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2691–2725)
+
         startCornerRadius: Float,
         endCornerRadius: Float,
     ) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2621-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2656–2690)
-
         val startCorner = CornerRadius(startCornerRadius, startCornerRadius)
         val endCorner = CornerRadius(endCornerRadius, endCornerRadius)
         val track =
@@ -8417,14 +8521,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2621-source](
      * @param size the size of the indicator.
      * @param color the color of the indicator.
      */
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2691-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2726–2760)
+
     public fun DrawScope.drawStopIndicator(offset: Offset, size: Dp, color: Color) {
         drawCircle(color = color, center = offset, radius = size.toPx() / 2f)
     }
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2656-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2691–2725)
-
 
     /** The default size for the stop indicator at the end of the track. */
     public val TrackStopIndicatorSize: Dp = SliderTokens.StopIndicatorSize
@@ -8457,13 +8561,13 @@ private fun ThumbContent(
                 is DragInteraction.Stop -> interactions.remove(interaction.start)
                 is DragInteraction.Cancel -> interactions.remove(interaction.start)
             }
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2726-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2761–2795)
+
         }
     }
-
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2691-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2726–2760)
 
     val size =
         if (interactions.isNotEmpty()) {
@@ -8497,14 +8601,14 @@ private fun snapValueToTick(
 ): Float {
     if (tickFractions.isEmpty()) return current
     val totalSteps = tickFractions.size - 1
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2761-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2796–2830)
+
     var closestValue = current
     var minDistance = Float.POSITIVE_INFINITY
     for (i in tickFractions.indices) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2726-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2761–2795)
-
         val tickValue =
             (minPx.toDouble() + (maxPx.toDouble() - minPx.toDouble()) * i / totalSteps).toFloat()
         val distance = abs(tickValue - current)
@@ -8537,51 +8641,8 @@ private fun stepsToTickFractions(steps: Int): FloatArray {
 private fun scale(a1: Float, b1: Float, x1: Float, a2: Float, b2: Float) =
     lerp(a2, b2, calcFraction(a1, b1, x1))
 
-// Calculate the 0..1 fraction that `pos` value represents between `a` and `b`
-private fun calcFraction(a: Float, b: Float, pos: Float) =
-    (if (b - a == 0f) 0f else (pos - a) / (b - a)).coerceIn(0f, 1f)
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-2761-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2796–2830)
-
-
-private fun Modifier.sliderSemantics(
-    state: SliderState,
-    enabled: Boolean,
-    onValueChange: (Float) -> Unit,
-    onValueChangeFinished: (() -> Unit)?,
-): Modifier {
-    return semantics {
-            if (!enabled) disabled()
-            if (state.trackRange.start < 0f) {
-                stateDescription = state.value.formatForSemantics()
-            }
-            setProgress(
-                action = { targetValue ->
-                    var newValue =
-                        targetValue.coerceIn(state.trackRange.start, state.trackRange.endInclusive)
-                    val originalVal = newValue
-                    val resolvedValue =
-                        if (state.steps > 0) {
-                            var distance: Float = newValue
-                            for (i in 0..state.steps + 1) {
-                                val stepValue =
-                                    lerp(
-                                        state.trackRange.start,
-                                        state.trackRange.endInclusive,
-                                        i.toFloat() / (state.steps + 1),
-                                    )
-                                if (abs(stepValue - originalVal) <= distance) {
-                                    distance = abs(stepValue - originalVal)
-                                    newValue = stepValue
-                                }
-                            }
-                            newValue
-                        } else {
-                            newValue
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2796-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-2796-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 281–315)
 
@@ -8625,6 +8686,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-281-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 2831–2865)
 
+// Calculate the 0..1 fraction that `pos` value represents between `a` and `b`
+private fun calcFraction(a: Float, b: Float, pos: Float) =
+    (if (b - a == 0f) 0f else (pos - a) / (b - a)).coerceIn(0f, 1f)
+
+private fun Modifier.sliderSemantics(
+    state: SliderState,
+    enabled: Boolean,
+    onValueChange: (Float) -> Unit,
+    onValueChangeFinished: (() -> Unit)?,
+): Modifier {
+    return semantics {
+            if (!enabled) disabled()
+            if (state.trackRange.start < 0f) {
+                stateDescription = state.value.formatForSemantics()
+            }
+            setProgress(
+                action = { targetValue ->
+                    var newValue =
+                        targetValue.coerceIn(state.trackRange.start, state.trackRange.endInclusive)
+                    val originalVal = newValue
+                    val resolvedValue =
+                        if (state.steps > 0) {
+                            var distance: Float = newValue
+                            for (i in 0..state.steps + 1) {
+                                val stepValue =
+                                    lerp(
+                                        state.trackRange.start,
+                                        state.trackRange.endInclusive,
+                                        i.toFloat() / (state.steps + 1),
+                                    )
+                                if (abs(stepValue - originalVal) <= distance) {
+                                    distance = abs(stepValue - originalVal)
+                                    newValue = stepValue
+                                }
+                            }
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2831-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2866–2900)
+
+                            newValue
+                        } else {
+                            newValue
                         }
 
                     // This is to keep it consistent with AbsSeekbar.java: return false if no
@@ -8657,14 +8761,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-281-source](h
 private fun Modifier.rangeSliderStartThumbSemantics(
     state: RangeSliderState,
     enabled: Boolean,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2866-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2901–2935)
+
     onValueChange: (SliderRange) -> Unit,
     onValueChangeFinished: (() -> Unit)?,
 ): Modifier {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2831-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2866–2900)
-
     return semantics {
             val trackRange = state.trackRange.start..state.endValue
             if (!enabled) disabled()
@@ -8697,13 +8801,13 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2831-source](
                             }
                             newValue
                         } else {
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2901-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2936–2970)
+
                             newValue
                         }
-
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2866-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2901–2935)
 
                     // This is to keep it consistent with AbsSeekbar.java: return false if no
                     // change from current.
@@ -8737,14 +8841,14 @@ private fun Modifier.rangeSliderEndThumbSemantics(
     onValueChangeFinished: (() -> Unit)?,
 ): Modifier {
     return semantics {
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2936-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 2971–3005)
+
             val trackRange = state.startValue..state.trackRange.endInclusive
             if (!enabled) disabled()
             if (state.trackRange.start < 0f) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2901-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2936–2970)
-
                 stateDescription = state.endValue.formatForSemantics()
             }
             setProgress(
@@ -8777,14 +8881,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2901-source](
                         }
 
                     // This is to keep it consistent with AbsSeekbar.java: return false if no
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-2971-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3006–3040)
+
                     // change from current.
                     if (resolvedValue == state.endValue) {
                         false
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2936-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 2971–3005)
-
                     } else {
                         val resolvedRange = SliderRange(state.startValue, resolvedValue)
                         val activeRange = SliderRange(state.startValue, state.endValue)
@@ -8817,14 +8921,14 @@ private fun Modifier.sliderTapModifier(
     onValueChangeFinished: (() -> Unit)?,
 ): Modifier {
     if (!enabled) return this
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3006-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3041–3075)
+
     val currentOnValueChange = rememberUpdatedState(onValueChange)
     val currentOnValueChangeFinished = rememberUpdatedState(onValueChangeFinished)
     return this.pointerInput(state, interactionSource) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-2971-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3006–3040)
-
         coroutineScope {
             detectTapGestures(
                 onPress = { offset ->
@@ -8858,13 +8962,13 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-2971-source](
     }
 }
 
+Sources: [live-androidx-material3-material3-material3-slider-lines-3041-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3076–3110)
+
+
 @Composable
 private fun Modifier.rangeSliderPressDragModifier(
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3006-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3041–3075)
-
     state: RangeSliderState,
     startThumbInteractionSource: MutableInteractionSource,
     endThumbInteractionSource: MutableInteractionSource,
@@ -8897,14 +9001,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3006-source](
                         if (state.isRtl) state.totalWidth - down.position.x else down.position.x
                     val compare = rangeSliderLogic.compareOffsets(posX)
 
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3076-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3111–3145)
+
                     draggingStart = if (compare != 0) compare < 0 else state.rawOffsetStart > posX
 
                     val interactionSource = rangeSliderLogic.activeInteraction(draggingStart)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3041-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3076–3110)
-
                     press = PressInteraction.Press(down.position)
                     press?.let { launch { interactionSource.emit(it) } }
 
@@ -8937,14 +9041,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3041-source](
 
                         val shouldUpdateCapturedThumb =
                             abs(state.rawOffsetEnd - posX) < pointerSlop &&
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3111-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3146–3180)
+
                                 abs(state.rawOffsetStart - posX) < pointerSlop
                         if (shouldUpdateCapturedThumb) {
                             val dir = overSlop.x
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3076-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3111–3145)
-
                             draggingStart = if (state.isRtl) dir >= 0f else dir < 0f
                         }
 
@@ -8977,51 +9081,8 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3076-source](
                         state.isDragging = false
 
                         val finishInteraction =
-                            if (success) {
-                                DragInteraction.Stop(interaction)
-                            } else {
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3111-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3146–3180)
-
-                                DragInteraction.Cancel(interaction)
-                            }
-                        currentOnValueChangeFinished.value?.invoke()
-                        launch { dragInteractionSource.emit(finishInteraction) }
-                        activeDragInteraction = null
-                    } else if (drag?.pressed == false) {
-                        // The press is completed, so emit a release.
-                        press?.let {
-                            launch { interactionSource.emit(PressInteraction.Release(it)) }
-                        }
-
-                        press = null
-
-                        // Perform the tap action to update the slider value
-                        val offset =
-                            posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd
-                        state.onDrag(draggingStart, offset, currentOnValueChange.value)
-                        currentOnValueChangeFinished.value?.invoke()
-                    } else { // Gesture is not a horizontal drag and pointer is still down
-                        // (e.g.,
-                        // vertical scroll)
-                        // Cancel the press to dismiss the ripple and allow scrolling
-                        press?.let {
-                            launch { interactionSource.emit(PressInteraction.Cancel(it)) }
-                        }
-                        press = null
-                    }
-                } finally {
-                    if (state.isDragging) {
-                        // If we were dragging, clean up the state
-                        activeDragInteraction?.let {
-                            val interactionSource =
-                                rangeSliderLogic.activeInteraction(draggingStart)
-                            launch { interactionSource.emit(DragInteraction.Cancel(it)) }
-                        }
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3146-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3146-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 316–350)
 
@@ -9065,6 +9126,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-316-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 3181–3215)
 
+                            if (success) {
+                                DragInteraction.Stop(interaction)
+                            } else {
+                                DragInteraction.Cancel(interaction)
+                            }
+                        currentOnValueChangeFinished.value?.invoke()
+                        launch { dragInteractionSource.emit(finishInteraction) }
+                        activeDragInteraction = null
+                    } else if (drag?.pressed == false) {
+                        // The press is completed, so emit a release.
+                        press?.let {
+                            launch { interactionSource.emit(PressInteraction.Release(it)) }
+                        }
+
+                        press = null
+
+                        // Perform the tap action to update the slider value
+                        val offset =
+                            posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd
+                        state.onDrag(draggingStart, offset, currentOnValueChange.value)
+                        currentOnValueChangeFinished.value?.invoke()
+                    } else { // Gesture is not a horizontal drag and pointer is still down
+                        // (e.g.,
+                        // vertical scroll)
+                        // Cancel the press to dismiss the ripple and allow scrolling
+                        press?.let {
+                            launch { interactionSource.emit(PressInteraction.Cancel(it)) }
+                        }
+                        press = null
+                    }
+                } finally {
+                    if (state.isDragging) {
+                        // If we were dragging, clean up the state
+                        activeDragInteraction?.let {
+                            val interactionSource =
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3181-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3216–3250)
+
+                                rangeSliderLogic.activeInteraction(draggingStart)
+                            launch { interactionSource.emit(DragInteraction.Cancel(it)) }
+                        }
                         currentOnValueChangeFinished.value?.invoke()
                         state.isDragging = false
                     }
@@ -9097,14 +9201,14 @@ private class RangeSliderLogic(
     fun captureThumb(
         draggingStart: Boolean,
         posX: Float,
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3216-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3251–3285)
+
         interaction: Interaction,
         scope: CoroutineScope,
     ) {
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3181-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3216–3250)
-
         state.onDrag(
             draggingStart,
             posX - if (draggingStart) state.rawOffsetStart else state.rawOffsetEnd,
@@ -9137,14 +9241,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3181-source](
  *   track when Slider is disabled and when `steps` are specified on it
  * @constructor create an instance with arbitrary colors. See [SliderDefaults.colors] for the
  *   default implementation that follows Material specifications.
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3251-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3286–3320)
+
  */
 @Immutable
 public class SliderColors(
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3216-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3251–3285)
-
     public val thumbColor: Color,
     public val activeTrackColor: Color,
     public val activeTickColor: Color,
@@ -9177,14 +9281,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3216-source](
             thumbColor.takeOrElse { this.thumbColor },
             activeTrackColor.takeOrElse { this.activeTrackColor },
             activeTickColor.takeOrElse { this.activeTickColor },
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3286-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3321–3355)
+
             inactiveTrackColor.takeOrElse { this.inactiveTrackColor },
             inactiveTickColor.takeOrElse { this.inactiveTickColor },
             disabledThumbColor.takeOrElse { this.disabledThumbColor },
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3251-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3286–3320)
-
             disabledActiveTrackColor.takeOrElse { this.disabledActiveTrackColor },
             disabledActiveTickColor.takeOrElse { this.disabledActiveTickColor },
             disabledInactiveTrackColor.takeOrElse { this.disabledInactiveTrackColor },
@@ -9217,14 +9321,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3251-source](
 
         if (thumbColor != other.thumbColor) return false
         if (activeTrackColor != other.activeTrackColor) return false
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3321-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3356–3390)
+
         if (activeTickColor != other.activeTickColor) return false
         if (inactiveTrackColor != other.inactiveTrackColor) return false
         if (inactiveTickColor != other.inactiveTickColor) return false
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3286-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3321–3355)
-
         if (disabledThumbColor != other.disabledThumbColor) return false
         if (disabledActiveTrackColor != other.disabledActiveTrackColor) return false
         if (disabledActiveTickColor != other.disabledActiveTickColor) return false
@@ -9257,14 +9361,14 @@ internal val ThumbWidth
 private val ThumbHeight
     get() = SliderTokens.HandleHeight
 private val ThumbSize
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3356-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3391–3425)
+
     get() = DpSize(ThumbWidth, ThumbHeight)
 private val VerticalThumbSize
     get() = DpSize(ThumbHeight, ThumbWidth)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3321-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3356–3390)
-
 private val ThumbTrackGapSize: Dp
     get() = SliderTokens.ActiveHandleLeadingSpace
 private val TrackInsideCornerSize: Dp
@@ -9297,14 +9401,14 @@ public class SliderPositions(
      * a [Slider] and start thumb to end thumb for a [RangeSlider].
      */
     public var activeRange: ClosedFloatingPointRange<Float> by mutableStateOf(initialActiveRange)
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3391-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3426–3460)
+
         internal set
 
     /**
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3356-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3391–3425)
-
      * The discrete points where a tick should be drawn on the track. Each value of tickFractions
      * should be within the range [0f, 1f]. If the track is continuous, then tickFractions will be
      * an empty [FloatArray].
@@ -9337,14 +9441,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3356-source](
  * @param steps if positive, specifies the amount of discrete allowable values between the endpoints
  *   of [trackRange]. For example, a range from 0 to 10 with 4 [steps] allows 4 values evenly
  *   distributed between 0 and 10 (i.e., 2, 4, 6, 8). If [steps] is 0, the slider will behave
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3426-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3461–3495)
+
  *   continuously and allow any value from the range. Must not be negative.
  * @param trackRange range of values that Slider values can take. [value] will be coerced to this
  *   range.
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3391-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3426–3460)
-
  */
 @Stable
 public class SliderState
@@ -9377,14 +9481,14 @@ public constructor(
             trackRange.start,
             trackRange.endInclusive,
         )
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3461-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3496–3530)
+
     }
 
     override suspend fun drag(
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3426-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3461–3495)
-
         dragPriority: MutatePriority,
         block: suspend DragScope.() -> Unit,
     ): Unit = coroutineScope {
@@ -9417,51 +9521,8 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3426-source](
         pressOffset = 0f
         val offsetInTrack = rawOffset.coerceIn(minPx, maxPx)
         val scaledUserValue = calculateSnappedValue(scaleToUserValue(minPx, maxPx, offsetInTrack))
-        if (scaledUserValue != this.value) {
-            if (onValueChange != null) {
-                onValueChange(scaledUserValue)
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3461-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3496–3530)
-
-            } else {
-                this.value = scaledUserValue
-            }
-        }
-    }
-
-    /**
-     * Controls the auto-snapping mechanism for slider steps.
-     *
-     * When `true` (default), any updates to [value] will automatically snap to the nearest tick
-     * fraction based on the number of [steps].
-     *
-     * Disabling auto-snapping (`false`) allows [value] to be set to any continuous value between
-     * [trackRange] without snapping. This is particularly useful for programmatic animations,
-     * smooth transitions, or custom drag gestures where discrete step snapping is temporarily or
-     * permanently undesired.
-     *
-     * Since this is defined on the state, it can be dynamically toggled during gestures or
-     * animations without triggering a full layout recomposition.
-     */
-    @get:JvmName("shouldAutoSnap") public var shouldAutoSnap: Boolean = true
-
-    internal val tickFractions = stepsToTickFractions(steps)
-    private var totalWidth by mutableIntStateOf(0)
-    private var totalHeight by mutableIntStateOf(0)
-    internal var orientation = Horizontal
-    internal var reverseVerticalDirection = false
-    internal var isRtl = false
-    internal var isFocused by mutableStateOf(false)
-    internal var thumbWidth by mutableIntStateOf(0)
-    internal var thumbHeight by mutableIntStateOf(0)
-
-    /**
-     * The fraction of the track that the thumb currently occupies.
-     *
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3496-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3496-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 351–385)
 
@@ -9505,6 +9566,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-351-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 3531–3565)
 
+        if (scaledUserValue != this.value) {
+            if (onValueChange != null) {
+                onValueChange(scaledUserValue)
+            } else {
+                this.value = scaledUserValue
+            }
+        }
+    }
+
+    /**
+     * Controls the auto-snapping mechanism for slider steps.
+     *
+     * When `true` (default), any updates to [value] will automatically snap to the nearest tick
+     * fraction based on the number of [steps].
+     *
+     * Disabling auto-snapping (`false`) allows [value] to be set to any continuous value between
+     * [trackRange] without snapping. This is particularly useful for programmatic animations,
+     * smooth transitions, or custom drag gestures where discrete step snapping is temporarily or
+     * permanently undesired.
+     *
+     * Since this is defined on the state, it can be dynamically toggled during gestures or
+     * animations without triggering a full layout recomposition.
+     */
+    @get:JvmName("shouldAutoSnap") public var shouldAutoSnap: Boolean = true
+
+    internal val tickFractions = stepsToTickFractions(steps)
+    private var totalWidth by mutableIntStateOf(0)
+    private var totalHeight by mutableIntStateOf(0)
+    internal var orientation = Horizontal
+    internal var reverseVerticalDirection = false
+    internal var isRtl = false
+    internal var isFocused by mutableStateOf(false)
+    internal var thumbWidth by mutableIntStateOf(0)
+    internal var thumbHeight by mutableIntStateOf(0)
+
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3531-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3566–3600)
+
+    /**
+     * The fraction of the track that the thumb currently occupies.
+     *
      * The value is coerced (clamped) to the bounds of [trackRange] before calculating its
      * fractional position (from `0f` to `1f`) on the track.
      */
@@ -9537,51 +9641,8 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-351-source](h
             if (orientation == Vertical) {
                 if (reverseVerticalDirection) totalHeight - pos.y else pos.y
             } else {
-                if (isRtl) totalWidth - pos.x else pos.x
-            }
-        pressOffset = to - rawOffset
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3531-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3566–3600)
-
-    }
-
-    private var rawOffset by mutableFloatStateOf(scaleToOffset(0f, 0f, value))
-    private var pressOffset by mutableFloatStateOf(0f)
-    private val dragScope: DragScope =
-        object : DragScope {
-            override fun dragBy(pixels: Float): Unit = dispatchRawDeltaInternal(pixels)
-        }
-
-    private val scrollMutex = MutatorMutex()
-
-    private fun scaleToUserValue(minPx: Float, maxPx: Float, offset: Float) =
-        scale(minPx, maxPx, offset, trackRange.start, trackRange.endInclusive)
-
-    private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
-        scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
-
-    public companion object {
-        /**
-         * The default [Saver] implementation for [SliderState].
-         *
-         * @param steps if positive, specifies the amount of discrete allowable values between the
-         *   endpoints of [trackRange].
-         * @param trackRange range of values that Slider values can take. [value] will be coerced to
-         *   this range.
-         */
-        public fun Saver(
-            steps: Int,
-            trackRange: ClosedFloatingPointRange<Float>,
-        ): Saver<SliderState, *> =
-            listSaver(
-                save = { listOf(it.value) },
-                restore = {
-                    SliderState(value = it[0] as Float, steps = steps, trackRange = trackRange)
-                },
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3566-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3566-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 36–70)
 
@@ -9625,6 +9686,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-36-source](ht
 
 ## androidx.compose.material3 Slider.kt source (lines 3601–3635)
 
+                if (isRtl) totalWidth - pos.x else pos.x
+            }
+        pressOffset = to - rawOffset
+    }
+
+    private var rawOffset by mutableFloatStateOf(scaleToOffset(0f, 0f, value))
+    private var pressOffset by mutableFloatStateOf(0f)
+    private val dragScope: DragScope =
+        object : DragScope {
+            override fun dragBy(pixels: Float): Unit = dispatchRawDeltaInternal(pixels)
+        }
+
+    private val scrollMutex = MutatorMutex()
+
+    private fun scaleToUserValue(minPx: Float, maxPx: Float, offset: Float) =
+        scale(minPx, maxPx, offset, trackRange.start, trackRange.endInclusive)
+
+    private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
+        scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
+
+    public companion object {
+        /**
+         * The default [Saver] implementation for [SliderState].
+         *
+         * @param steps if positive, specifies the amount of discrete allowable values between the
+         *   endpoints of [trackRange].
+         * @param trackRange range of values that Slider values can take. [value] will be coerced to
+         *   this range.
+         */
+        public fun Saver(
+            steps: Int,
+            trackRange: ClosedFloatingPointRange<Float>,
+        ): Saver<SliderState, *> =
+            listSaver(
+                save = { listOf(it.value) },
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3601-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3636–3670)
+
+                restore = {
+                    SliderState(value = it[0] as Float, steps = steps, trackRange = trackRange)
+                },
             )
     }
 }
@@ -9657,14 +9761,14 @@ public fun rememberSliderState(
 
 /**
  * Class that holds information about [RangeSlider]'s active range.
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3636-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3671–3705)
+
  *
  * @param startValue [Float] that indicates the initial start value of the selected range (for the
  *   start thumb). This represents a specific position on the track and is coerced to the bounds of
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3601-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3636–3670)
-
  *   [trackRange].
  * @param endValue [Float] that indicates the initial end value of the selected range (for the end
  *   thumb). This represents a specific position on the track and is coerced to the bounds of
@@ -9697,14 +9801,14 @@ public constructor(
         set(newVal) {
             val coercedValue = newVal.coerceIn(trackRange.start, endValue)
             val snappedValue =
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3671-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3706–3740)
+
                 snapValueToTick(
                     coercedValue,
                     tickFractions,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3636-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3671–3705)
-
                     trackRange.start,
                     trackRange.endInclusive,
                 )
@@ -9738,13 +9842,13 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3636-source](
     internal var rawOffsetEnd by mutableFloatStateOf(0f)
     internal var isDragging by mutableStateOf(false)
 
+Sources: [live-androidx-material3-material3-material3-slider-lines-3706-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3741–3775)
+
+
     internal var isRtl by mutableStateOf(false)
     internal var isStartFocused by mutableStateOf(false)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3671-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3706–3740)
-
     internal var isEndFocused by mutableStateOf(false)
 
     private var maxPx by mutableFloatStateOf(0f)
@@ -9777,14 +9881,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3671-source](
                 val userEnd =
                     snapValueToTick(
                         scaleToUserValue(minPx, maxPx, offsetEnd),
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3741-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3776–3810)
+
                         tickFractions,
                         trackRange.start,
                         trackRange.endInclusive,
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3706-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3741–3775)
-
                     )
                 SliderRange(startValue, userEnd.coerceAtLeast(startValue))
             }
@@ -9818,13 +9922,13 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3706-source](
     private fun scaleToOffset(minPx: Float, maxPx: Float, userValue: Float) =
         scale(trackRange.start, trackRange.endInclusive, userValue, minPx, maxPx)
 
+Sources: [live-androidx-material3-material3-material3-slider-lines-3776-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3811–3845)
+
+
     internal fun updateMinMaxPx() {
         val newMaxPx = max(totalWidth - endThumbWidth / 2, 0f)
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3741-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3776–3810)
-
         val newMinPx = min(startThumbWidth / 2, newMaxPx)
         if (!isDragging) {
             minPx = newMinPx
@@ -9857,14 +9961,14 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-3741-source](
                         trackRange = trackRange,
                     )
                 },
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3811-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3846–3880)
+
             )
     }
 }
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3776-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3811–3845)
-
 
 /**
  * Creates a [RangeSliderState] that is remembered across compositions.
@@ -9897,51 +10001,8 @@ public fun rememberRangeSliderState(
         saver = RangeSliderState.Saver(steps = steps, trackRange = trackRange)
     ) {
         RangeSliderState(
-            startValue = startValue,
-            endValue = endValue,
-            steps = steps,
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3811-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3846–3880)
-
-            trackRange = trackRange,
-        )
-    }
-}
-
-/**
- * Immutable float range for [RangeSlider]
- *
- * Used in [RangeSlider] to determine the active track range for the component. The range is as
- * follows: SliderRange.start..SliderRange.endInclusive.
- */
-@Immutable
-@JvmInline
-internal value class SliderRange(val packedValue: Long) {
-    /** start of the [SliderRange] */
-    @Stable
-    val start: Float
-        get() {
-            // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
-            check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
-            return unpackFloat1(packedValue)
-        }
-
-    /** End (inclusive) of the [SliderRange] */
-    @Stable
-    val endInclusive: Float
-        get() {
-            // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
-            check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
-            return unpackFloat2(packedValue)
-        }
-
-    companion object {
-        /**
-         * Represents an unspecified [SliderRange] value, usually a replacement for `null` when a
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3846-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3846-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 386–420)
 
@@ -9985,6 +10046,49 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-386-source](h
 
 ## androidx.compose.material3 Slider.kt source (lines 3881–3915)
 
+            startValue = startValue,
+            endValue = endValue,
+            steps = steps,
+            trackRange = trackRange,
+        )
+    }
+}
+
+/**
+ * Immutable float range for [RangeSlider]
+ *
+ * Used in [RangeSlider] to determine the active track range for the component. The range is as
+ * follows: SliderRange.start..SliderRange.endInclusive.
+ */
+@Immutable
+@JvmInline
+internal value class SliderRange(val packedValue: Long) {
+    /** start of the [SliderRange] */
+    @Stable
+    val start: Float
+        get() {
+            // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
+            check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
+            return unpackFloat1(packedValue)
+        }
+
+    /** End (inclusive) of the [SliderRange] */
+    @Stable
+    val endInclusive: Float
+        get() {
+            // Explicitly compare against packed values to avoid auto-boxing of Size.Unspecified
+            check(this.packedValue != Unspecified.packedValue) { "SliderRange is unspecified" }
+            return unpackFloat2(packedValue)
+        }
+
+
+Sources: [live-androidx-material3-material3-material3-slider-lines-3881-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3916–3950)
+
+    companion object {
+        /**
+         * Represents an unspecified [SliderRange] value, usually a replacement for `null` when a
          * primitive value is desired.
          */
         @Stable
@@ -10018,13 +10122,13 @@ internal fun SliderRange(start: Float, endInclusive: Float): SliderRange {
     return SliderRange(packFloats(start, endInclusive))
 }
 
+Sources: [live-androidx-material3-material3-material3-slider-lines-3916-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+
+## androidx.compose.material3 Slider.kt source (lines 3951–3979)
+
+
 /**
  * Creates a [SliderRange] from a given [ClosedFloatingPointRange]. It requires
-
-Sources: [live-androidx-material3-material3-material3-slider-lines-3881-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
-
-## androidx.compose.material3 Slider.kt source (lines 3916–3941)
-
  * range.endInclusive >= range.start.
  *
  * @param range the ClosedFloatingPointRange<Float> for the range.
@@ -10052,7 +10156,7 @@ private val insetFocusRingPadding
     get() = 4.dp
 
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3916-source](https://android.googlesource.com/platform/frameworks/support/+/c483d3743d6c57198a1f82d242d37b8038d294a2/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3951-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 421–454)
 
