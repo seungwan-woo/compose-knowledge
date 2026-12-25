@@ -4,6 +4,7 @@ export function initial(kind) {
     effect: { key: 1, sink: 1, keyed: 1, unkeyed: 1, event: 'enter', timeline: [{event:'enter',keyed:1,unkeyed:1}] },
     identity: { model: 0, shown: 0, identity: 1, event: 'enter' },
     lazy: { keys: 'stable', rows: [{id:'A',checked:false,type:'row'},{id:'B',checked:false,type:'row'}], serial: 0 },
+    'lazy-review': { keys: 'position', rows: [{id:'A',checked:false,type:'header'},{id:'B',checked:true,type:'row'},{id:'C',checked:false,type:'row'}], serial: 0 },
     cache: { alpha: 80, early: 1, late: 1, draws: 1, size: 160 },
     timer: { mode: 'updated', elapsed: 0, callback: 'A', captured: 'A', fired: '' },
     computed: { input: 0, computed: 1, derived: 1, cachedInput: 0, reads: 1 },
@@ -44,6 +45,20 @@ export function step(kind, previous, action, value) {
         if (s.keys === 'position') s.rows.forEach((r,i) => { r.checked = old[i] ?? false; });
       }
       break;
+    case 'lazy-review': {
+      if (action === 'keys') return { ...initial(kind), keys: value };
+      if (action === 'toggle') {
+        const row = s.rows.find(r => r.id === value);
+        if (row) row.checked = !row.checked;
+      }
+      if (action === 'insert' || action === 'reverse') {
+        const old = s.rows.map(r => r.checked);
+        if (action === 'insert' && s.rows.length < 8) s.rows.unshift({id:`X${++s.serial}`,checked:false,type:'row'});
+        if (action === 'reverse') s.rows.reverse();
+        if (s.keys === 'position') s.rows.forEach((r,i) => { r.checked = old[i] ?? false; });
+      }
+      break;
+    }
     case 'cache':
       if (action === 'alpha' && s.alpha !== Number(value)) { s.alpha = Number(value); s.early++; s.draws++; }
       if (action === 'resize') { s.size = s.size === 160 ? 240 : 160; s.early++; s.late++; s.draws++; }
