@@ -3,6 +3,14 @@ import assert from 'node:assert/strict';
 import { initial, step } from '../docs/assets/visual-models.js';
 const run = (kind, actions) => actions.reduce((s, a) => step(kind, s, ...a), initial(kind));
 
+test('reversing two rows keeps selection by key or by slot', () => {
+  for (const keys of ['stable', 'position']) {
+    const state = run('lazy', [['keys', keys], ['toggle'], ['reverse']]);
+    assert.deepEqual(state.rows.map(row => row.id), ['B', 'A']);
+    assert.equal(state.rows.find(row => row.checked).id, keys === 'stable' ? 'B' : 'A');
+  }
+});
+
 test('SideEffect publishes only committed changed keys and on re-entry', () => {
   const s = run('effect', [['same'], ['abort'], ['key'], ['sink'], ['reenter']]);
   assert.equal(s.keyed, 4); assert.equal(s.unkeyed, 5);

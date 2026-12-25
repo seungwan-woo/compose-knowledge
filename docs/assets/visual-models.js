@@ -38,9 +38,10 @@ export function step(kind, previous, action, value) {
       if (action === 'keys') return { ...initial(kind), keys: value };
       if (action === 'toggle') s.rows.find(r => r.id === 'B').checked = !s.rows.find(r => r.id === 'B').checked;
       if (action === 'type') s.rows.find(r => r.id === 'B').type = s.rows.find(r => r.id === 'B').type === 'row' ? 'header' : 'row';
-      if (action === 'insert') {
+      if (action === 'insert' || action === 'reverse') {
         const old = s.rows.map(r => r.checked);
-        s.rows.unshift({id:`N${++s.serial}`,checked:false,type:'row'});
+        if (action === 'reverse') s.rows.reverse();
+        else s.rows.unshift({id:`N${++s.serial}`,checked:false,type:'row'});
         if (s.keys === 'position') s.rows.forEach((r,i) => { r.checked = old[i] ?? false; });
       }
       break;

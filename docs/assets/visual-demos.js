@@ -30,7 +30,7 @@ for (const root of document.querySelectorAll('[data-demo]')) {
   switch(kind){
     case 'effect': button('같은 key로 성공','Commit same keys','same');button('key 변경','Change key','key');button('sink 교체','Replace sink','sink');button('적용 취소','Abandon composition','abort');button('제거 후 재진입','Leave and re-enter','reenter');break;
     case 'identity': button('같은 객체의 일반 필드 변경 + 부모 재구성','Mutate plain field + recompose parent','mutate');button('새 객체로 교체','Replace instance','replace');button('관찰 중인 State 변경','Change observed State','observe');break;
-    case 'lazy':select('항목 식별','Item identity','keys',[['stable','고유 key','Stable key'],['position','위치 기반','Position']]);button('B 체크 전환','Toggle B','toggle');button('앞에 삽입','Prepend row','insert');button('B contentType 변경','Change B contentType','type');break;
+    case 'lazy':select('항목 식별','Item identity','keys',[['stable','고유 key','Stable key'],['position','위치 기반','Position']]);button('B 체크 전환','Toggle B','toggle');button('앞에 삽입','Prepend row','insert');button('B contentType 변경','Change B contentType','type');button('순서 뒤집기','Reverse rows','reverse');break;
     case 'cache':slider('Alpha (%)','Alpha (%)','alpha',0,100);button('크기 변경','Resize','resize');break;
     case 'timer':select('콜백 전략','Callback strategy','mode',[['updated','rememberUpdatedState','rememberUpdatedState'],['stale','처음 콜백 캡처','Captured callback'],['keyed','콜백을 key로 사용','Callback as key']]);button('논리 시간 +1초','Logical time +1s','tick');button('콜백 A/B 교체','Swap callback A/B','swap');break;
     case 'computed':slider('입력 index','Input index','input',0,10);button('값 읽기','Read value','read');break;
