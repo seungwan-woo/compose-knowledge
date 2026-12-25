@@ -69,3 +69,19 @@ test('resize distinguishes structure crossing from same-pane constraint changes'
   assert.equal(s.pane, 2); assert.equal(s.structural, true);
   assert.equal(step('resize', s, 'width', 700).structural, false);
 });
+
+
+test('lazy identity review: prepend and reverse preserve ID or transfer position, with reset', () => {
+  const positional = run('lazy-review', [['insert'], ['reverse']]);
+  assert.deepEqual(positional.rows.map(r=>r.id), ['C','B','A','X1']);
+  assert.equal(positional.rows.find(r=>r.checked).id, 'B');
+  const afterInsert = run('lazy-review', [['insert']]);
+  assert.equal(afterInsert.rows.find(r=>r.checked).id, 'A');
+  const keyed = run('lazy-review', [['keys','stable'], ['insert'], ['reverse']]);
+  assert.equal(keyed.rows.find(r=>r.checked).id, 'B');
+  const changed = step('lazy-review', keyed, 'toggle', 'C');
+  assert.equal(changed.rows.find(r=>r.id==='C').checked, true);
+  assert.deepEqual(step('lazy-review', changed, 'reset'), initial('lazy-review'));
+  let capped=initial('lazy-review'); for(let n=0;n<10;n++) capped=step('lazy-review',capped,'insert');
+  assert.equal(capped.rows.length,8);
+});
