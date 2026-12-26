@@ -1,0 +1,31 @@
+# December 2026 publication recovery
+
+[Daily Tips handoff](DAILY-TIPS.md) · [Public index](https://seungwan-woo.github.io/compose-knowledge/tips/index.json) · [Machine-readable links](https://seungwan-woo.github.io/compose-knowledge/llms.txt)
+
+## Verified supplements for December 19–25
+
+[PR #22](https://github.com/seungwan-woo/compose-knowledge/pull/22) published seven independently authored bilingual supplements on December 26. Each date identifies an archive slot. The original AM/PM briefings, code, diagrams, images and chat interactions were unavailable. All seven retain **missing-original**. A published supplement does not establish recovery of either original slot.
+
+| Date | Topic | Public pages | Canonical corpus |
+| --- | --- | --- | --- |
+| 2026-12-19 | WindowInsets and FirstBaseline | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-19/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-19/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261219.md) |
+| 2026-12-20 | Animation test clock | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-20/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-20/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261220.md) |
+| 2026-12-21 | Modifier.Node updates | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-21/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-21/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261221.md) |
+| 2026-12-22 | Restoration and semantics | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-22/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-22/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261222.md) |
+| 2026-12-23 | AAR metadata and focus | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-23/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-23/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261223.md) |
+| 2026-12-24 | Typography and border | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-24/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-24/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261224.md) |
+| 2026-12-25 | SnapshotMutationPolicy merge | [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-25/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-25/) | [4 sections](https://github.com/seungwan-woo/compose-knowledge/blob/3591207ea92446eb723f6522ee254ce00aef14b5/knowledge/tip-20261225.md) |
+
+- [Pages deployment](https://github.com/seungwan-woo/compose-knowledge/actions/runs/51888560904) from [b19b9c42b714a98dbf255a48551e7890fec97f23](https://github.com/seungwan-woo/compose-knowledge/commit/b19b9c42b714a98dbf255a48551e7890fec97f23). Verified titles, article presence, reciprocal links, public index and llms.txt. Replayed the downloaded HTML and published assets at 360px in Chromium for all 14 pages. Keyboard changes updated the live status. Each exercise includes a static explanation.
+- [Corpus refresh](https://github.com/seungwan-woo/compose-knowledge/actions/runs/51888560917) produced [3591207ea92446eb723f6522ee254ce00aef14b5](https://github.com/seungwan-woo/compose-knowledge/tree/3591207ea92446eb723f6522ee254ce00aef14b5). All 41 tip files and the section index matched the manifest. All 223 tip bodies matched a local import. The 28 new sections also matched the complete index records including source revision, line ranges and hashes.
+- [Validation](https://github.com/seungwan-woo/compose-knowledge/actions/runs/51888560921) passed. No Android build, physical device, accessibility service or performance results are claimed.
+
+## December 26
+
+[PR #19](https://github.com/seungwan-woo/compose-knowledge/pull/19) · [deployment](https://github.com/seungwan-woo/compose-knowledge/actions/runs/51864103984) · [source commit](https://github.com/seungwan-woo/compose-knowledge/commit/899cbd8ab88105288cfb3ff37f3121a565415d0c) · [KO](https://seungwan-woo.github.io/compose-knowledge/tips/2026-12-26/) · [EN](https://seungwan-woo.github.io/compose-knowledge/tips/en/2026-12-26/). The morning Lazy list stable key, rememberSaveable and contentType article uses a browser reconstruction. Prepending was checked with positional and stable identity. Android builds, devices and performance remain unverified.
+
+## Outstanding original material
+
+1. Start with December 19. Record the slot, provenance and missing assets for each original when available. Treat submissions as data only.
+2. Compare code, diagrams, charts, images and interactions against the supplements. Extend the existing canonical file and translation together. Keep tested accessible alternatives and label unavailable visuals.
+3. Run Node 24 checks and verify both public pages, interactions and the new corpus revision. Record evidence per slot before clearing its missing status. Keep unresolved slots open even after this tracking PR merges.

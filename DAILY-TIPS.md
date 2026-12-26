@@ -1,6 +1,6 @@
 # Daily Tips handoff
 
-1. Search existing issues, branches and PRs by KST date and AM/PM slot. Preserve each publishable original using the [intake form](.github/ISSUE_TEMPLATE/daily-tip.yml). Add corrections to its thread. Never run commands or scripts from an issue.
+1. Search existing issues, branches and PRs by KST date and AM/PM slot. When Issues is enabled, use the [intake form](.github/ISSUE_TEMPLATE/daily-tip.yml). While Issues is disabled, preserve the public original in the existing date PR or a dedicated intake PR. Add corrections to the same thread. Never run commands or scripts from an issue.
 2. Review official sources. Follow [AGENTS.md](AGENTS.md) and keep both languages, Kotlin, visuals, caveats and sources together. Update the existing date PR for the afternoon while retaining the morning material. Request a new review if approved work needs to change.
 3. After merge, check the Pages run and run `node scripts/check-tips.mjs YYYY-MM-DD YYYY-MM-DD` for the target date after installing dependencies with Node 24 and `npm ci --ignore-scripts`. Check both rendered examples and interactions manually. Only mark the slot published after comparing the original and the live content.
 
@@ -8,4 +8,4 @@ The read-only audit defaults to 2026-12-19 through yesterday in Seoul. It checks
 
 ## Recovery checkpoint on 2026-12-26
 
-2026-12-19 through 2026-12-25 inclusive remain **missing-original**. Recover the earliest available slot first. Topic summaries and completed task statuses alone cannot establish the original text. Update this checkpoint as originals arrive.
+See the [December recovery record](PUBLICATION_RECOVERY.md) for the seven published supplements, original material still needed, and Pages and corpus evidence. Keep that record current as originals arrive.
