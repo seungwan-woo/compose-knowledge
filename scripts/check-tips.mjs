@@ -132,6 +132,8 @@ async function checkDate(date, entries, llmsLines, fetchPage, read, allowMorning
   for (const { url, meta, slots } of pages) {
     checkPage(await fetchPage(url), url, meta, languagePaths, slots)
   }
+  if (pages.some(({ meta }) => meta.original_status === 'missing-original'))
+    throw Error('missing-original: published material does not establish original AM/PM coverage')
 }
 
 export async function audit(from = firstTip, through = yesterday(), fetchPage = get, read = source, { allowMorningOnly = false } = {}) {
