@@ -58,6 +58,21 @@ test('distinguish a gap, a healthy English canonical pair and a broken translate
   assert.match((await run())[1], /index/)
 })
 
+test('published supplements keep missing originals in the audit', async () => {
+  const date = '2026-12-19'
+  const { root, english, sources, fetchPage, read } = fixture(date)
+  const expected = [date + ' missing-original: published material does not establish original AM/PM coverage']
+  sources[root].original_status = 'missing-original'
+  assert.deepEqual(await audit(date, date, fetchPage, read), expected)
+
+  delete sources[root].original_status
+  sources[english].original_status = 'missing-original'
+  assert.deepEqual(await audit(date, date, fetchPage, read), expected)
+
+  delete sources[english].original_status
+  assert.deepEqual(await audit(date, date, fetchPage, read), [])
+})
+
 test('verify the canonical and both separately localized November 21 pages', async () => {
   const date = '2026-11-21'
   const { root, korean, english, pages, sources, requests, fetchPage, read } = fixture(date, { separateKorean: true })
