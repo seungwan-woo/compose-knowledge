@@ -1,6 +1,9 @@
 // Teaching models, not a Compose runtime or performance instrumentation.
 export function initial(kind) {
   const states = {
+    insets: { ime: 0, remaining: 48, bottom: 48 },
+    consumer: { sdk: 35, compatible: false },
+    merge: { local: 1, remote: 2, total: 13 },
     effect: { key: 1, sink: 1, keyed: 1, unkeyed: 1, event: 'enter', timeline: [{event:'enter',keyed:1,unkeyed:1}] },
     identity: { model: 0, shown: 0, identity: 1, event: 'enter' },
     lazy: { keys: 'stable', rows: [{id:'A',checked:false,type:'row'},{id:'B',checked:false,type:'row'}], serial: 0 },
@@ -23,6 +26,19 @@ export function step(kind, previous, action, value) {
   if (action === 'reset') return initial(kind);
   const s = structuredClone(previous);
   switch (kind) {
+    case 'insets':
+      s.ime = Number(value);
+      s.remaining = Math.max(0, 48 - s.ime);
+      s.bottom = s.ime + s.remaining;
+      break;
+    case 'consumer':
+      s.sdk = Number(value);
+      s.compatible = s.sdk >= 36;
+      break;
+    case 'merge':
+      s[action] = Number(value);
+      s.total = 10 + s.local + s.remote;
+      break;
     case 'effect':
       s.event = action;
       if (action !== 'abort') { s.unkeyed++; if (action !== 'same') s.keyed++; }

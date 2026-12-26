@@ -1,0 +1,18 @@
+name: Daily Tip intake
+description: Preserve a public briefing for bilingual review. Search the date and slot first.
+title: "[Daily Tip] YYYY-MM-DD AM or PM — "
+body:
+  - type: textarea
+    id: original
+    attributes:
+      label: Public original
+      description: Include the complete publishable text, Kotlin, accessible diagram descriptions and interaction steps. Remove private material.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Official sources, version scope and checks
+      description: Include URLs, Compose and AGP scope, untested assumptions and any related PR.
+    validations:
+      required: true

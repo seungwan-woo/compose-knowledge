@@ -1,0 +1,30 @@
+name: Audit public Daily Tips
+on:
+  schedule:
+    - cron: '37 17 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/check-tips.mjs'
+      - 'tests/check-tips.mjs'
+      - '.github/workflows/tip-audit.yml'
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts
+      - run: node --test tests/check-tips.mjs
+      - name: Check through yesterday in Seoul
+        if: github.event_name != 'pull_request'
+        shell: bash
+        run: |
+          node scripts/check-tips.mjs | tee -a "$GITHUB_STEP_SUMMARY"

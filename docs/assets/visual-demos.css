@@ -7,7 +7,7 @@
 .demo-controls { display: flex; flex-wrap: wrap; gap: 12px; margin: 20px 0; align-items: end; }
 .demo-controls label { display: flex; flex-direction: column; gap: 6px; max-width: 100%; color: #e2ebf7; }
 .demo-controls button,.demo-controls select,.demo-controls input { font: inherit; color: #f1f6ff; background: #1d3047; border: 1px solid #7896b6; border-radius: 5px; min-height: 44px; padding: 8px 12px; max-width: 100%; }
-.demo-controls input[type=range] { padding-inline: 0; width: 230px; accent-color: #80e8d4; }
+.demo-controls input[type=range] { margin-inline: 0; padding-inline: 0; width: 230px; accent-color: #80e8d4; }
 .demo-controls button { cursor: pointer; white-space: normal; text-align: start; }
 .demo-controls :focus-visible { outline: 3px solid #90e8d5; outline-offset: 3px; }
 .demo-view { background: #0e1c2e; border: 1px solid var(--border); border-radius: 6px; padding: 16px; overflow-wrap: anywhere; min-width: 0; }
