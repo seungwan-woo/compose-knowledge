@@ -28,6 +28,12 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     input.addEventListener('input',()=>update(action,input.value));label.append(input);controls.append(label);
   };
   switch(kind){
+    case 'insets': slider('키보드 높이 (px)', 'IME height (px)', 'ime', 0, 240, 8); break;
+    case 'consumer': slider('앱 compileSdk', 'App compileSdk', 'sdk', 34, 37); break;
+    case 'merge':
+      slider('로컬 증감', 'Local delta', 'local', -5, 5);
+      slider('원격 증감', 'Remote delta', 'remote', -5, 5);
+      break;
     case 'effect': button('같은 key로 성공','Commit same keys','same');button('key 변경','Change key','key');button('sink 교체','Replace sink','sink');button('적용 취소','Abandon composition','abort');button('제거 후 재진입','Leave and re-enter','reenter');break;
     case 'identity': button('같은 객체의 일반 필드 변경 + 부모 재구성','Mutate plain field + recompose parent','mutate');button('새 객체로 교체','Replace instance','replace');button('관찰 중인 State 변경','Change observed State','observe');break;
     case 'lazy':select('항목 식별','Item identity','keys',[['stable','고유 key','Stable key'],['position','위치 기반','Position']]);button('B 체크 전환','Toggle B','toggle');button('앞에 삽입','Prepend row','insert');button('B contentType 변경','Change B contentType','type');break;
@@ -55,6 +61,18 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     const s=state;view.replaceChildren();let lines=[];
     const box=(text,width=100) => {const b=el('div',text,'demo-box');b.style.width=`${width}%`;view.append(b);return b;};
     switch(kind){
+      case 'insets':
+        lines = [`IME ${s.ime} + Spacer ${s.remaining} = ${s.bottom}px`];
+        box(lines[0], 100);
+        break;
+      case 'consumer':
+        lines = [`compileSdk ${s.sdk} · minCompileSdk 36 · ` +
+          (s.compatible ? t('SDK 조건 충족', 'SDK condition met') : t('SDK 부족', 'SDK too low'))];
+        break;
+      case 'merge':
+        lines = [`10 + (${s.local}) + (${s.remote}) = ${s.total}`,
+          t('독립적인 증감만 가정합니다.', 'Assumes independent deltas only.')];
+        break;
       case 'effect':lines=[`key=${s.key}, sink #${s.sink}`,t(`키가 있는 실행 ${s.keyed} · 키 없는 실행 ${s.unkeyed}`,`Keyed publications ${s.keyed} · unkeyed ${s.unkeyed}`),t('마지막 사건: ','Last event: ')+({enter:t('최초 진입','entry'),same:t('같은 key 적용','same-key commit'),key:t('key 변경 적용','key change'),sink:t('sink 교체 적용','sink replacement'),abort:t('취소: 실행 없음','abandoned: no publication'),reenter:t('새 진입: 다시 실행','new entry: publish again')})[s.event]];{const timeline=el('ol');for(const event of s.timeline)timeline.append(el('li',event.event+' → '+event.keyed+' / '+event.unkeyed));view.append(timeline);};break;
       case 'identity':lines=[t(`객체 #${s.identity} · 모델 ${s.model} · 마지막 표시 ${s.shown}`,`Instance #${s.identity} · model ${s.model} · last rendered ${s.shown}`),s.event==='mutate'?t('일반 필드는 관찰되지 않음. 이 모델에서는 unstable 파라미터의 동일 인스턴스 비교로 건너뜁니다.','Plain field is unobservable. This model skips the unchanged unstable instance.'):t('교체 또는 관찰 중인 State 무효화로 표시 갱신. 다른 파라미터는 동일하다고 가정합니다.','Replacement or observed State invalidation updates display; other parameters assumed unchanged.')];box(String(s.shown));break;
       case 'lazy':for(const [i,r] of s.rows.entries())view.append(el('div',`${i}: ${r.id} · ${r.type} · ${r.checked?'☑':'☐'}`,'demo-row'));lines=[t('B를 체크한 후 앞에 삽입해 보세요.','Check B, then prepend a row.'),t('contentType은 재사용 호환성의 분류이며 항목 식별 key를 대신하지 않습니다. 재사용 횟수는 추정하지 않습니다.','contentType classifies reuse compatibility; it does not replace item keys. No reuse counts are inferred.')];break;
