@@ -1,6 +1,7 @@
 // Teaching models, not a Compose runtime or performance instrumentation.
 export function initial(kind) {
   const states = {
+    nan: { updates: 0, mode: 'compare' },
     insets: { ime: 0, remaining: 48, bottom: 48 },
     consumer: { sdk: 35, compatible: false },
     merge: { local: 1, remote: 2, total: 13 },
@@ -26,6 +27,10 @@ export function step(kind, previous, action, value) {
   if (action === 'reset') return initial(kind);
   const s = structuredClone(previous);
   switch (kind) {
+    case 'nan':
+      if (action === 'mode') s.mode = value;
+      if (action === 'tick') s.updates++;
+      break;
     case 'insets':
       s.ime = Number(value);
       s.remaining = Math.max(0, 48 - s.ime);
