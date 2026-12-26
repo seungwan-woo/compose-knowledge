@@ -4,7 +4,11 @@
 2. Review official sources. Follow [AGENTS.md](AGENTS.md) and keep both languages, Kotlin, visuals, caveats and sources together. Update the existing date PR for the afternoon while retaining the morning material. Request a new review if approved work needs to change.
 3. After merge, check the Pages run and run `node scripts/check-tips.mjs YYYY-MM-DD YYYY-MM-DD` for the target date after installing dependencies with Node 24 and `npm ci --ignore-scripts`. Check both rendered examples and interactions manually. Only mark the slot published after comparing the original and the live content.
 
-The read-only audit defaults to 2026-12-19 through yesterday in Seoul. It checks the local pair, public index, llms.txt, titles, article presence and reciprocal links. It cannot prove both slots were included or detect every stale paragraph. Inspect Actions failures separately from source collection. Run `node --test tests/check-tips.mjs` for fixtures.
+From 2026-12-26 onward, put one plain-text `## AM · Topic` heading before the morning content and one `## PM · Topic` before the afternoon content in each language. Translate the topic, keep the slot prefix, and include the actual content before publishing. Keep the morning heading and material when appending the afternoon. A missing original stays explicitly marked.
+
+The read-only Pages audit covers 2026-11-16 through yesterday in Seoul. It checks both language pages, additional locale copies, switcher destinations, index, llms.txt and the slot headings against the live articles. Use `node scripts/check-tips.mjs YYYY-MM-DD YYYY-MM-DD --am` during the morning to allow AM alone on the last date. Omit the flag for the final check. A heading cannot prove the completeness of an original. Compare the body, visuals and sources manually.
+
+For corpus verification, run `npm run build` and `node scripts/check-tip-corpus.mjs /path/to/export` on a clean export of the corpus branch without Git metadata. The audit validates the snapshot and compares each indexed tip with the canonical Markdown, allowing unchanged excerpts to retain their historical source pins. Translations are for Pages. Test both audits with `node --test tests/check-tips.mjs tests/check-tip-corpus.mjs` after building.
 
 ## Recovery checkpoint on 2026-12-26
 

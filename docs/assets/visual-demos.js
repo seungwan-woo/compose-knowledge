@@ -28,6 +28,14 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     input.addEventListener('input',()=>update(action,input.value));label.append(input);controls.append(label);
   };
   switch(kind){
+    case 'nan':
+      select('표시할 조건', 'Show', 'mode', [
+        ['compare', '비교', 'Compare'],
+        ['before', '수정 전', 'Before fix'],
+        ['after', '수정 후', 'After fix']
+      ]);
+      button('부모 상태 변경', 'Update parent state', 'tick');
+      break;
     case 'insets': slider('키보드 높이 (px)', 'IME height (px)', 'ime', 0, 240, 8); break;
     case 'consumer': slider('앱 compileSdk', 'App compileSdk', 'sdk', 34, 37); break;
     case 'merge':
@@ -61,6 +69,27 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     const s=state;view.replaceChildren();let lines=[];
     const box=(text,width=100) => {const b=el('div',text,'demo-box');b.style.width=`${width}%`;view.append(b);return b;};
     switch(kind){
+      case 'nan': {
+        const runs = s.updates + 1;
+        const counts = [t('부모 갱신 ', 'Parent updates ') + s.updates];
+        const bar = (label, value) => {
+          const meter = el('progress');
+          meter.max = runs;
+          meter.value = value;
+          meter.setAttribute('aria-label', label);
+          view.append(el('div', label + ' · ' + value), meter);
+        };
+        if (s.mode !== 'after') {
+          bar(t('수정 전', 'Before fix'), runs);
+          counts.push(t('수정 전 자식 실행 ', 'Child runs before fix ') + runs);
+        }
+        if (s.mode !== 'before') {
+          bar(t('수정 후', 'After fix'), 1);
+          counts.push(t('수정 후 자식 실행 1', 'Child runs after fix 1'));
+        }
+        lines = [counts.join(' · ')];
+        break;
+      }
       case 'insets':
         lines = [`IME ${s.ime} + Spacer ${s.remaining} = ${s.bottom}px`];
         box(lines[0], 100);
