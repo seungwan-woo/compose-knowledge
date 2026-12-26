@@ -22647,309 +22647,281 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261206-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/33115fca4d111535c6b4a580edf9749c2fda38d9/docs/tips/2026-12-06.md#L14-L16",
-    "revision": "33115fca4d111535c6b4a580edf9749c2fda38d9",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-06.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-06.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261206-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/33115fca4d111535c6b4a580edf9749c2fda38d9/docs/tips/2026-12-06.md#L18-L63",
-    "revision": "33115fca4d111535c6b4a580edf9749c2fda38d9",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-06.md#L16-L61",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-06.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261206-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/33115fca4d111535c6b4a580edf9749c2fda38d9/docs/tips/2026-12-06.md#L65-L67",
-    "revision": "33115fca4d111535c6b4a580edf9749c2fda38d9",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-06.md#L63-L65",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-06.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261206-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/33115fca4d111535c6b4a580edf9749c2fda38d9/docs/tips/2026-12-06.md#L69-L75",
-    "revision": "33115fca4d111535c6b4a580edf9749c2fda38d9",
-    "path": "docs/tips/2026-12-06.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261206-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/33115fca4d111535c6b4a580edf9749c2fda38d9/docs/tips/2026-12-06.md#L77-L86",
-    "revision": "33115fca4d111535c6b4a580edf9749c2fda38d9",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-06.md#L67-L76",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-06.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261207-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/aadd7d9dee1d504a00045eb6ca200ee567f30ac2/docs/tips/2026-12-07.md#L14-L18",
-    "revision": "aadd7d9dee1d504a00045eb6ca200ee567f30ac2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-07.md#L14-L16",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-07.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261207-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/aadd7d9dee1d504a00045eb6ca200ee567f30ac2/docs/tips/2026-12-07.md#L20-L67",
-    "revision": "aadd7d9dee1d504a00045eb6ca200ee567f30ac2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-07.md#L18-L63",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-07.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261207-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/aadd7d9dee1d504a00045eb6ca200ee567f30ac2/docs/tips/2026-12-07.md#L69-L77",
-    "revision": "aadd7d9dee1d504a00045eb6ca200ee567f30ac2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-07.md#L65-L67",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-07.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261207-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/aadd7d9dee1d504a00045eb6ca200ee567f30ac2/docs/tips/2026-12-07.md#L79-L86",
-    "revision": "aadd7d9dee1d504a00045eb6ca200ee567f30ac2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-07.md#L69-L76",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-07.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261208-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L14-L16",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-08.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-08.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261208-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L18-L73",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-08.md#L16-L71",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-08.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261208-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L75-L81",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-08.md#L73-L79",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-08.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261208-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L83-L89",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-08.md#L81-L83",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-08.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261208-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L91-L93",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
-    "path": "docs/tips/2026-12-08.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261208-06-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858/docs/tips/2026-12-08.md#L95-L102",
-    "revision": "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-08.md#L85-L92",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-08.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L14-L16",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L18-L104",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L16-L102",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L106-L111",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L104-L109",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L113-L117",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L111-L113",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L119-L121",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L115-L123",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-06-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L123-L131",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L125-L165",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261209-07-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a/docs/tips/2026-12-09.md#L133-L179",
-    "revision": "9aa1c1fb7831a4a1b86f3fe380ed7822f2a8ff6a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-09.md#L167-L172",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-09.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261210-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/88c828331a502126c942dc8751e189c4965d5af2/docs/tips/2026-12-10.md#L14-L16",
-    "revision": "88c828331a502126c942dc8751e189c4965d5af2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-10.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-10.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261210-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/88c828331a502126c942dc8751e189c4965d5af2/docs/tips/2026-12-10.md#L18-L74",
-    "revision": "88c828331a502126c942dc8751e189c4965d5af2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-10.md#L16-L72",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-10.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261210-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/88c828331a502126c942dc8751e189c4965d5af2/docs/tips/2026-12-10.md#L76-L78",
-    "revision": "88c828331a502126c942dc8751e189c4965d5af2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-10.md#L74-L81",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-10.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261210-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/88c828331a502126c942dc8751e189c4965d5af2/docs/tips/2026-12-10.md#L80-L87",
-    "revision": "88c828331a502126c942dc8751e189c4965d5af2",
-    "path": "docs/tips/2026-12-10.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261210-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/88c828331a502126c942dc8751e189c4965d5af2/docs/tips/2026-12-10.md#L89-L95",
-    "revision": "88c828331a502126c942dc8751e189c4965d5af2",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-10.md#L83-L89",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-10.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/1ddc3f77b303f5179172b93b3d29647f49aa66eb/docs/tips/2026-12-11.md#L14-L16",
-    "revision": "1ddc3f77b303f5179172b93b3d29647f49aa66eb",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/1ddc3f77b303f5179172b93b3d29647f49aa66eb/docs/tips/2026-12-11.md#L18-L56",
-    "revision": "1ddc3f77b303f5179172b93b3d29647f49aa66eb",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L16-L54",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/1ddc3f77b303f5179172b93b3d29647f49aa66eb/docs/tips/2026-12-11.md#L58-L60",
-    "revision": "1ddc3f77b303f5179172b93b3d29647f49aa66eb",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L56-L62",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/1ddc3f77b303f5179172b93b3d29647f49aa66eb/docs/tips/2026-12-11.md#L62-L68",
-    "revision": "1ddc3f77b303f5179172b93b3d29647f49aa66eb",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L64-L69",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/1ddc3f77b303f5179172b93b3d29647f49aa66eb/docs/tips/2026-12-11.md#L70-L75",
-    "revision": "1ddc3f77b303f5179172b93b3d29647f49aa66eb",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L71-L103",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261211-06-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/73e15c69764a48a6e5befe5e778255280814628a/docs/tips/2026-12-11.md#L77-L116",
-    "revision": "73e15c69764a48a6e5befe5e778255280814628a",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-11.md#L105-L109",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-11.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261212-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f9a843b4d79e72429f826b5b3227c6c3d7fca752/docs/tips/2026-12-12.md#L14-L16",
-    "revision": "f9a843b4d79e72429f826b5b3227c6c3d7fca752",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-12.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-12.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261212-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f9a843b4d79e72429f826b5b3227c6c3d7fca752/docs/tips/2026-12-12.md#L18-L65",
-    "revision": "f9a843b4d79e72429f826b5b3227c6c3d7fca752",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-12.md#L16-L63",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-12.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261212-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f9a843b4d79e72429f826b5b3227c6c3d7fca752/docs/tips/2026-12-12.md#L67-L69",
-    "revision": "f9a843b4d79e72429f826b5b3227c6c3d7fca752",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-12.md#L65-L71",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-12.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261212-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f9a843b4d79e72429f826b5b3227c6c3d7fca752/docs/tips/2026-12-12.md#L71-L77",
-    "revision": "f9a843b4d79e72429f826b5b3227c6c3d7fca752",
-    "path": "docs/tips/2026-12-12.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261212-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f9a843b4d79e72429f826b5b3227c6c3d7fca752/docs/tips/2026-12-12.md#L79-L85",
-    "revision": "f9a843b4d79e72429f826b5b3227c6c3d7fca752",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-12.md#L73-L79",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-12.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/49b96f170ff9fb72fc9331aafca0175bb62ec3aa/docs/tips/2026-12-13.md#L14-L16",
-    "revision": "49b96f170ff9fb72fc9331aafca0175bb62ec3aa",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/49b96f170ff9fb72fc9331aafca0175bb62ec3aa/docs/tips/2026-12-13.md#L18-L71",
-    "revision": "49b96f170ff9fb72fc9331aafca0175bb62ec3aa",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L16-L69",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/49b96f170ff9fb72fc9331aafca0175bb62ec3aa/docs/tips/2026-12-13.md#L73-L75",
-    "revision": "49b96f170ff9fb72fc9331aafca0175bb62ec3aa",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L71-L77",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/49b96f170ff9fb72fc9331aafca0175bb62ec3aa/docs/tips/2026-12-13.md#L77-L83",
-    "revision": "49b96f170ff9fb72fc9331aafca0175bb62ec3aa",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L79-L84",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/49b96f170ff9fb72fc9331aafca0175bb62ec3aa/docs/tips/2026-12-13.md#L85-L90",
-    "revision": "49b96f170ff9fb72fc9331aafca0175bb62ec3aa",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L86-L103",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261213-06-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/40538f67072f85360d837c090d049fd9f44171cc/docs/tips/2026-12-13.md#L92-L115",
-    "revision": "40538f67072f85360d837c090d049fd9f44171cc",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-13.md#L105-L109",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-13.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -22969,71 +22941,57 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261215-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L14-L16",
-    "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-15.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-15.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261215-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L18-L55",
-    "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-15.md#L16-L53",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-15.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261215-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L57-L59",
-    "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-15.md#L55-L60",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-15.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261215-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L61-L66",
-    "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
-    "path": "docs/tips/2026-12-15.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261215-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/084461e313feec8f31deba774838f9c2ddc82c26/docs/tips/2026-12-15.md#L68-L73",
-    "revision": "084461e313feec8f31deba774838f9c2ddc82c26",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-15.md#L62-L67",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-15.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261216-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L14-L16",
-    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-16.md#L14-L14",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-16.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261216-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L18-L54",
-    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-16.md#L16-L52",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-16.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261216-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L56-L58",
-    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-16.md#L54-L59",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-16.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261216-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L60-L65",
-    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
-    "path": "docs/tips/2026-12-16.md",
-    "license": "Unspecified (repository-authored content)"
-  },
-  {
-    "id": "tip-20261216-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba/docs/tips/2026-12-16.md#L67-L73",
-    "revision": "9a0c43909f9ed6b0fc4aefc80c27c7aaa78eeeba",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-16.md#L61-L67",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-16.md",
     "license": "Unspecified (repository-authored content)"
   },
@@ -23291,36 +23249,50 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261226-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/899cbd8ab88105288cfb3ff37f3121a565415d0c/docs/tips/2026-12-26.md#L15-L15",
-    "revision": "899cbd8ab88105288cfb3ff37f3121a565415d0c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L15-L17",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-26.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261226-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/899cbd8ab88105288cfb3ff37f3121a565415d0c/docs/tips/2026-12-26.md#L17-L78",
-    "revision": "899cbd8ab88105288cfb3ff37f3121a565415d0c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L19-L80",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-26.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261226-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/899cbd8ab88105288cfb3ff37f3121a565415d0c/docs/tips/2026-12-26.md#L80-L127",
-    "revision": "899cbd8ab88105288cfb3ff37f3121a565415d0c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L82-L129",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-26.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261226-04-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/899cbd8ab88105288cfb3ff37f3121a565415d0c/docs/tips/2026-12-26.md#L129-L134",
-    "revision": "899cbd8ab88105288cfb3ff37f3121a565415d0c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L131-L136",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-26.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261226-05-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/899cbd8ab88105288cfb3ff37f3121a565415d0c/docs/tips/2026-12-26.md#L136-L145",
-    "revision": "899cbd8ab88105288cfb3ff37f3121a565415d0c",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L138-L147",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
+    "path": "docs/tips/2026-12-26.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261226-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L149-L158",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
+    "path": "docs/tips/2026-12-26.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261226-07-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/4166abf4e62137d11a00c5e769407b2438364f8e/docs/tips/2026-12-26.md#L160-L229",
+    "revision": "4166abf4e62137d11a00c5e769407b2438364f8e",
     "path": "docs/tips/2026-12-26.md",
     "license": "Unspecified (repository-authored content)"
   },
