@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "85313dbcfb3138ad4adc5f1b4655f94d3f272fa8970bc7eb682571d985a37413",
+    "ATTRIBUTION.md": "1de4312f7048a937d1e890ed108a82215eff5f3e57a68917ed4532bda4592fbb",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "dd22977c91b7e14f5a86ed96feec1f33fd629bffed443a4405d1e44c3c0ddae5",
+    "index/sections.json": "4230a6b078c0a2cb2860458e592ee50e0903b1bbcb8b9700e0b17204608fd456",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -283,6 +283,13 @@
     "knowledge/tip-20261216.md": "cc977472eae0c95c00e7e3f94de54ef897d3b38adf668bfaae269120f3611c28",
     "knowledge/tip-20261217.md": "cdcb5abfefc15f7c07950e08b321157c125500154897b2d0de448223c7a6e98b",
     "knowledge/tip-20261218.md": "2a85c5c259658ee447cb7e8e202f4e44286ab70cdcc8ae2b59616a8f10ad2ed0",
+    "knowledge/tip-20261219.md": "0bdb3ae2ca9b936ea897d57d3b67001e8ccd287294ecf41cc56277e957c3b93b",
+    "knowledge/tip-20261220.md": "56100fa4c1501c70ffcfe933739fa9d21a90d3e5e3752c0bf512405d0406ce34",
+    "knowledge/tip-20261221.md": "890374262e094a64f08bd6d3c4f11684bb3adebe7a0c29c01147ec47c0450a65",
+    "knowledge/tip-20261222.md": "56f8708ddb1b808377acba5a01ae15e44d330b15347bb469062de296997de7ab",
+    "knowledge/tip-20261223.md": "e3d53c936665af8dc7b6319b570fef8b9f25fe71c17b7ecfe8eb9b51aca8680e",
+    "knowledge/tip-20261224.md": "1adba99f7faa6fc0d1cc7973355d7df561ad1abdf474814d691108f352272cb6",
+    "knowledge/tip-20261225.md": "9040a0ada5160c0eab06f79a70379aa381a3e68c97e8d983e5ccf8e1fb825e04",
     "knowledge/tip-20261226.md": "6c6944129a4b7e5bc29a1c27165aac2c884f35849cd6fb53a2722215e2476969"
   },
   "inputRevisions": [
@@ -329,6 +336,7 @@
     "androidx.compose.material3:material3-android:1.3.2@sha256:3329e1a97328bbeda1e9c4f8305037ef6c13ab227af31b8ea65f757c2e791162",
     "androidx.compose.material3:material3-android:1.3.2@sha256:e58d105a4fcf1f65a6b2838ca8a6fe40b5784b5dba9ddcf27aabcdfc92b3e4e2",
     "androidx.compose.ui:ui-android:1.7.8@sha256:0d72b414bba41ea48dc599cbd06d326cb860aa511bdf42fe8cbce07690cad8fc",
+    "b19b9c42b714a98dbf255a48551e7890fec97f23",
     "b8eec78d427f5ebd47f5a2ef33d2f1bcff32f858",
     "c395005ece1a96fa54b051898031ab98a90323e9",
     "c4b492a719ab8e944c183cb7f00d8ba494fc2715",
