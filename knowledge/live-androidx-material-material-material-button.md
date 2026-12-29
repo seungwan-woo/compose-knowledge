@@ -366,23 +366,23 @@ sources:
               )
   - id: live-androidx-material-material-material-button-lines-351-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
-    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt
     startLine: 351
     endLine: 385
-    sha256: 707ab42102031dddb0015a04a294574ba43b89f9603292aa4d2bc7568d001868
+    sha256: f970ee54411f8f1ddf0a22d6d954d322c679361636453ce38b453072b270913e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           /**
            * The default min width applied for the [Button]. Note that you can override it by applying
-           * Modifier.widthIn directly on [Button].
+           * [Modifier.widthIn][androidx.compose.foundation.layout.widthIn] directly on [Button].
            */
           public val MinWidth: Dp = 64.dp
 
           /**
            * The default min height applied for the [Button]. Note that you can override it by applying
-           * Modifier.heightIn directly on [Button].
+           * [Modifier.heightIn][androidx.compose.foundation.layout.heightIn] directly on [Button].
            */
           public val MinHeight: Dp = 36.dp
 
@@ -1407,13 +1407,13 @@ Sources: [live-androidx-material-material-material-button-lines-316-source](http
 
     /**
      * The default min width applied for the [Button]. Note that you can override it by applying
-     * Modifier.widthIn directly on [Button].
+     * [Modifier.widthIn][androidx.compose.foundation.layout.widthIn] directly on [Button].
      */
     public val MinWidth: Dp = 64.dp
 
     /**
      * The default min height applied for the [Button]. Note that you can override it by applying
-     * Modifier.heightIn directly on [Button].
+     * [Modifier.heightIn][androidx.compose.foundation.layout.heightIn] directly on [Button].
      */
     public val MinHeight: Dp = 36.dp
 
@@ -1441,7 +1441,7 @@ Sources: [live-androidx-material-material-material-button-lines-316-source](http
      * @param disabledElevation the elevation to use when the [Button] is not enabled.
      */
 
-Sources: [live-androidx-material-material-material-button-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
+Sources: [live-androidx-material-material-material-button-lines-351-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Button.kt)
 
 ## androidx.compose.material Button.kt source (lines 36–70)
 

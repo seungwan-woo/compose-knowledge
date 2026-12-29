@@ -758,12 +758,12 @@ sources:
               onTextLayout = onTextLayout,
   - id: live-androidx-material3-material3-material3-text-lines-644-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
     startLine: 644
     endLine: 678
-    sha256: 02ca9c9af01744a86e0adca03c55ad008f1a3290d6d1724628e799e0196912f3
+    sha256: a9820e86f0316288a64e7900b1205fd9d952e078476b699a133c367bbad27148
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               style = style,
@@ -771,9 +771,11 @@ sources:
       }
 
       /**
-       * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
-       * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
-       * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
+       * [androidx.compose.runtime.CompositionLocal] containing the preferred [TextStyle] that will be
+       * used by [Text] components by default. To set the value for this
+       * [androidx.compose.runtime.CompositionLocal], see [ProvideTextStyle] which will merge any missing
+       * [TextStyle] properties with the existing [TextStyle] set in this
+       * [androidx.compose.runtime.CompositionLocal].
        *
        * @see ProvideTextStyle
        */
@@ -799,18 +801,18 @@ sources:
           text: AnnotatedString,
           linkStyles: TextLinkStyles,
       ): AnnotatedString = text.mapAnnotations { range ->
-          val link = range.item
-          when {
   - id: live-androidx-material3-material3-material3-text-lines-679-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt
     startLine: 679
-    endLine: 696
-    sha256: b05b076e8efb191888e628646f79a43f31964a4ce056089d089505b8b796be01
+    endLine: 698
+    sha256: 61b51179f1983cd500bdd5a70d46a1dda75ac5b2bc65a87fbce8d2638a5bb951
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+          val link = range.item
+          when {
               link is LinkAnnotation.Url && link.styles == null ->
                   (range as Range<LinkAnnotation.Url>).copy(link.copy(styles = linkStyles))
               link is LinkAnnotation.Clickable && link.styles == null ->
@@ -1101,7 +1103,7 @@ compose:
         - live-androidx-material3-material3-material3-text-lines-644-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-text-lines-679
-      title: androidx.compose.material3 Text.kt source (lines 679–696)
+      title: androidx.compose.material3 Text.kt source (lines 679–698)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
@@ -1807,9 +1809,11 @@ Sources: [live-androidx-material3-material3-material3-text-lines-609-source](htt
 }
 
 /**
- * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
- * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
- * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
+ * [androidx.compose.runtime.CompositionLocal] containing the preferred [TextStyle] that will be
+ * used by [Text] components by default. To set the value for this
+ * [androidx.compose.runtime.CompositionLocal], see [ProvideTextStyle] which will merge any missing
+ * [TextStyle] properties with the existing [TextStyle] set in this
+ * [androidx.compose.runtime.CompositionLocal].
  *
  * @see ProvideTextStyle
  */
@@ -1835,13 +1839,13 @@ private fun createTextWithLinkStyles(
     text: AnnotatedString,
     linkStyles: TextLinkStyles,
 ): AnnotatedString = text.mapAnnotations { range ->
+
+Sources: [live-androidx-material3-material3-material3-text-lines-644-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt)
+
+## androidx.compose.material3 Text.kt source (lines 679–698)
+
     val link = range.item
     when {
-
-Sources: [live-androidx-material3-material3-material3-text-lines-644-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt)
-
-## androidx.compose.material3 Text.kt source (lines 679–696)
-
         link is LinkAnnotation.Url && link.styles == null ->
             (range as Range<LinkAnnotation.Url>).copy(link.copy(styles = linkStyles))
         link is LinkAnnotation.Clickable && link.styles == null ->
@@ -1861,7 +1865,7 @@ private fun rememberTextLinkStyles(): TextLinkStyles {
 }
 
 
-Sources: [live-androidx-material3-material3-material3-text-lines-679-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt)
+Sources: [live-androidx-material3-material3-material3-text-lines-679-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Text.kt)
 
 ## androidx.compose.material3 Text.kt source (lines 71–98)
 

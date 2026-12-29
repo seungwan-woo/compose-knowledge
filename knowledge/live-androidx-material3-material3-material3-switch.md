@@ -766,12 +766,12 @@ sources:
        * @param disabledCheckedBorderColor the color used for the border when disabled and checked
   - id: live-androidx-material3-material3-material3-switch-lines-625-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Switch.kt
-    revision: 7de187e988b71fd9873f023b55a7a6bddfd8b779
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Switch.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Switch.kt
     startLine: 625
     endLine: 659
-    sha256: 505b2cc0677d7c2a21263b0c430fde057b46d6e04ae539feac8fd0e8621e64ca
+    sha256: d34aab75404add7b86403fd88c6bb4966bebe1024a2a9065f959b8126623b6f7
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param disabledCheckedIconColor the color used for the icon when disabled and checked
@@ -803,8 +803,8 @@ sources:
           public val disabledUncheckedIconColor: Color,
       ) {
           /**
-           * Returns a copy of this SwitchColors, optionally overriding some of the values. This uses the
-           * Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [SwitchColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               checkedThumbColor: Color = this.checkedThumbColor,
@@ -1999,14 +1999,14 @@ public constructor(
     public val disabledUncheckedIconColor: Color,
 ) {
     /**
-     * Returns a copy of this SwitchColors, optionally overriding some of the values. This uses the
-     * Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [SwitchColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         checkedThumbColor: Color = this.checkedThumbColor,
         checkedTrackColor: Color = this.checkedTrackColor,
 
-Sources: [live-androidx-material3-material3-material3-switch-lines-625-source](https://android.googlesource.com/platform/frameworks/support/+/7de187e988b71fd9873f023b55a7a6bddfd8b779/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Switch.kt)
+Sources: [live-androidx-material3-material3-material3-switch-lines-625-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Switch.kt)
 
 ## androidx.compose.material3 Switch.kt source (lines 660–689)
 

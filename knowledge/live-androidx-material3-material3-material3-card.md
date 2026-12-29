@@ -98,12 +98,12 @@ sources:
           shape: Shape = CardDefaults.shape,
   - id: live-androidx-material3-material3-material3-card-lines-141-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
     startLine: 141
     endLine: 175
-    sha256: b1e2b35a48f20b1fac836ce6749e738be63b5d1a577619b327c9620983acaabc
+    sha256: 83869af06e5c25797380cafb61e0558e5a3ac19f4256a3bcc6687d6655d51be6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           colors: CardColors = CardDefaults.cardColors(),
@@ -136,8 +136,8 @@ sources:
        * drop shadow, providing more separation from the background than filled cards, but less than
        * outlined cards.
        *
-       * This ElevatedCard does not handle input events - see the other ElevatedCard overloads if you want
-       * a clickable or selectable ElevatedCard.
+       * This [ElevatedCard] does not handle input events - see the other [ElevatedCard] overloads if you
+       * want a clickable or selectable [ElevatedCard].
        *
        * ![Elevated card
        * image](https://developer.android.com/images/reference/androidx/compose/material3/elevated-card.png)
@@ -188,18 +188,18 @@ sources:
        * Elevated cards contain content and actions that relate information about a subject. They have a
   - id: live-androidx-material3-material3-material3-card-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
     startLine: 211
     endLine: 245
-    sha256: 2967ca8bd24432302752eba08f50b0b0639b1a752a0bb6589df5f3163452e24f
+    sha256: 5a11fa7f141576e84b0b31fbcee4589b9478c4c45c523bb41451e21dc05fb778
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * drop shadow, providing more separation from the background than filled cards, but less than
        * outlined cards.
        *
-       * This ElevatedCard handles click events, calling its [onClick] lambda.
+       * This [ElevatedCard] handles click events, calling its [onClick] lambda.
        *
        * ![Elevated card
        * image](https://developer.android.com/images/reference/androidx/compose/material3/elevated-card.png)
@@ -233,12 +233,12 @@ sources:
           shape: Shape = CardDefaults.elevatedShape,
   - id: live-androidx-material3-material3-material3-card-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
     startLine: 246
     endLine: 280
-    sha256: 588a07204ff080b7af3e1aee7978a27b39478534f2befc5ad6ba60f6ca5855ef
+    sha256: e7427324e495226b3f88481e3612f7f149c4b56c9fdce9c332a19238a2d322c0
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           colors: CardColors = CardDefaults.elevatedCardColors(),
@@ -264,8 +264,8 @@ sources:
        * Outlined cards contain content and actions that relate information about a subject. They have a
        * visual boundary around the container. This can provide greater emphasis than the other types.
        *
-       * This OutlinedCard does not handle input events - see the other OutlinedCard overloads if you want
-       * a clickable or selectable OutlinedCard.
+       * This [OutlinedCard] does not handle input events - see the other [OutlinedCard] overloads if you
+       * want a clickable or selectable [OutlinedCard].
        *
        * ![Outlined card
        * image](https://developer.android.com/images/reference/androidx/compose/material3/outlined-card.png)
@@ -278,12 +278,12 @@ sources:
        *   shadow (when using [elevation])
   - id: live-androidx-material3-material3-material3-card-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
     startLine: 281
     endLine: 315
-    sha256: c126d9e7da4bd92c88d5c1c2480f02cbdfdd32e13d0c6d332cf4f6dcf7bb04e3
+    sha256: e9ef8518d7e957244de18c7e1ca80bbd5431f751f1d62574b19fce25c41e8ecb
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param colors [CardColors] that will be used to resolve the color(s) used for this card in
@@ -319,7 +319,7 @@ sources:
        * Outlined cards contain content and actions that relate information about a subject. They have a
        * visual boundary around the container. This can provide greater emphasis than the other types.
        *
-       * This OutlinedCard handles click events, calling its [onClick] lambda.
+       * This [OutlinedCard] handles click events, calling its [onClick] lambda.
        *
   - id: live-androidx-material3-material3-material3-card-lines-316-source
     kind: code
@@ -998,12 +998,12 @@ sources:
               result = 31 * result + focusedElevation.hashCode()
   - id: live-androidx-material3-material3-material3-card-lines-771-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt
     startLine: 771
     endLine: 805
-    sha256: 4a04582a4c23d789e7d7ca7b28ffd7a6c7e36b6eeee14d933d19358613182b00
+    sha256: d186a7b1849669bb6ae8c4c052607ef6787e77171db179936233eecf250fe9f5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               result = 31 * result + hoveredElevation.hashCode()
@@ -1033,8 +1033,8 @@ sources:
           public val disabledContentColor: Color,
       ) {
           /**
-           * Returns a copy of this CardColors, optionally overriding some of the values. This uses the
-           * Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [CardColors], optionally overriding some of the values. This uses the
+           * [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               containerColor: Color = this.containerColor,
@@ -1522,13 +1522,13 @@ Sources: [live-androidx-material3-material3-material3-card-lines-106-source](htt
  * drop shadow, providing more separation from the background than filled cards, but less than
  * outlined cards.
  *
- * This ElevatedCard does not handle input events - see the other ElevatedCard overloads if you want
- * a clickable or selectable ElevatedCard.
+ * This [ElevatedCard] does not handle input events - see the other [ElevatedCard] overloads if you
+ * want a clickable or selectable [ElevatedCard].
  *
  * ![Elevated card
  * image](https://developer.android.com/images/reference/androidx/compose/material3/elevated-card.png)
 
-Sources: [live-androidx-material3-material3-material3-card-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
+Sources: [live-androidx-material3-material3-material3-card-lines-141-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
 
 ## androidx.compose.material3 Card.kt source (lines 176–210)
 
@@ -1575,7 +1575,7 @@ Sources: [live-androidx-material3-material3-material3-card-lines-176-source](htt
  * drop shadow, providing more separation from the background than filled cards, but less than
  * outlined cards.
  *
- * This ElevatedCard handles click events, calling its [onClick] lambda.
+ * This [ElevatedCard] handles click events, calling its [onClick] lambda.
  *
  * ![Elevated card
  * image](https://developer.android.com/images/reference/androidx/compose/material3/elevated-card.png)
@@ -1608,7 +1608,7 @@ public fun ElevatedCard(
     enabled: Boolean = true,
     shape: Shape = CardDefaults.elevatedShape,
 
-Sources: [live-androidx-material3-material3-material3-card-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
+Sources: [live-androidx-material3-material3-material3-card-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
 
 ## androidx.compose.material3 Card.kt source (lines 246–280)
 
@@ -1635,8 +1635,8 @@ Sources: [live-androidx-material3-material3-material3-card-lines-211-source](htt
  * Outlined cards contain content and actions that relate information about a subject. They have a
  * visual boundary around the container. This can provide greater emphasis than the other types.
  *
- * This OutlinedCard does not handle input events - see the other OutlinedCard overloads if you want
- * a clickable or selectable OutlinedCard.
+ * This [OutlinedCard] does not handle input events - see the other [OutlinedCard] overloads if you
+ * want a clickable or selectable [OutlinedCard].
  *
  * ![Outlined card
  * image](https://developer.android.com/images/reference/androidx/compose/material3/outlined-card.png)
@@ -1648,7 +1648,7 @@ Sources: [live-androidx-material3-material3-material3-card-lines-211-source](htt
  * @param shape defines the shape of this card's container, border (when [border] is not null), and
  *   shadow (when using [elevation])
 
-Sources: [live-androidx-material3-material3-material3-card-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
+Sources: [live-androidx-material3-material3-material3-card-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
 
 ## androidx.compose.material3 Card.kt source (lines 281–315)
 
@@ -1685,10 +1685,10 @@ public fun OutlinedCard(
  * Outlined cards contain content and actions that relate information about a subject. They have a
  * visual boundary around the container. This can provide greater emphasis than the other types.
  *
- * This OutlinedCard handles click events, calling its [onClick] lambda.
+ * This [OutlinedCard] handles click events, calling its [onClick] lambda.
  *
 
-Sources: [live-androidx-material3-material3-material3-card-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
+Sources: [live-androidx-material3-material3-material3-card-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
 
 ## androidx.compose.material3 Card.kt source (lines 316–350)
 
@@ -2319,8 +2319,8 @@ public constructor(
     public val disabledContentColor: Color,
 ) {
     /**
-     * Returns a copy of this CardColors, optionally overriding some of the values. This uses the
-     * Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [CardColors], optionally overriding some of the values. This uses the
+     * [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         containerColor: Color = this.containerColor,
@@ -2328,7 +2328,7 @@ public constructor(
         disabledContainerColor: Color = this.disabledContainerColor,
         disabledContentColor: Color = this.disabledContentColor,
 
-Sources: [live-androidx-material3-material3-material3-card-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
+Sources: [live-androidx-material3-material3-material3-card-lines-771-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Card.kt)
 
 ## androidx.compose.material3 Card.kt source (lines 806–840)
 

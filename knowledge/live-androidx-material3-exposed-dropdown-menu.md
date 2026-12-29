@@ -129,12 +129,12 @@ sources:
           get() = 16.dp
   - id: live-androidx-material3-exposed-dropdown-menu-lines-106-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt
     startLine: 106
     endLine: 140
-    sha256: 5a16ce64047e588d98e37de9ca8b116862f7b95fd61db07c34e9a612f78698b9
+    sha256: 59dc82582629a9905947a4342369075620cee9f7b95c9aea95b25d4e20d3cae3
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * Exposed dropdown menus, sometimes also called "spinners" or "combo boxes", display the currently
@@ -157,7 +157,7 @@ sources:
        *
        * @sample androidx.compose.material3.samples.EditableExposedDropdownMenuSample
        *
-       * An example of an editable exposed dropdown menu used like a MultiAutoCompleteTextView:
+       * An example of an editable exposed dropdown menu used like a `MultiAutoCompleteTextView`:
        *
        * @sample androidx.compose.material3.samples.MultiAutocompleteExposedDropdownMenuSample
        * @param expanded whether the menu is expanded or not
@@ -1848,7 +1848,7 @@ Sources: [live-androidx-material3-exposed-dropdown-menu-lines-1050-source](https
  *
  * @sample androidx.compose.material3.samples.EditableExposedDropdownMenuSample
  *
- * An example of an editable exposed dropdown menu used like a MultiAutoCompleteTextView:
+ * An example of an editable exposed dropdown menu used like a `MultiAutoCompleteTextView`:
  *
  * @sample androidx.compose.material3.samples.MultiAutocompleteExposedDropdownMenuSample
  * @param expanded whether the menu is expanded or not
@@ -1864,7 +1864,7 @@ public fun ExposedDropdownMenuBox(
     onExpandedChange: (Boolean) -> Unit,
     modifier: Modifier = Modifier,
 
-Sources: [live-androidx-material3-exposed-dropdown-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
+Sources: [live-androidx-material3-exposed-dropdown-menu-lines-106-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/ExposedDropdownMenu.kt)
 
 ## Material 3 exposed dropdown menu source (lines 141–175)
 

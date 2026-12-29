@@ -1037,20 +1037,20 @@ sources:
                   disabledCheckmarkColor =
   - id: live-androidx-material3-material3-material3-checkbox-lines-800-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Checkbox.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Checkbox.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Checkbox.kt
     startLine: 800
     endLine: 834
-    sha256: 22c0f74a26925439fb7a44fb8b34dfb8a1709027aa79ab5fdc8c18a0d60503ce
+    sha256: db60f8a07b1ae0f2d4a7397e483fe7dac3580cfe0ad89b7828f92971e47d6499
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                       checkedCheckmarkColor.takeOrElse { this.checkedCheckmarkColor },
               )
 
           /**
-           * Returns a copy of this CheckboxColors, optionally overriding some of the values. This uses
-           * the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [CheckboxColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               checkedCheckmarkColor: Color = this.checkedCheckmarkColor,
@@ -2534,8 +2534,8 @@ Sources: [live-androidx-material3-material3-material3-checkbox-lines-767-source]
         )
 
     /**
-     * Returns a copy of this CheckboxColors, optionally overriding some of the values. This uses
-     * the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [CheckboxColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         checkedCheckmarkColor: Color = this.checkedCheckmarkColor,
@@ -2566,7 +2566,7 @@ Sources: [live-androidx-material3-material3-material3-checkbox-lines-767-source]
                 disabledIndeterminateBoxColor.takeOrElse { this.disabledIndeterminateBoxColor },
             checkedBorderColor = checkedBorderColor.takeOrElse { this.checkedBorderColor },
 
-Sources: [live-androidx-material3-material3-material3-checkbox-lines-800-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Checkbox.kt)
+Sources: [live-androidx-material3-material3-material3-checkbox-lines-800-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Checkbox.kt)
 
 ## androidx.compose.material3 Checkbox.kt source (lines 835–869)
 

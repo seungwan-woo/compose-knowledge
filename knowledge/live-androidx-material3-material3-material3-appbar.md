@@ -53,12 +53,12 @@ sources:
       import androidx.compose.foundation.layout.PaddingValues
   - id: live-androidx-material3-material3-material3-appbar-lines-1034-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 1034
     endLine: 1068
-    sha256: 06ababe14494a72b66025f55c1330af3abf84b4e04119233a49c4c2258c70fe1
+    sha256: e26e03bed7ccb7a1adc8fbe0edcec98f931842e7f4d3fdd8c6c33eb8141d1f41
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               tonalElevation = tonalElevation,
@@ -77,7 +77,7 @@ sources:
        *
        * @sample androidx.compose.material3.samples.SimpleBottomAppBar
        *
-       * It can optionally display a [FloatingActionButton] embedded at the end of the BottomAppBar.
+       * It can optionally display a [FloatingActionButton] embedded at the end of the [BottomAppBar].
        *
        * @sample androidx.compose.material3.samples.BottomAppBarWithFAB
        *
@@ -88,14 +88,14 @@ sources:
        *
        * Also see [NavigationBar].
        *
-       * @param actions the icon content of this BottomAppBar. The default layout here is a [Row], so
+       * @param actions the icon content of this [BottomAppBar]. The default layout here is a [Row], so
        *   content inside will be placed horizontally.
-       * @param modifier the [Modifier] to be applied to this BottomAppBar
-       * @param floatingActionButton optional floating action button at the end of this BottomAppBar
-       * @param containerColor the color used for the background of this BottomAppBar. Use
+       * @param modifier the [Modifier] to be applied to this [BottomAppBar]
+       * @param floatingActionButton optional floating action button at the end of this [BottomAppBar]
+       * @param containerColor the color used for the background of this [BottomAppBar]. Use
        *   [Color.Transparent] to have no color.
-       * @param contentColor the preferred color for content inside this BottomAppBar. Defaults to either
-       *   the matching content color for [containerColor], or to the current [LocalContentColor] if
+       * @param contentColor the preferred color for content inside this [BottomAppBar]. Defaults to
+       *   either the matching content color for [containerColor], or to the current [LocalContentColor]
   - id: live-androidx-material3-material3-material3-appbar-lines-106-source
     kind: code
     resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
@@ -143,19 +143,19 @@ sources:
        * @sample androidx.compose.material3.samples.PinnedTopAppBar
   - id: live-androidx-material3-material3-material3-appbar-lines-1069-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 1069
     endLine: 1103
-    sha256: 9dde69a77dd87c8ea8b9d7e33bcd31c3b4d6adfb821f2072ea3da894687ac08e
+    sha256: 1140e36956388e90fc23f259f5fc2a4e50c535a0e86272d72ab26f6c0b23120c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       *   [containerColor] is not a color from the theme.
+       *   if [containerColor] is not a color from the theme.
        * @param tonalElevation when [containerColor] is [ColorScheme.surface], a translucent primary color
        *   overlay is applied on top of the container. A higher tonal elevation value will result in a
        *   darker color in light theme and lighter color in dark theme. See also: [Surface].
-       * @param contentPadding the padding applied to the content of this BottomAppBar
+       * @param contentPadding the padding applied to the content of this [BottomAppBar]
        * @param windowInsets a window insets that app bar will respect.
        * @param scrollBehavior a [BottomAppBarScrollBehavior] which holds various offset values that will
        *   be applied by this bottom app bar to set up its height. A scroll behavior is designed to work
@@ -548,12 +548,12 @@ sources:
           ) {
   - id: live-androidx-material3-material3-material3-appbar-lines-1384-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 1384
     endLine: 1418
-    sha256: 9daa36345124f292100eb552d2f81ace857505223340f1012f62ece8b28a2096
+    sha256: fe8987503fe2855da57cd147a20cab1b5fd84f7802ad8eae60df788f7daecbd4
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               Row(
@@ -569,7 +569,7 @@ sources:
       }
 
       /**
-       * A TopAppBarScrollBehavior defines how an app bar should behave when the content under it is
+       * A [TopAppBarScrollBehavior] defines how an app bar should behave when the content under it is
        * scrolled.
        *
        * @see [TopAppBarDefaults.pinnedScrollBehavior]
@@ -1088,12 +1088,12 @@ sources:
            * immediately appear when the content is pulled down. Note: If your layout utilizes
   - id: live-androidx-material3-material3-material3-appbar-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 176
     endLine: 210
-    sha256: 9e8b7f20f323399e984305bd825c6b29302302529be0004f0fdbd655ed806c99
+    sha256: 184f75d6746b3cfb1517a585eb059e23f6d9ef42d1613035f8a9ed1ee9987967
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           windowInsets: WindowInsets = TopAppBarDefaults.windowInsets,
@@ -1117,7 +1117,7 @@ sources:
        *
        * Top app bars display information and actions at the top of a screen.
        *
-       * This small TopAppBar has slots for a title, navigation icon, and actions.
+       * This small [TopAppBar] has slots for a title, navigation icon, and actions.
        *
        * ![Small top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/small-top-app-bar.png)
@@ -1582,12 +1582,12 @@ sources:
            * A `0.0` indicates that the app bar does not overlap any content, while `1.0` indicates that
   - id: live-androidx-material3-material3-material3-appbar-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 211
     endLine: 243
-    sha256: 7af9bed5469fa1fafca8a0374a6423bf1ee07669324d494655e0bc87ca41f635
+    sha256: d9d96725ea30c2125a5426b34872ff7c127d277ad7cb89b70ff14f16e1d0c993
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * A top app bar that uses an [EnterAlwaysScrollBehavior] to collapse and expand as content is
@@ -1611,7 +1611,7 @@ sources:
        *   applied by this top app bar to set up its height and colors. A scroll behavior is designed to
        *   work in conjunction with a scrolled content to change the top app bar appearance as the content
        *   scrolls. See [TopAppBarScrollBehavior.nestedScrollConnection].
-       * @param contentPadding the padding applied to the content of this TopAppBar.
+       * @param contentPadding the padding applied to the content of this [TopAppBar].
        */
       @Composable
       public fun TopAppBar(
@@ -1670,19 +1670,19 @@ sources:
       /**
   - id: live-androidx-material3-material3-material3-appbar-lines-2154-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 2154
     endLine: 2188
-    sha256: d2007adfa920f37d635c944ee76da137a85e7e561bf5862b192918113fae15c6
+    sha256: b0e420e609b36b9476cec8b6e38cea3700cdc9e36ee570e5fb0f509f5df0b2b6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * Represents the colors used by a top app bar in different states. This implementation animates the
        * container color according to the top app bar scroll state. It does not animate the leading,
        * headline, or trailing colors.
        *
-       * @param containerColor the color used for the background of this TopAppBar. Use
+       * @param containerColor the color used for the background of this [TopAppBar]. Use
        *   [Color.Transparent] to have no color.
        * @param scrolledContainerColor the container color when content is scrolled behind it
        * @param navigationIconContentColor the content color used for the navigation icon
@@ -1715,12 +1715,12 @@ sources:
               containerColor: Color,
   - id: live-androidx-material3-material3-material3-appbar-lines-2189-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 2189
     endLine: 2223
-    sha256: f04c07c8a8434bb90c781d638ce4d59eefe41827393b53d7960e339957b26c3f
+    sha256: 6a803c3ac7a3bd5933a36cd4cd6c57c56e78a7fb4f9aeae6ff62eb00ca797069
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               scrolledContainerColor: Color,
@@ -1737,8 +1737,8 @@ sources:
           )
 
           /**
-           * Returns a copy of this TopAppBarColors, optionally overriding some of the values. This uses
-           * the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [TopAppBarColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               containerColor: Color = this.containerColor,
@@ -1805,12 +1805,12 @@ sources:
               result = 31 * result + scrolledContainerColor.hashCode()
   - id: live-androidx-material3-material3-material3-appbar-lines-2259-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 2259
     endLine: 2293
-    sha256: 74db757a1ee659e980468cc8f9cd35eed75d672a0ddf984d3b0cca762291f39e
+    sha256: 3b32a83f6b373785d727662b5da453ae8c9bc2d3e66015fbebb43bf09acd3a04
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               result = 31 * result + navigationIconContentColor.hashCode()
@@ -1823,8 +1823,8 @@ sources:
       }
 
       /**
-       * A BottomAppBarScrollBehavior defines how a bottom app bar should behave when the content under it
-       * is scrolled.
+       * A [BottomAppBarScrollBehavior] defines how a bottom app bar should behave when the content under
+       * it is scrolled.
        *
        * @see [BottomAppBarDefaults.exitAlwaysScrollBehavior]
        */
@@ -3065,12 +3065,12 @@ sources:
                   measurables.fastMaxOfOrNull { it.maxIntrinsicHeight(width) } ?: 0,
   - id: live-androidx-material3-material3-material3-appbar-lines-314-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 314
     endLine: 348
-    sha256: 726e96f18857a18b01a2e2362aaf7861c1684faa9308f6d976cc352ff759d965
+    sha256: cb7835212130fd3358625b38cd0db58ddac87353e88a5a13405c3f8cd01cabf5
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           windowInsets: WindowInsets = TopAppBarDefaults.windowInsets,
@@ -3100,7 +3100,7 @@ sources:
        * ![Center-aligned top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/center-aligned-top-app-bar.png)
        *
-       * This CenterAlignedTopAppBar has slots for a title, navigation icon, and actions.
+       * This [CenterAlignedTopAppBar] has slots for a title, navigation icon, and actions.
        *
        * A center aligned top app bar that uses a [TopAppBarScrollBehavior] to customize its nested
        * scrolling behavior when working in conjunction with scrolling content looks like:
@@ -3781,12 +3781,12 @@ sources:
       import androidx.compose.runtime.derivedStateOf
   - id: live-androidx-material3-material3-material3-appbar-lines-384-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 384
     endLine: 418
-    sha256: ab89e6e7edfb286f7f2f51eb2b9cd5dcc3ba14b266489df0cb05f4a2b1a6621c
+    sha256: ac26838ac78946e7ea9a2a0392ca179b102e7fa62fabe4f597bed4b649dc13e0
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               titleHorizontalAlignment = Alignment.CenterHorizontally,
@@ -3809,7 +3809,7 @@ sources:
        *
        * Top app bars display information and actions at the top of a screen.
        *
-       * This small TopAppBar has slots for a title, subtitle, navigation icon, and actions.
+       * This small [TopAppBar] has slots for a title, subtitle, navigation icon, and actions.
        *
        * ![Small top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/small-top-app-bar.png)
@@ -3826,12 +3826,12 @@ sources:
        * @param subtitle the subtitle to be displayed in the top app bar
   - id: live-androidx-material3-material3-material3-appbar-lines-419-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 419
     endLine: 451
-    sha256: e800a6a7c81f56b9bd52f8f5f089080bec3ace816ae5b238c0380b6ed677ab1a
+    sha256: 23cceccfc9d71e76792b875d9bb52186efead197951d2a78ab1bfde568707114
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        * @param modifier the [Modifier] to be applied to this top app bar
@@ -3851,7 +3851,7 @@ sources:
        *   applied by this top app bar to set up its height and colors. A scroll behavior is designed to
        *   work in conjunction with a scrolled content to change the top app bar appearance as the content
        *   scrolls. See [TopAppBarScrollBehavior.nestedScrollConnection].
-       * @param contentPadding the padding applied to the content of this TopAppBar.
+       * @param contentPadding the padding applied to the content of this [TopAppBar].
        *
        * @material3expressive
        */
@@ -3869,12 +3869,12 @@ sources:
           scrollBehavior: TopAppBarScrollBehavior? = null,
   - id: live-androidx-material3-material3-material3-appbar-lines-452-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 452
     endLine: 486
-    sha256: de88e0c225fb953443a056926937babbc53d85f3cc1cc9d804f564dbb3333387
+    sha256: fc5bbb317c84edea6ea0bf6d71a169e0ac2796fcdccf58e0c5876e85c8a61b98
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           contentPadding: PaddingValues = TopAppBarDefaults.ContentPadding,
@@ -3908,8 +3908,8 @@ sources:
        * ![Medium top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/medium-top-app-bar.png)
        *
-       * This MediumTopAppBar has slots for a title, navigation icon, and actions. In its default expanded
-       * state, the title is displayed in a second row under the navigation and actions.
+       * This [MediumTopAppBar] has slots for a title, navigation icon, and actions. In its default
+       * expanded state, the title is displayed in a second row under the navigation and actions.
        *
        * A medium top app bar that uses an [ExitUntilCollapsedScrollBehavior] to collapse and expand as
   - id: live-androidx-material3-material3-material3-appbar-lines-487-source
@@ -3996,12 +3996,12 @@ sources:
                   },
   - id: live-androidx-material3-material3-material3-appbar-lines-549-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 549
     endLine: 583
-    sha256: 79e22d250ede25f3cb30256ce9ad11c447a6fbcd162b55e8abf89a29f59ec144
+    sha256: 73905a88c4135791d42d7aa11addfb7095e4699e10274889a2340b180dcf015e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               expandedHeight =
@@ -4024,8 +4024,8 @@ sources:
        * ![Medium top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/medium-top-app-bar.png)
        *
-       * (Note: The image above shows the standard MediumTopAppBar layout, which is visually identical to
-       * this bar when no subtitle is provided.)
+       * (Note: The image above shows the standard [MediumTopAppBar] layout, which is visually identical
+       * to this bar when no subtitle is provided.)
        *
        * This `MediumFlexibleTopAppBar` has slots for a title, subtitle, navigation icon, and actions. In
        * its default expanded state, the title and subtitle are displayed in a second row under the
@@ -4122,12 +4122,12 @@ sources:
               subtitleTextStyle = AppBarMediumFlexibleTokens.SubtitleFont.value,
   - id: live-androidx-material3-material3-material3-appbar-lines-645-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 645
     endLine: 679
-    sha256: 6abb8e76a915b28ef452b2017747aa5edfa5a2e26f0e5f0fb868fc42e4de2c88
+    sha256: dd8e9a3b6869c89ddeb27c418a2ef4ec20d9dcf0edc18768bf6a91ef48d63b99
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               smallSubtitle = subtitle ?: {},
@@ -4164,18 +4164,18 @@ sources:
        * ![Large top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/large-top-app-bar.png)
        *
-       * This LargeTopAppBar has slots for a title, navigation icon, and actions. In its default expanded
+       * This [LargeTopAppBar] has slots for a title, navigation icon, and actions. In its default
   - id: live-androidx-material3-material3-material3-appbar-lines-680-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 680
     endLine: 707
-    sha256: 0262401a5b7e1c7721a6735f6defe25425e73195d6ed7825c8ef4cc08a5c18c7
+    sha256: 0eb28129e062622f1c9a10e28b0f52175b580598719f91fd9213e4bfb5bd46c1
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * state, the title is displayed in a second row under the navigation and actions.
+       * expanded state, the title is displayed in a second row under the navigation and actions.
        *
        * A large top app bar that uses an [ExitUntilCollapsedScrollBehavior] to collapse and expand as
        * content is scrolled looks like:
@@ -4295,12 +4295,12 @@ sources:
       import androidx.compose.ui.semantics.isTraversalGroup
   - id: live-androidx-material3-material3-material3-appbar-lines-743-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 743
     endLine: 777
-    sha256: 9ef530950c7dcca1ad85085f4f99a4ef81f27f60ef3030cd4ff80a0f58113526
+    sha256: bd3b520e4b12866aa0de004594eb922383297e0ec46e5ae9035aa288b271a91c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                       collapsedHeight
@@ -4325,7 +4325,7 @@ sources:
        * ![Large top app bar
        * image](https://developer.android.com/images/reference/androidx/compose/material3/large-top-app-bar.png)
        *
-       * (Note: The image above shows the standard LargeTopAppBar layout, which is visually identical to
+       * (Note: The image above shows the standard [LargeTopAppBar] layout, which is visually identical to
        * this bar when no subtitle is provided.)
        *
        * This `LargeFlexibleTopAppBar` has slots for a title, subtitle, navigation icon, and actions. In
@@ -4467,16 +4467,16 @@ sources:
        *
   - id: live-androidx-material3-material3-material3-appbar-lines-875-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt
     startLine: 875
     endLine: 903
-    sha256: d7e6569b90d9f10719f7a0bf1845ab28ea7fe7fb3d1d8c0ab096e4d6720a8526
+    sha256: 42604f10d60877dd21cbeffd9719199b943916f0121022f4da97aff53c417659
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-       * (Note: The image above shows the standard MediumTopAppBar layout, which is visually identical to
-       * this bar when no subtitle is provided.)
+       * (Note: The image above shows the standard [MediumTopAppBar] layout, which is visually identical
+       * to this bar when no subtitle is provided.)
        *
        * This two-rows top app bar has slots for titles and subtitles, navigation icon, and actions. In
        * its default expanded state, the expanded title and subtitle are displayed in a second row under
@@ -5910,7 +5910,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-1-source](htt
  *
  * @sample androidx.compose.material3.samples.SimpleBottomAppBar
  *
- * It can optionally display a [FloatingActionButton] embedded at the end of the BottomAppBar.
+ * It can optionally display a [FloatingActionButton] embedded at the end of the [BottomAppBar].
  *
  * @sample androidx.compose.material3.samples.BottomAppBarWithFAB
  *
@@ -5921,16 +5921,16 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-1-source](htt
  *
  * Also see [NavigationBar].
  *
- * @param actions the icon content of this BottomAppBar. The default layout here is a [Row], so
+ * @param actions the icon content of this [BottomAppBar]. The default layout here is a [Row], so
  *   content inside will be placed horizontally.
- * @param modifier the [Modifier] to be applied to this BottomAppBar
- * @param floatingActionButton optional floating action button at the end of this BottomAppBar
- * @param containerColor the color used for the background of this BottomAppBar. Use
+ * @param modifier the [Modifier] to be applied to this [BottomAppBar]
+ * @param floatingActionButton optional floating action button at the end of this [BottomAppBar]
+ * @param containerColor the color used for the background of this [BottomAppBar]. Use
  *   [Color.Transparent] to have no color.
- * @param contentColor the preferred color for content inside this BottomAppBar. Defaults to either
- *   the matching content color for [containerColor], or to the current [LocalContentColor] if
+ * @param contentColor the preferred color for content inside this [BottomAppBar]. Defaults to
+ *   either the matching content color for [containerColor], or to the current [LocalContentColor]
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-1034-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-1034-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 106–140)
 
@@ -5974,11 +5974,11 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-106-source](h
 
 ## androidx.compose.material3 AppBar.kt source (lines 1069–1103)
 
- *   [containerColor] is not a color from the theme.
+ *   if [containerColor] is not a color from the theme.
  * @param tonalElevation when [containerColor] is [ColorScheme.surface], a translucent primary color
  *   overlay is applied on top of the container. A higher tonal elevation value will result in a
  *   darker color in light theme and lighter color in dark theme. See also: [Surface].
- * @param contentPadding the padding applied to the content of this BottomAppBar
+ * @param contentPadding the padding applied to the content of this [BottomAppBar]
  * @param windowInsets a window insets that app bar will respect.
  * @param scrollBehavior a [BottomAppBarScrollBehavior] which holds various offset values that will
  *   be applied by this bottom app bar to set up its height. A scroll behavior is designed to work
@@ -6010,7 +6010,7 @@ public fun BottomAppBar(
         Row(
             modifier = Modifier.weight(1f),
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-1069-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-1069-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 1104–1138)
 
@@ -6347,7 +6347,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-1349-source](
 }
 
 /**
- * A TopAppBarScrollBehavior defines how an app bar should behave when the content under it is
+ * A [TopAppBarScrollBehavior] defines how an app bar should behave when the content under it is
  * scrolled.
  *
  * @see [TopAppBarDefaults.pinnedScrollBehavior]
@@ -6370,7 +6370,7 @@ public interface TopAppBarScrollBehavior {
      * drag gestures.
      */
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-1384-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-1384-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 141–175)
 
@@ -6835,7 +6835,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-1734-source](
  *
  * Top app bars display information and actions at the top of a screen.
  *
- * This small TopAppBar has slots for a title, navigation icon, and actions.
+ * This small [TopAppBar] has slots for a title, navigation icon, and actions.
  *
  * ![Small top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/small-top-app-bar.png)
@@ -6850,7 +6850,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-1734-source](
  * @sample androidx.compose.material3.samples.PinnedTopAppBar
  *
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 1769–1803)
 
@@ -7275,7 +7275,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-2084-source](
  *   applied by this top app bar to set up its height and colors. A scroll behavior is designed to
  *   work in conjunction with a scrolled content to change the top app bar appearance as the content
  *   scrolls. See [TopAppBarScrollBehavior.nestedScrollConnection].
- * @param contentPadding the padding applied to the content of this TopAppBar.
+ * @param contentPadding the padding applied to the content of this [TopAppBar].
  */
 @Composable
 public fun TopAppBar(
@@ -7288,7 +7288,7 @@ public fun TopAppBar(
     colors: TopAppBarColors = TopAppBarDefaults.topAppBarColors(),
     scrollBehavior: TopAppBarScrollBehavior? = null,
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 2119–2153)
 
@@ -7336,7 +7336,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-2119-source](
  * container color according to the top app bar scroll state. It does not animate the leading,
  * headline, or trailing colors.
  *
- * @param containerColor the color used for the background of this TopAppBar. Use
+ * @param containerColor the color used for the background of this [TopAppBar]. Use
  *   [Color.Transparent] to have no color.
  * @param scrolledContainerColor the container color when content is scrolled behind it
  * @param navigationIconContentColor the content color used for the navigation icon
@@ -7368,7 +7368,7 @@ public class TopAppBarColors(
     public constructor(
         containerColor: Color,
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-2154-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-2154-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 2189–2223)
 
@@ -7386,8 +7386,8 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-2154-source](
     )
 
     /**
-     * Returns a copy of this TopAppBarColors, optionally overriding some of the values. This uses
-     * the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [TopAppBarColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         containerColor: Color = this.containerColor,
@@ -7408,7 +7408,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-2154-source](
 
     /**
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-2189-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-2189-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 2224–2258)
 
@@ -7462,8 +7462,8 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-2224-source](
 }
 
 /**
- * A BottomAppBarScrollBehavior defines how a bottom app bar should behave when the content under it
- * is scrolled.
+ * A [BottomAppBarScrollBehavior] defines how a bottom app bar should behave when the content under
+ * it is scrolled.
  *
  * @see [BottomAppBarDefaults.exitAlwaysScrollBehavior]
  */
@@ -7488,7 +7488,7 @@ public interface BottomAppBarScrollBehavior {
      * An optional [AnimationSpec] that defines how the bottom app bar snaps to either fully
      * collapsed or fully extended state when a fling or a drag scrolled it into an intermediate
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-2259-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-2259-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 2294–2328)
 
@@ -8599,7 +8599,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-3134-source](
  * ![Center-aligned top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/center-aligned-top-app-bar.png)
  *
- * This CenterAlignedTopAppBar has slots for a title, navigation icon, and actions.
+ * This [CenterAlignedTopAppBar] has slots for a title, navigation icon, and actions.
  *
  * A center aligned top app bar that uses a [TopAppBarScrollBehavior] to customize its nested
  * scrolling behavior when working in conjunction with scrolling content looks like:
@@ -8608,7 +8608,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-3134-source](
  * @param title the title to be displayed in the top app bar
  * @param modifier the [Modifier] to be applied to this top app bar
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-314-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-314-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 3169–3203)
 
@@ -9230,7 +9230,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-36-source](ht
  *
  * Top app bars display information and actions at the top of a screen.
  *
- * This small TopAppBar has slots for a title, subtitle, navigation icon, and actions.
+ * This small [TopAppBar] has slots for a title, subtitle, navigation icon, and actions.
  *
  * ![Small top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/small-top-app-bar.png)
@@ -9246,7 +9246,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-36-source](ht
  * @param title the title to be displayed in the top app bar
  * @param subtitle the subtitle to be displayed in the top app bar
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-384-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-384-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 419–451)
 
@@ -9267,7 +9267,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-384-source](h
  *   applied by this top app bar to set up its height and colors. A scroll behavior is designed to
  *   work in conjunction with a scrolled content to change the top app bar appearance as the content
  *   scrolls. See [TopAppBarScrollBehavior.nestedScrollConnection].
- * @param contentPadding the padding applied to the content of this TopAppBar.
+ * @param contentPadding the padding applied to the content of this [TopAppBar].
  *
  * @material3expressive
  */
@@ -9284,7 +9284,7 @@ public fun TopAppBar(
     colors: TopAppBarColors = TopAppBarDefaults.topAppBarColors(),
     scrollBehavior: TopAppBarScrollBehavior? = null,
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-419-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-419-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 452–486)
 
@@ -9319,12 +9319,12 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-419-source](h
  * ![Medium top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/medium-top-app-bar.png)
  *
- * This MediumTopAppBar has slots for a title, navigation icon, and actions. In its default expanded
- * state, the title is displayed in a second row under the navigation and actions.
+ * This [MediumTopAppBar] has slots for a title, navigation icon, and actions. In its default
+ * expanded state, the title is displayed in a second row under the navigation and actions.
  *
  * A medium top app bar that uses an [ExitUntilCollapsedScrollBehavior] to collapse and expand as
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-452-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-452-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 487–513)
 
@@ -9420,8 +9420,8 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-514-source](h
  * ![Medium top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/medium-top-app-bar.png)
  *
- * (Note: The image above shows the standard MediumTopAppBar layout, which is visually identical to
- * this bar when no subtitle is provided.)
+ * (Note: The image above shows the standard [MediumTopAppBar] layout, which is visually identical
+ * to this bar when no subtitle is provided.)
  *
  * This `MediumFlexibleTopAppBar` has slots for a title, subtitle, navigation icon, and actions. In
  * its default expanded state, the title and subtitle are displayed in a second row under the
@@ -9436,7 +9436,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-514-source](h
  *
  * @sample androidx.compose.material3.samples.MediumFlexibleTopAppBarWithSubtitleAndCenterAligned
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-549-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-549-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 584–609)
 
@@ -9545,13 +9545,13 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-610-source](h
  * ![Large top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/large-top-app-bar.png)
  *
- * This LargeTopAppBar has slots for a title, navigation icon, and actions. In its default expanded
+ * This [LargeTopAppBar] has slots for a title, navigation icon, and actions. In its default
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-645-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-645-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 680–707)
 
- * state, the title is displayed in a second row under the navigation and actions.
+ * expanded state, the title is displayed in a second row under the navigation and actions.
  *
  * A large top app bar that uses an [ExitUntilCollapsedScrollBehavior] to collapse and expand as
  * content is scrolled looks like:
@@ -9580,7 +9580,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-645-source](h
  * @param scrollBehavior a [TopAppBarScrollBehavior] which holds various offset values that will be
  *   applied by this top app bar to set up its height and colors. A scroll behavior is designed to
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-680-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-680-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 708–742)
 
@@ -9686,7 +9686,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-71-source](ht
  * ![Large top app bar
  * image](https://developer.android.com/images/reference/androidx/compose/material3/large-top-app-bar.png)
  *
- * (Note: The image above shows the standard LargeTopAppBar layout, which is visually identical to
+ * (Note: The image above shows the standard [LargeTopAppBar] layout, which is visually identical to
  * this bar when no subtitle is provided.)
  *
  * This `LargeFlexibleTopAppBar` has slots for a title, subtitle, navigation icon, and actions. In
@@ -9700,7 +9700,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-71-source](ht
  *
  * A large flexible top app bar with a centered title and subtitle looks like:
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-743-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-743-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 778–804)
 
@@ -9816,8 +9816,8 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-840-source](h
 
 ## androidx.compose.material3 AppBar.kt source (lines 875–903)
 
- * (Note: The image above shows the standard MediumTopAppBar layout, which is visually identical to
- * this bar when no subtitle is provided.)
+ * (Note: The image above shows the standard [MediumTopAppBar] layout, which is visually identical
+ * to this bar when no subtitle is provided.)
  *
  * This two-rows top app bar has slots for titles and subtitles, navigation icon, and actions. In
  * its default expanded state, the expanded title and subtitle are displayed in a second row under
@@ -9846,7 +9846,7 @@ Sources: [live-androidx-material3-material3-material3-appbar-lines-840-source](h
  *   a small-app-bar style when `expanded` is `false`), and you may override them on the provided
  *   component or by wrapping it with a composition local.
 
-Sources: [live-androidx-material3-material3-material3-appbar-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
+Sources: [live-androidx-material3-material3-material3-appbar-lines-875-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt)
 
 ## androidx.compose.material3 AppBar.kt source (lines 904–928)
 

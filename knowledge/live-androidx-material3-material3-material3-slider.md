@@ -3287,12 +3287,12 @@ sources:
        *   default implementation that follows Material specifications.
   - id: live-androidx-material3-material3-material3-slider-lines-3286-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 3286
     endLine: 3320
-    sha256: dacba09bdf7b1653bd9fde75ab866712b344fd81efe791c4a52c144147681f9a
+    sha256: ed0245987f8597a85f480a25086a5cc97813f7ccb21c28e79177653a2a802cf6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
        */
@@ -3311,8 +3311,8 @@ sources:
       ) {
 
           /**
-           * Returns a copy of this SelectableChipColors, optionally overriding some of the values. This
-           * uses the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [SliderColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               thumbColor: Color = this.thumbColor,
@@ -4627,12 +4627,12 @@ sources:
                       colors = colors,
   - id: live-androidx-material3-material3-material3-slider-lines-665-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
-    revision: 2f114e53e43d9e3a141b2b86fee685db2f8d7e0a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt
     startLine: 665
     endLine: 699
-    sha256: 90392295bbf43d73d77900ecc0b3cfd4cfb96c872191027dd4f76556a8ce739f
+    sha256: 0d1282102a768f2f21b1c1fa42e3e12a26f1a6984be9d45bead6545d07a1b357
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                       enabled = enabled,
@@ -4662,10 +4662,10 @@ sources:
        *
        * The two values are still bounded by the value range but they also cannot cross each other.
        *
-       * It uses the provided startThumb for the slider's start thumb and endThumb for the slider's end
-       * thumb. It also uses the provided track for the slider's track. If nothing is passed for these
-       * parameters, it will use [SliderDefaults.Thumb] and [SliderDefaults.Track] for the thumbs and
-       * track.
+       * It uses the provided [startThumb] for the slider's start thumb and [endThumb] for the slider's
+       * end thumb. It also uses the provided [track] for the slider's track. If nothing is passed for
+       * these parameters, it will use [SliderDefaults.Thumb] and [SliderDefaults.Track] for the thumbs
+       * and track.
        *
        * Use continuous Range Sliders to allow users to make meaningful selections that don’t require
        * specific values:
@@ -9262,8 +9262,8 @@ public class SliderColors(
 ) {
 
     /**
-     * Returns a copy of this SelectableChipColors, optionally overriding some of the values. This
-     * uses the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [SliderColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         thumbColor: Color = this.thumbColor,
@@ -9282,7 +9282,7 @@ public class SliderColors(
             activeTrackColor.takeOrElse { this.activeTrackColor },
             activeTickColor.takeOrElse { this.activeTickColor },
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-3286-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-3286-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 3321–3355)
 
@@ -10466,16 +10466,16 @@ Sources: [live-androidx-material3-material3-material3-slider-lines-630-source](h
  *
  * The two values are still bounded by the value range but they also cannot cross each other.
  *
- * It uses the provided startThumb for the slider's start thumb and endThumb for the slider's end
- * thumb. It also uses the provided track for the slider's track. If nothing is passed for these
- * parameters, it will use [SliderDefaults.Thumb] and [SliderDefaults.Track] for the thumbs and
- * track.
+ * It uses the provided [startThumb] for the slider's start thumb and [endThumb] for the slider's
+ * end thumb. It also uses the provided [track] for the slider's track. If nothing is passed for
+ * these parameters, it will use [SliderDefaults.Thumb] and [SliderDefaults.Track] for the thumbs
+ * and track.
  *
  * Use continuous Range Sliders to allow users to make meaningful selections that don’t require
  * specific values:
  *
 
-Sources: [live-androidx-material3-material3-material3-slider-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/2f114e53e43d9e3a141b2b86fee685db2f8d7e0a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
+Sources: [live-androidx-material3-material3-material3-slider-lines-665-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Slider.kt)
 
 ## androidx.compose.material3 Slider.kt source (lines 700–731)
 

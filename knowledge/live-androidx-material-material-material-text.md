@@ -453,12 +453,12 @@ sources:
        *   this will be [LocalContentColor].
   - id: live-androidx-material-material-material-text-lines-376-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
     startLine: 376
     endLine: 410
-    sha256: ff7d4d7808957a07cacc107a7091ac3a314f732de02bc3a82fc6e70ddf25f398
+    sha256: 54a42729ac165bbe5e51193c6ab9e696808ade7ca69360b5d2ee292ee544dadf
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           textDecoration: TextDecoration? = null,
@@ -494,19 +494,19 @@ sources:
       }
 
       /**
-       * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
-       * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
+       * `CompositionLocal` containing the preferred [TextStyle] that will be used by [Text] components by
+       * default. To set the value for this `CompositionLocal`, see [ProvideTextStyle] which will merge
   - id: live-androidx-material-material-material-text-lines-411-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
-    revision: 1808193f1efccc5ac3cb81019749770a45d19474
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt
     startLine: 411
     endLine: 445
-    sha256: b86d5d6c083fcc980d134dcaf49a998e6ebbb8d8fbf9795bf4b08308b37014f1
+    sha256: b3dfb02434554802dceac6b5e8db0da7a4d7cf91943ed4a4500e469011717643
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
-       * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
+       * any missing [TextStyle] properties with the existing [TextStyle] set in this `CompositionLocal`.
        *
        * @see ProvideTextStyle
        */
@@ -1198,14 +1198,14 @@ Sources: [live-androidx-material-material-material-text-lines-36-source](https:/
 }
 
 /**
- * CompositionLocal containing the preferred [TextStyle] that will be used by [Text] components by
- * default. To set the value for this CompositionLocal, see [ProvideTextStyle] which will merge any
+ * `CompositionLocal` containing the preferred [TextStyle] that will be used by [Text] components by
+ * default. To set the value for this `CompositionLocal`, see [ProvideTextStyle] which will merge
 
-Sources: [live-androidx-material-material-material-text-lines-376-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+Sources: [live-androidx-material-material-material-text-lines-376-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
 
 ## androidx.compose.material Text.kt source (lines 411–445)
 
- * missing [TextStyle] properties with the existing [TextStyle] set in this CompositionLocal.
+ * any missing [TextStyle] properties with the existing [TextStyle] set in this `CompositionLocal`.
  *
  * @see ProvideTextStyle
  */
@@ -1241,7 +1241,7 @@ public fun ProvideTextStyle(value: TextStyle, content: @Composable () -> Unit) {
 }
 
 
-Sources: [live-androidx-material-material-material-text-lines-411-source](https://android.googlesource.com/platform/frameworks/support/+/1808193f1efccc5ac3cb81019749770a45d19474/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
+Sources: [live-androidx-material-material-material-text-lines-411-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material/material/src/commonMain/kotlin/androidx/compose/material/Text.kt)
 
 ## androidx.compose.material Text.kt source (lines 446–470)
 

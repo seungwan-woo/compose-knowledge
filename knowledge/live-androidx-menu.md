@@ -53,12 +53,12 @@ sources:
       import androidx.compose.foundation.interaction.MutableInteractionSource
   - id: live-androidx-menu-lines-1016-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1016
     endLine: 1050
-    sha256: 40c72d15ccc33461b47d772a7ceac1eae6b4cfafd05c029080a8382493afb055
+    sha256: 3bf341517a9e3cb05eece7082946f10f6bc9e1d0a4abd9b18fa4bb38d0e7f444
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               disabledTextColor: Color,
@@ -83,7 +83,7 @@ sources:
 
           /**
            * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-           * the Color.Unspecified to mean “use the value from the source”
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           @JvmName("copy-tNS2XkQ")
           @Deprecated("Maintained for binary compatibility.", level = DeprecationLevel.HIDDEN)
@@ -98,12 +98,12 @@ sources:
               copy(
   - id: live-androidx-menu-lines-1051-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1051
     endLine: 1085
-    sha256: faa84de6c996b3f127e4dfb1b78eaaf62d2fe3082ae17b08cf49922339cdf1e2
+    sha256: 849c679417ba872028816bfb2bf7409b1c92ff238f6177e722a7b43158c27771
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   textColor = textColor,
@@ -115,8 +115,8 @@ sources:
               )
 
           /**
-           * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-           * the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [MenuItemColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           @JvmName("copyNew")
           public fun copy(
@@ -188,19 +188,19 @@ sources:
        * @sample androidx.compose.material3.samples.MenuSample
   - id: live-androidx-menu-lines-1086-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1086
     endLine: 1120
-    sha256: ca56f2f571622e0618637f055b76b7567e723f79d84ab607eaaa99358a21a126
+    sha256: 589221ff22a573365cdb814dde0b0a7040a9405913c6f1b952b5a8cf35cd9f56
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
               )
 
           /**
            * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-           * the Color.Unspecified to mean “use the value from the source”
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           @JvmName("copySelectable")
           @Deprecated(
@@ -592,12 +592,12 @@ sources:
               result = 31 * result + disabledTrailingContentColor.hashCode()
   - id: live-androidx-menu-lines-1401-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1401
     endLine: 1435
-    sha256: 791e8122d8af9deea70448d6ad5fe00486bb41346668ee95be3aed61d138bc69
+    sha256: 68b6c1c642f4c4f0d6a2568a2b493714d885c7607f3d362ae5806e8b20948134
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
               result = 31 * result + selectedTextColor.hashCode()
@@ -616,7 +616,7 @@ sources:
        */
       @Immutable
       public class MenuItemShapes(public val shape: Shape, public val selectedShape: Shape) {
-          /** Returns a copy of this MenuItemShapes, optionally overriding some of the values. */
+          /** Returns a copy of this [MenuItemShapes], optionally overriding some of the values. */
           public fun copy(
               shape: Shape? = this.shape,
               selectedShape: Shape? = this.selectedShape,
@@ -681,12 +681,12 @@ sources:
           border: BorderStroke? = null,
   - id: live-androidx-menu-lines-1436-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
-    revision: d319c55594ff1604ca85a1e85cb608a26c34c792
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt
     startLine: 1436
     endLine: 1470
-    sha256: 4d61e4d9fa605b86b7c29e6d78d73b849304f2f273ce4f75c8bfe1e4f13d1b4c
+    sha256: 593830f6b02d1678520a77d83a15f6829d739ae3a71b19956600d8d8794b9b5d
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
           override fun hashCode(): Int {
@@ -705,7 +705,7 @@ sources:
        */
       @Immutable
       public class MenuGroupShapes(public val shape: Shape, public val inactiveShape: Shape) {
-          /** Returns a copy of this MenuGroupShapes, optionally overriding some of the values. */
+          /** Returns a copy of this [MenuGroupShapes], optionally overriding some of the values. */
           public fun copy(
               shape: Shape? = this.shape,
               inactiveShape: Shape? = this.inactiveShape,
@@ -3877,7 +3877,7 @@ Sources: [live-androidx-menu-lines-1-source](https://android.googlesource.com/pl
 
     /**
      * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-     * the Color.Unspecified to mean “use the value from the source”
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     @JvmName("copy-tNS2XkQ")
     @Deprecated("Maintained for binary compatibility.", level = DeprecationLevel.HIDDEN)
@@ -3891,7 +3891,7 @@ Sources: [live-androidx-menu-lines-1-source](https://android.googlesource.com/pl
     ): MenuItemColors =
         copy(
 
-Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1051–1085)
 
@@ -3904,8 +3904,8 @@ Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com
         )
 
     /**
-     * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-     * the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [MenuItemColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     @JvmName("copyNew")
     public fun copy(
@@ -3931,7 +3931,7 @@ Sources: [live-androidx-menu-lines-1016-source](https://android.googlesource.com
             disabledContainerColor =
                 disabledContainerColor.takeOrElse { this.disabledContainerColor },
 
-Sources: [live-androidx-menu-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1051-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 106–140)
 
@@ -3979,7 +3979,7 @@ Sources: [live-androidx-menu-lines-106-source](https://android.googlesource.com/
 
     /**
      * Returns a copy of this MenuItemColors, optionally overriding some of the values. This uses
-     * the Color.Unspecified to mean “use the value from the source”
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     @JvmName("copySelectable")
     @Deprecated(
@@ -4011,7 +4011,7 @@ Sources: [live-androidx-menu-lines-106-source](https://android.googlesource.com/
         )
 
 
-Sources: [live-androidx-menu-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1086-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1121–1155)
 
@@ -4351,7 +4351,7 @@ Sources: [live-androidx-menu-lines-1366-source](https://android.googlesource.com
  */
 @Immutable
 public class MenuItemShapes(public val shape: Shape, public val selectedShape: Shape) {
-    /** Returns a copy of this MenuItemShapes, optionally overriding some of the values. */
+    /** Returns a copy of this [MenuItemShapes], optionally overriding some of the values. */
     public fun copy(
         shape: Shape? = this.shape,
         selectedShape: Shape? = this.selectedShape,
@@ -4371,7 +4371,7 @@ public class MenuItemShapes(public val shape: Shape, public val selectedShape: S
     }
 
 
-Sources: [live-androidx-menu-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1401-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 141–175)
 
@@ -4431,7 +4431,7 @@ Sources: [live-androidx-menu-lines-141-source](https://android.googlesource.com/
  */
 @Immutable
 public class MenuGroupShapes(public val shape: Shape, public val inactiveShape: Shape) {
-    /** Returns a copy of this MenuGroupShapes, optionally overriding some of the values. */
+    /** Returns a copy of this [MenuGroupShapes], optionally overriding some of the values. */
     public fun copy(
         shape: Shape? = this.shape,
         inactiveShape: Shape? = this.inactiveShape,
@@ -4451,7 +4451,7 @@ public class MenuGroupShapes(public val shape: Shape, public val inactiveShape: 
     }
 
 
-Sources: [live-androidx-menu-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/d319c55594ff1604ca85a1e85cb608a26c34c792/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
+Sources: [live-androidx-menu-lines-1436-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Menu.kt)
 
 ## Material 3 Menu source (lines 1471–1505)
 

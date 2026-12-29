@@ -754,20 +754,21 @@ sources:
       private fun surfaceColorAtElevation(color: Color, elevation: Dp): Color =
   - id: live-androidx-material3-material3-material3-surface-lines-612-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt
     startLine: 612
-    endLine: 621
-    sha256: 03ac068c67b3ebefeee211bb520c0ddac5715ea9dee08bd30b432ee810ed0446
+    endLine: 622
+    sha256: ea0a70cc1e9865aa9a0a75de7b256b08ed74918b0541ab9c15bdaba772de43e6
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
           MaterialTheme.colorScheme.applyTonalElevation(color, elevation)
 
       /**
-       * CompositionLocal containing the current absolute elevation provided by [Surface] components. This
-       * absolute elevation is a sum of all the previous elevations. Absolute elevation is only used for
-       * calculating surface tonal colors, and is *not* used for drawing the shadow in a [Surface].
+       * [androidx.compose.runtime.CompositionLocal] containing the current absolute elevation provided by
+       * [Surface] components. This absolute elevation is a sum of all the previous elevations. Absolute
+       * elevation is only used for calculating surface tonal colors, and is *not* used for drawing the
+       * shadow in a [Surface].
        */
       // TODO(b/179787782): Add sample after catalog app lands in aosp.
       public val LocalAbsoluteTonalElevation: ProvidableCompositionLocal<Dp> = compositionLocalOf { 0.dp }
@@ -993,7 +994,7 @@ compose:
         - live-androidx-material3-material3-material3-surface-lines-577-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-surface-lines-612
-      title: androidx.compose.material3 Surface.kt source (lines 612–621)
+      title: androidx.compose.material3 Surface.kt source (lines 612–622)
       aliases:
         - androidx.compose.material3.Surface
         - androidx.compose.material3.LocalAbsoluteTonalElevation
@@ -1680,20 +1681,21 @@ private fun surfaceColorAtElevation(color: Color, elevation: Dp): Color =
 
 Sources: [live-androidx-material3-material3-material3-surface-lines-577-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt)
 
-## androidx.compose.material3 Surface.kt source (lines 612–621)
+## androidx.compose.material3 Surface.kt source (lines 612–622)
 
     MaterialTheme.colorScheme.applyTonalElevation(color, elevation)
 
 /**
- * CompositionLocal containing the current absolute elevation provided by [Surface] components. This
- * absolute elevation is a sum of all the previous elevations. Absolute elevation is only used for
- * calculating surface tonal colors, and is *not* used for drawing the shadow in a [Surface].
+ * [androidx.compose.runtime.CompositionLocal] containing the current absolute elevation provided by
+ * [Surface] components. This absolute elevation is a sum of all the previous elevations. Absolute
+ * elevation is only used for calculating surface tonal colors, and is *not* used for drawing the
+ * shadow in a [Surface].
  */
 // TODO(b/179787782): Add sample after catalog app lands in aosp.
 public val LocalAbsoluteTonalElevation: ProvidableCompositionLocal<Dp> = compositionLocalOf { 0.dp }
 
 
-Sources: [live-androidx-material3-material3-material3-surface-lines-612-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt)
+Sources: [live-androidx-material3-material3-material3-surface-lines-612-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Surface.kt)
 
 ## androidx.compose.material3 Surface.kt source (lines 71–105)
 

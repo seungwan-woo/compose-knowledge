@@ -98,12 +98,12 @@ sources:
           /**
   - id: live-androidx-material3-material3-material3-button-lines-1045-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
     startLine: 1045
     endLine: 1079
-    sha256: 795a2d6a708f0cd7ff5bd6f79ec1f15fc69e9a89ec6735e2820db8da79453941
+    sha256: 1574471ef49b81919b97d29a230c46eb6b6b678153ba3a1656757900ad4b6838
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
            * The default content padding used by [TextButton] that contains an [Icon].
@@ -121,13 +121,13 @@ sources:
 
           /**
            * The default min width applied for small buttons. Note that you can override it by applying
-           * Modifier.widthIn directly on the button composable.
+           * [androidx.compose.foundation.layout.widthIn] directly on the button composable.
            */
           public val MinWidth: Dp = 58.dp
 
           /**
            * The default min height applied for small buttons. Note that you can override it by applying
-           * Modifier.heightIn directly on the button composable.
+           * [androidx.compose.foundation.layout.heightIn] directly on the button composable.
            */
           public val MinHeight: Dp
               get() =
@@ -278,12 +278,12 @@ sources:
           /** Pressed shape for extra large buttons. */
   - id: live-androidx-material3-material3-material3-button-lines-1150-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
     startLine: 1150
     endLine: 1184
-    sha256: 1ee36bb5a7617396e5f64a4f925e620f611ed1a7e5f674d54a9b495d4dcc8082
+    sha256: ee1a6acf00a6800a70fa79322d1d34e31514d25603b7cbe9188896002f863125
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           public val extraLargePressedShape: Shape
@@ -316,7 +316,7 @@ sources:
           @Composable public fun shapes(): ButtonShapes = MaterialTheme.shapes.defaultButtonShapes
 
           /**
-           * Creates a [ButtonShapes] that represents the default shape and pressedShape used in a
+           * Creates a [ButtonShapes] that represents the default shape and [pressedShape] used in a
            * [Button] and its variants.
            *
            * @param shape the unchecked shape for [ButtonShapes]
@@ -862,12 +862,12 @@ sources:
                       shapes(shape = shape, pressedShape = extraSmallPressedShape)
   - id: live-androidx-material3-material3-material3-button-lines-1570-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
     startLine: 1570
     endLine: 1604
-    sha256: f3c5f4c29e47f3d82715844917a7bc6e20e00e4e0510da13a084a56e321502ca
+    sha256: 9ad802af771bf13572d0c6bd7391cf23e92b6ed6963680319819eb0ba461984c
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
                   buttonHeight <= (smallHeight + mediumHeight) / 2 -> shapes()
@@ -882,11 +882,11 @@ sources:
           /**
            * Recommended [PaddingValues] for a provided button height.
            *
-           * The returned content padding is based on the ButtonDefaults.<Size>ContainerHeight (or
-           * ButtonDefaults.MinHeight for a small button) height values and is not directly interpolated
-           * from the provided buttonHeight (e.g. any buttonHeight equal or bigger than
-           * ButtonDefaults.MinHeight and smaller than ButtonDefaults.MediumContainerHeight will return
-           * the same small content padding).
+           * The returned content padding is based on the `ButtonDefaults.<Size>ContainerHeight` (or
+           * [ButtonDefaults.MinHeight] for a small button) height values and is not directly interpolated
+           * from the provided [buttonHeight] (e.g. any [buttonHeight] equal or bigger than
+           * [ButtonDefaults.MinHeight] and smaller than [ButtonDefaults.MediumContainerHeight] will
+           * return the same small content padding).
            *
            * @param buttonHeight The height of the button
            * @param hasStartIcon Whether the button has a leading icon
@@ -1222,12 +1222,12 @@ sources:
           }
   - id: live-androidx-material3-material3-material3-button-lines-1815-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
     startLine: 1815
     endLine: 1849
-    sha256: e5aa4289902131d5f048f4619129be8f16e5ab2509bca8d84f454c66fb807757
+    sha256: a7d9407523be46d487affb2a369ce30d296d50e29858f966cb9953fbde512637
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |-
       }
@@ -1253,8 +1253,8 @@ sources:
           public val disabledContentColor: Color,
       ) {
           /**
-           * Returns a copy of this ButtonColors, optionally overriding some of the values. This uses the
-           * Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [ButtonColors], optionally overriding some of the values. This uses
+           * the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               containerColor: Color = this.containerColor,
@@ -1312,12 +1312,12 @@ sources:
           override fun hashCode(): Int {
   - id: live-androidx-material3-material3-material3-button-lines-1885-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
-    revision: 4f62eee6bfdd6515cc005c0006087f9aa807a549
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt
     startLine: 1885
     endLine: 1919
-    sha256: bf32558290427c6b536449702f181c7854a99b9fc86864e9c505ff0d463fbeeb
+    sha256: 9d35190cdf24a55c4d9d0b3e88985d58d3d80ee5a365b26d9de60e85ae0e1aa0
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
               var result = containerColor.hashCode()
@@ -1337,7 +1337,7 @@ sources:
        */
       @Immutable
       public class ButtonShapes(public val shape: Shape, public val pressedShape: Shape) {
-          /** Returns a copy of this ButtonShapes, optionally overriding some of the values. */
+          /** Returns a copy of this [ButtonShapes], optionally overriding some of the values. */
           public fun copy(
               shape: Shape? = this.shape,
               pressedShape: Shape? = this.pressedShape,
@@ -3328,13 +3328,13 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1010-source](
 
     /**
      * The default min width applied for small buttons. Note that you can override it by applying
-     * Modifier.widthIn directly on the button composable.
+     * [androidx.compose.foundation.layout.widthIn] directly on the button composable.
      */
     public val MinWidth: Dp = 58.dp
 
     /**
      * The default min height applied for small buttons. Note that you can override it by applying
-     * Modifier.heightIn directly on the button composable.
+     * [androidx.compose.foundation.layout.heightIn] directly on the button composable.
      */
     public val MinHeight: Dp
         get() =
@@ -3349,7 +3349,7 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1010-source](
 
     /** The default height for a medium button container. */
 
-Sources: [live-androidx-material3-material3-material3-button-lines-1045-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
+Sources: [live-androidx-material3-material3-material3-button-lines-1045-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
 
 ## androidx.compose.material3 Button.kt source (lines 106–140)
 
@@ -3503,13 +3503,13 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1115-source](
     @Composable public fun shapes(): ButtonShapes = MaterialTheme.shapes.defaultButtonShapes
 
     /**
-     * Creates a [ButtonShapes] that represents the default shape and pressedShape used in a
+     * Creates a [ButtonShapes] that represents the default shape and [pressedShape] used in a
      * [Button] and its variants.
      *
      * @param shape the unchecked shape for [ButtonShapes]
      * @param pressedShape the unchecked shape for [ButtonShapes]
 
-Sources: [live-androidx-material3-material3-material3-button-lines-1150-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
+Sources: [live-androidx-material3-material3-material3-button-lines-1150-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
 
 ## androidx.compose.material3 Button.kt source (lines 1185–1219)
 
@@ -4005,11 +4005,11 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1535-source](
     /**
      * Recommended [PaddingValues] for a provided button height.
      *
-     * The returned content padding is based on the ButtonDefaults.<Size>ContainerHeight (or
-     * ButtonDefaults.MinHeight for a small button) height values and is not directly interpolated
-     * from the provided buttonHeight (e.g. any buttonHeight equal or bigger than
-     * ButtonDefaults.MinHeight and smaller than ButtonDefaults.MediumContainerHeight will return
-     * the same small content padding).
+     * The returned content padding is based on the `ButtonDefaults.<Size>ContainerHeight` (or
+     * [ButtonDefaults.MinHeight] for a small button) height values and is not directly interpolated
+     * from the provided [buttonHeight] (e.g. any [buttonHeight] equal or bigger than
+     * [ButtonDefaults.MinHeight] and smaller than [ButtonDefaults.MediumContainerHeight] will
+     * return the same small content padding).
      *
      * @param buttonHeight The height of the button
      * @param hasStartIcon Whether the button has a leading icon
@@ -4029,7 +4029,7 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1535-source](
             buttonHeight < mediumHeight -> getSmallContentPadding(hasStartIcon, hasEndIcon)
             buttonHeight < largeHeight -> getMediumContentPadding(hasStartIcon, hasEndIcon)
 
-Sources: [live-androidx-material3-material3-material3-button-lines-1570-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
+Sources: [live-androidx-material3-material3-material3-button-lines-1570-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
 
 ## androidx.compose.material3 Button.kt source (lines 1605–1639)
 
@@ -4336,8 +4336,8 @@ public constructor(
     public val disabledContentColor: Color,
 ) {
     /**
-     * Returns a copy of this ButtonColors, optionally overriding some of the values. This uses the
-     * Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [ButtonColors], optionally overriding some of the values. This uses
+     * the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         containerColor: Color = this.containerColor,
@@ -4349,7 +4349,7 @@ public constructor(
             containerColor.takeOrElse { this.containerColor },
             contentColor.takeOrElse { this.contentColor },
 
-Sources: [live-androidx-material3-material3-material3-button-lines-1815-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
+Sources: [live-androidx-material3-material3-material3-button-lines-1815-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
 
 ## androidx.compose.material3 Button.kt source (lines 1850–1884)
 
@@ -4410,7 +4410,7 @@ Sources: [live-androidx-material3-material3-material3-button-lines-1850-source](
  */
 @Immutable
 public class ButtonShapes(public val shape: Shape, public val pressedShape: Shape) {
-    /** Returns a copy of this ButtonShapes, optionally overriding some of the values. */
+    /** Returns a copy of this [ButtonShapes], optionally overriding some of the values. */
     public fun copy(
         shape: Shape? = this.shape,
         pressedShape: Shape? = this.pressedShape,
@@ -4429,7 +4429,7 @@ public class ButtonShapes(public val shape: Shape, public val pressedShape: Shap
         if (shape != other.shape) return false
         if (pressedShape != other.pressedShape) return false
 
-Sources: [live-androidx-material3-material3-material3-button-lines-1885-source](https://android.googlesource.com/platform/frameworks/support/+/4f62eee6bfdd6515cc005c0006087f9aa807a549/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
+Sources: [live-androidx-material3-material3-material3-button-lines-1885-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/Button.kt)
 
 ## androidx.compose.material3 Button.kt source (lines 1920–1954)
 

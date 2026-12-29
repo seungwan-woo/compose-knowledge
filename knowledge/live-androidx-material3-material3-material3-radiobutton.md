@@ -143,20 +143,21 @@ sources:
            *
   - id: live-androidx-material3-material3-material3-radiobutton-lines-176-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
     startLine: 176
     endLine: 210
-    sha256: 13101ebab779674cfb1da97d96288d763ca5fb54f80c9860911e8635c8761967
+    sha256: 7f450afdd0e32c7cecb58f75e63a880f4d413e33b3170d370ddddf560c95f532
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
-           * @param selectedColor the color to use for the RadioButton when selected and enabled.
-           * @param unselectedColor the color to use for the RadioButton when unselected and enabled.
-           * @param disabledSelectedColor the color to use for the RadioButton when disabled and selected.
-           * @param disabledUnselectedColor the color to use for the RadioButton when disabled and not
+           * @param selectedColor the color to use for the [RadioButton] when selected and enabled.
+           * @param unselectedColor the color to use for the [RadioButton] when unselected and enabled.
+           * @param disabledSelectedColor the color to use for the [RadioButton] when disabled and
            *   selected.
-           * @return the resulting [RadioButtonColors] used for the RadioButton
+           * @param disabledUnselectedColor the color to use for the [RadioButton] when disabled and not
+           *   selected.
+           * @return the resulting [RadioButtonColors] used for the [RadioButton]
            */
           @Composable
           public fun colors(
@@ -185,27 +186,27 @@ sources:
                                   fromToken(RadioButtonTokens.DisabledUnselectedIconColor)
                                       .copy(alpha = RadioButtonTokens.DisabledUnselectedIconOpacity),
                           )
-                          .also { defaultRadioButtonColorsCached = it }
   - id: live-androidx-material3-material3-material3-radiobutton-lines-211-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
     startLine: 211
     endLine: 245
-    sha256: fcb9c6e72bee924b8f58dae25ed7a4aefe4c5dd8fa774c21bb13dd0b83c40f64
+    sha256: dc1e2ab4f13ecfcabfc2d35c5b87d69cc4b994e8c4def6a99e89b18906dfaa41
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                          .also { defaultRadioButtonColorsCached = it }
               }
       }
 
       /**
        * Represents the color used by a [RadioButton] in different states.
        *
-       * @param selectedColor the color to use for the RadioButton when selected and enabled.
-       * @param unselectedColor the color to use for the RadioButton when unselected and enabled.
-       * @param disabledSelectedColor the color to use for the RadioButton when disabled and selected.
-       * @param disabledUnselectedColor the color to use for the RadioButton when disabled and not
+       * @param selectedColor the color to use for the [RadioButton] when selected and enabled.
+       * @param unselectedColor the color to use for the [RadioButton] when unselected and enabled.
+       * @param disabledSelectedColor the color to use for the [RadioButton] when disabled and selected.
+       * @param disabledUnselectedColor the color to use for the [RadioButton] when disabled and not
        *   selected.
        * @constructor create an instance with arbitrary colors. See [RadioButtonDefaults.colors] for the
        *   default implementation that follows Material specifications.
@@ -219,8 +220,8 @@ sources:
           public val disabledUnselectedColor: Color,
       ) {
           /**
-           * Returns a copy of this SelectableChipColors, optionally overriding some of the values. This
-           * uses the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [RadioButtonColors], optionally overriding some of the values. This
+           * uses the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               selectedColor: Color = this.selectedColor,
@@ -230,17 +231,17 @@ sources:
           ): RadioButtonColors =
               RadioButtonColors(
                   selectedColor.takeOrElse { this.selectedColor },
-                  unselectedColor.takeOrElse { this.unselectedColor },
   - id: live-androidx-material3-material3-material3-radiobutton-lines-246-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
     startLine: 246
     endLine: 280
-    sha256: 8495d87940787679201307545aeef8b5029a514d9eb10b58430a5ab48e60424c
+    sha256: a8a9dcd9c52f87443a85d28d60b18a8f3159780256f224f7c9c678f62254577a
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
+                  unselectedColor.takeOrElse { this.unselectedColor },
                   disabledSelectedColor.takeOrElse { this.disabledSelectedColor },
                   disabledUnselectedColor.takeOrElse { this.disabledUnselectedColor },
               )
@@ -275,17 +276,17 @@ sources:
           override fun hashCode(): Int {
               var result = selectedColor.hashCode()
               result = 31 * result + unselectedColor.hashCode()
-              result = 31 * result + disabledSelectedColor.hashCode()
   - id: live-androidx-material3-material3-material3-radiobutton-lines-281-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt
     startLine: 281
-    endLine: 292
-    sha256: bb207e77d3f670cec663a4c08d31b60a53caae5dbdfa8de94cd44dec9e9bad5e
+    endLine: 293
+    sha256: 27b93f8c7d028fdf0601b5056b45081fa3dfbbdad7a3a387fec710f02af81573
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2
+              result = 31 * result + disabledSelectedColor.hashCode()
               result = 31 * result + disabledUnselectedColor.hashCode()
               return result
           }
@@ -458,7 +459,7 @@ compose:
         - live-androidx-material3-material3-material3-radiobutton-lines-246-source
       relatedIds: []
     - id: live-androidx-material3-material3-material3-radiobutton-lines-281
-      title: androidx.compose.material3 RadioButton.kt source (lines 281–292)
+      title: androidx.compose.material3 RadioButton.kt source (lines 281–293)
       aliases: []
       requires:
         - artifact: androidx.compose.material3:material3
@@ -618,12 +619,13 @@ Sources: [live-androidx-material3-material3-material3-radiobutton-lines-141-sour
 
 ## androidx.compose.material3 RadioButton.kt source (lines 176–210)
 
-     * @param selectedColor the color to use for the RadioButton when selected and enabled.
-     * @param unselectedColor the color to use for the RadioButton when unselected and enabled.
-     * @param disabledSelectedColor the color to use for the RadioButton when disabled and selected.
-     * @param disabledUnselectedColor the color to use for the RadioButton when disabled and not
+     * @param selectedColor the color to use for the [RadioButton] when selected and enabled.
+     * @param unselectedColor the color to use for the [RadioButton] when unselected and enabled.
+     * @param disabledSelectedColor the color to use for the [RadioButton] when disabled and
      *   selected.
-     * @return the resulting [RadioButtonColors] used for the RadioButton
+     * @param disabledUnselectedColor the color to use for the [RadioButton] when disabled and not
+     *   selected.
+     * @return the resulting [RadioButtonColors] used for the [RadioButton]
      */
     @Composable
     public fun colors(
@@ -652,22 +654,22 @@ Sources: [live-androidx-material3-material3-material3-radiobutton-lines-141-sour
                             fromToken(RadioButtonTokens.DisabledUnselectedIconColor)
                                 .copy(alpha = RadioButtonTokens.DisabledUnselectedIconOpacity),
                     )
-                    .also { defaultRadioButtonColorsCached = it }
 
-Sources: [live-androidx-material3-material3-material3-radiobutton-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
+Sources: [live-androidx-material3-material3-material3-radiobutton-lines-176-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
 
 ## androidx.compose.material3 RadioButton.kt source (lines 211–245)
 
+                    .also { defaultRadioButtonColorsCached = it }
         }
 }
 
 /**
  * Represents the color used by a [RadioButton] in different states.
  *
- * @param selectedColor the color to use for the RadioButton when selected and enabled.
- * @param unselectedColor the color to use for the RadioButton when unselected and enabled.
- * @param disabledSelectedColor the color to use for the RadioButton when disabled and selected.
- * @param disabledUnselectedColor the color to use for the RadioButton when disabled and not
+ * @param selectedColor the color to use for the [RadioButton] when selected and enabled.
+ * @param unselectedColor the color to use for the [RadioButton] when unselected and enabled.
+ * @param disabledSelectedColor the color to use for the [RadioButton] when disabled and selected.
+ * @param disabledUnselectedColor the color to use for the [RadioButton] when disabled and not
  *   selected.
  * @constructor create an instance with arbitrary colors. See [RadioButtonDefaults.colors] for the
  *   default implementation that follows Material specifications.
@@ -681,8 +683,8 @@ public constructor(
     public val disabledUnselectedColor: Color,
 ) {
     /**
-     * Returns a copy of this SelectableChipColors, optionally overriding some of the values. This
-     * uses the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [RadioButtonColors], optionally overriding some of the values. This
+     * uses the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         selectedColor: Color = this.selectedColor,
@@ -692,12 +694,12 @@ public constructor(
     ): RadioButtonColors =
         RadioButtonColors(
             selectedColor.takeOrElse { this.selectedColor },
-            unselectedColor.takeOrElse { this.unselectedColor },
 
-Sources: [live-androidx-material3-material3-material3-radiobutton-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
+Sources: [live-androidx-material3-material3-material3-radiobutton-lines-211-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
 
 ## androidx.compose.material3 RadioButton.kt source (lines 246–280)
 
+            unselectedColor.takeOrElse { this.unselectedColor },
             disabledSelectedColor.takeOrElse { this.disabledSelectedColor },
             disabledUnselectedColor.takeOrElse { this.disabledUnselectedColor },
         )
@@ -732,12 +734,12 @@ Sources: [live-androidx-material3-material3-material3-radiobutton-lines-211-sour
     override fun hashCode(): Int {
         var result = selectedColor.hashCode()
         result = 31 * result + unselectedColor.hashCode()
+
+Sources: [live-androidx-material3-material3-material3-radiobutton-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
+
+## androidx.compose.material3 RadioButton.kt source (lines 281–293)
+
         result = 31 * result + disabledSelectedColor.hashCode()
-
-Sources: [live-androidx-material3-material3-material3-radiobutton-lines-246-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
-
-## androidx.compose.material3 RadioButton.kt source (lines 281–292)
-
         result = 31 * result + disabledUnselectedColor.hashCode()
         return result
     }
@@ -751,7 +753,7 @@ private val RadioStrokeWidth
     get() = 2.dp
 
 
-Sources: [live-androidx-material3-material3-material3-radiobutton-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
+Sources: [live-androidx-material3-material3-material3-radiobutton-lines-281-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/RadioButton.kt)
 
 ## androidx.compose.material3 RadioButton.kt source (lines 36–70)
 

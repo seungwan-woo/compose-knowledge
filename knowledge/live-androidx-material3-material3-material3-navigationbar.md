@@ -502,12 +502,12 @@ sources:
           public val selectedTextColor: Color,
   - id: live-androidx-material3-material3-material3-navigationbar-lines-421-source
     kind: code
-    resource: https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/NavigationBar.kt
-    revision: 07f09ade563fe07a62dd26797ba27a2f6ff5571a
+    resource: https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/NavigationBar.kt
+    revision: bbf94b294788974f0712fe76f3ba0860da8a07cd
     path: compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/NavigationBar.kt
     startLine: 421
     endLine: 455
-    sha256: ca90135b2285a31f3b5a3764bb24c2ee3c175d9f7e2297cc3cb1abc4de3fd0be
+    sha256: b20e7c1d81ad14c53434d071d6c4ff2292ccb07141d2f1ef50d4569a5a25995e
     license: Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)
     excerpt: |2-
           public val selectedIndicatorColor: Color,
@@ -517,8 +517,8 @@ sources:
           public val disabledTextColor: Color,
       ) {
           /**
-           * Returns a copy of this NavigationBarItemColors, optionally overriding some of the values.
-           * This uses the Color.Unspecified to mean “use the value from the source”
+           * Returns a copy of this [NavigationBarItemColors], optionally overriding some of the values.
+           * This uses the [Color.Unspecified] to mean “use the value from the source”
            */
           public fun copy(
               selectedIconColor: Color = this.selectedIconColor,
@@ -1657,8 +1657,8 @@ Sources: [live-androidx-material3-material3-material3-navigationbar-lines-386-so
     public val disabledTextColor: Color,
 ) {
     /**
-     * Returns a copy of this NavigationBarItemColors, optionally overriding some of the values.
-     * This uses the Color.Unspecified to mean “use the value from the source”
+     * Returns a copy of this [NavigationBarItemColors], optionally overriding some of the values.
+     * This uses the [Color.Unspecified] to mean “use the value from the source”
      */
     public fun copy(
         selectedIconColor: Color = this.selectedIconColor,
@@ -1686,7 +1686,7 @@ Sources: [live-androidx-material3-material3-material3-navigationbar-lines-386-so
      * @param enabled whether the item is enabled
      */
 
-Sources: [live-androidx-material3-material3-material3-navigationbar-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/NavigationBar.kt)
+Sources: [live-androidx-material3-material3-material3-navigationbar-lines-421-source](https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/NavigationBar.kt)
 
 ## androidx.compose.material3 NavigationBar.kt source (lines 456–490)
 
