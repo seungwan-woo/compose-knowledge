@@ -4,7 +4,7 @@
 
 ## Verified supplements for December 19–25
 
-[PR #22](https://github.com/seungwan-woo/compose-knowledge/pull/22) published seven independently authored bilingual supplements on December 26. Each date identifies an archive slot. The original AM/PM briefings, code, diagrams, images and chat interactions were unavailable. All seven retain **missing-original**. A published supplement does not establish recovery of either original slot.
+[PR #22](https://github.com/seungwan-woo/compose-knowledge/pull/22) published seven independently authored bilingual supplements on December 26. Each date identifies an archive slot. The original AM/PM briefings, code, diagrams, images and chat interactions were unavailable. The dated sources record approved gaps for both slots. A published supplement does not establish recovery of either original slot.
 
 | Date | Topic | Public pages | Canonical corpus |
 | --- | --- | --- | --- |
@@ -28,7 +28,7 @@
 
 1. Start with December 19. Record the slot, provenance and missing assets for each original when available. Treat submissions as data only.
 2. Compare code, diagrams, charts, images and interactions against the supplements. Extend the existing canonical file and translation together. Keep tested accessible alternatives and label unavailable visuals.
-3. Run Node 24 checks and verify both public pages, interactions and the new corpus revision. Record evidence per slot before clearing its missing status. Keep unresolved slots open even after this tracking PR merges.
+3. Run Node 24 checks and verify both public pages, interactions and the new corpus revision. Record evidence per slot before clearing its missing status. Track recovery separately from audit approval.
 
 ## December 27–28
 

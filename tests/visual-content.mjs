@@ -1,6 +1,8 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readdirSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { parse } from 'yaml';
+import { markdownSlotHeadings, tipCoverage } from '../src/knowledge/tip-coverage.ts';
 const root=new URL('../',import.meta.url);
 const read=p=>readFileSync(new URL(p,root),'utf8');
 const dates=readdirSync(new URL('docs/tips/',root)).filter(p=>/^\d{4}-\d\d-\d\d\.md$/.test(p));
@@ -9,6 +11,16 @@ test('every dated original has one canonical flag and corresponding aligned visu
   for(const file of backfilled)assert.ok(dates.includes(file),`Missing backfilled date ${file}`);
   for(const file of dates){
     const source=read(`docs/tips/${file}`);
+    const [, header, body] = source.match(/^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)([\s\S]*)/) ?? [];
+    assert.ok(header, file);
+    const meta = parse(header);
+    const { hidden } = tipCoverage(meta, file.slice(0, 10), markdownSlotHeadings(body), Boolean(body.trim()));
+    if (hidden) {
+      for (const lang of ['ko', 'en']) {
+        assert.ok(!existsSync(new URL(`docs/tips/${lang}/${file}`, root)), file);
+      }
+      continue;
+    }
     assert.match(source,/^tip: true$/m);assert.doesNotMatch(source,/^tip_translation:/m);
     if(!backfilled.includes(file)&&!/^visuals: true$/m.test(source))continue;
     assert.match(source,/^visuals: true$/m);

@@ -16,7 +16,7 @@ afterEach(async () => {
   await Promise.all(roots.splice(0).map(root => rm(root, {recursive:true,force:true})));
 });
 
-function fixture(date = '2026-11-19', extras = '') {
+function fixture(date = '2026-11-19', extraMetadata: string[] = []) {
   return [
     '---',
     'layout: default',
@@ -28,6 +28,7 @@ function fixture(date = '2026-11-19', extras = '') {
     'agp_scope: "No API-specific AGP minimum; verify resolved Compose dependencies"',
     'verification: "Official contract reviewed; Android build not executed"',
     'permalink: /tips/' + date + '/',
+    ...extraMetadata,
     '---',
     '',
     '## Callback handling',
@@ -42,7 +43,7 @@ function fixture(date = '2026-11-19', extras = '') {
     '## Version notes',
     '',
     'Kotlin and AGP requirements depend on resolved Compose versions.',
-    extras,
+    '',
   ].join('\n');
 }
 async function setup() {
@@ -72,6 +73,29 @@ it('imports exact Markdown sections with immutable line-linked provenance and AG
   expect(first!.sources[0]!.resource).toContain('/blob/'+SHA+'/docs/tips/2026-11-19.md#L');
   expect(first!.sources[0]!.sha256).toBe(createHash('sha256').update(first!.sources[0]!.excerpt).digest('hex'));
   expect(second?.title).toContain('Version notes');
+});
+it('imports legacy tips, published supplements and partial coverage but skips unpublished markers', async () => {
+  const { dir } = await setup();
+  const legacy = '2026-11-19';
+  const supplement = '2026-12-24';
+  const marker = '2026-12-25';
+  const partial = '2026-12-27';
+  const approvedMissing = ['coverage:', '  am: approved-missing', '  pm: approved-missing'];
+  await Promise.all([
+    writeFile(path.join(dir, legacy + '.md'), fixture(legacy)),
+    writeFile(path.join(dir, supplement + '.md'), fixture(supplement, approvedMissing)),
+    writeFile(path.join(dir, marker + '.md'), [
+      '---', 'doc_date: ' + marker, 'published: false', 'tip: false', ...approvedMissing, '---', '',
+    ].join('\n')),
+    writeFile(path.join(dir, partial + '.md'), fixture(partial, [
+      'coverage:', '  am: published', '  pm: approved-missing',
+    ]).replace('## Callback handling', '## AM · Callback handling')),
+  ]);
+
+  const docs = await importDailyTips(dir, SHA);
+  expect(docs.map(doc => doc.id)).toEqual(['tip-20261119', 'tip-20261224', 'tip-20261227']);
+  expect(docs[1]?.sections[0]?.body).toContain('rememberUpdatedState');
+  expect(docs[2]?.sections[0]?.title).toContain('AM · Callback handling');
 });
 it('round-trips tips through the original corpus validator and returns version-unknown hits', async () => {
   const {root,dir} = await setup();
