@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "files": {
-    "ATTRIBUTION.md": "6065a688d226c15853b34b85492401fed074bd81153f8f4c73cc3bd11ba73a99",
+    "ATTRIBUTION.md": "ff10799ad4cc2b1761d0be87776b32f337f275d9f2be1c84b9a64488dabd702d",
     "LICENSE-AndroidX.txt": "809fa1ed21450f59827d1e9aec720bbc4b687434fa22283c6cb5dd82a47ab9c0",
-    "index/sections.json": "618988c223fafd0b436baea2812371fbe5db45ffe93441ce26f4b5f196aca36c",
+    "index/sections.json": "1bd7629af09e886e157a2591fb3d493c1ed57805c64d63a903f7444d676ad68b",
     "knowledge/compose-popup-properties-main.md": "66b6437761b0f40be7b1dec14c92919aa50cf575ce937b76ec0170a1b304dba8",
     "knowledge/compose-popup-properties.md": "03feb0840478217806288544ccb3d1132b903c834aacd8ef457523144a7df509",
     "knowledge/compose-popup.md": "541a4ceccd532a4390216ebd065ea9bd1e9674f3ebaaac049bb2d9ae2d964d0f",
@@ -289,7 +289,8 @@
     "knowledge/tip-20261223.md": "e3d53c936665af8dc7b6319b570fef8b9f25fe71c17b7ecfe8eb9b51aca8680e",
     "knowledge/tip-20261224.md": "1adba99f7faa6fc0d1cc7973355d7df561ad1abdf474814d691108f352272cb6",
     "knowledge/tip-20261225.md": "9040a0ada5160c0eab06f79a70379aa381a3e68c97e8d983e5ccf8e1fb825e04",
-    "knowledge/tip-20261226.md": "0226d8c876fb9e011b89ff920c9278c6484b7d9b347aba82a76832bfbc15a231"
+    "knowledge/tip-20261226.md": "0226d8c876fb9e011b89ff920c9278c6484b7d9b347aba82a76832bfbc15a231",
+    "knowledge/tip-20261227.md": "7727c51c40969c10dc5f11fb41e05850907c1d3099328914130de94ceeda071b"
   },
   "inputRevisions": [
     "058aec35cb127974f0335c47b6a85b2e75390d72",
@@ -324,6 +325,7 @@
     "androidx.compose.material3:material3-android:1.3.2@sha256:e58d105a4fcf1f65a6b2838ca8a6fe40b5784b5dba9ddcf27aabcdfc92b3e4e2",
     "androidx.compose.ui:ui-android:1.7.8@sha256:0d72b414bba41ea48dc599cbd06d326cb860aa511bdf42fe8cbce07690cad8fc",
     "b19b9c42b714a98dbf255a48551e7890fec97f23",
+    "b3bdd83d7ab3571889ac689319d32e27ddf54892",
     "bbf94b294788974f0712fe76f3ba0860da8a07cd",
     "c395005ece1a96fa54b051898031ab98a90323e9",
     "c4b492a719ab8e944c183cb7f00d8ba494fc2715",

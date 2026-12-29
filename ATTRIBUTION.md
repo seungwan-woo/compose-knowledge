@@ -23318,6 +23318,20 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Unspecified (repository-authored content)"
   },
   {
+    "id": "tip-20261227-01-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b3bdd83d7ab3571889ac689319d32e27ddf54892/docs/tips/2026-12-27.md#L16-L52",
+    "revision": "b3bdd83d7ab3571889ac689319d32e27ddf54892",
+    "path": "docs/tips/2026-12-27.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261227-02-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/b3bdd83d7ab3571889ac689319d32e27ddf54892/docs/tips/2026-12-27.md#L54-L65",
+    "revision": "b3bdd83d7ab3571889ac689319d32e27ddf54892",
+    "path": "docs/tips/2026-12-27.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
     "id": "unknown-reference-source",
     "resource": "https://raw.githubusercontent.com/androidx/androidx/07bb66ae1eada12632eb10c75246d7b2c5ba6ede/compose/ui/ui/src/commonMain/kotlin/androidx/compose/ui/window/Popup.kt",
     "revision": "07bb66ae1eada12632eb10c75246d7b2c5ba6ede",
