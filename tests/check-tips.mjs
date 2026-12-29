@@ -137,3 +137,91 @@ test('check AM and PM Markdown and rendered headings from December 26', async ()
     rmSync(directory, { recursive: true, force: true })
   }
 })
+
+test('an approved slot warns only after checking both published pages', async () => {
+  const date = '2026-12-27'
+  for (const missing of ['AM', 'PM']) {
+    const { root, english, pages, sources, fetchPage, read } = fixture(date)
+    const warnings = []
+    const run = () => audit(date, date, fetchPage, read, { onWarning: message => warnings.push(message) })
+    const published = missing === 'PM' ? 'AM' : 'PM'
+    sources[root].coverage = { [missing.toLowerCase()]: 'approved-missing', [published.toLowerCase()]: 'published' }
+    for (const [path, meta] of Object.entries(sources)) {
+      const heading = published + ' · ' + meta.title
+      meta.slotHeadings = [heading]
+      pages[path] = pages[path].replace('<article>', '<article><h2>' + heading + '</h2>')
+    }
+    assert.deepEqual(await run(), [])
+    assert.deepEqual(warnings, [date + ' approved-missing: ' + missing])
+    sources[english].coverage = sources[root].coverage
+    assert.match((await run())[0], /translation metadata/)
+    delete sources[english].coverage
+    sources[english].slotHeadings = [missing + ' · A']
+    assert.match((await run())[0], /coverage differs/)
+    sources[english].slotHeadings = [published + ' · Stale']
+    assert.match((await run())[0], /stale AM\/PM/)
+    sources[root].slotHeadings = [missing + ' · 가']
+    assert.match((await run())[0], /conflict with coverage/)
+    assert.equal(warnings.length, 1)
+  }
+})
+
+test('a published supplement with two approved gaps still needs bilingual articles and links', async () => {
+  const date = '2026-12-19'
+  const { root, english, pages, sources, fetchPage, read } = fixture(date)
+  sources[root].coverage = { am: 'approved-missing', pm: 'approved-missing' }
+  const warnings = []
+  const run = () => audit(date, date, fetchPage, read, { onWarning: message => warnings.push(message) })
+  assert.deepEqual(await run(), [])
+  assert.deepEqual(warnings, [date + ' approved-missing: AM, PM'])
+  const page = pages[english]
+  pages[english] = page.replace('Body', '')
+  assert.match((await run())[0], /article/)
+  pages[english] = page.replace(root, '/wrong/')
+  assert.match((await run())[0], /language link/)
+  pages[english] = page.replace('Body', '<h2>AM · Fake</h2>')
+  assert.match((await run())[0], /stale AM\/PM/)
+  delete sources[english]
+  assert.match((await run())[0], /missing .*en/)
+})
+
+test('an empty approved date marker must have no locale sources or public listings', async () => {
+  const date = '2026-12-28'
+  const { pages, fetchPage, requests } = fixture(date)
+  const originalDirectory = process.cwd()
+  const directory = mkdtempSync(join(tmpdir(), 'check-tips-'))
+  const warnings = []
+  const run = () => audit(date, date, fetchPage, undefined, { onWarning: message => warnings.push(message) })
+  try {
+    process.chdir(directory)
+    mkdirSync('docs/tips/en', { recursive: true })
+    const marker = ['---', 'doc_date: "' + date + '"', 'tip: false', 'published: false',
+      'coverage: { am: approved-missing, pm: approved-missing }', '---'].join('\n')
+    writeFileSync('docs/tips/' + date + '.md', marker)
+    assert.match((await run())[0], /index/)
+    pages['/tips/index.json'] = '{"entries":[]}'
+    assert.match((await run())[0], /llms/)
+    pages['/llms.txt'] = ''
+    assert.deepEqual(await run(), [])
+    assert.deepEqual(warnings, [date + ' approved-missing: AM, PM'])
+    assert.ok(requests.every(path => ['/llms.txt', '/tips/index.json'].includes(path)))
+    for (const invalid of [
+      marker.replace('approved-missing', 'approved-mising'),
+      marker.replace('approved-missing', 'published'),
+      marker.replace(date, '2026-12-29'),
+      marker.replace('tip: false', 'tip: true'),
+      marker + '\nRecovered content'
+    ]) {
+      writeFileSync('docs/tips/' + date + '.md', invalid)
+      assert.equal((await run()).length, 1)
+    }
+    assert.equal(warnings.length, 1)
+    writeFileSync('docs/tips/' + date + '.md', marker)
+    writeFileSync('docs/tips/en/' + date + '.md',
+      ['---', 'title: A', 'permalink: /tips/en/' + date + '/', '---', 'Body'].join('\n'))
+    assert.match((await run())[0], /locale Markdown/)
+  } finally {
+    process.chdir(originalDirectory)
+    rmSync(directory, { recursive: true, force: true })
+  }
+})

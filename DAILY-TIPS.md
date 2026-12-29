@@ -6,7 +6,26 @@
 
 From 2026-12-26 onward, put one plain-text `## AM · Topic` heading before the morning content and one `## PM · Topic` before the afternoon content in each language. Translate the topic, keep the slot prefix, and include the actual content before publishing. Keep the morning heading and material when appending the afternoon. A missing original stays explicitly marked.
 
-The read-only Pages audit covers 2026-11-16 through yesterday in Seoul. It checks both language pages, additional locale copies, switcher destinations, index, llms.txt and the slot headings against the live articles. Use `node scripts/check-tips.mjs YYYY-MM-DD YYYY-MM-DD --am` during the morning to allow AM alone on the last date. Omit the flag for the final check. The audit reports `missing-original` as an unresolved date even when its supplement is live. Scheduled runs will continue to flag those dates until the originals are verified. A heading cannot prove the completeness of an original. Compare the body, visuals and sources manually.
+The read-only Pages audit covers 2026-11-16 through yesterday in Seoul. It checks both language pages, additional locale copies, switcher destinations, index, llms.txt and the slot headings against the live articles. Use `node scripts/check-tips.mjs YYYY-MM-DD YYYY-MM-DD --am` during the morning to allow AM alone on the last date. Omit the flag for the final check. The audit lists approved dates and slots as warnings. Unapproved gaps, stale pages and broken translations fail the check.
+
+## Approving gaps
+
+Use only the dated canonical Markdown as the approval record. Automated writers must leave gaps unapproved unless a maintainer explicitly authorizes the date and slots. Review approval changes in a PR. Keep translations free of coverage metadata.
+
+- Leave ordinary articles unchanged. For an approved afternoon gap, add `coverage: {am: published, pm: approved-missing}`. Keep the AM heading in both languages. Reverse the slots for an approved morning gap.
+- For a published supplement with neither original, approve both slots and keep the bilingual article with `tip: true` and ordinary topic headings.
+- For a day with no article, use only the following front matter in the dated file. Pages and the corpus skip it.
+
+```yaml
+---
+doc_date: "2026-12-28"
+tip: false
+published: false
+coverage: {am: approved-missing, pm: approved-missing}
+---
+```
+
+Replace legacy `original_status` in the same change. When recovering content, restore the publication metadata and both languages, update the recovered slot and remove coverage once both originals are present. Verify the actual code and visuals against the originals.
 
 For corpus verification, run `npm run build` and `node scripts/check-tip-corpus.mjs /path/to/export` on a clean export of the corpus branch without Git metadata. The audit validates the snapshot and compares each indexed tip with the canonical Markdown, allowing unchanged excerpts to retain their historical source pins. Translations are for Pages. Test both audits with `node --test tests/check-tips.mjs tests/check-tip-corpus.mjs` after building.
 

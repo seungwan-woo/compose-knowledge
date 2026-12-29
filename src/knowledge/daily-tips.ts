@@ -3,6 +3,7 @@ import { lstat, readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { parse } from 'yaml';
 import type { KnowledgeDocument, KnowledgeSection } from '../domain/types.js';
+import { markdownSlotHeadings, tipCoverage } from './tip-coverage.js';
 
 const hash = (value: string) => createHash('sha256').update(value).digest('hex');
 const revisionPattern = /^[0-9a-f]{40}$/;
@@ -93,7 +94,10 @@ export async function importDailyTips(root: string, gitSha: string): Promise<Kno
     if (lines[0] !== '---') throw new Error('Missing tip frontmatter: ' + filename);
     const closing = lines.findIndex((line, index) => index > 0 && line === '---');
     if (closing < 2) throw new Error('Missing tip metadata closing delimiter: ' + filename);
-    const meta = assertMetadata(parse(lines.slice(1, closing).join('\n')), filename);
+    const metadata = parse(lines.slice(1, closing).join('\n'));
+    const body = lines.slice(closing + 1).join('\n');
+    if (tipCoverage(metadata, filename.slice(0, 10), markdownSlotHeadings(body), Boolean(body.trim())).hidden) continue;
+    const meta = assertMetadata(metadata, filename);
     const parts = chunks(lines, closing + 1);
     if (!parts.length) throw new Error('Empty tip: ' + filename);
     const date = meta.doc_date.replace(/-/g, '');
