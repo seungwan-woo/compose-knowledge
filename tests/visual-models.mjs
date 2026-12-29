@@ -3,6 +3,16 @@ import assert from 'node:assert/strict';
 import { initial, step } from '../docs/assets/visual-models.js';
 const run = (kind, actions) => actions.reduce((s, a) => step(kind, s, ...a), initial(kind));
 
+test('read cost counts the first read and caps cache misses at the number of reads', () => {
+  const kind = 'read-cost';
+  assert.equal(initial(kind).cached, 3);
+  assert.equal(run(kind, [['changes', '0']]).cached, 1);
+  const state = run(kind, [['reads', '2'], ['changes', '30'], ['cost', '500']]);
+  assert.equal(state.cached, 2);
+  assert.equal(state.cached * state.cost / 1000, 1);
+  assert.deepEqual(step(kind, state, 'reset'), initial(kind));
+});
+
 test('SideEffect publishes only committed changed keys and on re-entry', () => {
   const s = run('effect', [['same'], ['abort'], ['key'], ['sink'], ['reenter']]);
   assert.equal(s.keyed, 4); assert.equal(s.unkeyed, 5);

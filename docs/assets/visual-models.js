@@ -1,6 +1,7 @@
 // Teaching models, not a Compose runtime or performance instrumentation.
 export function initial(kind) {
   const states = {
+    'read-cost': { reads: 10, changes: 2, cost: 50, cached: 3 },
     nan: { updates: 0, mode: 'compare' },
     insets: { ime: 0, remaining: 48, bottom: 48 },
     consumer: { sdk: 35, compatible: false },
@@ -27,6 +28,10 @@ export function step(kind, previous, action, value) {
   if (action === 'reset') return initial(kind);
   const s = structuredClone(previous);
   switch (kind) {
+    case 'read-cost':
+      s[action] = Number(value);
+      s.cached = Math.min(s.reads, s.changes + 1);
+      break;
     case 'nan':
       if (action === 'mode') s.mode = value;
       if (action === 'tick') s.updates++;

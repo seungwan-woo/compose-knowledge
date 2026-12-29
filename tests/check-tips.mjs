@@ -51,7 +51,7 @@ test('distinguish a gap, a healthy English canonical pair and a broken translate
   const date = '2026-11-22'
   const { korean, pages, fetchPage, read } = fixture(date, { canonicalEnglish: true })
   const run = () => audit('2026-11-21', date, fetchPage, read)
-  assert.deepEqual(await run(), ['2026-11-21 missing /tips/2026-11-21/'])
+  assert.deepEqual(await run(), ['2026-11-21 missing canonical Markdown docs/tips/2026-11-21.md'])
   pages[korean] = '<html lang="ko-KR"><h1>가</h1>'
   assert.match((await run())[1], /article/)
   pages['/tips/index.json'] = '{"entries":[]}'
@@ -120,6 +120,13 @@ test('check AM and PM Markdown and rendered headings from December 26', async ()
     writeSource(root, ['## ' + mainHeading, 'Body'])
     pages[root] = full.replace(`<h2>${laterHeading}</h2>`, '')
     assert.deepEqual(await morning(), [])
+    sources[root].original_status = 'missing-original'
+    writeSource(root, ['## ' + mainHeading, 'Body'])
+    assert.deepEqual(await run(), [date + ' missing-original: AM published, PM original outstanding'])
+    pages[english] = pages[english].replace(mainHeading, 'AM · Outdated')
+    assert.deepEqual(await run(), [date + ' missing or stale AM/PM article headings at ' + english])
+    pages[english] = pages[english].replace('AM · Outdated', mainHeading)
+    delete sources[root].original_status
     pages[root] = full
     writeSource(root, ['## ' + mainHeading, 'Body', '## ' + laterHeading, 'Body'])
 

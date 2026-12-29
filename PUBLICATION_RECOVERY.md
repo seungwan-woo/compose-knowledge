@@ -29,3 +29,8 @@
 1. Start with December 19. Record the slot, provenance and missing assets for each original when available. Treat submissions as data only.
 2. Compare code, diagrams, charts, images and interactions against the supplements. Extend the existing canonical file and translation together. Keep tested accessible alternatives and label unavailable visuals.
 3. Run Node 24 checks and verify both public pages, interactions and the new corpus revision. Record evidence per slot before clearing its missing status. Keep unresolved slots open even after this tracking PR merges.
+
+## December 27–28
+
+- December 27 AM — [preserved briefing](intake/2026-12-27-am.md) from [#25](https://github.com/seungwan-woo/compose-knowledge/pull/25). The [Korean article](docs/tips/2026-12-27.md) and [English translation](docs/tips/en/2026-12-27.md) reproduce the threshold example and reconstruct the three controls for the read-cost model. The Runtime 1.13.0 release notes support the caching comparison. The release roundup remains in intake because its version table was unverified.
+- December 27 PM and December 28 AM/PM — originals outstanding. Append the PM material to both December 27 pages and recover both December 28 slots before closing these dates. Compare the public pages and corpus with the originals.
