@@ -28,6 +28,11 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     input.addEventListener('input',()=>update(action,input.value));label.append(input);controls.append(label);
   };
   switch(kind){
+    case 'read-cost':
+      slider('읽기 횟수', 'Reads', 'reads', 1, 100);
+      slider('변경 횟수', 'Changes', 'changes', 0, 30);
+      slider('계산당 비용 (µs)', 'Cost per evaluation (µs)', 'cost', 1, 500);
+      break;
     case 'nan':
       select('표시할 조건', 'Show', 'mode', [
         ['compare', '비교', 'Compare'],
@@ -69,6 +74,21 @@ for (const root of document.querySelectorAll('[data-demo]')) {
     const s=state;view.replaceChildren();let lines=[];
     const box=(text,width=100) => {const b=el('div',text,'demo-box');b.style.width=`${width}%`;view.append(b);return b;};
     switch(kind){
+      case 'read-cost': {
+        const inputs = t(`읽기 ${s.reads}회 · 변경 ${s.changes}회`, `${s.reads} reads · ${s.changes} changes`);
+        const totals = [];
+        for (const [name, count] of [['derivedStateOf', s.cached], ['computedStateOf', s.reads]]) {
+          const label = `${name} × ${count} = ${(count * s.cost / 1000).toFixed(3)} ms`;
+          const bar = el('progress');
+          bar.max = s.reads;
+          bar.value = count;
+          bar.setAttribute('aria-label', label);
+          view.append(el('div', label), bar);
+          totals.push(label);
+        }
+        lines = [[inputs, s.cost + ' µs', ...totals].join(' · ')];
+        break;
+      }
       case 'nan': {
         const runs = s.updates + 1;
         const counts = [t('부모 갱신 ', 'Parent updates ') + s.updates];

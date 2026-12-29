@@ -94,7 +94,8 @@ function checkPage(body, path, meta, languagePaths, expectedSlots) {
 
 async function checkDate(date, entries, llmsLines, fetchPage, read, allowMorningOnly) {
   const path = '/tips/' + date + '/'
-  const main = read(path)
+  const main = readOptional(path, read)
+  if (!main) throw Error('missing canonical Markdown docs' + path.slice(0, -1) + '.md')
   if (main.tip !== true || main.tip_translation || main.doc_date !== date || !['en', 'ko-KR'].includes(main.lang))
     throw Error('invalid canonical metadata at ' + path)
 
@@ -117,12 +118,13 @@ async function checkDate(date, entries, llmsLines, fetchPage, read, allowMorning
     throw Error('missing llms entry')
 
   const languagePaths = { [mainLanguage]: localCopy ? localPath : path, [otherLanguage]: otherPath }
+  const originalsMissing = main.original_status === 'missing-original'
   const pages = [[path, main], ...translations].map(([url, meta]) => {
     const slots = date >= firstSlottedTip ? meta.slotHeadings ?? [] : undefined
     if (slots) {
       const [morning, afternoon] = slots
       if (!morning?.startsWith('AM · ') || slots.length > 2 ||
-          ((!allowMorningOnly || afternoon) && !afternoon?.startsWith('PM · ')))
+          ((!allowMorningOnly && !originalsMissing || afternoon) && !afternoon?.startsWith('PM · ')))
         throw Error('expected ' + (allowMorningOnly ? 'AM with optional PM' : 'AM then PM') + ' Markdown headings at ' + url)
     }
     return { url, meta, slots }
@@ -132,6 +134,8 @@ async function checkDate(date, entries, llmsLines, fetchPage, read, allowMorning
   for (const { url, meta, slots } of pages) {
     checkPage(await fetchPage(url), url, meta, languagePaths, slots)
   }
+  if (originalsMissing && pages[0].slots?.length === 1)
+    throw Error('missing-original: AM published, PM original outstanding')
   if (pages.some(({ meta }) => meta.original_status === 'missing-original'))
     throw Error('missing-original: published material does not establish original AM/PM coverage')
 }
