@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
@@ -6285,730 +6285,765 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1034-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1003-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1038-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-106-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1069-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1073-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1104-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1108-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1139-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1143-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1174-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1178-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1209-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1213-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1244-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1248-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1279-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1283-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1314-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1315-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1349-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1350-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1384-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1385-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-141-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1419-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1420-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1454-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1455-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1489-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1490-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1524-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1525-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1559-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1560-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1594-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1595-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1629-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1630-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1664-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1665-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1699-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1700-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1734-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1735-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-176-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1769-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1770-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1804-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1805-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1839-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1840-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1874-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1875-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1909-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1910-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1944-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1945-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-1979-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-1980-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2014-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2015-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2049-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2050-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2084-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2085-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-211-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2119-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2120-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2154-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2155-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2189-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2190-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2224-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2225-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2259-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2260-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2294-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2295-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2329-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2330-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2364-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2365-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2399-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2400-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2434-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2435-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-244-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-246-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2469-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2470-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2504-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2505-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2539-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2540-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2574-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2575-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2609-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2610-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2644-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2645-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2679-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2680-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2714-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2715-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2749-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2750-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2784-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2785-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-279-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-281-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2819-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2820-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2854-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2855-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2889-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2890-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2924-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2925-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2959-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2960-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-2994-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-2995-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3029-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3030-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3064-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3065-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3099-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3100-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3134-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3135-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-314-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-316-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3169-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3170-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3204-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3205-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3239-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3240-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3274-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3275-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3309-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3310-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3344-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3345-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3379-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3380-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3414-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3415-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3449-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3450-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3484-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3485-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-349-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-351-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3519-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3520-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3554-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3555-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-3589-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3590-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-36-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-384-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3625-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-419-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3660-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-452-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3695-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-487-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3730-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-514-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-3765-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-549-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-385-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-584-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-420-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-610-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-453-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-645-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-488-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-680-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-516-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-708-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-551-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-appbar-lines-586-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-appbar-lines-613-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-appbar-lines-648-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
+    "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
+  },
+  {
+    "id": "live-androidx-material3-material3-material3-appbar-lines-683-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "live-androidx-material3-material3-material3-appbar-lines-71-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-743-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-711-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-778-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-746-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-805-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-781-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-840-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-808-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-875-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/bbf94b294788974f0712fe76f3ba0860da8a07cd/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "bbf94b294788974f0712fe76f3ba0860da8a07cd",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-843-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-904-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-878-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-929-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-908-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-964-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-933-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
-    "id": "live-androidx-material3-material3-material3-appbar-lines-999-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/07f09ade563fe07a62dd26797ba27a2f6ff5571a/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
-    "revision": "07f09ade563fe07a62dd26797ba27a2f6ff5571a",
+    "id": "live-androidx-material3-material3-material3-appbar-lines-968-source",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/48e6a78a172214bea84c1f036e4194a84e8c8c1f/compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
+    "revision": "48e6a78a172214bea84c1f036e4194a84e8c8c1f",
     "path": "compose/material3/material3/src/commonMain/kotlin/androidx/compose/material3/AppBar.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
