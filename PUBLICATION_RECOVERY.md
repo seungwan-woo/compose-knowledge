@@ -34,3 +34,10 @@
 
 - December 27 AM — [preserved briefing](intake/2026-12-27-am.md) from [#25](https://github.com/seungwan-woo/compose-knowledge/pull/25). The [Korean article](docs/tips/2026-12-27.md) and [English translation](docs/tips/en/2026-12-27.md) reproduce the threshold example and reconstruct the three controls for the read-cost model. The Runtime 1.13.0 release notes support the caching comparison. The release roundup remains in intake because its version table was unverified.
 - December 27 PM and December 28 AM/PM — originals outstanding. Append the PM material to both December 27 pages and recover both December 28 slots before closing these dates. Compare the public pages and corpus with the originals.
+
+
+## December 31
+
+- December 31 AM — existing bilingual canonical page was preserved and verified on Pages.
+- December 31 PM — recovered from the complete automation result after the source run reported `SAVE_FAILED`. [PR #30](https://github.com/seungwan-woo/compose-knowledge/pull/30) added the PM section to the existing Korean and English canonical files. Both validation workflows passed, and the Korean and English Pages show the PM section. Kotlin compilation, device, performance, accessibility and TalkBack verification remain unrun.
+- Corpus status — the corpus branch still contains the AM section for December 31 and has not yet been refreshed with PM. Keep this slot open until `knowledge/tip-20261231.md` and `index/sections.json` match the canonical pages.
