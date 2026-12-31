@@ -3,6 +3,7 @@ import { initial, step } from './visual-models.js';
 // Native controls, no network requests, no autoplay, no persistence.
 for (const root of document.querySelectorAll('[data-demo]')) {
   const kind = root.dataset.demo;
+  if (kind === 'hit-area') continue;
   const en = root.lang === 'en';
   const t = (ko, english) => en ? english : ko;
   const el = (tag, text, cls) => {const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n;};
@@ -159,4 +160,41 @@ for (const root of document.querySelectorAll('[data-demo]')) {
   controls.lastChild.addEventListener('click',()=>{for(const select of controls.querySelectorAll('select'))select.selectedIndex=0;});
   root.querySelector('[data-demo-mount]').append(controls,view,status);
   render();
+}
+
+for (const lab of document.querySelectorAll('[data-demo="hit-area"] [data-demo-mount]')) {
+  const en = lab.lang === 'en';
+  const order = lab.querySelector('select');
+  const padding = lab.querySelector('input');
+  const grid = lab.querySelector('div');
+  const output = lab.querySelector('output');
+  let count = 0;
+  function redraw() {
+    grid.style.setProperty('--pad', padding.value + 'px');
+    grid.style.width = (200 + 2 * Number(padding.value)) + 'px';
+    lab.querySelector('span').textContent = padding.value + ' dp';
+    [...grid.children].forEach((b,i) => {
+      b.style.background = i === 2 || !order.selectedIndex ? '#16a34a33' : 'transparent';
+    });
+  }
+  function reset() {
+    count = 0;
+    output.textContent = en ? '0 · Try the edge' : '0 · 여백을 눌러보세요';
+    redraw();
+  }
+  [...grid.children].forEach((b,i) => b.addEventListener('click', () => {
+    const hit = i === 2 || !order.selectedIndex;
+    if (hit) count++;
+    output.textContent = count + ' · ' + b.getAttribute('aria-label') + (hit ? (en ? ' ✓ handled' : ' ✓ 처리됨') : (en ? ' × ignored' : ' × 제외됨'));
+  }));
+  padding.addEventListener('input', redraw);
+  order.addEventListener('change', reset);
+  lab.lastElementChild.addEventListener('click', reset);
+  reset();
+  lab.hidden = false;
+}
+for (const review of document.querySelectorAll('[data-hit-review]')) {
+  review.addEventListener('change', () => {
+    review.querySelector('output').textContent = review.querySelectorAll(':checked').length + '/6';
+  });
 }
