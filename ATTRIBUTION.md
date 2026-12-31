@@ -23368,22 +23368,57 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
   },
   {
     "id": "tip-20261231-01-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f01b5e29ba3d209bb71667d51215cbca71a6016d/docs/tips/2026-12-31.md#L15-L49",
-    "revision": "f01b5e29ba3d209bb71667d51215cbca71a6016d",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L15-L49",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
     "path": "docs/tips/2026-12-31.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261231-02-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f01b5e29ba3d209bb71667d51215cbca71a6016d/docs/tips/2026-12-31.md#L51-L145",
-    "revision": "f01b5e29ba3d209bb71667d51215cbca71a6016d",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L51-L145",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
     "path": "docs/tips/2026-12-31.md",
     "license": "Unspecified (repository-authored content)"
   },
   {
     "id": "tip-20261231-03-source",
-    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/f01b5e29ba3d209bb71667d51215cbca71a6016d/docs/tips/2026-12-31.md#L147-L161",
-    "revision": "f01b5e29ba3d209bb71667d51215cbca71a6016d",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L147-L161",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
+    "path": "docs/tips/2026-12-31.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261231-04-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L164-L166",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
+    "path": "docs/tips/2026-12-31.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261231-05-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L168-L180",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
+    "path": "docs/tips/2026-12-31.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261231-06-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L182-L228",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
+    "path": "docs/tips/2026-12-31.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261231-07-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L230-L238",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
+    "path": "docs/tips/2026-12-31.md",
+    "license": "Unspecified (repository-authored content)"
+  },
+  {
+    "id": "tip-20261231-08-source",
+    "resource": "https://github.com/seungwan-woo/compose-knowledge/blob/679fb0ab7351c441418a54b91822c332495ceb90/docs/tips/2026-12-31.md#L240-L247",
+    "revision": "679fb0ab7351c441418a54b91822c332495ceb90",
     "path": "docs/tips/2026-12-31.md",
     "license": "Unspecified (repository-authored content)"
   },
