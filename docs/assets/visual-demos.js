@@ -3,6 +3,7 @@ import { initial, step } from './visual-models.js';
 // Native controls, no network requests, no autoplay, no persistence.
 for (const root of document.querySelectorAll('[data-demo]')) {
   const kind = root.dataset.demo;
+  if (kind === 'hit-area') continue;
   const en = root.lang === 'en';
   const t = (ko, english) => en ? english : ko;
   const el = (tag, text, cls) => {const n=document.createElement(tag); if(text!==undefined)n.textContent=text; if(cls)n.className=cls; return n;};
@@ -161,7 +162,7 @@ for (const root of document.querySelectorAll('[data-demo]')) {
   render();
 }
 
-for (const lab of document.querySelectorAll('[data-hit-lab]')) {
+for (const lab of document.querySelectorAll('[data-demo="hit-area"] [data-demo-mount]')) {
   const en = lab.lang === 'en';
   const order = lab.querySelector('select');
   const padding = lab.querySelector('input');
