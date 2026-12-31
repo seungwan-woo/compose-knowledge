@@ -160,3 +160,40 @@ for (const root of document.querySelectorAll('[data-demo]')) {
   root.querySelector('[data-demo-mount]').append(controls,view,status);
   render();
 }
+
+for (const lab of document.querySelectorAll('[data-hit-lab]')) {
+  const en = lab.lang === 'en';
+  const order = lab.querySelector('select');
+  const padding = lab.querySelector('input');
+  const grid = lab.querySelector('div');
+  const output = lab.querySelector('output');
+  let count = 0;
+  function redraw() {
+    grid.style.setProperty('--pad', padding.value + 'px');
+    grid.style.width = (200 + 2 * Number(padding.value)) + 'px';
+    lab.querySelector('span').textContent = padding.value + ' dp';
+    [...grid.children].forEach((b,i) => {
+      b.style.background = i === 2 || !order.selectedIndex ? '#16a34a33' : 'transparent';
+    });
+  }
+  function reset() {
+    count = 0;
+    output.textContent = en ? '0 · Try the edge' : '0 · 여백을 눌러보세요';
+    redraw();
+  }
+  [...grid.children].forEach((b,i) => b.addEventListener('click', () => {
+    const hit = i === 2 || !order.selectedIndex;
+    if (hit) count++;
+    output.textContent = count + ' · ' + b.getAttribute('aria-label') + (hit ? (en ? ' ✓ handled' : ' ✓ 처리됨') : (en ? ' × ignored' : ' × 제외됨'));
+  }));
+  padding.addEventListener('input', redraw);
+  order.addEventListener('change', reset);
+  lab.lastElementChild.addEventListener('click', reset);
+  reset();
+  lab.hidden = false;
+}
+for (const review of document.querySelectorAll('[data-hit-review]')) {
+  review.addEventListener('change', () => {
+    review.querySelector('output').textContent = review.querySelectorAll(':checked').length + '/6';
+  });
+}
