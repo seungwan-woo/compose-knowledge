@@ -49,3 +49,6 @@
 - Pages — Korean and English pages both render the AM article with the Keyed SideEffect code, Mermaid model, checklist and official links.
 - Corpus — `corpus/knowledge/tip-20270101.md` exists and contains the AM article. `corpus/index/sections.json` could not be read because of a transport error, so the index state remains unconfirmed and is not marked missing.
 - Kotlin compilation, instrumentation, device, performance and TalkBack validation remain unrun.
+
+
+- January 1 PM — [PR #34](https://github.com/seungwan-woo/compose-knowledge/pull/34) appended bilingual `ComposeUiTestConfig` input-mode guidance to the existing January 1 canonical files. Both CI workflows passed and the bilingual Pages are pending post-merge verification. The preserved intake copy is `intake/2027-01-01-pm.md`. Corpus still contains AM only until its refresh is observed.
