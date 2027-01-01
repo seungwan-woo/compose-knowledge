@@ -41,3 +41,11 @@
 - December 31 AM — existing bilingual canonical page was preserved and verified on Pages.
 - December 31 PM — recovered from the complete automation result after the source run reported `SAVE_FAILED`. [PR #30](https://github.com/seungwan-woo/compose-knowledge/pull/30) added the PM section to the existing Korean and English canonical files. Both validation workflows passed, and the Korean and English Pages show the PM section. Kotlin compilation, device, performance, accessibility and TalkBack verification remain unrun.
 - Corpus status — the corpus branch still contains the AM section for December 31 and has not yet been refreshed with PM. Keep this slot open until `knowledge/tip-20261231.md` and `index/sections.json` match the canonical pages.
+
+
+## January 1, 2027
+
+- January 1 AM — [PR #32](https://github.com/seungwan-woo/compose-knowledge/pull/32) recovered the complete public briefing after the source run reported `SAVE_FAILED`. The intake copy and Korean/English canonical files were saved, validated and merged.
+- Pages — Korean and English pages both render the AM article with the Keyed SideEffect code, Mermaid model, checklist and official links.
+- Corpus — `corpus/knowledge/tip-20270101.md` exists and contains the AM article. `corpus/index/sections.json` could not be read because of a transport error, so the index state remains unconfirmed and is not marked missing.
+- Kotlin compilation, instrumentation, device, performance and TalkBack validation remain unrun.
