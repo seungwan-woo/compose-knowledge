@@ -14,22 +14,22 @@ The AndroidX license text is in LICENSE-AndroidX.txt. Source-specific provenance
 [
   {
     "id": "contract-launchedeffect-key-lifetime-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/30dcc4c3a9525738693c81125e680c861bd2d770/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
-    "revision": "30dcc4c3a9525738693c81125e680c861bd2d770",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d7a195c70c7d0cc41b9fb7859318d9448e0f7058/compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
+    "revision": "d7a195c70c7d0cc41b9fb7859318d9448e0f7058",
     "path": "compose/runtime/runtime/src/commonMain/kotlin/androidx/compose/runtime/Effects.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-input-disabled-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/30dcc4c3a9525738693c81125e680c861bd2d770/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "30dcc4c3a9525738693c81125e680c861bd2d770",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d7a195c70c7d0cc41b9fb7859318d9448e0f7058/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "d7a195c70c7d0cc41b9fb7859318d9448e0f7058",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
   {
     "id": "contract-toggleable-node-state-source",
-    "resource": "https://android.googlesource.com/platform/frameworks/support/+/30dcc4c3a9525738693c81125e680c861bd2d770/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
-    "revision": "30dcc4c3a9525738693c81125e680c861bd2d770",
+    "resource": "https://android.googlesource.com/platform/frameworks/support/+/d7a195c70c7d0cc41b9fb7859318d9448e0f7058/compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
+    "revision": "d7a195c70c7d0cc41b9fb7859318d9448e0f7058",
     "path": "compose/foundation/foundation/src/commonMain/kotlin/androidx/compose/foundation/selection/Toggleable.kt",
     "license": "Apache-2.0 (https://android.googlesource.com/platform/frameworks/support/+/refs/heads/androidx-main/LICENSE.txt)"
   },
