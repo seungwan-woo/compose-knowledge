@@ -59,3 +59,9 @@
 - January 2 AM — [PR #36](https://github.com/seungwan-woo/compose-knowledge/pull/36) recovered the public technical portion of the source automation result after it reported SAVE_FAILED before remote persistence. The bilingual canonical files and `intake/2027-01-02-am.md` were merged in commit `ff88bd0b681322e73dade54b6d3cf8c12ba559fe`.
 - Scope — Lazy Layout `key` versus `contentType`, complete Kotlin example, static review checklist and official links were preserved. Chat-only UI tags were excluded. Kotlin compilation, instrumentation/device, performance and accessibility validation remain unrun.
 - Pages and corpus require separate post-merge verification; index transport errors must remain unconfirmed rather than being treated as missing.
+
+
+## January 2, 2027 PM
+
+- January 2 PM — automation source reported SAVE_FAILED before remote persistence. The public technical portion on Compose 1.10 pausable lazy prefetch and LazyLayoutCacheWindow was recovered and appended to both January 2 language files in a dedicated PM PR. Chat-only UI tags were excluded.
+- Kotlin compilation, instrumentation/device, Macrobenchmark, performance and accessibility validation remain unrun. Corpus and index require separate post-merge verification.
