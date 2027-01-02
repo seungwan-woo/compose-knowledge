@@ -51,4 +51,11 @@
 - Kotlin compilation, instrumentation, device, performance and TalkBack validation remain unrun.
 
 
-- January 1 PM — [PR #34](https://github.com/seungwan-woo/compose-knowledge/pull/34) appended bilingual `ComposeUiTestConfig` input-mode guidance to the existing January 1 canonical files. Both CI workflows passed and the bilingual Pages are pending post-merge verification. The preserved intake copy is `intake/2027-01-01-pm.md`. Corpus still contains AM only until its refresh is observed.
+- January 1 PM — [PR #34](https://github.com/seungwan-woo/compose-knowledge/pull/34) appended bilingual `ComposeUiTestConfig` input-mode guidance to the existing January 1 canonical files. Both CI workflows passed. Korean and English Pages render the PM section, and `corpus/knowledge/tip-20270101.md` contains AM and PM. `index/sections.json` remains unconfirmed because the read returned a transport error. The preserved intake copy is `intake/2027-01-01-pm.md`.
+
+
+## January 2, 2027
+
+- January 2 AM — [PR #36](https://github.com/seungwan-woo/compose-knowledge/pull/36) recovered the public technical portion of the source automation result after it reported SAVE_FAILED before remote persistence. The bilingual canonical files and `intake/2027-01-02-am.md` were merged in commit `ff88bd0b681322e73dade54b6d3cf8c12ba559fe`.
+- Scope — Lazy Layout `key` versus `contentType`, complete Kotlin example, static review checklist and official links were preserved. Chat-only UI tags were excluded. Kotlin compilation, instrumentation/device, performance and accessibility validation remain unrun.
+- Pages and corpus require separate post-merge verification; index transport errors must remain unconfirmed rather than being treated as missing.
