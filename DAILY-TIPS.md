@@ -32,3 +32,7 @@ For corpus verification, run `npm run build` and `node scripts/check-tip-corpus.
 ## Recovery checkpoint on 2026-12-26
 
 See the [December recovery record](PUBLICATION_RECOVERY.md) for the seven published supplements, original material still needed, and Pages and corpus evidence. Keep that record current as originals arrive.
+
+## Stable Compose baseline
+
+Use the official [stable BOM](https://developer.android.com/develop/ui/compose/bom) for product examples. Check its [module mapping](https://developer.android.com/develop/ui/compose/bom/bom-mapping) against [AndroidX releases](https://developer.android.com/jetpack/androidx/versions) on the publication date. Record the date and module versions, including Material 3 separately when used. Distinguish API introduction, stabilization and the example target. Label previews and opt-ins separately and give a stable alternative when available. Preserve historical release observations and original intake. Correct both translations together and state which checks actually ran.
